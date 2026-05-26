@@ -1,0 +1,61 @@
+{
+  "nav": {
+    "title": "EarnFromHome",
+    "switchLang": "EN"
+  },
+  "hero": {
+    "headline": "Gana dinero desde tu ordenador, sin trucos ni spam",
+    "subheadline": "Métodos reales, verificados y usados por miles de personas",
+    "cta": "Ver métodos",
+    "badge1": "Sin inversión inicial",
+    "badge2": "Métodos verificados",
+    "badge3": "Actualizado en 2025"
+  },
+  "footer": {
+    "text": "Contenido verificado. Sin afiliados."
+  },
+  "categories": {
+    "surveys": {
+      "title": "Encuestas",
+      "description": "Gana dinero respondiendo encuestas desde casa. Sin experiencia previa. Los pagos suelen ser bajos pero constantes."
+    },
+    "research": {
+      "title": "Estudios de investigación",
+      "description": "Participa en estudios académicos y de mercado. Mejor remunerados que las encuestas. Requieren más tiempo y atención."
+    },
+    "aiRemote": {
+      "title": "Entrenamiento IA y Trabajo remoto",
+      "description": "Entrena modelos de inteligencia artificial, evalúa respuestas o consigue trabajo remoto real. Mejor pagado, requiere más habilidades."
+    }
+  },
+  "apps": {
+    "attapoll": {
+      "description": "App de encuestas disponible en móvil y escritorio. Sencilla de usar, pagos rápidos via PayPal. Ideal para empezar sin experiencia."
+    },
+    "swagbucks": {
+      "description": "Plataforma consolidada con encuestas, vídeos y otras tareas. Muchas formas de acumular puntos canjeables por PayPal o gift cards."
+    },
+    "prolific": {
+      "description": "Estudios académicos bien remunerados de universidades e investigadores. Comunidad seria con pagos garantizados via PayPal."
+    },
+    "respondent": {
+      "description": "Entrevistas y estudios de mercado de alta calidad. Algunos proyectos pagan hasta 100$ por hora. Requiere perfil completo."
+    },
+    "outlier": {
+      "description": "Evalúa y entrena modelos de IA para grandes empresas tecnológicas. Requiere habilidades concretas pero la remuneración es mayor."
+    },
+    "mercor": {
+      "description": "Plataforma de trabajo remoto centrada en perfiles tecnológicos. Proceso de selección riguroso con proyectos bien remunerados."
+    }
+  },
+  "tags": {
+    "free": "Gratis",
+    "mobileApp": "App móvil",
+    "paypal": "PayPal",
+    "global": "Global",
+    "paypalGiftCards": "PayPal / Gift cards",
+    "highPay": "Alta remuneración",
+    "bankTransfer": "Transferencia bancaria",
+    "remoteWork": "Trabajo remoto"
+  }
+}

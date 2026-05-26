@@ -1,0 +1,61 @@
+{
+  "nav": {
+    "title": "EarnFromHome",
+    "switchLang": "ES"
+  },
+  "hero": {
+    "headline": "Earn money from your computer, no tricks, no spam",
+    "subheadline": "Real methods, verified and used by thousands of people",
+    "cta": "View methods",
+    "badge1": "No investment required",
+    "badge2": "Verified methods",
+    "badge3": "Updated in 2025"
+  },
+  "footer": {
+    "text": "Verified content. No affiliates."
+  },
+  "categories": {
+    "surveys": {
+      "title": "Surveys",
+      "description": "Earn money completing surveys from home. No experience needed. Payments are low but consistent."
+    },
+    "research": {
+      "title": "Research Studies",
+      "description": "Participate in academic and market research studies. Better paid than surveys. Require more time and focus."
+    },
+    "aiRemote": {
+      "title": "AI Training and Remote Work",
+      "description": "Train AI models, evaluate responses, or find real remote work. Better paid, requires specific skills."
+    }
+  },
+  "apps": {
+    "attapoll": {
+      "description": "Survey app available on mobile and desktop. Simple to use, fast PayPal payouts. Great starting point with no experience needed."
+    },
+    "swagbucks": {
+      "description": "Established platform with surveys, videos, and other tasks. Many ways to earn points redeemable via PayPal or gift cards."
+    },
+    "prolific": {
+      "description": "Well-paid academic studies from universities and researchers. Serious community with guaranteed PayPal payments."
+    },
+    "respondent": {
+      "description": "High-quality market research interviews and studies. Some projects pay up to $100/hour. Requires a complete profile."
+    },
+    "outlier": {
+      "description": "Evaluate and train AI models for major tech companies. Requires specific skills but compensation is higher."
+    },
+    "mercor": {
+      "description": "Remote work platform focused on tech profiles. Rigorous selection process with well-paid projects."
+    }
+  },
+  "tags": {
+    "free": "Free",
+    "mobileApp": "Mobile app",
+    "paypal": "PayPal",
+    "global": "Global",
+    "paypalGiftCards": "PayPal / Gift cards",
+    "highPay": "High pay",
+    "bankTransfer": "Bank transfer",
+    "remoteWork": "Remote work"
+  }
+}
