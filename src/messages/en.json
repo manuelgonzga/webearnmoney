@@ -1,61 +1,114 @@
 {
-  "nav": {
-    "title": "EarnFromHome",
-    "switchLang": "ES"
-  },
-  "hero": {
-    "headline": "Earn money from your computer, no tricks, no spam",
-    "subheadline": "Real methods, verified and used by thousands of people",
-    "cta": "View methods",
-    "badge1": "No investment required",
-    "badge2": "Verified methods",
-    "badge3": "Updated in 2025"
-  },
-  "footer": {
-    "text": "Verified content. No affiliates."
-  },
-  "categories": {
-    "surveys": {
-      "title": "Surveys",
-      "description": "Earn money completing surveys from home. No experience needed. Payments are low but consistent."
-    },
-    "research": {
-      "title": "Research Studies",
-      "description": "Participate in academic and market research studies. Better paid than surveys. Require more time and focus."
-    },
-    "aiRemote": {
-      "title": "AI Training and Remote Work",
-      "description": "Train AI models, evaluate responses, or find real remote work. Better paid, requires specific skills."
-    }
-  },
-  "apps": {
-    "attapoll": {
-      "description": "Survey app available on mobile and desktop. Simple to use, fast PayPal payouts. Great starting point with no experience needed."
-    },
-    "swagbucks": {
-      "description": "Established platform with surveys, videos, and other tasks. Many ways to earn points redeemable via PayPal or gift cards."
-    },
-    "prolific": {
-      "description": "Well-paid academic studies from universities and researchers. Serious community with guaranteed PayPal payments."
-    },
-    "respondent": {
-      "description": "High-quality market research interviews and studies. Some projects pay up to $100/hour. Requires a complete profile."
-    },
-    "outlier": {
-      "description": "Evaluate and train AI models for major tech companies. Requires specific skills but compensation is higher."
-    },
-    "mercor": {
-      "description": "Remote work platform focused on tech profiles. Rigorous selection process with well-paid projects."
-    }
-  },
-  "tags": {
-    "free": "Free",
-    "mobileApp": "Mobile app",
-    "paypal": "PayPal",
-    "global": "Global",
-    "paypalGiftCards": "PayPal / Gift cards",
-    "highPay": "High pay",
-    "bankTransfer": "Bank transfer",
-    "remoteWork": "Remote work"
-  }
+    "nav":  {
+                "title":  "Earn from home",
+                "tagline":  "Real income from home",
+                "switchLang":  "ES"
+            },
+    "hero":  {
+                 "headline":  "Earn real money from home, no tricks, no spam",
+                 "subheadline":  "Discover verified methods used by thousands of people to generate extra income from your computer or phone. No investment, no scams.",
+                 "cta":  "View methods",
+                 "badge1":  "No investment required",
+                 "badge2":  "Verified methods",
+                 "badge3":  "Updated 2026",
+                 "stat1Value":  "10",
+                 "stat1Label":  "Verified methods",
+                 "stat2Value":  "+$500",
+                 "stat2Label":  "Per month combining apps",
+                 "stat3Value":  "100%",
+                 "stat3Label":  "Free to start",
+                 "accessNote":  "You can access the sites by clicking directly on the cards"
+             },
+    "ui":  {
+               "starsTooltip":  "Estimated profitability: the more stars, the higher the income potential",
+               "clickToAccess":  "Click to access",
+               "tipLabel":  "Tip",
+               "showMore":  "Show more",
+               "showLess":  "Show less",
+               "bonusTitle":  "Exclusive Bonus!",
+               "bonusPrefix":  "By accessing from this website and clicking, you additionally get: "
+           },
+    "footer":  {
+                   "text":  "Verified content · No affiliates · Updated 2026",
+                   "disclaimer":  "Earnings ranges are estimates based on real user experiences."
+               },
+    "categories":  {
+                       "surveys":  {
+                                       "title":  "Paid Surveys",
+                                       "description":  "The simplest way to start earning money online. No experience or investment needed: complete surveys from home or your phone and collect payments via PayPal or gift cards. Just 20-30 minutes a day can give you a consistent passive income stream.",
+                                       "tip":  "Sign up for both platforms to maximize the number of surveys available. Attapoll is great for mobile; Swagbucks gives you more task variety. With consistency, you can build a steady extra income with no effort."
+                                   },
+                       "research":  {
+                                        "title":  "Research Studies",
+                                        "description":  "Participate in academic and market research studies from universities and researchers worldwide. Each session lasts 15 to 60 minutes and pays significantly more than standard surveys. All you need is an account and a complete profile.",
+                                        "tip":  "Fill out your profile 100% from the start: the more detailed it is, the more studies you\u0027ll qualify for. Prolific is ideal for getting started due to its volume; Respondent offers higher-paying projects for professional profiles."
+                                    },
+                       "aiRemote":  {
+                                        "title":  "AI Training \u0026 Remote Work",
+                                        "description":  "The fastest-growing, best-paying sector right now. Evaluate and train AI models for major tech companies, or access real remote work on well-paid tech projects from anywhere in the world.",
+                                        "tip":  "If you have technical skills (coding, math, advanced writing), these platforms can pay you well above average. Outlier is ideal for technical profiles; Mercor for developers looking for stable remote work."
+                                    },
+                       "gaming":  {
+                                      "title":  "Gaming Rewards",
+                                      "description":  "Platforms that pay you to download and play new titles, reach certain levels, or complete missions in mobile and desktop games. No upfront investment needed — just your time and skills. Perfect for regular gamers and anyone who wants to earn from their leisure time.",
+                                      "tip":  "Focus on games you already know or that are easy to complete quickly. Using both platforms at once maximizes your opportunities: Gemsloot has more crypto options, Freecash pays better for app missions."
+                                  },
+                       "photography":  {
+                                           "title":  "Selling Photos",
+                                           "description":  "If you have a good camera or can create digital images using design software or AI, you can sell them as stock resources on the world's top platforms. Every download earns you an automatic commission, and your files keep working for you even when you're not active.",
+                                           "tip":  "Upload content consistently and use precise, descriptive tags to be found faster. The more files you have uploaded, the higher your cumulative monthly passive income."
+                                       }
+                   },
+    "apps":  {
+                 "attapoll":  {
+                                  "description":  "Survey app available on iOS, Android, and desktop. Simple and intuitive interface with fast PayPal payouts and no high withdrawal minimums. Perfect to start with no previous experience and to passively accumulate monthly income.",
+                                  "bonus":  ".50 initial free balance right when you start."
+                              },
+                 "swagbucks":  {
+                                   "description":  "Established platform with over 10 years active and millions of users. Beyond surveys, it offers videos, online shopping, and daily tasks to earn SB points, redeemable via PayPal or gift cards from Amazon, Netflix, and 50+ stores.",
+                                   "bonus":  "a free 300 SB () bonus after earning your first 300 SB."
+                               },
+                 "prolific":  {
+                                  "description":  "The scientific community\u0027s go-to platform for recruiting participants. Real academic studies from universities worldwide, well explained and with guaranteed payment. Average wage exceeds $8–$12 per active hour of study.",
+                                  "bonus":  "direct and secure access to the platform."
+                              },
+                 "respondent":  {
+                                    "description":  "High-quality market research interviews and studies conducted by real companies and brands. Some 60-minute sessions pay up to $200. Requires a complete professional profile to access the best-paying projects.",
+                                    "bonus":  "a  bonus after successfully completing your first studies."
+                                },
+                 "outlier":  {
+                                 "description":  "Evaluate and train AI models for companies like Google, Meta, or OpenAI. Requires specific skills — writing, coding, logical reasoning — but the hourly rate is significantly higher than any conventional survey platform.",
+                                 "bonus":  "direct access to the official registration form."
+                             },
+                 "mercor":  {
+                                "description":  "Premium remote work platform focused on tech profiles. The selection process is rigorous with interviews, but projects are with real companies and salaries are fully competitive with the market.",
+                                "bonus":  "quick and secure access to the selection process."
+                            },
+                 "gemsloot":  {
+                                  "description":  "Gaming rewards platform combining mobile games and quick-task offers. Accumulate points and redeem them for real money via PayPal, cryptocurrencies, or gift cards. No prior requirements, compatible with Android and iOS, with withdrawals from minimal amounts.",
+                                  "bonus":  "a free case upon registration with prizes ranging from $0.05 up to $250."
+                              },
+                 "freecash":  {
+                                  "description":  "One of the highest-paying platforms for playing games and testing apps on Android and iOS. Complete missions, install apps, or reach in-game levels and receive your earnings via PayPal, crypto, or gift cards. Features a modern interface, active support, and a very large community.",
+                                  "bonus":  "the chance to open free cases with prizes up to $50."
+                              },
+                 "shutterstock":  {
+                                      "description":  "One of the world's largest stock platforms, with millions of active buyers. Earn a commission every time someone downloads your photo, vector, or video. The more files you upload, the higher your cumulative passive income each month.",
+                                      "bonus":  "direct access to quickly register as an Official Contributor."
+                                  },
+                 "adobestock":  {
+                                    "description":  "Sell your photos, illustrations, and videos directly to creatives, designers, and companies worldwide. Being integrated into the Adobe ecosystem means your content reaches a much larger buyer base. You earn a commission per download and your files generate passive income on an ongoing basis.",
+                                    "bonus":  "direct and secure access to the Adobe Creators portal."
+                                }
+             },
+    "tags":  {
+                 "free":  "Free",
+                 "mobileApp":  "Mobile app",
+                 "paypal":  "PayPal",
+                 "global":  "Global",
+                 "paypalGiftCards":  "PayPal / Gift cards",
+                 "highPay":  "High pay",
+                 "bankTransfer":  "Bank transfer",
+                 "remoteWork":  "Remote work"
+             }
 }

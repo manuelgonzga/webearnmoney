@@ -4,12 +4,12 @@ function CheckIcon() {
   return (
     <svg
       xmlns="http://www.w3.org/2000/svg"
-      width="20"
-      height="20"
+      width="15"
+      height="15"
       viewBox="0 0 24 24"
       fill="none"
       stroke="currentColor"
-      strokeWidth="2"
+      strokeWidth="2.5"
       strokeLinecap="round"
       strokeLinejoin="round"
       className="text-emerald-500 shrink-0"
@@ -19,36 +19,163 @@ function CheckIcon() {
   );
 }
 
+function ArrowDownIcon() {
+  return (
+    <svg
+      xmlns="http://www.w3.org/2000/svg"
+      width="18"
+      height="18"
+      viewBox="0 0 24 24"
+      fill="none"
+      stroke="currentColor"
+      strokeWidth="2"
+      strokeLinecap="round"
+      strokeLinejoin="round"
+    >
+      <line x1="12" y1="5" x2="12" y2="19" />
+      <polyline points="19 12 12 19 5 12" />
+    </svg>
+  );
+}
+
+function ArrowRightIcon() {
+  return (
+    <svg
+      xmlns="http://www.w3.org/2000/svg"
+      width="18"
+      height="18"
+      viewBox="0 0 24 24"
+      fill="none"
+      stroke="currentColor"
+      strokeWidth="2"
+      strokeLinecap="round"
+      strokeLinejoin="round"
+    >
+      <line x1="5" y1="12" x2="19" y2="12" />
+      <polyline points="12 5 19 12 12 19" />
+    </svg>
+  );
+}
+
+function MouseClickIcon() {
+  return (
+    <svg
+      xmlns="http://www.w3.org/2000/svg"
+      width="14"
+      height="14"
+      viewBox="0 0 24 24"
+      fill="none"
+      stroke="currentColor"
+      strokeWidth="2"
+      strokeLinecap="round"
+      strokeLinejoin="round"
+      className="shrink-0"
+    >
+      <path d="M9 3H5a2 2 0 0 0-2 2v4m6-6h10a2 2 0 0 1 2 2v4M9 3v18m0 0h10a2 2 0 0 0 2-2V9M9 21H5a2 2 0 0 1-2-2V9m0 0h18" />
+    </svg>
+  );
+}
+
 export async function Hero() {
   const t = await getTranslations('hero');
 
+  const stats = [
+    { value: t('stat1Value'), label: t('stat1Label') },
+    { value: t('stat2Value'), label: t('stat2Label') },
+    { value: t('stat3Value'), label: t('stat3Label') },
+  ];
+
+  const badges = [t('badge1'), t('badge2')];
+
   return (
-    <section className="flex flex-col items-center justify-center min-h-[85vh] text-center px-4 py-20">
-      <h1 className="text-4xl md:text-5xl font-bold text-gray-900 dark:text-gray-100 max-w-3xl leading-tight">
-        {t('headline')}
+    <section className="relative flex flex-col items-center justify-center min-h-[92vh] text-center px-4 py-20 overflow-hidden">
+      {/* ── Animated gradient blobs ── */}
+      <div className="absolute inset-0 -z-10 overflow-hidden" aria-hidden="true">
+        <div className="absolute top-1/4 left-1/4 w-80 h-80 bg-emerald-300 dark:bg-emerald-700 rounded-full opacity-20 dark:opacity-10 blur-3xl animate-blob" />
+        <div className="absolute top-1/3 right-1/4 w-96 h-96 bg-teal-300 dark:bg-teal-700 rounded-full opacity-15 dark:opacity-10 blur-3xl animate-blob animation-delay-2000" />
+        <div className="absolute bottom-1/4 left-1/3 w-72 h-72 bg-cyan-200 dark:bg-cyan-800 rounded-full opacity-20 dark:opacity-10 blur-3xl animate-blob animation-delay-4000" />
+      </div>
+
+      {/* ── Live badge ── */}
+      <div className="animate-fade-in-up inline-flex items-center gap-2.5 px-4 py-1.5 rounded-full border border-emerald-200 dark:border-emerald-800/70 bg-emerald-50 dark:bg-emerald-950/50 text-emerald-700 dark:text-emerald-400 text-sm font-medium mb-8 shadow-sm">
+        <span className="relative flex h-2 w-2">
+          <span className="animate-ping absolute inline-flex h-full w-full rounded-full bg-emerald-400 opacity-75" />
+          <span className="relative inline-flex rounded-full h-2 w-2 bg-emerald-500" />
+        </span>
+        {t('badge3')}
+      </div>
+
+      {/* ── Headline ── */}
+      <h1 className="animate-fade-in-up animation-delay-100 text-5xl md:text-6xl lg:text-7xl font-extrabold max-w-4xl leading-[1.08] tracking-tight">
+        <span className="gradient-text dark:hidden">{t('headline')}</span>
+        <span className="hidden dark:inline gradient-text-dark">{t('headline')}</span>
       </h1>
-      <p className="mt-6 text-lg md:text-xl text-gray-600 dark:text-gray-400 max-w-2xl">
+
+      {/* ── Subheadline ── */}
+      <p className="animate-fade-in-up animation-delay-200 mt-6 text-lg md:text-xl text-gray-600 dark:text-gray-400 max-w-2xl leading-relaxed">
         {t('subheadline')}
       </p>
-      <div className="mt-10 flex flex-col sm:flex-row justify-center gap-4 sm:gap-8">
-        <div className="flex items-center gap-2 text-sm text-gray-700 dark:text-gray-300">
-          <CheckIcon />
-          <span>{t('badge1')}</span>
-        </div>
-        <div className="flex items-center gap-2 text-sm text-gray-700 dark:text-gray-300">
-          <CheckIcon />
-          <span>{t('badge2')}</span>
-        </div>
-        <div className="flex items-center gap-2 text-sm text-gray-700 dark:text-gray-300">
-          <CheckIcon />
-          <span>{t('badge3')}</span>
-        </div>
+
+      {/* ── CTA button ── */}
+      <div className="animate-fade-in-up animation-delay-200 mt-10">
+        <a
+          href="#methods"
+          className="inline-flex items-center gap-3 px-8 py-4 rounded-2xl font-bold text-lg text-white
+            bg-gradient-to-r from-emerald-500 to-teal-500
+            hover:from-emerald-400 hover:to-teal-400
+            shadow-lg shadow-emerald-500/30 hover:shadow-emerald-500/50
+            transition-all duration-300 hover:-translate-y-0.5 hover:scale-105"
+        >
+          {t('cta')}
+          <ArrowRightIcon />
+        </a>
       </div>
+
+      {/* ── Trust badges ── */}
+      <div className="animate-fade-in-up animation-delay-300 mt-8 flex flex-col sm:flex-row justify-center gap-3">
+        {badges.map((badge) => (
+          <div
+            key={badge}
+            className="flex items-center gap-2 text-sm text-gray-600 dark:text-gray-400
+              bg-white/80 dark:bg-gray-900/60 border border-gray-200 dark:border-gray-800
+              px-4 py-2 rounded-full backdrop-blur-sm shadow-sm"
+          >
+            <CheckIcon />
+            <span>{badge}</span>
+          </div>
+        ))}
+      </div>
+
+      {/* ── Stats row ── */}
+      <div className="animate-fade-in-up animation-delay-300 mt-12 grid grid-cols-3 gap-6 sm:gap-12">
+        {stats.map((stat) => (
+          <div key={stat.label} className="flex flex-col items-center gap-1">
+            <span className="text-2xl sm:text-3xl font-extrabold text-emerald-600 dark:text-emerald-400 tabular-nums">
+              {stat.value}
+            </span>
+            <span className="text-xs sm:text-sm text-gray-500 dark:text-gray-500 leading-tight">
+              {stat.label}
+            </span>
+          </div>
+        ))}
+      </div>
+
+      {/* ── Access note (no emoji) ── */}
+      <div className="animate-fade-in-up animation-delay-300 mt-10 flex items-center justify-center gap-2 text-xs text-gray-400 dark:text-gray-600">
+        <MouseClickIcon />
+        <span>{t('accessNote')}</span>
+      </div>
+
+      {/* ── Scroll indicator ── */}
       <a
         href="#methods"
-        className="mt-12 inline-block px-8 py-3 rounded-lg bg-emerald-500 hover:bg-emerald-600 text-white font-semibold transition-colors"
+        aria-label="Scroll to methods"
+        className="absolute bottom-8 flex flex-col items-center gap-2 text-gray-400 dark:text-gray-600 hover:text-emerald-500 dark:hover:text-emerald-500 transition-colors"
       >
-        {t('cta')}
+        <span className="text-xs font-medium tracking-widest uppercase">Scroll</span>
+        <div className="animate-bounce">
+          <ArrowDownIcon />
+        </div>
       </a>
     </section>
   );

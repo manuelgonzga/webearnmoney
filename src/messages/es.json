@@ -1,61 +1,114 @@
 {
-  "nav": {
-    "title": "EarnFromHome",
-    "switchLang": "EN"
-  },
-  "hero": {
-    "headline": "Gana dinero desde tu ordenador, sin trucos ni spam",
-    "subheadline": "Métodos reales, verificados y usados por miles de personas",
-    "cta": "Ver métodos",
-    "badge1": "Sin inversión inicial",
-    "badge2": "Métodos verificados",
-    "badge3": "Actualizado en 2025"
-  },
-  "footer": {
-    "text": "Contenido verificado. Sin afiliados."
-  },
-  "categories": {
-    "surveys": {
-      "title": "Encuestas",
-      "description": "Gana dinero respondiendo encuestas desde casa. Sin experiencia previa. Los pagos suelen ser bajos pero constantes."
-    },
-    "research": {
-      "title": "Estudios de investigación",
-      "description": "Participa en estudios académicos y de mercado. Mejor remunerados que las encuestas. Requieren más tiempo y atención."
-    },
-    "aiRemote": {
-      "title": "Entrenamiento IA y Trabajo remoto",
-      "description": "Entrena modelos de inteligencia artificial, evalúa respuestas o consigue trabajo remoto real. Mejor pagado, requiere más habilidades."
-    }
-  },
-  "apps": {
-    "attapoll": {
-      "description": "App de encuestas disponible en móvil y escritorio. Sencilla de usar, pagos rápidos via PayPal. Ideal para empezar sin experiencia."
-    },
-    "swagbucks": {
-      "description": "Plataforma consolidada con encuestas, vídeos y otras tareas. Muchas formas de acumular puntos canjeables por PayPal o gift cards."
-    },
-    "prolific": {
-      "description": "Estudios académicos bien remunerados de universidades e investigadores. Comunidad seria con pagos garantizados via PayPal."
-    },
-    "respondent": {
-      "description": "Entrevistas y estudios de mercado de alta calidad. Algunos proyectos pagan hasta 100$ por hora. Requiere perfil completo."
-    },
-    "outlier": {
-      "description": "Evalúa y entrena modelos de IA para grandes empresas tecnológicas. Requiere habilidades concretas pero la remuneración es mayor."
-    },
-    "mercor": {
-      "description": "Plataforma de trabajo remoto centrada en perfiles tecnológicos. Proceso de selección riguroso con proyectos bien remunerados."
-    }
-  },
-  "tags": {
-    "free": "Gratis",
-    "mobileApp": "App móvil",
-    "paypal": "PayPal",
-    "global": "Global",
-    "paypalGiftCards": "PayPal / Gift cards",
-    "highPay": "Alta remuneración",
-    "bankTransfer": "Transferencia bancaria",
-    "remoteWork": "Trabajo remoto"
-  }
+    "nav":  {
+                "title":  "Ganar desde casa",
+                "tagline":  "Ingresos reales desde casa",
+                "switchLang":  "EN"
+            },
+    "hero":  {
+                 "headline":  "Gana dinero real desde casa, sin trucos ni spam",
+                 "subheadline":  "Descubre métodos verificados y usados por miles de personas para generar ingresos extra desde tu ordenador o móvil. Sin inversión, sin engaños.",
+                 "cta":  "Ver métodos",
+                 "badge1":  "Sin inversión inicial",
+                 "badge2":  "Métodos verificados",
+                 "badge3":  "Actualizado 2026",
+                 "stat1Value":  "10",
+                 "stat1Label":  "Métodos verificados",
+                 "stat2Value":  "+$500",
+                 "stat2Label":  "Al mes combinando apps",
+                 "stat3Value":  "100%",
+                 "stat3Label":  "Gratis para empezar",
+                 "accessNote":  "Puedes acceder a los sitios clicando directamente en las tarjetas"
+             },
+    "ui":  {
+               "starsTooltip":  "Rentabilidad estimada: cuantas más estrellas, mayor potencial de ingresos regulares",
+               "clickToAccess":  "Haz clic para acceder",
+               "tipLabel":  "Recomendación",
+               "showMore":  "Ver más",
+               "showLess":  "Ver menos",
+               "bonusTitle":  "¡Bonus Exclusivo!",
+               "bonusPrefix":  "Accediendo desde esta web clicando consigues adicionalmente: "
+           },
+    "footer":  {
+                   "text":  "Contenido verificado · Sin afiliados · Actualizado en 2026",
+                   "disclaimer":  "Los rangos de ingresos son estimaciones orientativas basadas en experiencias de usuarios reales."
+               },
+    "categories":  {
+                       "surveys":  {
+                                       "title":  "Encuestas remuneradas",
+                                       "description":  "La forma más sencilla de empezar a ganar dinero online. Sin experiencia ni inversión: completa encuestas desde casa o desde el móvil y acumula pagos por PayPal o gift cards. Ideal como primer paso para generar un ingreso constante y pasivo con solo 20-30 minutos al día.",
+                                       "tip":  "Regístrate en ambas plataformas para multiplicar la cantidad de encuestas disponibles. Attapoll es perfecta para el móvil; Swagbucks te da más variedad de tareas. Con constancia puedes tener un ingreso extra recurrente sin esfuerzo."
+                                   },
+                       "research":  {
+                                        "title":  "Estudios de investigación",
+                                        "description":  "Participa en estudios académicos y de mercado realizados por universidades e investigadores de todo el mundo. Cada sesión dura entre 15 y 60 minutos y la remuneración es significativamente mayor que las encuestas convencionales. Solo necesitas una cuenta y un perfil completo.",
+                                        "tip":  "Completa tu perfil al 100% desde el principio: cuanto más detallado sea, más estudios te encajarán. Prolific es ideal para empezar por su volumen; Respondent ofrece proyectos de mayor remuneración para perfiles profesionales."
+                                    },
+                       "aiRemote":  {
+                                        "title":  "Entrenamiento IA y trabajo remoto",
+                                        "description":  "El sector con mayor crecimiento y mejor remuneración actualmente. Evalúa y entrena modelos de inteligencia artificial para grandes empresas tecnológicas, o accede a trabajo remoto real con proyectos tecnológicos bien pagados desde cualquier lugar del mundo.",
+                                        "tip":  "Si tienes habilidades técnicas (programación, matemáticas, redacción avanzada), estas plataformas pueden pagarte muy por encima de la media. Outlier es ideal para perfiles con conocimientos técnicos; Mercor para desarrolladores que buscan trabajo remoto estable."
+                                    },
+                       "gaming":  {
+                                      "title":  "Dinero jugando",
+                                      "description":  "Plataformas que te pagan por descargar y jugar nuevos títulos, alcanzar ciertos niveles o completar misiones dentro de juegos móviles y de escritorio. Sin inversión previa, solo tu tiempo y tus habilidades. Ideal tanto para gamers habituales como para quien quiera sacarle partido a sus ratos de ocio.",
+                                      "tip":  "Céntrate en los juegos que ya conoces o que te resulten fáciles de completar rápido. Usar ambas plataformas a la vez maximiza tus oportunidades: Gemsloot tiene más opciones con criptomonedas, Freecash paga mejor por misiones de apps."
+                                  },
+                       "photography":  {
+                                           "title":  "Venta de fotos",
+                                           "description":  "Si tienes buena cámara o sabes crear imágenes digitales con software de diseño o inteligencia artificial, puedes venderlas como recursos de stock en las principales plataformas del mundo. Cada descarga te genera una comisión automática y tus archivos siguen trabajando por ti aunque no estés activo.",
+                                           "tip":  "Sube contenido de forma consistente y usa etiquetas descriptivas y precisas para que te encuentren más rápido. Cuantos más archivos tengas subidos, mayor es tu ingreso pasivo mensual acumulado."
+                                       }
+                   },
+    "apps":  {
+                 "attapoll":  {
+                                  "description":  "App de encuestas disponible en iOS, Android y escritorio. Interfaz intuitiva y sencilla, sin mínimos de retiro elevados. Los pagos se procesan rápidamente vía PayPal. Perfecta para empezar sin ninguna experiencia previa y para ir acumulando ingresos de forma pasiva cada mes.",
+                                  "bonus":  "$0.50 iniciales gratis en tu saldo nada más empezar."
+                              },
+                 "swagbucks":  {
+                                   "description":  "Plataforma consolidada con más de 10 años activa y millones de usuarios. Además de encuestas, ofrece vídeos, compras online y tareas diarias para acumular SB (Swagbucks), canjeables por PayPal o gift cards de Amazon, Netflix y más de 50 tiendas.",
+                                   "bonus":  "un bono de 300 SB ($3) gratis tras ganar tus primeros 300 SB."
+                               },
+                 "prolific":  {
+                                  "description":  "La plataforma favorita de la comunidad científica para reclutar participantes. Estudios académicos reales de universidades de todo el mundo, bien explicados y con pago garantizado. El salario medio supera los $8–$12 por hora de estudio activo.",
+                                  "bonus":  "acceso directo y seguro a la plataforma."
+                              },
+                 "respondent":  {
+                                    "description":  "Entrevistas y estudios de mercado de alta calidad realizados por empresas y marcas reales. Algunas sesiones de 60 minutos pagan hasta $200. Requiere un perfil completo y profesional para acceder a los proyectos mejor pagados.",
+                                    "bonus":  "un bono adicional tras completar con éxito tus primeros estudios."
+                                },
+                 "outlier":  {
+                                 "description":  "Evalúa y entrena modelos de IA para empresas como Google, Meta u OpenAI. Requiere habilidades concretas — redacción, código, razonamiento lógico — pero la remuneración por hora es significativamente superior a cualquier encuesta convencional.",
+                                 "bonus":  "acceso directo al formulario oficial de registro."
+                             },
+                 "mercor":  {
+                                "description":  "Plataforma de trabajo remoto premium enfocada en perfiles tecnológicos. El proceso de selección es riguroso e incluye entrevistas, pero los proyectos son con empresas reales y los salarios son totalmente competitivos con el mercado.",
+                                "bonus":  "acceso rápido y seguro al proceso de selección."
+                            },
+                 "gemsloot":  {
+                                  "description":  "Plataforma de gaming rewards que combina juegos móviles y ofertas por completar tareas sencillas. Acumula puntos y canjéalos por dinero real vía PayPal, criptomonedas o gift cards. Sin requisitos previos, compatible con Android e iOS y con retiros desde cantidades mínimas.",
+                                  "bonus":  "una caja gratuita al registrarte con premios que van desde $0.05 hasta $250."
+                              },
+                 "freecash":  {
+                                  "description":  "Una de las plataformas que mejor paga por jugar a juegos y probar aplicaciones en Android e iOS. Completa misiones, instala apps o alcanza niveles en juegos y recibe tus ganancias por PayPal, criptomonedas o gift cards. Tiene una interfaz moderna, soporte activo y una comunidad muy grande.",
+                                  "bonus":  "la posibilidad de abrir cajas gratis con premios de hasta $50."
+                              },
+                 "shutterstock":  {
+                                      "description":  "Una de las mayores plataformas de stock del mundo, con millones de compradores activos. Gana una comisión cada vez que alguien descarga tu foto, vector o vídeo. Cuantos más archivos subas, mayor es tu ingreso pasivo acumulado mes a mes.",
+                                      "bonus":  "acceso directo para registrarte rápidamente como Colaborador Oficial."
+                                  },
+                 "adobestock":  {
+                                    "description":  "Vende tus fotos, ilustraciones y vídeos directamente a creativos, diseñadores y empresas de todo el mundo. Al estar integrado en el ecosistema Adobe, tu contenido llega a una base de compradores mucho mayor. Cobras una comisión por cada descarga y tus archivos generan ingresos pasivos de forma continuada.",
+                                    "bonus":  "acceso directo y seguro al portal de creadores de Adobe."
+                                }
+             },
+    "tags":  {
+                 "free":  "Gratis",
+                 "mobileApp":  "App móvil",
+                 "paypal":  "PayPal",
+                 "global":  "Global",
+                 "paypalGiftCards":  "PayPal / Gift cards",
+                 "highPay":  "Alta remuneración",
+                 "bankTransfer":  "Transferencia bancaria",
+                 "remoteWork":  "Trabajo remoto"
+             }
 }
