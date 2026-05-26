@@ -4,8 +4,13 @@ import { Footer } from '@/components/Footer';
 import { categories } from '@/data/methods';
 import { getTranslations } from 'next-intl/server';
 
-export async function generateMetadata() {
-  const t = await getTranslations('hero');
+export async function generateMetadata({
+  params,
+}: {
+  params: Promise<{ locale: string }>;
+}) {
+  const { locale } = await params;
+  const t = await getTranslations({ locale, namespace: 'hero' });
   return {
     title: 'EarnFromHome',
     description: t('subheadline'),
