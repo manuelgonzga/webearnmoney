@@ -34,5 +34,20 @@ export default function sitemap(): MetadataRoute.Sitemap {
     },
   ]);
 
-  return [...homePages, ...categoryPages];
+  const staticPages: MetadataRoute.Sitemap = [
+    {
+      url: `${SITE_URL}/es/privacy`,
+      lastModified: new Date(),
+      changeFrequency: 'yearly',
+      priority: 0.3,
+    },
+    {
+      url: `${SITE_URL}/en/privacy`,
+      lastModified: new Date(),
+      changeFrequency: 'yearly',
+      priority: 0.3,
+    },
+  ];
+
+  return [...homePages, ...categoryPages, ...staticPages];
 }

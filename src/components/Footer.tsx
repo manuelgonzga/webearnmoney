@@ -1,4 +1,5 @@
 import { getTranslations } from 'next-intl/server';
+import { getLocale } from 'next-intl/server';
 
 function TrendingUpIcon() {
   return (
@@ -21,6 +22,7 @@ function TrendingUpIcon() {
 
 export async function Footer() {
   const t = await getTranslations('footer');
+  const locale = await getLocale();
 
   return (
     <footer className="border-t border-gray-200 dark:border-gray-800 py-10 mt-8">
@@ -39,6 +41,14 @@ export async function Footer() {
         <p className="text-xs text-gray-400 dark:text-gray-600 max-w-lg">
           {t('disclaimer')}
         </p>
+
+        {/* Privacy link */}
+        <a
+          href={`/${locale}/privacy`}
+          className="text-xs text-gray-400 dark:text-gray-600 hover:text-emerald-600 dark:hover:text-emerald-400 transition-colors"
+        >
+          {locale === 'es' ? 'Política de Privacidad' : 'Privacy Policy'}
+        </a>
       </div>
     </footer>
   );
