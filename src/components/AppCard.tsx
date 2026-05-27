@@ -133,9 +133,9 @@ export function AppCard({ name, domain, iconDomain, url, descriptionKey, earning
       setImgError(false);
       setImgLoaded(false);
       setReloadKey((k) => k + 1);
-    }, 5000);
+    }, 4000);
     return () => clearTimeout(timer);
-  }, [imgLoaded]);
+  }, [imgLoaded, reloadKey]);
 
   const handleError = () => {
     setImgLoaded(false);
