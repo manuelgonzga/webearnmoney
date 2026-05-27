@@ -1,6 +1,7 @@
 'use client';
 
 import { useState, useEffect } from 'react';
+import Image from 'next/image';
 import { useTranslations } from 'next-intl';
 
 type Props = {
@@ -141,10 +142,8 @@ export function AppCard({ name, domain, iconDomain, url, descriptionKey, earning
   };
 
   return (
-    <a
-      href={url}
-      target="_blank"
-      rel="noopener noreferrer"
+    <div
+      onClick={() => window.open(url, '_blank', 'noopener,noreferrer')}
       className="group relative flex flex-col gap-4 rounded-2xl border border-gray-200 dark:border-gray-800
         bg-white dark:bg-gray-900
         p-5 hover:shadow-xl hover:shadow-emerald-500/10
@@ -197,7 +196,7 @@ export function AppCard({ name, domain, iconDomain, url, descriptionKey, earning
           {!imgLoaded && (
             <div className="absolute inset-0 rounded-xl bg-gray-200 dark:bg-gray-700 animate-pulse" />
           )}
-          <img
+          <Image
             src={iconSrc}
             alt={name}
             width={32}
@@ -205,6 +204,7 @@ export function AppCard({ name, domain, iconDomain, url, descriptionKey, earning
             className={`rounded-lg object-contain transition-opacity duration-300 ${imgLoaded ? 'opacity-100' : 'opacity-0'}`}
             onLoad={() => setImgLoaded(true)}
             onError={handleError}
+            unoptimized={imgError}
           />
         </div>
         <span className="font-bold text-base text-gray-900 dark:text-gray-100 leading-tight">
@@ -275,15 +275,19 @@ export function AppCard({ name, domain, iconDomain, url, descriptionKey, earning
         </div>
       </div>
 
-      {/* ── Click hint ── */}
+      {/* ── Visit link (the real <a> for SEO and accessibility) ── */}
       <div className="flex items-center justify-end gap-1.5">
-        <span className="text-xs text-gray-400 dark:text-gray-600 group-hover:text-emerald-500 dark:group-hover:text-emerald-400 transition-colors font-medium">
+        <a
+          href={url}
+          target="_blank"
+          rel="noopener noreferrer"
+          onClick={(e) => e.stopPropagation()}
+          className="inline-flex items-center gap-1.5 text-xs text-gray-400 dark:text-gray-600 group-hover:text-emerald-500 dark:group-hover:text-emerald-400 transition-colors font-medium"
+        >
           {t('ui.clickToAccess')}
-        </span>
-        <span className="text-gray-400 dark:text-gray-600 group-hover:text-emerald-500 dark:group-hover:text-emerald-400 transition-colors">
           <ExternalLinkIcon />
-        </span>
+        </a>
       </div>
-    </a>
+    </div>
   );
 }
