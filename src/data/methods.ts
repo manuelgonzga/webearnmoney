@@ -1,5 +1,6 @@
 export type App = {
   name: string;
+  slug: string;
   domain: string;
   iconDomain?: string;
   url: string;
@@ -35,6 +36,7 @@ export const categories: Category[] = [
     apps: [
       {
         name: 'Attapoll',
+        slug: 'attapoll',
         domain: 'attapoll.com',
         url: 'https://attapoll.app/join/ykerm',
         descriptionKey: 'apps.attapoll.description',
@@ -46,6 +48,7 @@ export const categories: Category[] = [
       },
       {
         name: 'Swagbucks',
+        slug: 'swagbucks',
         domain: 'swagbucks.com',
         url: 'https://www.swagbucks.com/p/register?rb=234753090',
         descriptionKey: 'apps.swagbucks.description',
@@ -66,6 +69,7 @@ export const categories: Category[] = [
     apps: [
       {
         name: 'Gemsloot',
+        slug: 'gemsloot',
         domain: 'gemsloot.com',
         url: 'https://gemsloot.com/?aff=kenkaxnds',
         descriptionKey: 'apps.gemsloot.description',
@@ -77,6 +81,7 @@ export const categories: Category[] = [
       },
       {
         name: 'Freecash',
+        slug: 'freecash',
         domain: 'freecash.com',
         url: 'https://freecash.com/r/2OIQHA',
         descriptionKey: 'apps.freecash.description',
@@ -97,6 +102,7 @@ export const categories: Category[] = [
     apps: [
       {
         name: 'Prolific',
+        slug: 'prolific',
         domain: 'prolific.com',
         url: 'https://www.prolific.com',
         descriptionKey: 'apps.prolific.description',
@@ -108,6 +114,7 @@ export const categories: Category[] = [
       },
       {
         name: 'Respondent',
+        slug: 'respondent',
         domain: 'respondent.io',
         url: 'https://app.respondent.io/r/manuelgonzalezgamito-09234ed27465',
         descriptionKey: 'apps.respondent.description',
@@ -128,6 +135,7 @@ export const categories: Category[] = [
     apps: [
       {
         name: 'Outlier',
+        slug: 'outlier',
         domain: 'outlier.ai',
         url: 'https://app.outlier.ai/expert/referrals/link/uDeQOhdpp-ZkexT_SQnovmcBFaE',
         descriptionKey: 'apps.outlier.description',
@@ -139,6 +147,7 @@ export const categories: Category[] = [
       },
       {
         name: 'Mercor',
+        slug: 'mercor',
         domain: 'mercor.com',
         url: 'https://t.mercor.com/xylZU',
         descriptionKey: 'apps.mercor.description',
@@ -159,6 +168,7 @@ export const categories: Category[] = [
     apps: [
       {
         name: 'Shutterstock',
+        slug: 'shutterstock',
         domain: 'shutterstock.com',
         url: 'https://submit.shutterstock.com',
         descriptionKey: 'apps.shutterstock.description',
@@ -170,6 +180,7 @@ export const categories: Category[] = [
       },
       {
         name: 'Adobe Stock',
+        slug: 'adobe-stock',
         domain: 'stock.adobe.com',
         iconDomain: 'adobe.com',
         url: 'https://contributor.stock.adobe.com',
@@ -188,4 +199,12 @@ export function getCategoryBySlug(slug: string, locale: string): Category | unde
   return categories.find((c) =>
     locale === 'es' ? c.slugs.es === slug : c.slugs.en === slug
   );
+}
+
+export function getAppBySlug(slug: string): { app: App; category: Category } | undefined {
+  for (const category of categories) {
+    const app = category.apps.find((a) => a.slug === slug);
+    if (app) return { app, category };
+  }
+  return undefined;
 }

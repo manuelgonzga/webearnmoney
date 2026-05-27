@@ -1,5 +1,6 @@
 import type { MetadataRoute } from 'next';
 import { categories } from '@/data/methods';
+import { guides } from '@/data/guides';
 
 const SITE_URL = process.env.NEXT_PUBLIC_SITE_URL ?? 'https://extraearnings.co';
 
@@ -49,5 +50,10 @@ export default function sitemap(): MetadataRoute.Sitemap {
     },
   ];
 
-  return [...homePages, ...categoryPages, ...staticPages];
+  const guidePages: MetadataRoute.Sitemap = Object.keys(guides).flatMap((slug) => [
+    { url: `${SITE_URL}/es/guia/${slug}`, lastModified: new Date(), changeFrequency: 'monthly' as const, priority: 0.7 },
+    { url: `${SITE_URL}/en/guia/${slug}`, lastModified: new Date(), changeFrequency: 'monthly' as const, priority: 0.7 },
+  ]);
+
+  return [...homePages, ...categoryPages, ...guidePages, ...staticPages];
 }

@@ -1,4 +1,4 @@
-import { getTranslations } from 'next-intl/server';
+import { getTranslations, getLocale } from 'next-intl/server';
 import { AppCard } from './AppCard';
 import type { Category } from '@/data/methods';
 
@@ -81,11 +81,11 @@ const categoryIcons: Record<string, React.ReactNode> = {
 
 type Props = {
   category: Category;
-  pageHref?: string;
 };
 
-export async function CategorySection({ category, pageHref }: Props) {
+export async function CategorySection({ category }: Props) {
   const t = await getTranslations();
+  const locale = await getLocale();
 
   return (
     <section
@@ -110,7 +110,7 @@ export async function CategorySection({ category, pageHref }: Props) {
       {/* ── App cards grid ── */}
       <div className="grid grid-cols-1 sm:grid-cols-2 gap-4 mb-6">
         {category.apps.map((app) => (
-          <AppCard key={app.name} {...app} />
+          <AppCard key={app.name} {...app} guideHref={`/${locale}/guia/${app.slug}`} />
         ))}
       </div>
 
@@ -126,14 +126,6 @@ export async function CategorySection({ category, pageHref }: Props) {
           <p className="mt-1 text-sm text-gray-700 dark:text-gray-300 leading-relaxed">
             {t(category.tipKey)}
           </p>
-          {pageHref && (
-            <a
-              href={pageHref}
-              className="inline-flex items-center gap-1 mt-3 text-xs font-semibold text-emerald-600 dark:text-emerald-400 hover:text-emerald-500 transition-colors"
-            >
-              {t('ui.viewFullGuide')} →
-            </a>
-          )}
         </div>
       </div>
     </section>

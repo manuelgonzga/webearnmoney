@@ -15,6 +15,7 @@ type Props = {
   earningsRange: string;
   periodKey: 'month' | 'hour' | 'session';
   bonusKey: string;
+  guideHref?: string;
 };
 
 function InfoIcon() {
@@ -112,7 +113,7 @@ function ChevronUpIcon() {
   );
 }
 
-export function AppCard({ name, domain, iconDomain, url, descriptionKey, earningsRange, periodKey, stars, bonusKey }: Props) {
+export function AppCard({ name, domain, iconDomain, url, descriptionKey, earningsRange, periodKey, stars, bonusKey, guideHref }: Props) {
   const t = useTranslations();
   const [imgError, setImgError] = useState(false);
   const [imgLoaded, setImgLoaded] = useState(false);
@@ -275,8 +276,17 @@ export function AppCard({ name, domain, iconDomain, url, descriptionKey, earning
         </div>
       </div>
 
-      {/* ── Visit link (the real <a> for SEO and accessibility) ── */}
-      <div className="flex items-center justify-end gap-1.5">
+      {/* ── Bottom row: visit link + guide link ── */}
+      <div className="flex items-center justify-between gap-2">
+        {guideHref ? (
+          <a
+            href={guideHref}
+            onClick={(e) => e.stopPropagation()}
+            className="text-xs font-semibold text-emerald-600 dark:text-emerald-400 hover:text-emerald-500 transition-colors"
+          >
+            {t('ui.viewFullGuide')} →
+          </a>
+        ) : <span />}
         <a
           href={url}
           target="_blank"

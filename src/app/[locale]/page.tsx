@@ -79,16 +79,12 @@ export default async function HomePage({
       <SchemaMarkup locale={locale} />
       <Hero />
       <main id="methods" className="max-w-5xl mx-auto px-4 pb-20">
-        {categories.map((category) => {
-          const slug = locale === 'es' ? category.slugs.es : category.slugs.en;
-          return (
-            <CategorySection
-              key={category.id}
-              category={category}
-              pageHref={`/${locale}/${slug}`}
-            />
-          );
-        })}
+        {categories.map((category) => (
+          <CategorySection
+            key={category.id}
+            category={category}
+          />
+        ))}
       </main>
       <FaqSection
         faqs={locale === 'es' ? faqsEs : faqsEn}
