@@ -66,6 +66,16 @@ export async function Navbar() {
 
         {/* Right controls */}
         <div className="flex items-center gap-2">
+          <a
+            href="#faq"
+            className="text-sm font-semibold px-3 py-1.5 rounded-lg
+              text-gray-500 dark:text-gray-400
+              hover:bg-gray-100 dark:hover:bg-gray-800
+              hover:text-gray-900 dark:hover:text-gray-100
+              transition-all duration-200"
+          >
+            {t('faqLink')}
+          </a>
           <Link
             href={`/${otherLocale}`}
             className="text-sm font-semibold px-3 py-1.5 rounded-lg

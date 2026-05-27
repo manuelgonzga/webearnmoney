@@ -1,7 +1,8 @@
 import { Hero } from '@/components/Hero';
 import { CategorySection } from '@/components/CategorySection';
+import { FaqSection } from '@/components/FaqSection';
 import { Footer } from '@/components/Footer';
-import { SchemaMarkup } from '@/components/SchemaMarkup';
+import { SchemaMarkup, faqsEs, faqsEn } from '@/components/SchemaMarkup';
 import { categories } from '@/data/methods';
 import type { Metadata } from 'next';
 
@@ -89,6 +90,10 @@ export default async function HomePage({
           );
         })}
       </main>
+      <FaqSection
+        faqs={locale === 'es' ? faqsEs : faqsEn}
+        title={locale === 'es' ? 'Preguntas frecuentes' : 'Frequently asked questions'}
+      />
       <Footer />
     </>
   );
