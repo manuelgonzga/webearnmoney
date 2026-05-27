@@ -4,12 +4,37 @@ import { AppCard } from '@/components/AppCard';
 
 const messages = {
   apps: {
-    attapoll: { description: 'App de encuestas sencilla.' },
+    attapoll: { description: 'App de encuestas sencilla.', bonus: '$0.50 gratis.' },
   },
   tags: {
     free: 'Gratis',
     paypal: 'PayPal',
   },
+  ui: {
+    showMore: 'Ver más',
+    showLess: 'Ver menos',
+    bonusTitle: '¡Bonus!',
+    bonusPrefix: 'Obtienes: ',
+    clickToAccess: 'Visitar sitio',
+    starsTooltip: 'Rentabilidad estimada',
+  },
+  period: {
+    month: '/mes',
+    hour: '/h',
+    session: '/sesión',
+  },
+};
+
+const defaultProps = {
+  name: 'Attapoll',
+  domain: 'attapoll.com',
+  url: 'https://attapoll.com',
+  descriptionKey: 'apps.attapoll.description',
+  tagKeys: [] as string[],
+  stars: 5,
+  earningsRange: '$30–$90',
+  periodKey: 'month' as const,
+  bonusKey: 'apps.attapoll.bonus',
 };
 
 function Wrapper({ children }: { children: React.ReactNode }) {
@@ -24,13 +49,7 @@ describe('AppCard', () => {
   it('renders the app name', () => {
     render(
       <Wrapper>
-        <AppCard
-          name="Attapoll"
-          domain="attapoll.com"
-          url="https://attapoll.com"
-          descriptionKey="apps.attapoll.description"
-          tagKeys={['tags.free', 'tags.paypal']}
-        />
+        <AppCard {...defaultProps} />
       </Wrapper>
     );
     expect(screen.getByText('Attapoll')).toBeInTheDocument();
@@ -39,13 +58,7 @@ describe('AppCard', () => {
   it('renders a link to the app URL', () => {
     render(
       <Wrapper>
-        <AppCard
-          name="Attapoll"
-          domain="attapoll.com"
-          url="https://attapoll.com"
-          descriptionKey="apps.attapoll.description"
-          tagKeys={['tags.free']}
-        />
+        <AppCard {...defaultProps} />
       </Wrapper>
     );
     const link = screen.getByRole('link');
@@ -57,13 +70,7 @@ describe('AppCard', () => {
   it('renders translated tags', () => {
     render(
       <Wrapper>
-        <AppCard
-          name="Attapoll"
-          domain="attapoll.com"
-          url="https://attapoll.com"
-          descriptionKey="apps.attapoll.description"
-          tagKeys={['tags.free', 'tags.paypal']}
-        />
+        <AppCard {...defaultProps} tagKeys={['tags.free', 'tags.paypal']} />
       </Wrapper>
     );
     expect(screen.getByText('Gratis')).toBeInTheDocument();
@@ -73,13 +80,7 @@ describe('AppCard', () => {
   it('renders the translated description', () => {
     render(
       <Wrapper>
-        <AppCard
-          name="Attapoll"
-          domain="attapoll.com"
-          url="https://attapoll.com"
-          descriptionKey="apps.attapoll.description"
-          tagKeys={[]}
-        />
+        <AppCard {...defaultProps} />
       </Wrapper>
     );
     expect(screen.getByText('App de encuestas sencilla.')).toBeInTheDocument();

@@ -81,9 +81,10 @@ const categoryIcons: Record<string, React.ReactNode> = {
 
 type Props = {
   category: Category;
+  pageHref?: string;
 };
 
-export async function CategorySection({ category }: Props) {
+export async function CategorySection({ category, pageHref }: Props) {
   const t = await getTranslations();
 
   return (
@@ -118,13 +119,21 @@ export async function CategorySection({ category }: Props) {
         <span className="text-emerald-500 dark:text-emerald-400">
           <LightbulbIcon />
         </span>
-        <div>
+        <div className="flex-1">
           <span className="text-xs font-bold uppercase tracking-wider text-emerald-600 dark:text-emerald-500">
             {t('ui.tipLabel')}
           </span>
           <p className="mt-1 text-sm text-gray-700 dark:text-gray-300 leading-relaxed">
             {t(category.tipKey)}
           </p>
+          {pageHref && (
+            <a
+              href={pageHref}
+              className="inline-flex items-center gap-1 mt-3 text-xs font-semibold text-emerald-600 dark:text-emerald-400 hover:text-emerald-500 transition-colors"
+            >
+              {t('ui.viewFullGuide')} →
+            </a>
+          )}
         </div>
       </div>
     </section>

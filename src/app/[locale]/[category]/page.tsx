@@ -1,0 +1,154 @@
+import { notFound } from 'next/navigation';
+import { getTranslations } from 'next-intl/server';
+import { CategorySection } from '@/components/CategorySection';
+import { Footer } from '@/components/Footer';
+import { categories, getCategoryBySlug } from '@/data/methods';
+import type { Metadata } from 'next';
+
+const SITE_URL = process.env.NEXT_PUBLIC_SITE_URL ?? 'https://extraearnings.co';
+
+export function generateStaticParams() {
+  return categories.flatMap((category) => [
+    { locale: 'es', category: category.slugs.es },
+    { locale: 'en', category: category.slugs.en },
+  ]);
+}
+
+export async function generateMetadata({
+  params,
+}: {
+  params: Promise<{ locale: string; category: string }>;
+}): Promise<Metadata> {
+  const { locale, category: slug } = await params;
+  const cat = getCategoryBySlug(slug, locale);
+  if (!cat) return {};
+
+  const isEs = locale === 'es';
+  const t = await getTranslations({ locale, namespace: 'categories' });
+  const categoryId = cat.id as 'surveys' | 'research' | 'aiRemote' | 'gaming' | 'photography';
+  const title = t(`${categoryId}.title`);
+  const description = t(`${categoryId}.description`);
+  const pageUrl = `${SITE_URL}/${locale}/${slug}`;
+
+  const seoTitle = isEs
+    ? `${title} · Guía completa 2026 para ganar dinero desde casa`
+    : `${title} · Complete 2026 guide to earn money from home`;
+
+  return {
+    title: seoTitle,
+    description,
+    alternates: {
+      canonical: pageUrl,
+      languages: {
+        es: `${SITE_URL}/es/${cat.slugs.es}`,
+        en: `${SITE_URL}/en/${cat.slugs.en}`,
+      },
+    },
+    openGraph: {
+      type: 'website',
+      url: pageUrl,
+      title: seoTitle,
+      description,
+      siteName: isEs ? 'Ganar desde casa' : 'Earn from home',
+      locale: isEs ? 'es_ES' : 'en_US',
+    },
+    twitter: {
+      card: 'summary_large_image',
+      title: seoTitle,
+      description,
+    },
+    robots: {
+      index: true,
+      follow: true,
+    },
+  };
+}
+
+export default async function CategoryPage({
+  params,
+}: {
+  params: Promise<{ locale: string; category: string }>;
+}) {
+  const { locale, category: slug } = await params;
+  const cat = getCategoryBySlug(slug, locale);
+  if (!cat) notFound();
+
+  const t = await getTranslations({ locale, namespace: 'ui' });
+  const isEs = locale === 'es';
+
+  const otherCategories = categories.filter((c) => c.id !== cat.id);
+
+  const breadcrumbSchema = {
+    '@context': 'https://schema.org',
+    '@type': 'BreadcrumbList',
+    itemListElement: [
+      {
+        '@type': 'ListItem',
+        position: 1,
+        name: isEs ? 'Ganar desde casa' : 'Earn from home',
+        item: `${SITE_URL}/${locale}`,
+      },
+      {
+        '@type': 'ListItem',
+        position: 2,
+        name: isEs
+          ? cat.titleKey
+          : cat.titleKey,
+        item: `${SITE_URL}/${locale}/${slug}`,
+      },
+    ],
+  };
+
+  return (
+    <>
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbSchema) }}
+      />
+
+      <div className="max-w-5xl mx-auto px-4 pt-8 pb-4">
+        <a
+          href={`/${locale}`}
+          className="inline-flex items-center gap-2 text-sm font-medium text-gray-500 dark:text-gray-400 hover:text-emerald-600 dark:hover:text-emerald-400 transition-colors"
+        >
+          <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.5" strokeLinecap="round" strokeLinejoin="round">
+            <polyline points="15 18 9 12 15 6" />
+          </svg>
+          {t('backToAll')}
+        </a>
+      </div>
+
+      <main className="max-w-5xl mx-auto px-4 pb-20">
+        <CategorySection category={cat} />
+
+        {/* Other categories */}
+        <section className="mt-16 pt-10 border-t border-gray-100 dark:border-gray-800/50">
+          <h2 className="text-lg font-bold text-gray-900 dark:text-gray-100 mb-5">
+            {t('otherCategories')}
+          </h2>
+          <div className="grid grid-cols-2 sm:grid-cols-4 gap-3">
+            {otherCategories.map((other) => {
+              const otherSlug = locale === 'es' ? other.slugs.es : other.slugs.en;
+              return (
+                <a
+                  key={other.id}
+                  href={`/${locale}/${otherSlug}`}
+                  className="flex items-center justify-center text-center text-sm font-medium px-3 py-3 rounded-xl border border-gray-200 dark:border-gray-800 bg-white dark:bg-gray-900 text-gray-700 dark:text-gray-300 hover:border-emerald-400 dark:hover:border-emerald-600 hover:text-emerald-600 dark:hover:text-emerald-400 transition-all duration-200"
+                >
+                  {/* We use a simple text translation approach */}
+                  {other.id === 'surveys' && (isEs ? 'Encuestas' : 'Surveys')}
+                  {other.id === 'research' && (isEs ? 'Investigación' : 'Research')}
+                  {other.id === 'aiRemote' && (isEs ? 'IA y Remoto' : 'AI & Remote')}
+                  {other.id === 'gaming' && (isEs ? 'Gaming' : 'Gaming')}
+                  {other.id === 'photography' && (isEs ? 'Fotografía' : 'Photography')}
+                </a>
+              );
+            })}
+          </div>
+        </section>
+      </main>
+
+      <Footer />
+    </>
+  );
+}
