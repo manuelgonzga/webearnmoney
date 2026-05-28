@@ -290,7 +290,7 @@ export function AppCard({ name, domain, iconDomain, url, descriptionKey, earning
         <a
           href={url}
           target="_blank"
-          rel="noopener noreferrer"
+          rel="noopener noreferrer sponsored"
           onClick={(e) => e.stopPropagation()}
           className="inline-flex items-center gap-1.5 text-xs text-gray-400 dark:text-gray-600 group-hover:text-emerald-500 dark:group-hover:text-emerald-400 transition-colors font-medium"
         >
