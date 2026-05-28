@@ -610,6 +610,124 @@ export const guides: AppGuides = {
       ctaText: 'Start selling on Adobe Stock',
     },
   },
+
+  honeygain: {
+    es: {
+      tagline: 'Ingresos completamente pasivos compartiendo el ancho de banda que no usas',
+      intro:
+        'Honeygain es una aplicación que convierte tu conexión a internet en una pequeña fuente de ingresos pasivos. Funciona en segundo plano en tu ordenador o móvil y comparte el ancho de banda que no estás utilizando con redes de distribución de contenido e inteligencia empresarial. No hay tareas, no hay encuestas, no hay nada que hacer: instalas, olvidas y cobras. La trampa honesta es que con un solo dispositivo los ingresos son modestos, así que conviene tener claras las expectativas desde el principio.',
+      steps: [
+        { title: 'Regístrate y obtén tu bonus de $5', text: 'Crea tu cuenta en honeygain.com. Al registrarte desde un enlace de referido recibes $5 directamente en tu saldo, lo que reduce a la mitad el tiempo necesario para llegar al primer pago. Usa un correo que revises habitualmente porque los pagos requieren verificación por email.' },
+        { title: 'Descarga e instala la app en los dispositivos que ya tienes encendidos', text: 'Honeygain está disponible para Windows, macOS, Linux y Android. Instálala en todos los equipos que ya dejes encendidos habitualmente: el ordenador de casa, el portátil, el móvil que tienes cargando. No tiene sentido encender un dispositivo extra solo para esto, ya que el gasto de electricidad superaría las ganancias.' },
+        { title: 'Déjala activa en segundo plano y no la toques', text: 'Una vez instalada, Honeygain se ejecuta sola. No necesitas interactuar con ella. El único requisito es que el dispositivo esté conectado a internet. Los ingresos se acumulan de forma continua según la demanda de tu zona IP, que varía según el día y la hora.' },
+        { title: 'Activa Content Delivery si está disponible en tu país', text: 'Content Delivery es una función adicional que aumenta significativamente la velocidad de ganancia al permitir un uso más intensivo de tu ancho de banda. Está disponible en determinados países y conexiones. Puedes activarla desde el panel de control de la app. Algunos usuarios prefieren no usarla si tienen datos limitados, ya que consume más.' },
+        { title: 'Abre el Lucky Pot cada día', text: 'Honeygain incluye un Lucky Pot diario que da entre 10 y 50 créditos extra al abrirlo. Es un gesto de 5 segundos que puede sumar entre $1 y $2 al mes sin esfuerzo adicional. Entra a la app una vez al día y abre el bote.' },
+        { title: 'Elige tu método de cobro y retira cuando alcances el mínimo', text: 'El mínimo de retiro por PayPal es de $20. Si no te importa recibir criptomonedas, puedes activar el modo JumpTask (JMPT), que tiene un umbral mínimo de tan solo $0.50 y además ofrece un bonus del 10% sobre tus ganancias. Si no tienes experiencia con cripto, quédate con PayPal.' },
+      ],
+      pros: [
+        '100% pasivo, no requiere ninguna acción diaria tras la instalación',
+        'Compatible con Windows, macOS, Linux y Android',
+        'Funciona en varios dispositivos a la vez, multiplicando las ganancias',
+        '$5 de bienvenida que reducen el tiempo hasta el primer pago',
+        'JumpTask permite cobrar desde $0.50 si prefieres cripto',
+      ],
+      cons: [
+        'Con un solo dispositivo se tardan varios meses en llegar al mínimo de $20 por PayPal',
+        'Los ingresos dependen de la demanda en tu zona IP, que puede ser baja o irregular',
+        'Solo es rentable si el dispositivo ya está encendido de todas formas',
+        'Content Delivery consume más datos y no está disponible en todos los países',
+      ],
+      tips: 'La clave de Honeygain no es la optimización sino la paciencia y el número de dispositivos. Instálala en todo lo que ya tengas activo, olvídate de ella y déjala funcionar. Los usuarios que más ganan son los que tienen varios equipos encendidos continuamente por otros motivos (servidor, NAS, ordenador de trabajo) y simplemente añaden Honeygain encima. El Lucky Pot diario es lo único que merece la pena hacer activamente, ya que tarda menos de 10 segundos y suma de forma constante a lo largo del mes.',
+      ctaText: 'Empezar en Honeygain',
+    },
+    en: {
+      tagline: 'Fully passive income by sharing the bandwidth you are not using',
+      intro:
+        'Honeygain is an app that turns your internet connection into a small source of passive income. It runs in the background on your computer or phone and shares your unused bandwidth with content delivery networks and business intelligence services. There are no tasks, no surveys, nothing to do: you install it, forget about it, and get paid. The honest caveat is that with a single device earnings are modest, so it helps to have realistic expectations from the start.',
+      steps: [
+        { title: 'Sign up and collect your $5 bonus', text: 'Create your account at honeygain.com. Signing up through a referral link adds $5 directly to your balance, cutting the time to your first payout roughly in half. Use an email you check regularly, as payouts require email verification.' },
+        { title: 'Install the app on devices you already leave on', text: 'Honeygain is available for Windows, macOS, Linux, and Android. Install it on any device you already keep running: your home computer, your laptop, your phone on the charger. It does not make sense to power up an extra device just for this, since electricity costs would outweigh the earnings.' },
+        { title: 'Leave it running in the background and forget about it', text: 'Once installed, Honeygain runs on its own. You do not need to interact with it. The only requirement is that the device stays connected to the internet. Earnings accumulate continuously based on demand in your IP area, which varies from day to day.' },
+        { title: 'Enable Content Delivery if available in your country', text: 'Content Delivery is an optional feature that significantly increases your earning speed by allowing more intensive use of your bandwidth. It is available in certain countries and connection types. You can turn it on from the app control panel. Some users prefer to skip it if they have limited data, as it consumes more.' },
+        { title: 'Open the Lucky Pot every day', text: 'Honeygain includes a daily Lucky Pot that awards between 10 and 50 extra credits when opened. It takes five seconds and can add $1 to $2 per month with no extra effort. Open the app once a day and tap the pot.' },
+        { title: 'Choose your payout method and withdraw when you hit the minimum', text: 'The minimum withdrawal via PayPal is $20. If you are comfortable with cryptocurrency, you can switch to JumpTask mode (JMPT), which has a minimum threshold of just $0.50 and also gives a 10% bonus on top of your earnings. If you have no experience with crypto, stick with PayPal.' },
+      ],
+      pros: [
+        '100% passive, no daily action required after installation',
+        'Works on Windows, macOS, Linux, and Android',
+        'Runs on multiple devices simultaneously, multiplying earnings',
+        '$5 welcome bonus that reduces the time to your first payout',
+        'JumpTask mode lets you cash out from $0.50 if you prefer crypto',
+      ],
+      cons: [
+        'With a single device it can take several months to reach the $20 PayPal minimum',
+        'Earnings depend on demand in your IP area, which can be low or unpredictable',
+        'Only worthwhile if the device is already running anyway',
+        'Content Delivery uses more data and is not available in all countries',
+      ],
+      tips: 'The key with Honeygain is not optimization but patience and the number of devices. Install it on everything you already have running, forget about it, and let it work. The users who earn the most are those with multiple machines on continuously for other reasons (a server, a NAS, a work computer) who simply add Honeygain on top. The daily Lucky Pot is the only thing worth doing actively, since it takes under 10 seconds and adds up steadily over the course of a month.',
+      ctaText: 'Get started on Honeygain',
+    },
+  },
+
+  'pawns-app': {
+    es: {
+      tagline: 'Ancho de banda, encuestas y juegos combinados en una sola app',
+      intro:
+        'Pawns.app combina tres formas de ganar dinero en una sola aplicación: compartir tu ancho de banda de forma pasiva, responder encuestas y completar tareas en juegos móviles. La clave para sacarle partido real es entender desde el principio qué parte aporta más según tu situación. El reparto de ancho de banda funciona bien en algunos países y casi nada en otros, así que las encuestas y los juegos acaban siendo el motor principal para la mayoría de usuarios.',
+      steps: [
+        { title: 'Regístrate y consigue tu bonus de $3', text: 'Accede a pawns.app desde el enlace de esta página y crea tu cuenta. El bonus de $3 se aplica automáticamente al registrarte, sin necesidad de introducir ningún código. Ese dinero acorta bastante el camino hasta el primer retiro, que empieza desde $5.' },
+        { title: 'Rellena el perfil de encuestas con detalle y no lo cambies', text: 'El perfil demográfico es lo más importante de toda la plataforma. Cuanto más completo y preciso sea, más encuestas recibirás y con mayor compatibilidad. Dedica 10 o 15 minutos a rellenarlo bien desde el principio: situación laboral, nivel de ingresos, composición del hogar, nivel educativo. Una vez definido, no lo modifiques: varios usuarios han comprobado que cambiar datos puede derivar en descuentos en el saldo o pérdida de elegibilidad para determinadas encuestas.' },
+        { title: 'Activa el reparto de ancho de banda', text: 'Descarga la app para tu sistema operativo (Windows, macOS, Linux, Android o iOS) y deja el reparto de ancho de banda activo en segundo plano. En países con alta demanda puede sumar entre $2 y $5 al mes sin hacer nada. En zonas con baja demanda el aporte será mínimo, pero siempre es dinero extra que se acumula solo.' },
+        { title: 'Acepta encuestas con paciencia y sin prisas', text: 'Las descalificaciones en preguntas de filtro son completamente normales, no indican ningún fallo por tu parte. Muchas encuestas buscan perfiles muy específicos. Lo importante es aceptar todas las disponibles y responder con atención: algunas dan pequeños bonos parciales aunque no llegues al final. Cuando sí encajes, algunas encuestas pagan más de $1 y las hay que superan los $2 o $3.' },
+        { title: 'Explora los juegos si tienes tiempo libre', text: 'La sección de juegos paga por alcanzar niveles o completar hitos concretos en títulos móviles. Los ingresos son reales pero requieren dedicación. Elige juegos que te resulten entretenidos por sí mismos, ya que algunos necesitan varios días de partidas para completar los objetivos. Evita los que obligan a pagar para avanzar.' },
+        { title: 'Retira desde $5 por PayPal o gift cards', text: 'El mínimo de retiro es de $5, uno de los más bajos del sector. Puedes cobrar por PayPal, Revolut, Wise, Bitcoin o gift cards de varias tiendas. Solicita el pago desde la sección de retiros y espera la confirmación por correo antes de cerrar el proceso.' },
+      ],
+      pros: [
+        'Tres fuentes de ingresos combinables: ancho de banda, encuestas y juegos',
+        'Mínimo de retiro bajo, desde $5',
+        '$3 de bienvenida con código de referido',
+        'Compatible con Windows, macOS, Linux, Android e iOS',
+        'Las encuestas bien pagadas pueden superar $1 o $2 por sesión',
+      ],
+      cons: [
+        'El reparto de ancho de banda da muy poco en países con baja demanda',
+        'Las encuestas descartan con frecuencia antes de completarse',
+        'Los juegos requieren tiempo real y algunos son lentos para acumular puntos',
+        'Los ingresos totales son modestos si no se combinan las tres funciones',
+      ],
+      tips: 'Pawns.app funciona mejor como plataforma combinada que como fuente única. El ancho de banda se encarga solo, así que déjalo activo siempre. Para las encuestas, la constancia es más importante que el volumen: responde las disponibles cada día aunque sean pocas, y con el tiempo irás encontrando las que encajan con tu perfil y pagan bien. En los juegos, apuesta por los que están marcados con mayor recompensa y que puedas avanzar a tu ritmo sin necesidad de pagar nada.',
+      ctaText: 'Empezar en Pawns.app',
+    },
+    en: {
+      tagline: 'Bandwidth sharing, surveys and games combined in one app',
+      intro:
+        'Pawns.app combines three ways to earn money in a single application: sharing your bandwidth passively, completing surveys, and finishing tasks in mobile games. Getting real value out of it comes down to understanding from the start which part works best for your situation. Bandwidth sharing performs well in some countries and barely registers in others, so surveys and games tend to be the main earner for most users.',
+      steps: [
+        { title: 'Sign up and collect your $3 bonus', text: 'Access pawns.app through the link on this page and create your account. The $3 bonus is applied automatically when you sign up, no code needed. That credit meaningfully shortens the path to your first withdrawal, which starts from $5.' },
+        { title: 'Fill in your survey profile in detail and never change it', text: 'Your demographic profile is the most important part of the whole platform. The more complete and accurate it is, the more surveys you will receive and the better they will match you. Spend 10 to 15 minutes filling it in carefully from the start: employment status, income level, household composition, education level. Once set, do not change it: several users have found that modifying profile data can lead to balance deductions or loss of eligibility for certain surveys.' },
+        { title: 'Enable bandwidth sharing', text: 'Download the app for your operating system (Windows, macOS, Linux, Android, or iOS) and leave bandwidth sharing running in the background. In countries with high demand it can add $2 to $5 per month with no effort. In areas with low demand the contribution will be minimal, but it is always extra money accumulating on its own.' },
+        { title: 'Accept surveys patiently and without rushing', text: 'Getting screened out during filter questions is completely normal and does not mean you did anything wrong. Many surveys look for very specific profiles. The key is to accept all available surveys and answer carefully: some give small partial bonuses even if you do not reach the end. When you do match, some surveys pay over $1 and others exceed $2 or $3.' },
+        { title: 'Explore games if you have spare time', text: 'The games section pays you for reaching levels or completing specific milestones in mobile titles. Earnings are real but require dedication. Choose games you would actually find enjoyable, since some need several days of play to complete objectives. Avoid any that require spending money to progress.' },
+        { title: 'Withdraw from $5 via PayPal or gift cards', text: 'The minimum withdrawal is $5, one of the lowest in the industry. You can get paid via PayPal, Revolut, Wise, Bitcoin, or gift cards from various stores. Request payment from the withdrawals section and wait for the email confirmation before closing the process.' },
+      ],
+      pros: [
+        'Three combinable income streams: bandwidth, surveys, and games',
+        'Low minimum withdrawal starting at $5',
+        '$3 welcome bonus with referral code',
+        'Works on Windows, macOS, Linux, Android, and iOS',
+        'Well-matched surveys can pay over $1 or $2 per session',
+      ],
+      cons: [
+        'Bandwidth sharing earns very little in countries with low demand',
+        'Surveys frequently screen you out before completion',
+        'Games require real time investment and some are slow to accumulate points',
+        'Total earnings are modest unless all three features are used together',
+      ],
+      tips: 'Pawns.app works best as a combined platform rather than a single income source. Bandwidth sharing takes care of itself, so leave it active at all times. For surveys, consistency matters more than volume: answer what is available each day even if it is just a few, and over time you will start landing the ones that match your profile and pay well. For games, focus on those marked with higher rewards that you can progress through at your own pace without spending money.',
+      ctaText: 'Get started on Pawns.app',
+    },
+  },
 };
 
 export function getGuide(slug: string, locale: string): AppGuide | undefined {

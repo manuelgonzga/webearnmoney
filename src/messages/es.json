@@ -3,7 +3,10 @@
         "title": "Ganar desde casa",
         "tagline": "Ingresos reales desde casa",
         "switchLang": "EN",
-    "faqLink": "Preguntas"
+    "faqLink": "Preguntas",
+    "navMenuTitle": "Navegación",
+    "navMenuSections": "Secciones",
+    "startGuideLink": "Cómo empezar"
     },
     "hero": {
         "headline": "Gana dinero real desde casa. Sin trucos ni spam.",
@@ -12,7 +15,7 @@
         "badge1": "Sin inversión inicial",
         "badge2": "Métodos verificados",
         "badge3": "Actualizado 2026",
-        "stat1Value": "10",
+        "stat1Value": "12",
         "stat1Label": "Métodos verificados",
         "stat2Value": "+$500",
         "stat2Label": "Al mes combinando apps",
@@ -62,6 +65,11 @@
             "description": "Plataformas que te pagan por descargar y jugar nuevos títulos, alcanzar ciertos niveles o completar misiones en juegos de móvil y escritorio. Sin inversión previa, solo tu tiempo. Ideal tanto para gamers habituales como para quien quiera sacarle partido a sus ratos libres.",
             "tip": "Céntrate en juegos que ya conozcas o que sean fáciles de completar rápido. Usar las dos plataformas a la vez te da más oportunidades: Gemsloot tiene más opciones con criptomonedas, Freecash paga mejor por misiones de apps."
         },
+        "bandwidth": {
+            "title": "Alquila tu conexión",
+            "description": "Gana dinero de forma completamente pasiva compartiendo el ancho de banda que no utilizas. Instala la app, déjala activa en segundo plano y recibe pagos automáticos cada mes sin hacer nada más. No consume datos visibles ni afecta a tu conexión habitual.",
+            "tip": "Cuantos más dispositivos tengas conectados a la vez, más ganas. Puedes tener Honeygain y Pawns.app activos al mismo tiempo en el mismo equipo y sumar ingresos de las dos plataformas sin esfuerzo adicional."
+        },
         "photography": {
             "title": "Venta de fotos",
             "description": "Si tienes buena cámara o sabes crear imágenes digitales con herramientas de diseño o inteligencia artificial, puedes venderlas como recursos de stock en las principales plataformas del mundo. Cada descarga te genera una comisión automática y tus archivos siguen trabajando por ti aunque no estés activo.",
@@ -100,6 +108,14 @@
         "freecash": {
             "description": "Una de las plataformas que mejor paga por jugar a juegos y probar aplicaciones en Android e iOS. Completa misiones, instala apps o alcanza niveles en juegos y recibe tus ganancias por PayPal, criptomonedas o gift cards. Interfaz moderna, soporte activo y una comunidad muy grande.",
             "bonus": "la posibilidad de abrir cajas gratis con premios de hasta $50."
+        },
+        "honeygain": {
+            "description": "Instala la app, déjala activa en segundo plano y gana dinero mientras tu conexión a internet trabaja por ti. Honeygain utiliza tu ancho de banda no usado para redes de inteligencia empresarial y CDN. Sin configuración, sin tareas: solo ingresos pasivos mes a mes.",
+            "bonus": "$5 de bienvenida gratis en tu saldo nada más registrarte."
+        },
+        "pawnsapp": {
+            "description": "Comparte tu ancho de banda sobrante y gana dinero de forma automática cada mes. Pawns.app ofrece además encuestas opcionales para aumentar tus ingresos si lo deseas. Compatible con Windows, Mac, Linux, Android e iOS.",
+            "bonus": "$3 de bienvenida gratis en tu saldo nada más registrarte."
         },
         "shutterstock": {
             "description": "Una de las mayores plataformas de stock del mundo, con millones de compradores activos. Gana una comisión cada vez que alguien descarga tu foto, vector o vídeo. Cuantos más archivos subas, mayor es tu ingreso pasivo acumulado mes a mes.",

@@ -141,6 +141,7 @@ export default async function CategoryPage({
                   {other.id === 'aiRemote' && (isEs ? 'IA y Remoto' : 'AI & Remote')}
                   {other.id === 'gaming' && (isEs ? 'Gaming' : 'Gaming')}
                   {other.id === 'photography' && (isEs ? 'Fotografía' : 'Photography')}
+                  {other.id === 'bandwidth' && (isEs ? 'Alquila tu conexión' : 'Rent your connection')}
                 </a>
               );
             })}

@@ -3,7 +3,10 @@
         "title": "Earn from home",
         "tagline": "Real income from home",
         "switchLang": "ES",
-    "faqLink": "FAQ"
+    "faqLink": "FAQ",
+    "navMenuTitle": "Navigation",
+    "navMenuSections": "Sections",
+    "startGuideLink": "How to start"
     },
     "hero": {
         "headline": "Earn real money from home. No tricks, no spam.",
@@ -12,7 +15,7 @@
         "badge1": "No investment required",
         "badge2": "Verified methods",
         "badge3": "Updated 2026",
-        "stat1Value": "10",
+        "stat1Value": "12",
         "stat1Label": "Verified methods",
         "stat2Value": "+$500",
         "stat2Label": "A month combining apps",
@@ -62,6 +65,11 @@
             "description": "Get paid to download and play new games, hit certain levels, or complete in-game missions on mobile and desktop. No money upfront, just your time. Great for regular gamers and anyone who wants to turn their free time into actual cash.",
             "tip": "Stick to games you already know or ones that are quick to finish. Running both platforms at the same time gives you more options: Gemsloot has better crypto payouts, Freecash pays more for app missions."
         },
+        "bandwidth": {
+            "title": "Rent Your Connection",
+            "description": "Earn money completely passively by sharing the bandwidth you are not using. Install the app, leave it running in the background, and receive automatic payments every month without doing anything else. It does not noticeably affect your connection or consume visible data.",
+            "tip": "The more devices you have connected at once, the more you earn. You can run Honeygain and Pawns.app at the same time on the same machine and stack income from both platforms with zero extra effort."
+        },
         "photography": {
             "title": "Selling Photos",
             "description": "If you own a decent camera or know how to create digital images with design tools or AI, you can sell them as stock on the world's top platforms. Every download earns you a commission automatically, and your files keep earning even when you are offline.",
@@ -100,6 +108,14 @@
         "freecash": {
             "description": "One of the best-paying platforms for playing games and testing apps on Android and iOS. Complete missions, install apps, or hit in-game levels and get paid through PayPal, crypto, or gift cards. Clean interface, responsive support, and a large active community.",
             "bonus": "a chance to open free cases with prizes up to $50."
+        },
+        "honeygain": {
+            "description": "Install the app, leave it running in the background, and earn money while your internet connection does the work. Honeygain uses your unused bandwidth for business intelligence networks and CDN. No setup, no tasks: just passive income month after month.",
+            "bonus": "$5 welcome credit added to your balance the moment you sign up."
+        },
+        "pawnsapp": {
+            "description": "Share your spare bandwidth and earn automatically every month. Pawns.app also offers optional surveys if you want to boost your earnings further. Works on Windows, Mac, Linux, Android, and iOS.",
+            "bonus": "$3 welcome credit added to your balance the moment you sign up."
         },
         "shutterstock": {
             "description": "One of the biggest stock platforms in the world, with millions of active buyers. Earn a commission every time someone downloads your photo, vector, or video. The more you upload, the more your monthly passive income builds up.",

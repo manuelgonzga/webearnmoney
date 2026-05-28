@@ -1,6 +1,8 @@
 import Link from 'next/link';
 import { getLocale, getTranslations } from 'next-intl/server';
 import { ThemeToggle } from './ThemeToggle';
+import { SectionsMenu } from './SectionsMenu';
+import { categories } from '@/data/methods';
 
 function HomeIcon() {
   return (
@@ -29,6 +31,15 @@ export async function Navbar() {
   const [titleFirst, ...titleRest] = t('title').split(' ');
   const titleSecondary = titleRest.join(' ');
 
+  const tAll = await getTranslations();
+  const menuItems = [
+    { href: '#faq', label: t('faqLink') },
+    ...categories.map((cat) => ({
+      href: `/${locale}/${locale === 'es' ? cat.slugs.es : cat.slugs.en}`,
+      label: tAll(cat.titleKey),
+    })),
+  ];
+
   return (
     <nav className="sticky top-0 z-50 border-b border-gray-200/70 dark:border-gray-800/70 bg-white/80 dark:bg-gray-950/80 backdrop-blur-md">
       <div className="max-w-5xl mx-auto px-4 h-16 flex items-center justify-between">
@@ -50,7 +61,7 @@ export async function Navbar() {
           </div>
 
           {/* Brand name */}
-          <span className="flex flex-col items-start leading-none gap-0.5">
+          <span className="hidden sm:flex flex-col items-start leading-none gap-0.5">
             <span className="text-base font-black leading-none tracking-tight">
               <span className="gradient-text dark:hidden">{titleFirst}</span>
               <span className="hidden dark:inline gradient-text-dark">{titleFirst}</span>
@@ -66,16 +77,15 @@ export async function Navbar() {
 
         {/* Right controls */}
         <div className="flex items-center gap-2">
-          <a
-            href="#faq"
+          <Link
+            href={`/${locale}/empezar`}
             className="text-sm font-semibold px-3 py-1.5 rounded-lg
-              text-gray-500 dark:text-gray-400
-              hover:bg-gray-100 dark:hover:bg-gray-800
-              hover:text-gray-900 dark:hover:text-gray-100
+              text-emerald-600 dark:text-emerald-400
+              hover:bg-emerald-50 dark:hover:bg-emerald-950/40
               transition-all duration-200"
           >
-            {t('faqLink')}
-          </a>
+            {t('startGuideLink')}
+          </Link>
           <Link
             href={`/${otherLocale}`}
             className="text-sm font-semibold px-3 py-1.5 rounded-lg
@@ -87,6 +97,7 @@ export async function Navbar() {
             {t('switchLang')}
           </Link>
           <ThemeToggle />
+          <SectionsMenu items={menuItems} menuTitle={t('navMenuTitle')} sectionsLabel={t('navMenuSections')} />
         </div>
       </div>
     </nav>
