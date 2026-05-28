@@ -1,9 +1,29 @@
 import { notFound } from 'next/navigation';
 import { Footer } from '@/components/Footer';
 import { AppLogo } from '@/components/AppLogo';
-import { categories, getAppBySlug } from '@/data/methods';
+import { categories, getAppBySlug, type App } from '@/data/methods';
 import { getGuide } from '@/data/guides';
 import type { Metadata } from 'next';
+
+function renderText(text: string, app: App): React.ReactNode {
+  const escaped = app.domain.replace(/\./g, '\\.');
+  const regex = new RegExp(`(?:[a-z0-9][a-z0-9-]*\\.)*${escaped}`, 'gi');
+  const result: React.ReactNode[] = [];
+  let last = 0;
+  let match: RegExpExecArray | null;
+  while ((match = regex.exec(text)) !== null) {
+    if (match.index > last) result.push(text.slice(last, match.index));
+    result.push(
+      <a key={match.index} href={app.url} target="_blank" rel="noopener noreferrer sponsored"
+        className="text-emerald-600 dark:text-emerald-400 underline underline-offset-2 hover:text-emerald-700 dark:hover:text-emerald-300 font-medium">
+        {match[0]}
+      </a>
+    );
+    last = match.index + match[0].length;
+  }
+  if (last < text.length) result.push(text.slice(last));
+  return result.length > 1 ? <>{result}</> : text;
+}
 
 const SITE_URL = process.env.NEXT_PUBLIC_SITE_URL ?? 'https://extraearnings.co';
 
@@ -122,7 +142,7 @@ export default async function GuidePage({
         </div>
 
         {/* Intro */}
-        <p className="text-gray-700 dark:text-gray-300 leading-relaxed mb-10 text-base">{guide.intro}</p>
+        <p className="text-gray-700 dark:text-gray-300 leading-relaxed mb-10 text-base">{renderText(guide.intro, app)}</p>
 
         {/* How it works */}
         <section className="mb-10">
@@ -137,7 +157,7 @@ export default async function GuidePage({
                 </span>
                 <div>
                   <span className="font-semibold text-gray-900 dark:text-gray-100">{step.title}. </span>
-                  <span className="text-gray-600 dark:text-gray-400 text-sm leading-relaxed">{step.text}</span>
+                  <span className="text-gray-600 dark:text-gray-400 text-sm leading-relaxed">{renderText(step.text, app)}</span>
                 </div>
               </li>
             ))}
@@ -179,7 +199,7 @@ export default async function GuidePage({
           <h3 className="font-bold text-amber-700 dark:text-amber-400 mb-2 text-sm uppercase tracking-wide">
             {isEs ? 'Consejo para maximizar ganancias' : 'Tip to maximize earnings'}
           </h3>
-          <p className="text-sm text-gray-700 dark:text-gray-300 leading-relaxed">{guide.tips}</p>
+          <p className="text-sm text-gray-700 dark:text-gray-300 leading-relaxed">{renderText(guide.tips, app)}</p>
         </section>
 
         {/* CTA */}
