@@ -9,7 +9,7 @@
     "startGuideLink": "Cómo empezar"
     },
     "hero": {
-        "headline": "Gana dinero real desde casa. Sin trucos ni spam.",
+        "headline": "Para de regalar tu tiempo. Empieza a ganar desde ya.",
         "subheadline": "Estos son métodos verificados que miles de personas ya usan para generar ingresos extra desde su ordenador o móvil.",
         "cta": "Ver métodos",
         "badge1": "Sin inversión inicial",
@@ -21,7 +21,9 @@
         "stat2Label": "Al mes combinando apps",
         "stat3Value": "100%",
         "stat3Label": "Gratis para empezar",
-        "accessNote": "Haz clic en cualquier tarjeta para acceder directamente al sitio"
+        "accessNote": "Haz clic en cualquier tarjeta para acceder directamente al sitio",
+        "photoAlt": "Persona sonriendo mientras trabaja desde casa con su ordenador",
+        "scrollLabel": "Bajar"
     },
     "ui": {
         "starsTooltip": "Potencial de ingresos estimado. Más estrellas significa mayor rentabilidad.",

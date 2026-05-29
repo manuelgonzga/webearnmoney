@@ -9,7 +9,7 @@
     "startGuideLink": "How to start"
     },
     "hero": {
-        "headline": "Earn real money from home. No tricks, no spam.",
+        "headline": "Stop giving away your time. Start earning now.",
         "subheadline": "These are verified methods that thousands of people already use to make extra income from their computer or phone.",
         "cta": "View methods",
         "badge1": "No investment required",
@@ -21,7 +21,9 @@
         "stat2Label": "A month combining apps",
         "stat3Value": "100%",
         "stat3Label": "Free to get started",
-        "accessNote": "Click on any card to visit the site directly"
+        "accessNote": "Click on any card to visit the site directly",
+        "photoAlt": "Person smiling while working from home on their computer",
+        "scrollLabel": "Scroll"
     },
     "ui": {
         "starsTooltip": "Estimated earnings potential. More stars means higher income.",
