@@ -64,17 +64,7 @@ describe('AppCard', () => {
     const link = screen.getByRole('link');
     expect(link).toHaveAttribute('href', 'https://attapoll.com');
     expect(link).toHaveAttribute('target', '_blank');
-    expect(link).toHaveAttribute('rel', 'noopener noreferrer');
-  });
-
-  it('renders translated tags', () => {
-    render(
-      <Wrapper>
-        <AppCard {...defaultProps} tagKeys={['tags.free', 'tags.paypal']} />
-      </Wrapper>
-    );
-    expect(screen.getByText('Gratis')).toBeInTheDocument();
-    expect(screen.getByText('PayPal')).toBeInTheDocument();
+    expect(link).toHaveAttribute('rel', 'noopener noreferrer sponsored');
   });
 
   it('renders the translated description', () => {

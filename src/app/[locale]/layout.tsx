@@ -34,6 +34,12 @@ export default async function LocaleLayout({
       <body className={`${inter.variable} font-sans bg-white dark:bg-gray-950 antialiased`}>
         <ThemeProvider attribute="class" defaultTheme="system" enableSystem disableTransitionOnChange>
           <NextIntlClientProvider messages={messages}>
+            {/* Ambient background blobs — only visible in desktop margins */}
+            <div className="pointer-events-none fixed inset-0 -z-10 overflow-hidden">
+              <div className="animate-blob absolute -top-32 -left-32 w-[480px] h-[480px] rounded-full bg-emerald-300/20 dark:bg-emerald-500/10 blur-3xl" />
+              <div className="animate-blob animation-delay-2000 absolute top-1/3 -right-40 w-[420px] h-[420px] rounded-full bg-teal-300/15 dark:bg-teal-500/8 blur-3xl" />
+              <div className="animate-blob animation-delay-4000 absolute -bottom-40 left-1/4 w-[500px] h-[500px] rounded-full bg-emerald-200/20 dark:bg-emerald-600/8 blur-3xl" />
+            </div>
             <Navbar />
             {children}
           </NextIntlClientProvider>

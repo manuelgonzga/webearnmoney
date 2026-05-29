@@ -81,7 +81,8 @@ export async function Navbar() {
             href={`/${locale}/empezar`}
             className="text-sm font-semibold px-3 py-1.5 rounded-lg
               text-emerald-600 dark:text-emerald-400
-              hover:bg-emerald-50 dark:hover:bg-emerald-950/40
+              border border-emerald-400 dark:border-emerald-500
+              hover:bg-emerald-500 hover:text-white dark:hover:bg-emerald-500 dark:hover:text-white
               transition-all duration-200"
           >
             {t('startGuideLink')}

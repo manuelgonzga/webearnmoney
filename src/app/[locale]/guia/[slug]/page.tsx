@@ -116,9 +116,9 @@ export default async function GuidePage({
 
         {/* Header */}
         <div className="flex items-center gap-4 mb-6">
-          <div className="w-16 h-16 rounded-2xl bg-gray-100 dark:bg-gray-800 border border-gray-200 dark:border-gray-700 flex items-center justify-center overflow-hidden shrink-0">
+          <a href={app.url} target="_blank" rel="sponsored noopener noreferrer" className="w-16 h-16 rounded-2xl bg-gray-100 dark:bg-gray-800 border border-gray-200 dark:border-gray-700 flex items-center justify-center overflow-hidden shrink-0 hover:ring-2 hover:ring-emerald-400 transition-all">
             <AppLogo domain={app.iconDomain ?? app.domain} name={app.name} size={48} />
-          </div>
+          </a>
           <div>
             <h1 className="text-3xl font-extrabold text-gray-900 dark:text-gray-100">{app.name}</h1>
             <p className="text-emerald-600 dark:text-emerald-400 font-medium text-sm mt-1">{guide.tagline}</p>
