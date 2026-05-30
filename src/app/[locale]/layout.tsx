@@ -5,6 +5,7 @@ import { ThemeProvider } from 'next-themes';
 import { Inter } from 'next/font/google';
 import Script from 'next/script';
 import { Navbar } from '@/components/Navbar';
+import { ReferralNudge } from '@/components/ReferralNudge';
 import { routing } from '@/i18n/routing';
 import '@/app/globals.css';
 
@@ -42,6 +43,7 @@ export default async function LocaleLayout({
             </div>
             <Navbar />
             {children}
+            <ReferralNudge />
           </NextIntlClientProvider>
         </ThemeProvider>
         <Script

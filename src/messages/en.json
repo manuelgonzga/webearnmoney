@@ -37,6 +37,13 @@
         "backToAll": "Back to all methods",
         "otherCategories": "Other categories"
     },
+    "nudge": {
+        "title": "A small detail worth knowing",
+        "body": "If you access any platform through this site, you'll automatically receive a welcome bonus when you sign up. It's the same platform, exactly the same service — just with a small extra for starting from here.",
+        "hintBefore": "You can see which bonus each app includes by tapping the",
+        "hintAfter": "on its card. And it helps us keep growing so we can keep bringing you the best platforms out there. Thank you!",
+        "cta": "Got it, thanks"
+    },
     "footer": {
         "text": "Verified content · No affiliates · Updated 2026",
         "disclaimer": "Earnings ranges are estimates based on real user experiences."

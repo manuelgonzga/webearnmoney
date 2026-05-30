@@ -74,7 +74,7 @@ export const categories: Category[] = [
         url: 'https://gemsloot.com/?aff=kenkaxnds',
         descriptionKey: 'apps.gemsloot.description',
         tagKeys: [],
-        stars: 4,
+        stars: 5,
         earningsRange: '$40–$80',
         periodKey: 'month',
         bonusKey: 'apps.gemsloot.bonus',

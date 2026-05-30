@@ -292,7 +292,7 @@ export function AppCard({ name, domain, iconDomain, url, descriptionKey, earning
           target="_blank"
           rel="noopener noreferrer sponsored"
           onClick={(e) => e.stopPropagation()}
-          className="inline-flex items-center gap-1.5 text-xs text-gray-400 dark:text-gray-600 group-hover:text-emerald-500 dark:group-hover:text-emerald-400 transition-colors font-medium"
+          className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-emerald-500 hover:bg-emerald-600 active:bg-emerald-700 text-white text-xs font-bold shadow-sm shadow-emerald-500/30 hover:shadow-emerald-500/50 hover:-translate-y-px transition-all duration-150"
         >
           {t('ui.clickToAccess')}
           <ExternalLinkIcon />
