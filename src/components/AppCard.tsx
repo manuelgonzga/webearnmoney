@@ -13,7 +13,7 @@ type Props = {
   tagKeys: string[];
   stars: number;
   earningsRange: string;
-  periodKey: 'month' | 'hour' | 'session';
+  periodKey: 'month' | 'hour' | 'session' | 'year';
   bonusKey: string;
   guideHref?: string;
 };
