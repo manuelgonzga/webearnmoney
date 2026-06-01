@@ -19,11 +19,11 @@ export async function generateMetadata({
       ? 'Cómo empezar a ganar dinero online sin agobiarte · ExtraEarnings'
       : 'How to start earning money online without burning out · ExtraEarnings',
     description: isEs
-      ? 'Guía práctica y honesta para combinar apps de ingresos extra sin saturarte. Encuestas, juegos, estudios, wifi pasivo y más. Por dónde empezar y qué combinar según tu perfil.'
-      : 'A practical and honest guide to combining extra income apps without burning out. Surveys, games, research studies, passive wifi, and more. Where to start and what to combine based on your profile.',
+      ? 'Guía práctica y honesta para combinar más de 20 métodos de ingresos extra sin saturarte. Encuestas, juegos, freelance, cashback, ahorro e inversión y más. Por dónde empezar según tu perfil.'
+      : 'A practical and honest guide to combining 20+ extra income methods without burning out. Surveys, gaming, freelance, cashback, savings, investing, and more. Where to start based on your profile.',
     alternates: {
       canonical: `${SITE_URL}/${locale}/empezar`,
-      languages: { es: `${SITE_URL}/es/empezar`, en: `${SITE_URL}/en/empezar` },
+      languages: { 'x-default': `${SITE_URL}/es/empezar`, es: `${SITE_URL}/es/empezar`, en: `${SITE_URL}/en/empezar` },
     },
   };
 }
@@ -119,6 +119,11 @@ const RESEARCH_ICON = <svg xmlns="http://www.w3.org/2000/svg" width="18" height=
 const AI_ICON = <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round"><rect x="2" y="2" width="20" height="8" rx="2"/><rect x="2" y="14" width="20" height="8" rx="2"/><line x1="6" y1="6" x2="6.01" y2="6"/><line x1="6" y1="18" x2="6.01" y2="18"/></svg>;
 const WIFI_ICON = <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round"><path d="M5 12.55a11 11 0 0 1 14.08 0"/><path d="M1.42 9a16 16 0 0 1 21.16 0"/><path d="M8.53 16.11a6 6 0 0 1 6.95 0"/><circle cx="12" cy="20" r="1" fill="currentColor" stroke="none"/></svg>;
 const PHOTO_ICON = <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round"><path d="M23 19a2 2 0 0 1-2 2H3a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h4l2-3h6l2 3h4a2 2 0 0 1 2 2z"/><circle cx="12" cy="13" r="4"/></svg>;
+const MICROTASKS_ICON = <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round"><path d="M16 4h2a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h2"/><rect x="8" y="2" width="8" height="4" rx="1"/><line x1="9" y1="12" x2="15" y2="12"/><line x1="9" y1="16" x2="13" y2="16"/></svg>;
+const LANGUAGES_ICON = <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><text x="12" y="18" textAnchor="middle" fontSize="18" fontFamily="system-ui, sans-serif">文</text></svg>;
+const CASHBACK_ICON = <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round"><circle cx="12" cy="12" r="10"/><path d="M15 9l-6 6"/><circle cx="9.5" cy="9.5" r="1.5" fill="currentColor" stroke="none"/><circle cx="14.5" cy="14.5" r="1.5" fill="currentColor" stroke="none"/></svg>;
+const FREELANCE_ICON = <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round"><rect x="2" y="7" width="20" height="14" rx="2"/><path d="M16 7V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v2"/></svg>;
+const FINTECH_ICON = <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round"><polyline points="22 7 13.5 15.5 8.5 10.5 2 17"/><polyline points="16 7 22 7 22 13"/></svg>;
 
 function ProfileCard({
   title, tags, lines,
@@ -145,6 +150,17 @@ function ProfileCard({
   );
 }
 
+function LayerBadge({ label, color }: { label: string; color: 'green' | 'blue' | 'purple' }) {
+  const styles = {
+    green: 'bg-emerald-100 dark:bg-emerald-900/40 text-emerald-700 dark:text-emerald-400 border-emerald-200 dark:border-emerald-800',
+    blue: 'bg-blue-100 dark:bg-blue-900/40 text-blue-700 dark:text-blue-400 border-blue-200 dark:border-blue-800',
+    purple: 'bg-purple-100 dark:bg-purple-900/40 text-purple-700 dark:text-purple-400 border-purple-200 dark:border-purple-800',
+  };
+  return (
+    <span className={`text-xs font-bold px-2.5 py-1 rounded-full border ${styles[color]}`}>{label}</span>
+  );
+}
+
 /* ── Page ── */
 
 export default async function StartGuidePage() {
@@ -163,35 +179,68 @@ export default async function StartGuidePage() {
               Cómo empezar sin agobiarte
             </h1>
             <p className="text-lg text-gray-600 dark:text-gray-400 leading-relaxed">
-              Una guía honesta sobre por dónde empezar, qué combinar y cómo encajar estas apps en tu día a día sin que se conviertan en una segunda obligación.
+              Una guía honesta sobre por dónde empezar, qué combinar y cómo encajar estos métodos en tu día a día según tu perfil. Sin instalar todo el primer día, sin expectativas infladas.
             </p>
           </div>
 
           {/* Intro */}
           <SectionTitle>El error más común: instalarlo todo el primer día</SectionTitle>
           <p className="text-gray-700 dark:text-gray-300 leading-relaxed">
-            La mayoría de la gente que empieza con esto hace lo mismo: ve una lista de apps, instala todo de golpe y al cabo de una semana no ha tocado ninguna o las ha desinstalado todas. Es demasiado a la vez, los resultados tardan en aparecer y sin haber entendido bien cómo funciona cada cosa es fácil frustrarse.
+            La mayoría de la gente que empieza con esto hace lo mismo: ve una lista larga de apps y métodos, instala todo de golpe y al cabo de una semana no ha tocado ninguno. Es demasiado a la vez. Los resultados tardan en aparecer, hay demasiadas interfaces que aprender y sin haber entendido bien cómo funciona cada cosa es muy fácil frustrarse y dejarlo.
           </p>
           <p className="mt-4 text-gray-700 dark:text-gray-300 leading-relaxed">
-            La realidad es que cada categoría de apps funciona de forma muy distinta, pide un tipo de atención diferente y encaja mejor o peor en tu rutina según cómo seas. No hay una combinación perfecta para todo el mundo. Lo que funciona es ir probando poco a poco, ver qué se adapta a ti y quedarte con eso.
+            Cada categoría funciona de forma completamente distinta, pide un tipo de atención diferente y encaja mejor o peor en tu rutina dependiendo de quién seas y cómo sea tu día. No hay una combinación perfecta universal. Lo que hay es un orden lógico para ir probando cosas sin saturarte.
           </p>
 
           <TipBox>
-            El objetivo no es maximizar ingresos desde el minuto uno. Es encontrar 2 o 3 cosas que encajen de verdad en tu día sin que lo notes, y dejar que el dinero se acumule solo con el tiempo.
+            El objetivo no es estar en todo. Es encontrar 3 o 4 cosas que encajen de verdad en tu vida sin que lo notes, y dejar que el dinero se acumule solo con el tiempo.
           </TipBox>
+
+          {/* Las tres capas */}
+          <SectionTitle>Las tres capas de ingresos</SectionTitle>
+          <p className="text-gray-700 dark:text-gray-300 leading-relaxed mb-6">
+            La mejor forma de entender estos métodos es organizarlos por el nivel de esfuerzo que piden. Hay tres capas muy distintas:
+          </p>
+
+          <div className="space-y-4">
+            <div className="rounded-xl border border-gray-200 dark:border-gray-800 bg-white dark:bg-gray-900 p-5">
+              <div className="flex items-center gap-3 mb-2">
+                <LayerBadge label="Capa 1 · Completamente pasivo" color="green" />
+              </div>
+              <p className="text-sm text-gray-600 dark:text-gray-400 leading-relaxed">
+                Métodos que funcionan solos una vez configurados. No hay que hacer nada más. <strong className="text-gray-700 dark:text-gray-300">WiFi compartido</strong> (Honeygain, Pawns.app), <strong className="text-gray-700 dark:text-gray-300">cashback en compras</strong> (TopCashback, iGraal) y <strong className="text-gray-700 dark:text-gray-300">ahorro remunerado</strong> (Trade Republic, Revolut). Son los primeros que hay que activar.
+              </p>
+            </div>
+            <div className="rounded-xl border border-gray-200 dark:border-gray-800 bg-white dark:bg-gray-900 p-5">
+              <div className="flex items-center gap-3 mb-2">
+                <LayerBadge label="Capa 2 · Activo ligero" color="blue" />
+              </div>
+              <p className="text-sm text-gray-600 dark:text-gray-400 leading-relaxed">
+                Métodos que requieren pequeñas acciones cotidianas, sin compromisos de tiempo fijos. <strong className="text-gray-700 dark:text-gray-300">Encuestas</strong> (Attapoll, Swagbucks), <strong className="text-gray-700 dark:text-gray-300">microtareas</strong> (Clickworker, SproutGigs), <strong className="text-gray-700 dark:text-gray-300">juegos</strong> (Gemsloot, Freecash) y <strong className="text-gray-700 dark:text-gray-300">estudios de investigación</strong> (Prolific, Respondent). Los haces cuando tienes un rato y los dejas cuando no.
+              </p>
+            </div>
+            <div className="rounded-xl border border-gray-200 dark:border-gray-800 bg-white dark:bg-gray-900 p-5">
+              <div className="flex items-center gap-3 mb-2">
+                <LayerBadge label="Capa 3 · Habilidades específicas" color="purple" />
+              </div>
+              <p className="text-sm text-gray-600 dark:text-gray-400 leading-relaxed">
+                Métodos que requieren habilidades concretas o dedicación real, pero que tienen el mayor potencial de ingresos. <strong className="text-gray-700 dark:text-gray-300">Entrenamiento de IA</strong>, <strong className="text-gray-700 dark:text-gray-300">clases de idiomas</strong>, <strong className="text-gray-700 dark:text-gray-300">freelance</strong> y <strong className="text-gray-700 dark:text-gray-300">venta de fotos</strong>. No son para todos, pero quien encaja puede ganar muy por encima del resto.
+              </p>
+            </div>
+          </div>
 
           {/* Fases */}
           <SectionTitle>Cómo empezar paso a paso</SectionTitle>
 
-          <SubTitle>Primeras 2 semanas: pon la base pasiva</SubTitle>
+          <SubTitle>Semana 1: activa la capa pasiva</SubTitle>
           <p className="text-gray-700 dark:text-gray-300 leading-relaxed">
-            Lo primero que hay que hacer es instalar las apps que no requieren ninguna acción diaria. Son las que menos tiempo piden y las que mejor sirven para entender el funcionamiento general sin agobios.
+            Empieza solo con lo que no requiere ninguna acción diaria. Es lo que menos tiempo pide y lo que mejor sirve para entender el funcionamiento general sin agobios.
           </p>
           <ul className="mt-3 space-y-2">
             {[
-              'Instala Honeygain y Pawns.app en los dispositivos que ya tienes encendidos habitualmente.',
-              'Deja el reparto de ancho de banda activo y no vuelvas a tocarlas.',
-              'Instala también Attapoll en el móvil. Activa las notificaciones y responde las encuestas que lleguen en ratos muertos (cola del super, transporte, esperas). Sin más.',
+              'Instala Honeygain y Pawns.app en todos los dispositivos que ya tienes encendidos habitualmente. PC, portátil, móvil. Deja el reparto de ancho de banda activo y no vuelvas a tocarlas.',
+              'Instala la extensión de TopCashback o iGraal en el navegador. Tarda dos minutos y a partir de ahí te avisará sola cada vez que entres en una tienda con cashback disponible.',
+              'Si tienes dinero parado en el banco, considera abrir una cuenta en Trade Republic o Revolut para que empiece a generar el 2% o 1.26% anual desde el primer día. No hace falta hacer nada más.',
             ].map((item, i) => (
               <li key={i} className="flex gap-2 text-sm text-gray-600 dark:text-gray-400">
                 <span className="flex items-center justify-center w-5 h-5 rounded-full bg-emerald-100 dark:bg-emerald-900/40 text-emerald-600 dark:text-emerald-400 text-xs font-bold shrink-0 mt-0.5">{i + 1}</span>
@@ -200,15 +249,15 @@ export default async function StartGuidePage() {
             ))}
           </ul>
 
-          <SubTitle>Semanas 3 y 4: explora con calma</SubTitle>
+          <SubTitle>Semanas 2 y 3: añade una capa activa ligera</SubTitle>
           <p className="text-gray-700 dark:text-gray-300 leading-relaxed">
-            Con la base puesta, ya puedes echarle un vistazo a las demás categorías. No para instalarlo todo, sino para leer las guías de cada una y ver cuáles encajan con tu perfil y tu tiempo real.
+            Con la base pasiva funcionando, ya puedes añadir algo que requiera un mínimo de acción. Elige solo una cosa según lo que más te encaje.
           </p>
           <ul className="mt-3 space-y-2">
             {[
-              'Lee la guía de Prolific y Respondent. Si tu perfil encaja, activa una cuenta y dale un vistazo cada día: es la categoría con mejor relación tiempo/dinero.',
-              'Si ya pasas tiempo jugando, prueba una app de gaming para los ratos entre partida y partida o los descansos del trabajo.',
-              'Si tienes perfil técnico (programación, matemáticas, redacción avanzada), lee la guía de Outlier o Mercor.',
+              'Instala Attapoll en el móvil y activa las notificaciones. Responde encuestas en ratos muertos: cola del super, transporte, esperas. Sin más.',
+              'Si ya pasas tiempo jugando, prueba Gemsloot o Freecash para los ratos entre partida y partida.',
+              'Si quieres algo con más variedad de tareas, regístrate en Clickworker o SproutGigs y dedica 20 minutos al día cuando tengas tiempo.',
             ].map((item, i) => (
               <li key={i} className="flex gap-2 text-sm text-gray-600 dark:text-gray-400">
                 <span className="flex items-center justify-center w-5 h-5 rounded-full bg-emerald-100 dark:bg-emerald-900/40 text-emerald-600 dark:text-emerald-400 text-xs font-bold shrink-0 mt-0.5">{i + 1}</span>
@@ -217,37 +266,96 @@ export default async function StartGuidePage() {
             ))}
           </ul>
 
-          <SubTitle>Mes 2 en adelante: optimiza lo que ya funciona</SubTitle>
+          <SubTitle>Mes 2: explora la capa de habilidades</SubTitle>
           <p className="text-gray-700 dark:text-gray-300 leading-relaxed">
-            A estas alturas ya sabes qué apps usas realmente y cuáles has abandonado. Céntrate en las que sí has mantenido y ve mejorando tu uso de ellas: completa el perfil de encuestas, activa Content Delivery en Honeygain si está disponible en tu país, o sube el ritmo en los estudios de investigación si estás recibiendo buenos proyectos. No añadas más cosas sin haber consolidado las anteriores.
+            Con la base pasiva y alguna actividad ligera ya en marcha, es el momento de leer las guías de los métodos más avanzados y ver cuáles encajan con tu perfil. No todos son para todos, pero quien encaja puede cambiar el orden de magnitud de sus ingresos.
+          </p>
+          <ul className="mt-3 space-y-2">
+            {[
+              'Si hablas un idioma con nivel avanzado, lee la guía de Preply. Con un perfil bien trabajado y las primeras valoraciones, dar clases puede convertirse en el método más rentable de toda la lista.',
+              'Si tienes perfil técnico (programación, matemáticas, redacción avanzada), lee la guía de Outlier o Mercor. La paga por hora es notablemente superior a cualquier otra categoría.',
+              'Si tienes habilidades digitales (diseño, código, marketing, redacción), considera abrir un perfil en Fiverr o Upwork. Los primeros clientes tardan en llegar pero la curva de ingresos no tiene techo.',
+              'Si te interesa la investigación, activa una cuenta en Prolific y Respondent. Un vistazo diario de 2 minutos es suficiente para no perder las oportunidades cuando aparecen.',
+            ].map((item, i) => (
+              <li key={i} className="flex gap-2 text-sm text-gray-600 dark:text-gray-400">
+                <span className="flex items-center justify-center w-5 h-5 rounded-full bg-emerald-100 dark:bg-emerald-900/40 text-emerald-600 dark:text-emerald-400 text-xs font-bold shrink-0 mt-0.5">{i + 1}</span>
+                <span>{item}</span>
+              </li>
+            ))}
+          </ul>
+
+          <SubTitle>Mes 3 en adelante: optimiza lo que ya funciona</SubTitle>
+          <p className="text-gray-700 dark:text-gray-300 leading-relaxed">
+            A estas alturas ya sabes qué has mantenido y qué has abandonado. Céntrate solo en lo que sí usas: completa el perfil de encuestas, sube el precio en Preply si tienes valoraciones, activa Content Delivery en Honeygain si está disponible en tu país, o sube el ritmo en los estudios si estás recibiendo buenos proyectos. No añadas más métodos sin haber consolidado los anteriores.
           </p>
 
           <WarningBox>
-            Si llevas dos semanas sin abrir una app, probablemente no encaja con tu rutina. No pasa nada. Desinstálala y quédate con lo que sí usas.
+            Si llevas dos semanas sin abrir algo, probablemente no encaja con tu rutina. No pasa nada. Desinstálalo y quédate con lo que sí usas. Tres métodos bien usados generan más que diez a medias.
           </WarningBox>
 
           {/* Categorías */}
           <SectionTitle>Cómo encaja cada categoría en tu día</SectionTitle>
           <p className="text-gray-700 dark:text-gray-300 leading-relaxed mb-6">
-            Cada tipo de app pide un nivel de atención muy diferente. Entender esto es clave para no frustrarse ni sobrecargar tu tiempo.
+            Cada tipo de método pide un nivel de atención muy diferente. Entender esto es clave para no frustrarse ni sobrecargar tu tiempo.
           </p>
 
-          <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
+          <p className="text-xs font-bold uppercase tracking-widest text-emerald-600 dark:text-emerald-400 mb-3">Capa 1 · Completamente pasivo</p>
+          <div className="grid grid-cols-1 sm:grid-cols-2 gap-4 mb-8">
+            <CategoryCard
+              icon={WIFI_ICON}
+              title="WiFi pasivo"
+              effort="Instalar una vez y olvidar"
+              earning="$5 a $50/mes"
+              desc="Instálalas en todos los dispositivos que ya dejes encendidos. Honeygain y Pawns.app se pueden usar a la vez en el mismo equipo. No hace falta elegir."
+              cta="Ver guías"
+              href={`/${locale}/ingresos-pasivos-internet`}
+            />
+            <CategoryCard
+              icon={CASHBACK_ICON}
+              title="Cashback en compras"
+              effort="Extensión instalada · 0 esfuerzo"
+              earning="Variable según tus compras"
+              desc="Instala la extensión del navegador una vez y ya está. Te avisará sola cuando entres en una tienda con cashback. El dinero vuelve automáticamente después de cada compra."
+              cta="Ver guías"
+              href={`/${locale}/cashback-compras`}
+            />
+            <CategoryCard
+              icon={FINTECH_ICON}
+              title="Ahorro remunerado"
+              effort="Abrir cuenta una vez · pasivo total"
+              earning="2% anual (TR) · 1.26% (Revolut)"
+              desc="Si tienes dinero parado en el banco, abrirte una cuenta en Trade Republic o Revolut hace que genere interés desde el primer día sin hacer nada más."
+              cta="Ver guías"
+              href={`/${locale}/ahorro-e-inversion`}
+            />
+          </div>
+
+          <p className="text-xs font-bold uppercase tracking-widest text-blue-600 dark:text-blue-400 mb-3">Capa 2 · Activo ligero</p>
+          <div className="grid grid-cols-1 sm:grid-cols-2 gap-4 mb-8">
             <CategoryCard
               icon={SURVEY_ICON}
               title="Encuestas en el móvil"
-              effort="Ratos muertos · 20 a 30 min/día"
+              effort="Ratos muertos · 20–30 min/día"
               earning="$30 a $90/mes"
-              desc="La mejor combinación para el día a día. Siempre 1 o 2 apps instaladas en el móvil para responder cuando estás esperando, en el transporte o en cualquier pausa. Sin obsesionarse: si no hay encuestas, no hay encuestas."
+              desc="La mejor combinación para el día a día. Siempre 1 o 2 apps en el móvil para responder cuando estás esperando o en el transporte. Sin obsesionarse: si no hay encuestas, no hay encuestas."
               cta="Ver guías"
               href={`/${locale}/encuestas-remuneradas`}
+            />
+            <CategoryCard
+              icon={MICROTASKS_ICON}
+              title="Microtareas online"
+              effort="Cuando tengas un rato · flexible"
+              earning="$20 a $150/mes"
+              desc="Tareas cortas y variadas: clasificar imágenes, transcribir audio, hacer búsquedas. Clickworker paga mejor pero requiere evaluación; SproutGigs es más accesible para empezar."
+              cta="Ver guías"
+              href={`/${locale}/microtareas-online`}
             />
             <CategoryCard
               icon={GAMING_ICON}
               title="Apps de juegos"
               effort="Solo si ya juegas · 0 esfuerzo extra"
               earning="$30 a $90/mes"
-              desc="Solo merece la pena si ya pasas tiempo jugando. Úsala para los ratos entre búsqueda de partida, descansos del trabajo o del estudio. Con una sola app tienes suficiente: no intentes completar varias a la vez."
+              desc="Solo merece la pena si ya pasas tiempo jugando. Úsala para ratos entre partidas o descansos. Con una sola app tienes suficiente: no intentes completar varias a la vez."
               cta="Ver guías"
               href={`/${locale}/ganar-jugando`}
             />
@@ -256,34 +364,47 @@ export default async function StartGuidePage() {
               title="Estudios de investigación"
               effort="Vistazo diario · alta rentabilidad/hora"
               earning="$40 a $200/sesión"
-              desc="Un vistazo de 2 minutos al día a la plataforma. Cuando aparece un estudio que encaja, la paga por hora es muy superior a cualquier encuesta. Lee la guía de cada uno para entender cómo mantener la cuenta en buen estado."
+              desc="2 minutos de vistazo al día. Cuando aparece un estudio que encaja, la paga por hora es muy superior a cualquier encuesta. Requiere perfil completo y paciencia."
               cta="Ver guías"
               href={`/${locale}/estudios-de-investigacion`}
             />
+          </div>
+
+          <p className="text-xs font-bold uppercase tracking-widest text-purple-600 dark:text-purple-400 mb-3">Capa 3 · Habilidades específicas</p>
+          <div className="grid grid-cols-1 sm:grid-cols-2 gap-4 mb-8">
             <CategoryCard
               icon={AI_ICON}
               title="IA y trabajo remoto"
               effort="Requiere perfil técnico"
               earning="$15 a $100/h"
-              desc="La mejor paga de todo el listado, pero no es para todos. Lee la guía antes de inscribirte para saber si tu perfil encaja. Si encaja, puede convertirse en algo mucho más serio que un ingreso extra."
+              desc="La mejor paga de todo el listado, pero no es para todos. Lee la guía antes de inscribirte. Si tu perfil encaja, puede convertirse en algo mucho más serio que un ingreso extra."
               cta="Ver guías"
               href={`/${locale}/entrenamiento-ia-trabajo-remoto`}
             />
             <CategoryCard
-              icon={WIFI_ICON}
-              title="WiFi pasivo"
-              effort="Instalar una vez y olvidar"
-              earning="$5 a $50/mes"
-              desc="Instálalas todas (Honeygain y Pawns.app) en todos los dispositivos que ya dejes encendidos. No hace falta elegir: se pueden usar las dos a la vez en el mismo equipo y se complementan bien."
+              icon={LANGUAGES_ICON}
+              title="Clases de idiomas"
+              effort="Requiere nivel avanzado en un idioma"
+              earning="$15 a $40/h"
+              desc="Si dominas un idioma puedes cobrar por enseñarlo desde casa. Preply tiene más volumen de alumnos; iTalki te da más control sobre tus tarifas. Las primeras valoraciones son el punto de inflexión."
               cta="Ver guías"
-              href={`/${locale}/ingresos-pasivos-internet`}
+              href={`/${locale}/clases-de-idiomas`}
+            />
+            <CategoryCard
+              icon={FREELANCE_ICON}
+              title="Trabajo freelance"
+              effort="Requiere habilidades digitales"
+              earning="$10 a $500/proyecto"
+              desc="Diseño, código, redacción, marketing, traducción. Fiverr para servicios concretos con precio fijo; Upwork para proyectos más grandes y clientes recurrentes. Sin techo de ingresos."
+              cta="Ver guías"
+              href={`/${locale}/trabajo-freelance`}
             />
             <CategoryCard
               icon={PHOTO_ICON}
               title="Venta de fotos"
-              effort="Solo si te atrae de verdad"
+              effort="Solo si ya creas contenido visual"
               earning="$10 a $50/mes"
-              desc="Esta categoría solo tiene sentido si ya haces fotografía o diseño y disfrutas haciéndolo. No es una forma de ganarse la vida rápido. Es construir un catálogo que genera ingresos pasivos con el tiempo si ya tienes el hábito de crear."
+              desc="Solo tiene sentido si ya haces fotografía o diseño. No es para hacerse rico rápido. Es construir un catálogo que genera ingresos pasivos con el tiempo si ya tienes el hábito de crear."
               cta="Ver guías"
               href={`/${locale}/venta-de-fotos`}
             />
@@ -292,68 +413,88 @@ export default async function StartGuidePage() {
           {/* Combinaciones */}
           <SectionTitle>Combinaciones según tu perfil</SectionTitle>
           <p className="text-gray-700 dark:text-gray-300 leading-relaxed mb-6">
-            No existe la combinación perfecta universal. Aquí tienes puntos de partida según cómo es tu día:
+            No existe la combinación perfecta universal. Aquí tienes puntos de partida concretos según cómo es tu día:
           </p>
 
           <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
             <ProfileCard
+              title="Quieres lo más pasivo posible"
+              tags={['WiFi pasivo', 'Cashback', 'Ahorro']}
+              lines={[
+                'Honeygain + Pawns.app en todos los dispositivos',
+                'Extensión de TopCashback o iGraal en el navegador',
+                'Cuenta en Trade Republic para el dinero parado',
+                'Nada más. Instala, olvida y revisa una vez al mes',
+              ]}
+            />
+            <ProfileCard
               title="Estudiante o con mucho tiempo libre"
-              tags={['Encuestas', 'Juegos', 'WiFi pasivo']}
+              tags={['Encuestas', 'Microtareas', 'Juegos', 'WiFi pasivo']}
               lines={[
                 'Attapoll + Swagbucks en el móvil para ratos muertos',
+                'Clickworker o SproutGigs para cuando tengas más rato',
                 'Una app de gaming (Freecash o Gemsloot) para descansos',
-                'Honeygain + Pawns.app activos en el ordenador',
-                'Prolific si tienes perfil académico y tiempo para estudios',
+                'Honeygain + Pawns.app + Cashback activos de fondo',
               ]}
             />
             <ProfileCard
               title="Trabajas desde casa (PC encendido todo el día)"
-              tags={['WiFi pasivo', 'Estudios', 'Encuestas']}
+              tags={['WiFi pasivo', 'Estudios', 'Encuestas', 'Cashback']}
               lines={[
                 'Honeygain y Pawns.app corriendo en segundo plano siempre',
+                'Extensión de cashback instalada en el navegador de trabajo',
                 'Vistazo rápido a Prolific al empezar el día',
                 'Attapoll en el móvil para las pausas',
-                'Considerar Outlier si tienes perfil técnico',
               ]}
             />
             <ProfileCard
               title="Gamer habitual"
               tags={['Juegos', 'WiFi pasivo', 'Encuestas']}
               lines={[
-                'Una app de gaming (una sola, elige bien) entre partidas',
+                'Una app de gaming (una sola) entre partidas',
                 'Honeygain + Pawns.app activos en el PC de juego',
                 'Attapoll en el móvil para los descansos',
                 'Sin más: el gaming ya es el foco, no añadas presión',
               ]}
             />
             <ProfileCard
+              title="Hablas un idioma con nivel avanzado"
+              tags={['Idiomas', 'WiFi pasivo', 'Cashback']}
+              lines={[
+                'Preply como objetivo principal: crea el perfil, graba el vídeo',
+                'Empieza con tarifa baja para conseguir las primeras valoraciones',
+                'iTalki como plataforma complementaria para más alumnos',
+                'WiFi pasivo y cashback de fondo como base pasiva',
+              ]}
+            />
+            <ProfileCard
               title="Perfil técnico (dev, matemáticas, redacción)"
-              tags={['IA & Remoto', 'Estudios', 'WiFi pasivo']}
+              tags={['IA & Remoto', 'Freelance', 'Estudios']}
               lines={[
                 'Outlier o Mercor como objetivo principal: la mejor paga',
                 'Prolific y Respondent para mientras esperas proyectos',
-                'WiFi pasivo en todos los dispositivos de trabajo',
-                'Encuestas solo si sobra tiempo',
+                'Upwork para proyectos freelance si quieres más control',
+                'WiFi pasivo y cashback de fondo, siempre',
               ]}
             />
             <ProfileCard
-              title="Solo quieres ingresos completamente pasivos"
-              tags={['WiFi pasivo']}
+              title="Tienes habilidades creativas o digitales"
+              tags={['Freelance', 'Fotos', 'Cashback']}
               lines={[
-                'Honeygain + Pawns.app en todos los dispositivos que ya usas',
-                'Nada más. Instala, olvida y revisa el saldo una vez al mes',
-                'Expectativas realistas: $10 a $30/mes con varios dispositivos',
-                'Sin encuestas, sin tareas, sin nada activo',
+                'Fiverr para lanzar gigs concretos y construir reputación rápido',
+                'Upwork para proyectos de mayor envergadura cuando tengas valoraciones',
+                'Shutterstock + Adobe Stock si ya tienes catálogo visual propio',
+                'Cashback y WiFi pasivo como capa base sin esfuerzo',
               ]}
             />
             <ProfileCard
-              title="Fotógrafo o creador visual"
-              tags={['Fotos', 'WiFi pasivo']}
+              title="Quieres que tu dinero también trabaje"
+              tags={['Ahorro', 'Cashback', 'WiFi pasivo']}
               lines={[
-                'Shutterstock + Adobe Stock si ya tienes catálogo propio',
-                'Subir contenido regularmente y dejarlo generar ingresos',
-                'Honeygain + Pawns.app de fondo mientras trabajas',
-                'No mezclar con encuestas o juegos: el foco es el catálogo',
+                'Trade Republic para el dinero parado: 2% anual sin hacer nada',
+                'Revolut como cuenta del día a día con 1.26% sobre el saldo',
+                'TopCashback o iGraal para recuperar parte de lo que ya gastas',
+                'Honeygain + Pawns.app para el mínimo ingreso activo posible',
               ]}
             />
           </div>
@@ -361,7 +502,7 @@ export default async function StartGuidePage() {
           {/* Lo que dice la comunidad */}
           <SectionTitle>Lo que dice la comunidad</SectionTitle>
           <p className="text-gray-700 dark:text-gray-300 leading-relaxed mb-4">
-            Recopilación de consejos reales de usuarios que llevan tiempo usando estas apps:
+            Recopilación de consejos reales de usuarios que llevan tiempo usando estos métodos:
           </p>
 
           <CommunityQuote
@@ -369,19 +510,35 @@ export default async function StartGuidePage() {
             source="Usuario de r/Honeygain"
           />
           <CommunityQuote
+            text="Lo más importante es no obsesionarse con las ganancias diarias. Mira el saldo una vez a la semana como mucho. Si lo miras todos los días y ves poco, te agobias y lo dejas."
+            source="Usuario de r/beermoney"
+          />
+          <CommunityQuote
             text="Prolific es la única app que me ha parecido que realmente vale el tiempo. La paga por hora es real y los estudios son interesantes. Le echo un vistazo cada mañana y ya."
             source="Usuario de r/beermoney"
           />
           <CommunityQuote
-            text="Con las apps de juegos no intentes jugar varios títulos a la vez. Escoge uno, completa los hitos de ese y luego pasa al siguiente. Si no, acabas sin terminar nada."
+            text="El vídeo de presentación en Preply lo es todo. Tardé una tarde en grabarlo bien y en la primera semana ya tenía tres alumnos. Sin vídeo estás invisible."
+            source="Usuario de r/languagelearning"
+          />
+          <CommunityQuote
+            text="Con las apps de juegos no intentes completar varios títulos a la vez. Escoge uno, completa los hitos de ese y luego pasa al siguiente. Si no, acabas sin terminar nada."
             source="Usuario de r/Freecash"
+          />
+          <CommunityQuote
+            text="Clickworker requiere pasar las evaluaciones con calma al principio. Los que se precipitan y bajan la puntuación de calidad se quedan sin tareas disponibles. Lo primero es la puntuación, no la velocidad."
+            source="Usuario de r/WorkOnline"
           />
           <CommunityQuote
             text="Las encuestas funcionan mucho mejor si tienes el perfil rellenado al 100% desde el principio. Muchas veces no es mala suerte, es simplemente que el perfil está incompleto."
             source="Usuario de r/Attapoll"
           />
           <CommunityQuote
-            text="Lo más importante es no obsesionarse con las ganancias diarias. Mira el saldo una vez a la semana como mucho. Si lo miras todos los días y ves poco, te agobias y lo dejas."
+            text="En Fiverr los primeros pedidos son lentos pero cuando tienes diez valoraciones de cinco estrellas la cosa cambia completamente. Hay que aguantar el precio bajo esas primeras semanas."
+            source="Usuario de r/freelance"
+          />
+          <CommunityQuote
+            text="Respondent tarda en dar proyectos pero cuando llegan pagan muy bien. Una sesión de 45 minutos me pagó más que una semana entera de encuestas. Hay que tener paciencia con el perfil."
             source="Usuario de r/beermoney"
           />
           <CommunityQuote
@@ -389,16 +546,8 @@ export default async function StartGuidePage() {
             source="Usuario de r/passive_income"
           />
           <CommunityQuote
-            text="Respondent tarda en dar proyectos pero cuando llegan pagan muy bien. Una sesión de 45 minutos me pagó más que una semana entera de encuestas. Hay que tener paciencia con el perfil."
-            source="Usuario de r/beermoney"
-          />
-          <CommunityQuote
-            text="Llevo dos años con Attapoll y sigue siendo lo más constante que tengo. Pequeño pero seguro. La clave es responder rápido cuando llegan las notificaciones porque las plazas se llenan."
-            source="Usuario de r/Attapoll"
-          />
-          <CommunityQuote
-            text="Outlier requiere un proceso de selección que puede frustrar al principio. Si no te cogen en un proyecto, sigue intentándolo con otros. Los perfiles técnicos suelen entrar antes."
-            source="Usuario de r/outlier_ai"
+            text="Trade Republic para el dinero que no voy a necesitar pronto. El 2% sin hacer nada ya supera lo que me daba el banco. Y si en algún momento quiero invertir en ETFs lo tengo ahí."
+            source="Usuario de r/SpainFinance"
           />
           <CommunityQuote
             text="Lo que me funcionó fue empezar solo con el WiFi pasivo el primer mes. Sin hacer nada más. Cuando vi que el dinero se acumulaba solo, me animé a probar las encuestas. Así es como se empieza."
@@ -420,7 +569,6 @@ export default async function StartGuidePage() {
         </main>
 
         <FaqSection title="Preguntas frecuentes" faqs={faqsEs} />
-
         <Footer />
       </>
     );
@@ -437,33 +585,65 @@ export default async function StartGuidePage() {
             How to start without burning out
           </h1>
           <p className="text-lg text-gray-600 dark:text-gray-400 leading-relaxed">
-            An honest guide on where to begin, what to combine, and how to fit these apps into your day without turning them into another chore.
+            An honest guide on where to begin, what to combine, and how to fit these methods into your daily life based on your profile. Without installing everything on day one, without inflated expectations.
           </p>
         </div>
 
         <SectionTitle>The most common mistake: installing everything on day one</SectionTitle>
         <p className="text-gray-700 dark:text-gray-300 leading-relaxed">
-          Most people who start with this do the same thing: they find a list of apps, install everything at once, and within a week they have not touched any of them — or they have already uninstalled the whole lot. It is too much at once, results take time to show up, and without understanding how each thing actually works, it is easy to get frustrated and give up.
+          Most people who start with this do the same thing: they find a long list of apps and methods, install everything at once, and within a week they have not touched any of them. It is too much at once. Results take time to show up, there are too many interfaces to learn, and without understanding how each thing actually works it is very easy to get frustrated and quit.
         </p>
         <p className="mt-4 text-gray-700 dark:text-gray-300 leading-relaxed">
-          The reality is that each category of apps works very differently, demands a different kind of attention, and fits better or worse into your routine depending on who you are. There is no perfect combination for everyone. What works is trying things out gradually, seeing what actually fits your life, and sticking with that.
+          Each category works in a completely different way, demands a different kind of attention, and fits better or worse into your routine depending on who you are and how your day looks. There is no universally perfect combination. What there is, is a logical order for trying things without overwhelming yourself.
         </p>
 
         <TipBox>
-          The goal is not to maximize earnings from minute one. It is to find 2 or 3 things that genuinely fit into your day without you noticing, and let the money build up on its own over time.
+          The goal is not to be in everything. It is to find 3 or 4 things that genuinely fit into your life without you noticing, and let the money build up on its own over time.
         </TipBox>
+
+        <SectionTitle>The three income layers</SectionTitle>
+        <p className="text-gray-700 dark:text-gray-300 leading-relaxed mb-6">
+          The best way to understand these methods is to organise them by the level of effort they require. There are three very distinct layers:
+        </p>
+
+        <div className="space-y-4">
+          <div className="rounded-xl border border-gray-200 dark:border-gray-800 bg-white dark:bg-gray-900 p-5">
+            <div className="flex items-center gap-3 mb-2">
+              <LayerBadge label="Layer 1 · Fully passive" color="green" />
+            </div>
+            <p className="text-sm text-gray-600 dark:text-gray-400 leading-relaxed">
+              Methods that run on their own once set up. Nothing else to do. <strong className="text-gray-700 dark:text-gray-300">Bandwidth sharing</strong> (Honeygain, Pawns.app), <strong className="text-gray-700 dark:text-gray-300">cashback on purchases</strong> (TopCashback, iGraal), and <strong className="text-gray-700 dark:text-gray-300">paid savings</strong> (Trade Republic, Revolut). These are the first ones to activate.
+            </p>
+          </div>
+          <div className="rounded-xl border border-gray-200 dark:border-gray-800 bg-white dark:bg-gray-900 p-5">
+            <div className="flex items-center gap-3 mb-2">
+              <LayerBadge label="Layer 2 · Light active" color="blue" />
+            </div>
+            <p className="text-sm text-gray-600 dark:text-gray-400 leading-relaxed">
+              Methods that require small daily actions with no fixed time commitment. <strong className="text-gray-700 dark:text-gray-300">Surveys</strong> (Attapoll, Swagbucks), <strong className="text-gray-700 dark:text-gray-300">microtasks</strong> (Clickworker, SproutGigs), <strong className="text-gray-700 dark:text-gray-300">gaming</strong> (Gemsloot, Freecash), and <strong className="text-gray-700 dark:text-gray-300">research studies</strong> (Prolific, Respondent). You do them when you have a moment and skip them when you do not.
+            </p>
+          </div>
+          <div className="rounded-xl border border-gray-200 dark:border-gray-800 bg-white dark:bg-gray-900 p-5">
+            <div className="flex items-center gap-3 mb-2">
+              <LayerBadge label="Layer 3 · Specific skills" color="purple" />
+            </div>
+            <p className="text-sm text-gray-600 dark:text-gray-400 leading-relaxed">
+              Methods that require specific skills or real commitment, but that carry the highest earning potential. <strong className="text-gray-700 dark:text-gray-300">AI training</strong>, <strong className="text-gray-700 dark:text-gray-300">language tutoring</strong>, <strong className="text-gray-700 dark:text-gray-300">freelance work</strong>, and <strong className="text-gray-700 dark:text-gray-300">selling photos</strong>. Not for everyone, but those who fit can earn well above the rest.
+            </p>
+          </div>
+        </div>
 
         <SectionTitle>How to start, step by step</SectionTitle>
 
-        <SubTitle>First 2 weeks: lay the passive foundation</SubTitle>
+        <SubTitle>Week 1: activate the passive layer</SubTitle>
         <p className="text-gray-700 dark:text-gray-300 leading-relaxed">
-          The first thing to do is install the apps that require no daily action. These are the ones that demand the least time and are the best way to get a feel for how things work without any pressure.
+          Start only with what requires no daily action. These are the least demanding and the best way to understand how things work without any pressure.
         </p>
         <ul className="mt-3 space-y-2">
           {[
-            'Install Honeygain and Pawns.app on the devices you already leave running.',
-            'Turn on bandwidth sharing and do not touch them again.',
-            'Install Attapoll on your phone. Turn on notifications and answer whatever surveys arrive during idle moments — queues, commutes, waiting rooms. Nothing more.',
+            'Install Honeygain and Pawns.app on every device you already leave running — desktop, laptop, phone. Turn on bandwidth sharing and do not touch them again.',
+            'Install the TopCashback or iGraal browser extension. It takes two minutes, and from that point it will alert you automatically whenever you visit a store with available cashback.',
+            'If you have money sitting idle in your bank, consider opening a Trade Republic or Revolut account so it starts earning 2% or 1.26% annually from day one, with nothing more to do.',
           ].map((item, i) => (
             <li key={i} className="flex gap-2 text-sm text-gray-600 dark:text-gray-400">
               <span className="flex items-center justify-center w-5 h-5 rounded-full bg-emerald-100 dark:bg-emerald-900/40 text-emerald-600 dark:text-emerald-400 text-xs font-bold shrink-0 mt-0.5">{i + 1}</span>
@@ -472,15 +652,15 @@ export default async function StartGuidePage() {
           ))}
         </ul>
 
-        <SubTitle>Weeks 3 and 4: explore at your own pace</SubTitle>
+        <SubTitle>Weeks 2 and 3: add a light active layer</SubTitle>
         <p className="text-gray-700 dark:text-gray-300 leading-relaxed">
-          With the base in place, you can start looking at the other categories — not to install everything, but to read each guide and figure out which ones actually match your profile and available time.
+          With the passive base running, you can add something that requires a minimum of action. Pick just one based on what fits you best.
         </p>
         <ul className="mt-3 space-y-2">
           {[
-            'Read the Prolific and Respondent guides. If your profile fits, open an account and check it daily. This is the category with the best time-to-money ratio.',
-            'If you already spend time gaming, try one gaming app for the gaps between matches or during work and study breaks.',
-            'If you have a technical background (coding, maths, advanced writing), read the Outlier or Mercor guide.',
+            'Install Attapoll on your phone and turn on notifications. Answer surveys during idle moments — queues, commutes, waiting rooms. Nothing more.',
+            'If you already spend time gaming, try Gemsloot or Freecash during the gaps between matches.',
+            'If you want more variety in tasks, sign up for Clickworker or SproutGigs and spend 20 minutes a day when you have time.',
           ].map((item, i) => (
             <li key={i} className="flex gap-2 text-sm text-gray-600 dark:text-gray-400">
               <span className="flex items-center justify-center w-5 h-5 rounded-full bg-emerald-100 dark:bg-emerald-900/40 text-emerald-600 dark:text-emerald-400 text-xs font-bold shrink-0 mt-0.5">{i + 1}</span>
@@ -489,36 +669,95 @@ export default async function StartGuidePage() {
           ))}
         </ul>
 
-        <SubTitle>Month 2 onwards: improve what is already working</SubTitle>
+        <SubTitle>Month 2: explore the skills layer</SubTitle>
         <p className="text-gray-700 dark:text-gray-300 leading-relaxed">
-          By now you know which apps you actually use and which ones you have dropped. Focus on the ones you kept and gradually get more out of them: complete your survey profile, enable Content Delivery on Honeygain if it is available in your country, or increase your activity on research studies if you are getting good projects. Do not add more things until you have settled into the ones you already have.
+          With the passive base and some light activity already going, it is time to read the guides for the more advanced methods and see which ones fit your profile. Not all of them are for everyone, but whoever fits can change the scale of their income entirely.
+        </p>
+        <ul className="mt-3 space-y-2">
+          {[
+            'If you speak a language at an advanced level, read the Preply guide. With a well-crafted profile and the first reviews, tutoring can become the most profitable method on the entire list.',
+            'If you have a technical background (coding, maths, advanced writing), read the Outlier or Mercor guide. The hourly rate is noticeably above any other category.',
+            'If you have digital skills (design, code, marketing, writing), consider opening a profile on Fiverr or Upwork. The first clients take a while to come, but the income curve has no ceiling.',
+            'If research interests you, activate an account on Prolific and Respondent. A 2-minute daily check is enough to catch opportunities when they come up.',
+          ].map((item, i) => (
+            <li key={i} className="flex gap-2 text-sm text-gray-600 dark:text-gray-400">
+              <span className="flex items-center justify-center w-5 h-5 rounded-full bg-emerald-100 dark:bg-emerald-900/40 text-emerald-600 dark:text-emerald-400 text-xs font-bold shrink-0 mt-0.5">{i + 1}</span>
+              <span>{item}</span>
+            </li>
+          ))}
+        </ul>
+
+        <SubTitle>Month 3 onwards: improve what is already working</SubTitle>
+        <p className="text-gray-700 dark:text-gray-300 leading-relaxed">
+          By now you know what you have kept and what you have dropped. Focus only on what you actually use: complete your survey profile, raise your Preply rate if you have reviews, enable Content Delivery on Honeygain if available in your country, or increase your activity on research studies if you are getting good projects. Do not add more methods until you have settled into the ones you have.
         </p>
 
         <WarningBox>
-          If you have not opened an app in two weeks, it probably does not fit your routine. That is fine. Uninstall it and keep what you are actually using.
+          If you have not opened something in two weeks, it probably does not fit your routine. That is fine. Uninstall it and keep what you are actually using. Three methods used well generate more than ten used halfway.
         </WarningBox>
 
         <SectionTitle>How each category fits into your day</SectionTitle>
         <p className="text-gray-700 dark:text-gray-300 leading-relaxed mb-6">
-          Each type of app demands a very different level of attention. Understanding this is key to avoiding frustration and not overloading your time.
+          Each type of method demands a very different level of attention. Understanding this is key to avoiding frustration and not overloading your time.
         </p>
 
-        <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
+        <p className="text-xs font-bold uppercase tracking-widest text-emerald-600 dark:text-emerald-400 mb-3">Layer 1 · Fully passive</p>
+        <div className="grid grid-cols-1 sm:grid-cols-2 gap-4 mb-8">
+          <CategoryCard
+            icon={WIFI_ICON}
+            title="Passive WiFi"
+            effort="Install once, forget it"
+            earning="$5 to $50/mo"
+            desc="Install on every device you already leave running. Honeygain and Pawns.app can run simultaneously on the same machine. No need to choose between them."
+            cta="View guides"
+            href={`/${locale}/passive-internet-income`}
+          />
+          <CategoryCard
+            icon={CASHBACK_ICON}
+            title="Cashback shopping"
+            effort="Extension installed · zero effort"
+            earning="Varies with your spending"
+            desc="Install the browser extension once and you are done. It alerts you automatically when you visit a store with cashback. Money comes back automatically after every purchase."
+            cta="View guides"
+            href={`/${locale}/cashback-shopping`}
+          />
+          <CategoryCard
+            icon={FINTECH_ICON}
+            title="Paid savings"
+            effort="Open account once · fully passive"
+            earning="2% annual (TR) · 1.26% (Revolut)"
+            desc="If you have money sitting idle in your bank, opening a Trade Republic or Revolut account makes it earn interest from day one with nothing else to do."
+            cta="View guides"
+            href={`/${locale}/savings-and-investing`}
+          />
+        </div>
+
+        <p className="text-xs font-bold uppercase tracking-widest text-blue-600 dark:text-blue-400 mb-3">Layer 2 · Light active</p>
+        <div className="grid grid-cols-1 sm:grid-cols-2 gap-4 mb-8">
           <CategoryCard
             icon={SURVEY_ICON}
             title="Mobile surveys"
-            effort="Idle moments · 20 to 30 min/day"
+            effort="Idle moments · 20–30 min/day"
             earning="$30 to $90/mo"
-            desc="The best fit for everyday life. Keep 1 or 2 apps on your phone and answer surveys while waiting, commuting, or on any short break. No obsessing: if there are no surveys, there are no surveys."
+            desc="The best everyday fit. Keep 1 or 2 apps on your phone and answer surveys while waiting or commuting. No obsessing — if there are no surveys, there are no surveys."
             cta="View guides"
             href={`/${locale}/paid-surveys`}
           />
           <CategoryCard
+            icon={MICROTASKS_ICON}
+            title="Online microtasks"
+            effort="Whenever you have time · flexible"
+            earning="$20 to $150/mo"
+            desc="Short varied tasks: sorting images, transcribing audio, web lookups. Clickworker pays better but requires an assessment; SproutGigs is more accessible to start with."
+            cta="View guides"
+            href={`/${locale}/online-microtasks`}
+          />
+          <CategoryCard
             icon={GAMING_ICON}
             title="Gaming apps"
-            effort="Only if you already play · 0 extra effort"
+            effort="Only if you already play · zero extra effort"
             earning="$30 to $90/mo"
-            desc="Only worth it if you already spend time gaming. Use it during queue waits, work breaks, or study pauses. One app is more than enough — do not try to run several at once."
+            desc="Only worth it if you already spend time gaming. Use it between matches or during breaks. One app is enough — do not try to run several at once."
             cta="View guides"
             href={`/${locale}/gaming-rewards`}
           />
@@ -527,34 +766,47 @@ export default async function StartGuidePage() {
             title="Research studies"
             effort="Daily glance · high hourly value"
             earning="$40 to $200/session"
-            desc="A 2-minute daily check. When a matching study appears, the hourly rate is well above any survey. Read each guide to understand how to keep your account in good standing."
+            desc="A 2-minute daily check. When a matching study comes up, the hourly rate is well above any survey. Requires a complete profile and patience."
             cta="View guides"
             href={`/${locale}/research-studies`}
           />
+        </div>
+
+        <p className="text-xs font-bold uppercase tracking-widest text-purple-600 dark:text-purple-400 mb-3">Layer 3 · Specific skills</p>
+        <div className="grid grid-cols-1 sm:grid-cols-2 gap-4 mb-8">
           <CategoryCard
             icon={AI_ICON}
             title="AI & remote work"
             effort="Requires a technical profile"
-            earning="$15 a $100/hr"
-            desc="The best pay on the entire list, but not for everyone. Read the guide before signing up to check if your profile fits. If it does, this can become far more than a side income."
+            earning="$15 to $100/hr"
+            desc="The best pay on the entire list, but not for everyone. Read the guide before signing up. If your profile fits, this can become far more than side income."
             cta="View guides"
             href={`/${locale}/ai-training-remote-work`}
           />
           <CategoryCard
-            icon={WIFI_ICON}
-            title="Passive WiFi"
-            effort="Install once, forget it"
-            earning="$5 to $50/mo"
-            desc="Install all of them (Honeygain and Pawns.app) on every device you already leave on. No need to choose: both can run on the same machine at the same time and work well together."
+            icon={LANGUAGES_ICON}
+            title="Language tutoring"
+            effort="Requires advanced level in a language"
+            earning="$15 to $40/hr"
+            desc="If you speak a language well you can charge to teach it from home. Preply has more student volume; iTalki gives more control over your rates. First reviews are the turning point."
             cta="View guides"
-            href={`/${locale}/passive-internet-income`}
+            href={`/${locale}/language-tutoring`}
+          />
+          <CategoryCard
+            icon={FREELANCE_ICON}
+            title="Freelance work"
+            effort="Requires digital skills"
+            earning="$10 to $500/project"
+            desc="Design, code, writing, marketing, translation. Fiverr for specific packaged services; Upwork for larger projects and recurring clients. No income ceiling."
+            cta="View guides"
+            href={`/${locale}/freelance-work`}
           />
           <CategoryCard
             icon={PHOTO_ICON}
             title="Selling photos"
-            effort="Only if you genuinely enjoy it"
+            effort="Only if you already create visual content"
             earning="$10 to $50/mo"
-            desc="This category only makes sense if you already do photography or design and enjoy doing it. It is not a way to make money fast. It is about building a catalogue that earns passively over time if you already have the habit of creating."
+            desc="Only makes sense if you already do photography or design and enjoy it. Not a way to make money fast. It is about building a catalogue that earns passively if you already have the creative habit."
             cta="View guides"
             href={`/${locale}/selling-photos`}
           />
@@ -562,28 +814,38 @@ export default async function StartGuidePage() {
 
         <SectionTitle>Combinations by profile</SectionTitle>
         <p className="text-gray-700 dark:text-gray-300 leading-relaxed mb-6">
-          There is no universal perfect combination. Here are starting points based on how your day looks:
+          There is no universal perfect combination. Here are concrete starting points based on how your day looks:
         </p>
 
         <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
           <ProfileCard
+            title="Want the most passive setup possible"
+            tags={['Passive WiFi', 'Cashback', 'Savings']}
+            lines={[
+              'Honeygain + Pawns.app on every device you already use',
+              'TopCashback or iGraal extension in your browser',
+              'Trade Republic account for idle money',
+              'Nothing else. Install, forget, check the balance once a month',
+            ]}
+          />
+          <ProfileCard
             title="Student or lots of free time"
-            tags={['Surveys', 'Gaming', 'Passive WiFi']}
+            tags={['Surveys', 'Microtasks', 'Gaming', 'Passive WiFi']}
             lines={[
               'Attapoll + Swagbucks on mobile for idle moments',
+              'Clickworker or SproutGigs when you have more time',
               'One gaming app (Freecash or Gemsloot) for breaks',
-              'Honeygain + Pawns.app running on your computer',
-              'Prolific if you have an academic profile and time for studies',
+              'Honeygain + Pawns.app + cashback running in the background',
             ]}
           />
           <ProfileCard
             title="Work from home (PC on all day)"
-            tags={['Passive WiFi', 'Studies', 'Surveys']}
+            tags={['Passive WiFi', 'Studies', 'Surveys', 'Cashback']}
             lines={[
               'Honeygain and Pawns.app always running in the background',
+              'Cashback extension installed in your work browser',
               'Quick Prolific check at the start of your day',
               'Attapoll on your phone for breaks',
-              'Consider Outlier if you have a technical background',
             ]}
           />
           <ProfileCard
@@ -593,37 +855,47 @@ export default async function StartGuidePage() {
               'One gaming app (one only, choose well) between matches',
               'Honeygain + Pawns.app running on your gaming PC',
               'Attapoll on your phone for downtime',
-              "Nothing more: gaming is already the focus, don't add pressure",
+              "Gaming is already the focus — don't add pressure",
+            ]}
+          />
+          <ProfileCard
+            title="Speak a language at an advanced level"
+            tags={['Languages', 'Passive WiFi', 'Cashback']}
+            lines={[
+              'Preply as the main goal: build the profile, record the video',
+              'Start with a lower rate to get the first reviews quickly',
+              'iTalki as a complementary platform for more students',
+              'Passive WiFi and cashback as the background base',
             ]}
           />
           <ProfileCard
             title="Technical profile (dev, maths, writing)"
-            tags={['AI & Remote', 'Studies', 'Passive WiFi']}
+            tags={['AI & Remote', 'Freelance', 'Studies']}
             lines={[
               'Outlier or Mercor as the main goal: best pay available',
               'Prolific and Respondent while waiting for projects',
-              'Passive WiFi on all work devices',
-              'Surveys only if you have time to spare',
+              'Upwork for freelance projects if you want more control',
+              'Passive WiFi and cashback in the background, always',
             ]}
           />
           <ProfileCard
-            title="Only want fully passive income"
-            tags={['Passive WiFi']}
+            title="Have creative or digital skills"
+            tags={['Freelance', 'Photos', 'Cashback']}
             lines={[
-              'Honeygain + Pawns.app on every device you already use',
-              'Nothing else. Install, forget, check the balance once a month',
-              'Realistic expectations: $10 to $30/mo with several devices',
-              'No surveys, no tasks, nothing active required',
+              'Fiverr to launch specific gigs and build reputation fast',
+              'Upwork for larger projects once you have reviews',
+              'Shutterstock + Adobe Stock if you already have a visual portfolio',
+              'Cashback and passive WiFi as the effortless base layer',
             ]}
           />
           <ProfileCard
-            title="Photographer or visual creator"
-            tags={['Photos', 'Passive WiFi']}
+            title="Want your money working too"
+            tags={['Savings', 'Cashback', 'Passive WiFi']}
             lines={[
-              'Shutterstock + Adobe Stock if you already have a portfolio',
-              'Upload content regularly and let it generate passive income',
-              'Honeygain + Pawns.app running in the background while you work',
-              'Do not mix with surveys or games: the focus is the catalogue',
+              'Trade Republic for idle money: 2% annual with nothing to do',
+              'Revolut as your everyday account with 1.26% on your balance',
+              'TopCashback or iGraal to recover part of what you already spend',
+              'Honeygain + Pawns.app for the minimum active income possible',
             ]}
           />
         </div>
@@ -638,36 +910,40 @@ export default async function StartGuidePage() {
           source="r/Honeygain user"
         />
         <CommunityQuote
+          text="The most important thing is not to obsess over daily earnings. Check the balance once a week at most. If you check every day and see little, you get discouraged and quit."
+          source="r/beermoney user"
+        />
+        <CommunityQuote
           text="Prolific is the only app I actually feel is worth my time. The hourly rate is real and the studies are interesting. I check it every morning and that is it."
           source="r/beermoney user"
+        />
+        <CommunityQuote
+          text="The intro video on Preply is everything. I spent one afternoon recording it properly and had three students in the first week. Without a video you are invisible."
+          source="r/languagelearning user"
         />
         <CommunityQuote
           text="With gaming apps do not try to juggle several titles at once. Pick one, complete the milestones for that one, then move on to the next. Otherwise you end up finishing nothing."
           source="r/Freecash user"
         />
         <CommunityQuote
+          text="Clickworker requires going through the assessments carefully at the start. People who rush and drop their quality score end up with no tasks available. Score first, speed second."
+          source="r/WorkOnline user"
+        />
+        <CommunityQuote
           text="Surveys work much better when your profile is 100% complete from the start. A lot of the time it is not bad luck — it is just an incomplete profile."
           source="r/Attapoll user"
         />
         <CommunityQuote
-          text="The most important thing is not to obsess over daily earnings. Check the balance once a week at most. If you check every day and see little, you get discouraged and quit."
-          source="r/beermoney user"
-        />
-        <CommunityQuote
-          text="If you have multiple devices, install the bandwidth apps on all of them. I have a laptop, a desktop, and my phone. The difference compared to a single device is noticeable."
-          source="r/passive_income user"
+          text="On Fiverr the first orders are slow, but once you have ten five-star reviews things change completely. You have to hold the low price through those first few weeks."
+          source="r/freelance user"
         />
         <CommunityQuote
           text="Respondent takes a while to land projects but when they come they pay really well. One 45-minute session paid me more than a whole week of surveys. You just have to be patient with the profile."
           source="r/beermoney user"
         />
         <CommunityQuote
-          text="I have been using Attapoll for two years and it is still the most consistent thing I have. Small but reliable. The key is responding fast when notifications come in because spots fill up quickly."
-          source="r/Attapoll user"
-        />
-        <CommunityQuote
-          text="Outlier has a selection process that can be frustrating at first. If you do not get into one project, keep applying for others. Technical profiles tend to get in faster."
-          source="r/outlier_ai user"
+          text="Trade Republic for the money I am not going to need soon. The 2% with nothing to do already beats what my bank was giving me. And if I ever want to invest in ETFs it is right there."
+          source="r/EuropeFIRE user"
         />
         <CommunityQuote
           text="What worked for me was starting with just the passive WiFi apps for the first month. Nothing else. When I saw the money building up on its own, I felt motivated to try surveys. That is how you ease into it."
@@ -689,7 +965,6 @@ export default async function StartGuidePage() {
       </main>
 
       <FaqSection title="Frequently asked questions" faqs={faqsEn} />
-
       <Footer />
     </>
   );

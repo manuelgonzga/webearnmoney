@@ -40,6 +40,7 @@ export async function generateMetadata({
     alternates: {
       canonical: pageUrl,
       languages: {
+        'x-default': `${SITE_URL}/es/${cat.slugs.es}`,
         es: `${SITE_URL}/es/${cat.slugs.es}`,
         en: `${SITE_URL}/en/${cat.slugs.en}`,
       },
@@ -142,6 +143,11 @@ export default async function CategoryPage({
                   {other.id === 'gaming' && (isEs ? 'Gaming' : 'Gaming')}
                   {other.id === 'photography' && (isEs ? 'Fotografía' : 'Photography')}
                   {other.id === 'bandwidth' && (isEs ? 'Alquila tu conexión' : 'Rent your connection')}
+                  {other.id === 'microtasks' && (isEs ? 'Microtareas' : 'Microtasks')}
+                  {other.id === 'languages' && (isEs ? 'Idiomas' : 'Languages')}
+                  {other.id === 'freelance' && (isEs ? 'Freelance' : 'Freelance')}
+                  {other.id === 'cashback' && (isEs ? 'Cashback' : 'Cashback')}
+                  {other.id === 'fintech' && (isEs ? 'Ahorro e inversión' : 'Savings & Investing')}
                 </a>
               );
             })}

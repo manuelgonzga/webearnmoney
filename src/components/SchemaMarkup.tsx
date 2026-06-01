@@ -9,79 +9,79 @@ export const faqsEs = [
   },
   {
     question: '¿Cuánto dinero puedo ganar al mes?',
-    answer: 'Depende de cuántas uses y de tu perfil. Con WiFi pasivo y encuestas en el móvil lo habitual está entre $30 y $80 al mes. Añadiendo estudios de investigación como Prolific puedes superar los $150. Con IA y trabajo remoto como Outlier o Mercor el techo sube considerablemente si tienes el perfil adecuado.',
+    answer: 'Depende de las categorías que uses y de tu perfil. Con métodos completamente pasivos lo habitual son entre $15 y $50 al mes. Combinando encuestas, microtareas y estudios de investigación puedes superar los $150. Con freelance, clases de idiomas o trabajo en IA el techo sube considerablemente según tus habilidades.',
   },
   {
     question: '¿Cómo se cobra el dinero ganado?',
-    answer: 'La mayoría de plataformas pagan por PayPal, que es el método más habitual. Algunas también ofrecen gift cards de Amazon o Netflix, criptomonedas, Revolut o transferencia bancaria según la plataforma. Lee la guía de cada una para ver qué opciones tiene.',
+    answer: 'PayPal es el método más habitual y el que aceptan prácticamente todas las plataformas. Según la categoría también puedes cobrar por transferencia bancaria, Payoneer, criptomonedas o gift cards. Las plataformas de ahorro remunerado generan interés directamente sobre tu saldo sin necesidad de retirar.',
   },
   {
     question: '¿Es seguro registrarse en estas plataformas?',
-    answer: 'Sí. Todas las plataformas listadas son empresas consolidadas con millones de usuarios activos y pagos verificados por la comunidad. Ninguna pide datos bancarios para registrarse. Solo necesitas un correo electrónico y, en algunos casos, verificación por PayPal para cobrar.',
+    answer: 'Sí. Todas las plataformas listadas son empresas consolidadas con millones de usuarios y pagos verificados por la comunidad. Ninguna pide datos bancarios para registrarse. Solo necesitas un correo electrónico y, según la plataforma, verificación de identidad o cuenta de PayPal para cobrar.',
   },
   {
     question: '¿Cuánto tiempo al día hay que dedicar?',
-    answer: 'El WiFi pasivo no necesita nada: se instala y trabaja solo. Para encuestas, con 15-30 minutos al día en ratos muertos es suficiente. Los estudios de investigación aparecen de vez en cuando y duran entre 15 y 60 minutos, pero pagan mejor. Las apps de gaming dependen del tiempo que ya pases jugando.',
-  },
-  {
-    question: '¿Se puede hacer desde el móvil?',
-    answer: 'Gran parte sí. Attapoll, Swagbucks, Freecash, Gemsloot y Pawns.app tienen apps móviles completas para iOS y Android. Honeygain también tiene app para Android. Prolific y Respondent funcionan bien desde el navegador del móvil. Para Outlier y Mercor se recomienda el ordenador.',
+    answer: 'Depende de la categoría. Los métodos pasivos como el ancho de banda compartido, el cashback o el ahorro remunerado no requieren ninguna acción diaria. Las encuestas y microtareas funcionan bien con 20 a 30 minutos en ratos muertos. El freelance y las clases de idiomas dependen de los compromisos que quieras asumir.',
   },
   {
     question: '¿Necesito experiencia previa para empezar?',
-    answer: 'No para encuestas, gaming ni WiFi pasivo: cualquiera puede empezar desde cero. Para los estudios de investigación solo necesitas tiempo y atención. Para IA y trabajo remoto como Outlier o Mercor sí se valoran habilidades técnicas como programación, matemáticas o escritura avanzada.',
+    answer: 'No para la mayoría de categorías. Las encuestas, el ancho de banda pasivo, el cashback, el ahorro y las microtareas no requieren ninguna experiencia. Los estudios de investigación solo piden tiempo y atención. Para freelance, clases de idiomas o entrenamiento de IA sí se necesitan habilidades concretas, pero la curva de entrada varía mucho según la plataforma.',
   },
   {
-    question: '¿Desde qué países se puede acceder?',
-    answer: 'La mayoría son plataformas globales disponibles en casi todo el mundo. Attapoll, Swagbucks, Freecash y Gemsloot tienen la mayor cobertura internacional. Prolific y Respondent funcionan especialmente bien en Europa y Norteamérica. El reparto de ancho de banda de Honeygain y Pawns.app también varía por zona.',
+    question: '¿Se puede hacer desde el móvil?',
+    answer: 'En gran parte sí. Las encuestas, el gaming y las microtareas tienen apps móviles completas. Las plataformas de ancho de banda pasivo funcionan en Android. El cashback se activa con una extensión del navegador desde cualquier dispositivo. Para freelance y trabajo en IA se recomienda el ordenador.',
   },
   {
-    question: '¿Cuánto tarda en llegar el primer pago?',
-    answer: 'Depende de la plataforma y del mínimo de retiro. En Attapoll y Freecash puedes retirar desde importes bajos en pocos días. En Prolific los pagos se procesan en 1-2 días hábiles. Honeygain requiere acumular $20, lo que puede llevar semanas con un dispositivo. Pawns.app permite retirar desde $5.',
+    question: '¿Puedo usar varios métodos a la vez?',
+    answer: 'Sí, y es lo más recomendable. La clave está en combinar métodos de distintas capas: uno o dos completamente pasivos como base, alguno activo ligero para ratos muertos, y uno de mayor potencial si tienes la habilidad. Tres métodos bien usados generan más que diez a medias.',
   },
   {
-    question: '¿Puedo usar varias plataformas a la vez?',
-    answer: 'Sí, es lo más recomendable. Combinar 2 o 3 plataformas complementarias maximiza los ingresos y reduce los tiempos de espera. Las apps de WiFi pasivo como Honeygain y Pawns.app incluso se pueden tener activas simultáneamente en el mismo dispositivo sin que interfieran entre sí.',
+    question: '¿Qué diferencia hay entre encuestas y estudios de investigación?',
+    answer: 'Las encuestas son más cortas (5 a 15 minutos) y más abundantes, pero pagan menos por hora. Los estudios de investigación académica o de mercado duran más (15 a 60 minutos) y pagan significativamente mejor, pudiendo llegar a $200 por sesión. Son más exigentes pero mucho más rentables si tu perfil encaja.',
   },
   {
-    question: '¿Con qué combinación empezaría alguien completamente nuevo?',
-    answer: 'Semana 1: instala Honeygain y Pawns.app en el ordenador y Attapoll en el móvil. Nada más. Deja que funcionen solos y observa cómo se acumulan los primeros ingresos. A partir de la semana 3, añade Prolific si quieres algo con mejor paga por hora. Esa combinación cubre tres categorías con esfuerzo mínimo.',
+    question: '¿Qué son las microtareas online?',
+    answer: 'Son pequeñas tareas digitales que empresas y particulares publican en plataformas especializadas: clasificar imágenes, transcribir audio, hacer búsquedas web, dejar reseñas o probar aplicaciones. Cada tarea dura entre uno y diez minutos y se cobra de forma individual. No requieren experiencia previa y suelen estar disponibles en todo momento.',
   },
   {
-    question: '¿Cuál es la diferencia entre encuestas y estudios de investigación?',
-    answer: 'Las encuestas son más cortas (5-15 min) y pagan menos, pero son muy abundantes. Los estudios de investigación de plataformas como Prolific o Respondent duran más (15-60 min) y pagan considerablemente mejor, desde $8 hasta $200 por sesión. Son más exigentes pero mucho más rentables por hora.',
+    question: '¿Cómo funciona el cashback en compras?',
+    answer: 'Las plataformas de cashback acuerdan con tiendas online que te devuelvan un porcentaje de cada compra si accedes a través de su enlace. Instalas una extensión en el navegador, esta te avisa cuando entras en una tienda con cashback disponible, y el dinero se acredita automáticamente tras la compra. Sin cambiar tus hábitos y sin coste.',
   },
   {
-    question: '¿Qué es el reparto de ancho de banda y afecta a mi conexión?',
-    answer: 'Apps como Honeygain y Pawns.app usan una pequeña parte del ancho de banda que no estás utilizando para servicios de distribución de contenido y análisis de mercado. En la práctica, la mayoría de usuarios no nota ningún impacto en la velocidad de su conexión habitual.',
+    question: '¿Qué es el ancho de banda pasivo y afecta a mi conexión?',
+    answer: 'Algunas plataformas utilizan una pequeña parte del ancho de banda que no estás usando para servicios de distribución de contenido e inteligencia empresarial. Tú no haces nada: instalas la app y generas ingresos en segundo plano. En la práctica, la mayoría de usuarios no nota ningún impacto en la velocidad de su conexión.',
+  },
+  {
+    question: '¿Puedo ganar dinero si domino un idioma?',
+    answer: 'Sí. Si tienes un nivel avanzado en cualquier idioma puedes registrarte como tutor en plataformas de clases online y cobrar por hora desde casa. No necesitas titulación oficial para empezar como tutor comunitario. El inglés es el más demandado, pero hay alumnos buscando profesores de español, francés, alemán, chino y muchos más.',
+  },
+  {
+    question: '¿Qué son las cuentas de ahorro remuneradas y cómo funcionan?',
+    answer: 'Son cuentas bancarias digitales que ofrecen un porcentaje anual sobre el saldo depositado, acreditado de forma automática y diaria. No requieren ninguna acción: ingresas dinero y el interés se va acumulando solo. Algunas también dan acceso a acciones y ETFs si decides dar ese paso.',
+  },
+  {
+    question: '¿Puedo empezar a hacer freelance sin experiencia ni clientes?',
+    answer: 'Sí, pero requiere paciencia. Las plataformas de freelance te permiten publicar tus servicios o aplicar a proyectos desde el primer día. La dificultad inicial es conseguir las primeras valoraciones sin historial previo. La estrategia habitual es empezar con tarifas más bajas para construir reputación y subirlas progresivamente.',
   },
   {
     question: '¿Es normal que me descarten de muchas encuestas?',
-    answer: 'Completamente normal. Las encuestas buscan perfiles muy concretos y la mayoría descarta participantes en las primeras preguntas. No es un fallo tuyo sino el funcionamiento habitual del sistema. Con el tiempo, a medida que la plataforma conoce tu perfil mejor, las descalificaciones disminuyen.',
+    answer: 'Completamente normal. Las encuestas buscan perfiles muy concretos y la mayoría descarta participantes en las primeras preguntas de filtro. No refleja nada negativo sobre ti: es el funcionamiento habitual del sistema. Con el tiempo, a medida que la plataforma aprende tu perfil, los descartes disminuyen.',
   },
   {
-    question: '¿Qué es el entrenamiento de IA y cómo funciona?',
-    answer: 'Consiste en evaluar, corregir o generar contenido para entrenar modelos de inteligencia artificial. Las empresas tecnológicas necesitan humanos para validar respuestas, escribir ejemplos o puntuar resultados de sus sistemas de IA. Plataformas como Outlier pagan entre $15 y $40 por hora según el perfil.',
+    question: '¿Cuánto tarda en llegar el primer pago?',
+    answer: 'Depende de la plataforma y de su mínimo de retiro. En encuestas y microtareas puedes cobrar en pocos días si alcanzas el mínimo rápido. En estudios de investigación los pagos suelen procesarse en 1 a 7 días. El ancho de banda pasivo puede tardar semanas en acumular el mínimo necesario con un solo dispositivo.',
   },
   {
-    question: '¿Qué plataforma paga más por hora?',
-    answer: 'Respondent y Outlier son las que mejor pagan: Respondent puede llegar a $200 por una sesión de 60 minutos, y Outlier paga entre $15 y $40 por hora según las habilidades requeridas. Las encuestas convencionales suelen rendir entre $3 y $8 por hora efectiva.',
+    question: '¿Puedo hacer esto mientras trabajo o estudio a tiempo completo?',
+    answer: 'Sí, es perfectamente compatible. Los métodos pasivos no requieren nada. Las encuestas y microtareas se hacen en ratos muertos. Los estudios de investigación son puntuales. El freelance y las clases de idiomas sí requieren bloques de tiempo, pero tú decides cuántos compromisos asumir y cuándo.',
   },
   {
-    question: '¿Cuánto tiempo debo darle a una app antes de descartarla?',
-    answer: 'Al menos dos semanas de uso real. Muchas apps tardan unos días en calibrar tu perfil y mostrarte las mejores oportunidades. Si tras dos semanas constantes no ves resultados razonables, es señal de que no encaja contigo o con tu zona geográfica.',
+    question: '¿Hay que declarar estos ingresos fiscalmente?',
+    answer: 'Depende del país y del importe. Los ingresos pequeños y esporádicos muchas veces quedan por debajo de los umbrales de declaración obligatoria. Sin embargo, si empiezas a generar cantidades significativas o de forma recurrente, es posible que debas declararlos. Consulta siempre con un asesor fiscal para tu situación concreta.',
   },
   {
-    question: '¿Puedo hacer esto trabajando o estudiando a tiempo completo?',
-    answer: 'Sí, es perfectamente compatible. El WiFi pasivo no requiere nada. Las encuestas se hacen en ratos muertos. Los estudios de investigación son puntuales. Solo las apps de gaming o el trabajo remoto con IA requieren más tiempo activo, pero también pueden ajustarse a los huecos del día.',
-  },
-  {
-    question: '¿Puedo hacer esto como trabajo principal?',
-    answer: 'Con encuestas y gaming es difícil alcanzar un salario completo. Sin embargo, con Outlier o Mercor, especialmente si tienes perfil técnico, sí es posible alcanzar ingresos equivalentes a un trabajo a tiempo parcial o incluso completo. Mercor conecta con empresas reales que buscan talento remoto con contratos estables.',
-  },
-  {
-    question: '¿Hay que declarar estos ingresos a Hacienda?',
-    answer: 'Si los ingresos son pequeños y esporádicos muchas personas no los declaran. Sin embargo, si superas ciertos umbrales anuales según la legislación de tu país, podrías tener la obligación de declararlos. Consulta con un asesor fiscal para tu situación concreta, especialmente si empiezas a generar cantidades significativas.',
+    question: '¿Por dónde empezaría alguien desde cero?',
+    answer: 'Primero activa los métodos que no requieren nada: instala las apps de ancho de banda pasivo en los dispositivos que ya tienes encendidos, pon la extensión de cashback en el navegador y si tienes dinero parado ábrelo en una cuenta de ahorro remunerada. Con esa base pasiva funcionando, añade encuestas en el móvil para ratos muertos. A partir de ahí, explora las categorías de mayor potencial según tus habilidades.',
   },
 ];
 
@@ -92,79 +92,79 @@ export const faqsEn = [
   },
   {
     question: 'How much can I realistically earn per month?',
-    answer: 'It depends on how many platforms you use and your profile. Passive WiFi plus mobile surveys typically brings in $30 to $80 per month. Adding research studies like Prolific can push that past $150. With AI training and remote work through Outlier or Mercor, the ceiling is much higher if your profile fits.',
+    answer: 'It depends on the categories you use and your profile. Fully passive methods typically bring in $15 to $50 per month. Combining surveys, microtasks, and research studies can push that past $150. With freelance work, language tutoring, or AI training the ceiling rises considerably depending on your skills.',
   },
   {
     question: 'How do I get paid?',
-    answer: 'Most platforms pay via PayPal, which is the most universal option. Some also offer Amazon or Netflix gift cards, cryptocurrency, Revolut, or bank transfer depending on the platform. Check the guide for each one to see what payment methods are available.',
+    answer: 'PayPal is the most common payment method and is accepted by almost every platform. Depending on the category you can also get paid via bank transfer, Payoneer, cryptocurrency, or gift cards. Paid savings accounts work differently — interest accumulates automatically on your balance without any withdrawal needed.',
   },
   {
     question: 'Is it safe to sign up for these platforms?',
-    answer: 'Yes. All listed platforms are established companies with millions of active users and community-verified payments. None of them ask for bank details to register. You only need an email and, in some cases, PayPal verification to withdraw.',
+    answer: 'Yes. All listed platforms are established companies with millions of active users and community-verified payments. None of them ask for bank details to register. You only need an email address and, depending on the platform, identity verification or a PayPal account to withdraw.',
   },
   {
     question: 'How much time do I need to dedicate each day?',
-    answer: 'Passive WiFi needs nothing — install and forget. For surveys, 15 to 30 minutes a day in idle moments is enough. Research studies appear occasionally and take 15 to 60 minutes but pay better. Gaming apps depend on how much time you already spend playing.',
-  },
-  {
-    question: 'Can I do this from my phone?',
-    answer: 'Most of it yes. Attapoll, Swagbucks, Freecash, Gemsloot, and Pawns.app all have full mobile apps for iOS and Android. Honeygain also has an Android app. Prolific and Respondent work well from a mobile browser. For Outlier and Mercor a computer is recommended.',
+    answer: 'It depends on the category. Passive methods like bandwidth sharing, cashback, and paid savings accounts require no daily action at all. Surveys and microtasks work well with 20 to 30 minutes during idle moments. Freelance work and language tutoring depend on how many commitments you choose to take on.',
   },
   {
     question: 'Do I need any prior experience?',
-    answer: 'Not for surveys, gaming, or passive WiFi — anyone can start from scratch. Research studies just need time and attention. AI training and remote work through Outlier or Mercor do value technical skills like coding, maths, or advanced writing.',
+    answer: 'Not for most categories. Surveys, passive bandwidth sharing, cashback, savings, and microtasks require no experience whatsoever. Research studies only need time and attention. For freelance work, language tutoring, or AI training you do need specific skills, though the entry barrier varies significantly by platform.',
   },
   {
-    question: 'Which countries can access these platforms?',
-    answer: 'Most are global platforms available in almost every country. Attapoll, Swagbucks, Freecash, and Gemsloot have the widest international coverage. Prolific and Respondent work especially well in Europe and North America. Bandwidth sharing earnings from Honeygain and Pawns.app also vary by region.',
+    question: 'Can I do this from my phone?',
+    answer: 'Largely yes. Surveys and gaming apps have full mobile apps for iOS and Android. Passive bandwidth apps run on Android. Cashback extensions work in mobile browsers. For freelance work and AI training a computer is generally recommended for the best experience.',
   },
   {
-    question: 'How long does the first payment take?',
-    answer: 'It depends on the platform and its minimum threshold. Attapoll and Freecash let you withdraw small amounts within days. Prolific processes payments in 1 to 2 business days. Honeygain requires $20 which can take weeks with one device. Pawns.app allows withdrawals from $5.',
-  },
-  {
-    question: 'Can I use multiple platforms at the same time?',
-    answer: 'Yes, and it is highly recommended. Combining 2 or 3 complementary platforms maximises income and reduces waiting time. Passive WiFi apps like Honeygain and Pawns.app can even run simultaneously on the same device without interfering with each other.',
-  },
-  {
-    question: 'What combination would you recommend for a complete beginner?',
-    answer: 'Week 1: install Honeygain and Pawns.app on your computer and Attapoll on your phone. Nothing else. Let them run and watch the first earnings build up. From week 3, add Prolific if you want something with better hourly pay. That setup covers three different categories with minimal effort.',
+    question: 'Can I use multiple methods at the same time?',
+    answer: 'Yes, and it is highly recommended. The key is combining methods from different layers: one or two fully passive ones as a base, something light and active for idle moments, and one higher-potential method if you have the right skills. Three methods used well generate more than ten used halfway.',
   },
   {
     question: 'What is the difference between surveys and research studies?',
-    answer: 'Surveys are shorter (5 to 15 minutes) and pay less, but there are plenty of them. Research studies on platforms like Prolific or Respondent take longer (15 to 60 minutes) and pay considerably more — from $8 up to $200 per session. More demanding, but far better hourly rate.',
+    answer: 'Surveys are shorter (5 to 15 minutes) and more plentiful, but pay less per hour. Academic and market research studies take longer (15 to 60 minutes) and pay significantly more — potentially up to $200 per session. They are more demanding but far more profitable per hour if your profile is a good match.',
   },
   {
-    question: 'What is bandwidth sharing and does it affect my connection?',
-    answer: 'Apps like Honeygain and Pawns.app use a small portion of your unused bandwidth for content delivery networks and market research services. In practice, most users notice no impact at all on their regular browsing or streaming speed.',
+    question: 'What are online microtasks?',
+    answer: 'Microtasks are small digital jobs posted by companies and individuals on specialised platforms: sorting images, transcribing audio, doing web lookups, leaving reviews, or testing apps. Each task takes one to ten minutes and pays individually. No prior experience is needed and tasks are almost always available.',
+  },
+  {
+    question: 'How does cashback shopping work?',
+    answer: 'Cashback platforms have agreements with online retailers that return a percentage of each purchase to you when you access the store through their link. You install a browser extension, it alerts you when you visit a store with available cashback, and the money is credited automatically after the purchase — no changes to your shopping habits required.',
+  },
+  {
+    question: 'What is passive bandwidth sharing and does it affect my connection?',
+    answer: 'Some platforms use a small portion of your unused internet bandwidth for content delivery services and business intelligence. You do not have to do anything: install the app and it generates income in the background. In practice, most users notice no impact at all on their connection speed.',
+  },
+  {
+    question: 'Can I earn money if I speak a language well?',
+    answer: 'Yes. If you have an advanced level in any language you can register as a tutor on online tutoring platforms and charge by the hour from home. No official teaching qualification is required to start as a community tutor. English is the most in demand, but students are looking for teachers in Spanish, French, German, Chinese, and many others.',
+  },
+  {
+    question: 'What are paid savings accounts and how do they work?',
+    answer: 'These are digital bank accounts that offer an annual percentage on your deposited balance, credited automatically and daily. No action is required: you deposit money and the interest builds up on its own. Some also give access to stocks and ETFs if you decide to take that step.',
+  },
+  {
+    question: 'Can I start freelancing with no experience and no clients?',
+    answer: 'Yes, but it takes patience. Freelance platforms let you publish your services or apply to projects from day one. The main challenge is landing the first reviews without a prior track record. The standard approach is to start at lower rates to build a reputation and raise them progressively once you have solid reviews.',
   },
   {
     question: 'Is it normal to get screened out of lots of surveys?',
-    answer: 'Completely normal. Surveys look for very specific profiles and most screen participants out in the first few questions. It is not a reflection of anything you did wrong — it is just how the system works. Over time, as the platform learns your profile, disqualifications tend to decrease.',
+    answer: 'Completely normal. Surveys look for very specific profiles and most screen participants out in the first few filter questions. It is not a reflection of anything you did wrong — it is simply how the system works. Over time, as the platform learns your profile, disqualifications tend to decrease.',
   },
   {
-    question: 'What is AI training and how does it work?',
-    answer: 'It involves evaluating, correcting, or generating content to train artificial intelligence models. Tech companies need humans to validate responses, write examples, or rate AI outputs. Platforms like Outlier pay between $15 and $40 per hour depending on the required skills.',
-  },
-  {
-    question: 'Which platform pays the most per hour?',
-    answer: 'Respondent and Outlier offer the highest hourly rates. Respondent can pay up to $200 for a 60-minute session, and Outlier pays between $15 and $40 per hour depending on the skills required. Standard surveys typically yield between $3 and $8 per effective hour.',
-  },
-  {
-    question: 'How long should I give an app before deciding it is not for me?',
-    answer: 'At least two weeks of real use. Many apps take a few days to calibrate your profile and show you the best opportunities. If after two consistent weeks you are not seeing reasonable results, it is a clear sign the app does not fit your profile or geographic area.',
+    question: 'How long does the first payment take?',
+    answer: 'It depends on the platform and its minimum withdrawal threshold. For surveys and microtasks you can often get paid within days of reaching the minimum. Research study payments are usually processed within one to seven days. Passive bandwidth can take several weeks to accumulate the minimum with a single device.',
   },
   {
     question: 'Can I do this while working or studying full time?',
-    answer: 'Yes, it fits easily around a busy schedule. Passive WiFi needs nothing. Surveys fill idle moments. Research studies are occasional. Only gaming apps and AI remote work require more active time, and even those can be slotted into gaps in your day without affecting your main commitments.',
-  },
-  {
-    question: 'Can I do this as a main source of income?',
-    answer: 'With surveys and gaming alone it is hard to replace a full salary. However, with Outlier or Mercor — especially if you have a technical background — it is possible to reach part-time or even full-time equivalent income. Mercor connects you with real companies looking for remote talent on stable contracts.',
+    answer: 'Yes, it fits easily around a full schedule. Passive methods need nothing from you. Surveys and microtasks fill idle moments. Research studies are occasional. Freelance work and language tutoring do require dedicated time blocks, but you decide how many commitments to take on and when.',
   },
   {
     question: 'Do I need to declare this income for taxes?',
-    answer: 'Generally, small and occasional earnings go undeclared by many people. However, if you exceed certain annual thresholds under your country\'s tax law, you may be required to report them. Consult a tax adviser for your specific situation, especially if you start generating significant amounts.',
+    answer: 'It depends on your country and the amounts involved. Small and occasional earnings often fall below the mandatory declaration threshold. However, if you start generating significant or recurring amounts you may be required to report them. Always consult a tax adviser for your specific situation.',
+  },
+  {
+    question: 'Where should a complete beginner start?',
+    answer: 'First activate the methods that require nothing from you: install passive bandwidth apps on devices you already leave running, add the cashback extension to your browser, and if you have money sitting idle consider opening a paid savings account. With that passive base in place, add surveys on your phone for idle moments. From there, explore higher-potential categories based on your own skills and interests.',
   },
 ];
 

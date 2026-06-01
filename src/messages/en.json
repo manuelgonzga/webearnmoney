@@ -15,7 +15,7 @@
         "badge1": "No investment required",
         "badge2": "Verified methods",
         "badge3": "Updated 2026",
-        "stat1Value": "12",
+        "stat1Value": "20+",
         "stat1Label": "Verified methods",
         "stat2Value": "+$500",
         "stat2Label": "A month combining apps",
@@ -39,19 +39,21 @@
     },
     "nudge": {
         "title": "A small detail worth knowing",
-        "body": "If you access any platform through this site, you'll automatically receive a welcome bonus when you sign up. It's the same platform, exactly the same service — just with a small extra for starting from here.",
+        "body": "If you access any platform through this site, you'll automatically receive a welcome bonus when you sign up — and on some, you'll even skip the waiting list. It's the same platform, exactly the same service, just with a small extra for starting from here.",
         "hintBefore": "You can see which bonus each app includes by tapping the",
         "hintAfter": "on its card. And it helps us keep growing so we can keep bringing you the best platforms out there. Thank you!",
         "cta": "Got it, thanks"
     },
     "footer": {
-        "text": "Verified content · No affiliates · Updated 2026",
-        "disclaimer": "Earnings ranges are estimates based on real user experiences."
+        "text": "Verified content · Updated 2026",
+        "disclaimer": "Earnings ranges are estimates based on real user experiences.",
+        "affiliate": "Disclaimer: Some links on this site are affiliate links. If you sign up through them, we may receive a small commission at no extra cost to you. This helps us maintain the project."
     },
     "period": {
         "month": "/mo",
         "hour": "/hr",
-        "session": "/session"
+        "session": "/session",
+        "year": "/yr"
     },
     "categories": {
         "surveys": {
@@ -78,6 +80,31 @@
             "title": "Rent Your Connection",
             "description": "Earn money completely passively by sharing the bandwidth you are not using. Install the app, leave it running in the background, and receive automatic payments every month without doing anything else. It does not noticeably affect your connection or consume visible data.",
             "tip": "The more devices you have connected at once, the more you earn. You can run Honeygain and Pawns.app at the same time on the same machine and stack income from both platforms with zero extra effort."
+        },
+        "microtasks": {
+            "title": "Online Microtasks",
+            "description": "Complete small digital tasks from any device and get paid for each one. Sorting images, transcribing audio, doing web lookups, or testing apps — each task takes one to ten minutes and the earnings add up with consistency. No previous experience needed, no fixed schedule required.",
+            "tip": "Clickworker pays better and has more variety, but you need to pass an initial assessment first. SproutGigs is easier to jump into and has tasks for all levels. Using both means you will always find something available."
+        },
+        "languages": {
+            "title": "Online Language Tutoring",
+            "description": "If you speak a language well you can get paid to teach it to people around the world from home. English is the most in-demand, but there are students looking for Spanish, French, German, Chinese, and many more. You set your own price, your own schedule, and how many classes you want to take on. No mandatory qualifications to get started.",
+            "tip": "Preply has higher student volume and a ranking system that gives you visibility from the start if you optimise your profile well. iTalki gives you more freedom to set your own rates and conditions. Many tutors use both to reach more students and increase their income."
+        },
+        "cashback": {
+            "title": "Cashback Shopping",
+            "description": "Get a percentage of what you already spend at online stores back in your account, just by accessing them through these platforms. No change to your shopping habits, no discount codes, no cost at all. The money comes back automatically after each confirmed purchase.",
+            "tip": "Install the browser extension so it alerts you automatically whenever you land on a participating store. TopCashback has the highest commission rates on the market; iGraal stands out for its catalogue of European and Spanish retailers. Use both together to cover more stores."
+        },
+        "freelance": {
+            "title": "Freelance Work",
+            "description": "Offer your skills to clients around the world and get paid per project or per hour. Design, coding, writing, marketing, translation, video editing, and much more. No boss, no fixed schedule, and no income ceiling — you earn what the market pays for what you know how to do.",
+            "tip": "Upwork works better for larger projects and recurring clients; Fiverr is ideal for specific packaged services and building a reputation quickly. Many freelancers use both: Fiverr to land the first clients and Upwork to scale up income."
+        },
+        "fintech": {
+            "title": "Savings & Investing",
+            "description": "Open an account in minutes and start earning a return on money you already have sitting idle. These platforms offer an annual percentage on your balance from day one, plus access to stocks, ETFs, and other financial products if you decide to go further. No maintenance fees, no high minimums.",
+            "tip": "Trade Republic stands out for its cash account with daily interest and its very simple interface. Revolut adds perks like fee-free currency exchange and cashback on purchases. They complement each other well — many users keep both."
         },
         "photography": {
             "title": "Selling Photos",
@@ -125,6 +152,46 @@
         "pawnsapp": {
             "description": "Share your spare bandwidth and earn automatically every month. Pawns.app also offers optional surveys if you want to boost your earnings further. Works on Windows, Mac, Linux, Android, and iOS.",
             "bonus": "$3 welcome credit added to your balance the moment you sign up."
+        },
+        "clickworker": {
+            "description": "A microtask platform with over 15 years of activity and millions of completed jobs. Tasks include transcription, data categorisation, short writing, web research, and content evaluation. Pays via bank transfer or PayPal and has a steady supply of work once you clear the initial assessment.",
+            "bonus": "direct access to the official registration to start receiving tasks as soon as possible."
+        },
+        "sproutgigs": {
+            "description": "A microtask marketplace where businesses and individuals post small jobs: following accounts, leaving reviews, testing apps, filling out forms, or taking screenshots. No prior assessment needed, tasks are always available, and you can withdraw via PayPal, Payoneer, or crypto.",
+            "bonus": "immediate access to start completing tasks and stacking earnings from day one."
+        },
+        "preply": {
+            "description": "One of the largest online tutoring platforms in the world with millions of active students. You set your hourly rate, your availability, and the language you teach. The platform assigns students to you directly and handles payments, reminders, and the virtual classroom. No mandatory qualification, though having one improves your ranking.",
+            "bonus": "direct access to the tutor registration process to start receiving students."
+        },
+        "italki": {
+            "description": "A global language learning marketplace where you can sign up as a Community Tutor (no qualifications needed) or as a Professional Teacher. You set your own price, accept the bookings you want, and get paid directly for each lesson. Over 5 million active students across more than 150 languages.",
+            "bonus": "direct access to the platform to create your tutor profile and start receiving bookings."
+        },
+        "upwork": {
+            "description": "The world's largest freelance platform for professional projects. You can offer services by the hour or per project across categories like coding, design, marketing, writing, finance, and more. Clients are businesses and individuals from around the world with real budgets.",
+            "bonus": "direct and free access to create your freelancer profile and start applying to projects."
+        },
+        "fiverr": {
+            "description": "A marketplace where you publish your services as fixed-price 'gigs' starting from $5. Perfect for concrete, repeatable services: logos, translations, copywriting, video editing, voiceover, SEO, and much more. You define the service, the price, and the extras.",
+            "bonus": "direct and free access to create your account and publish your first gig."
+        },
+        "traderepublic": {
+            "description": "A cash account with daily interest on your balance, no maintenance fee, and no minimum to open. Also gives access to stocks, ETFs, crypto, and other investment products with very low commissions. Regulated by the German BaFin and with balances protected up to €100,000 under the European deposit guarantee scheme.",
+            "bonus": "direct, free and secure access to open your account, plus an exclusive welcome bonus for signing up from here."
+        },
+        "revolut": {
+            "description": "A digital bank account with a card included, fee-free currency exchange, and 1.26% annual interest on your savings balance. Includes no-cost international payments and access to stocks and crypto. One of the most complete financial apps available.",
+            "bonus": "direct, free and secure access to open your account, plus an exclusive welcome bonus for signing up from here."
+        },
+        "topcashback": {
+            "description": "One of the highest-commission cashback platforms on the market. Over 4,000 partner stores including Amazon, Booking, Nike, and hundreds more. Cashback is credited automatically and you can withdraw via PayPal, bank transfer, or gift cards.",
+            "bonus": "an extra welcome bonus when you complete your first purchase through the platform."
+        },
+        "igraal": {
+            "description": "A very popular cashback platform in Spain and France with over 1,800 partner stores. Particularly strong in fashion, travel, and online supermarkets. Has a browser extension that alerts you automatically when you land on a store with available cashback.",
+            "bonus": "free welcome credit when you activate your account and complete your first purchase."
         },
         "shutterstock": {
             "description": "One of the biggest stock platforms in the world, with millions of active buyers. Earn a commission every time someone downloads your photo, vector, or video. The more you upload, the more your monthly passive income builds up.",

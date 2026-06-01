@@ -1,0 +1,507 @@
+export type ComparisonCriterion = {
+  label: string;
+  app1: string;
+  app2: string;
+  winner: 'app1' | 'app2' | 'tie';
+};
+
+export type ComparisonGuide = {
+  title: string;
+  intro: string;
+  criteria: ComparisonCriterion[];
+  verdict: string;
+  bestFor1: string;
+  bestFor2: string;
+};
+
+export type Comparison = {
+  slug: string;
+  app1Slug: string;
+  app2Slug: string;
+  es: ComparisonGuide;
+  en: ComparisonGuide;
+};
+
+export const comparisons: Comparison[] = [
+
+  /* ── SURVEYS: Attapoll (5★) vs Swagbucks (4★) → Attapoll 4-3 empates 2 ── */
+  {
+    slug: 'attapoll-vs-swagbucks',
+    app1Slug: 'attapoll',
+    app2Slug: 'swagbucks',
+    es: {
+      title: 'Attapoll vs Swagbucks: ¿cuál es mejor para ganar dinero con encuestas?',
+      intro: 'Attapoll y Swagbucks son las dos plataformas de encuestas remuneradas más usadas, pero funcionan de forma bastante diferente. Attapoll es una app móvil muy sencilla enfocada exclusivamente en encuestas; Swagbucks es una plataforma más amplia que combina encuestas con vídeos, compras y tareas. La mejor opción depende de lo que busques: simplicidad o variedad.',
+      criteria: [
+        { label: 'Facilidad para empezar', app1: 'Muy sencillo. Descarga la app, crea cuenta y ya recibes encuestas desde el primer día.', app2: 'Algo más complejo por la variedad de secciones, pero intuitivo una vez que lo conoces.', winner: 'app1' },
+        { label: 'Disponibilidad de encuestas', app1: 'Varía según el país y el perfil. Algunas rachas de pocas encuestas disponibles.', app2: 'Mayor volumen gracias a la combinación con otras tareas como vídeos y ofertas.', winner: 'app2' },
+        { label: 'Pago por encuesta', app1: 'Pago directo en efectivo por cada encuesta completada, sin conversiones.', app2: 'Puntos SB que luego se canjean. El valor real es algo menos transparente.', winner: 'app1' },
+        { label: 'Mínimo de retiro', app1: 'Desde $2–$3. Uno de los más bajos del mercado.', app2: 'Desde $3 en PayPal, aunque hay opciones de gift cards más baratas.', winner: 'tie' },
+        { label: 'Métodos de pago', app1: 'PayPal y gift cards.', app2: 'PayPal, gift cards de Amazon, Netflix y más de 50 tiendas.', winner: 'app2' },
+        { label: 'Experiencia móvil', app1: 'App nativa para iOS y Android, muy bien valorada y fluida.', app2: 'App disponible pero la experiencia principal está optimizada para web.', winner: 'app1' },
+        { label: 'Ingresos adicionales', app1: 'Solo encuestas.', app2: 'Encuestas, vídeos, compras online, tareas diarias y ofertas de apps.', winner: 'app2' },
+        { label: 'Bono de bienvenida', app1: '$0.50 acreditados al instante al registrarte, sin condiciones.', app2: '300 SB ($3) pero solo tras ganar tus primeros 300 SB: hay que ganárselo primero.', winner: 'app1' },
+        { label: 'Tasa de descarte', app1: 'Al estar centrada en encuestas, el perfil suele encajar algo mejor con los estudios disponibles.', app2: 'Similar tasa de descarte, aunque la variedad de tareas alivia la frustración cuando ocurre.', winner: 'tie' },
+      ],
+      verdict: 'Attapoll gana por un margen ajustado. Es la opción más limpia, más directa y mejor optimizada para el móvil si lo que quieres es hacer encuestas de la forma más sencilla posible. Swagbucks gana en variedad y en métodos de pago, y es una buena opción complementaria para quien quiere más formas de acumular ingresos. La combinación de las dos es lo más habitual.',
+      bestFor1: 'Quien quiere la app de encuestas más simple y directa para usar en el móvil.',
+      bestFor2: 'Quien quiere variedad de formas de ganar y no le importa trabajar con un sistema de puntos.',
+    },
+    en: {
+      title: 'Attapoll vs Swagbucks: which is better for earning money with surveys?',
+      intro: 'Attapoll and Swagbucks are the two most widely used paid survey platforms, but they work quite differently. Attapoll is a very simple mobile app focused exclusively on surveys; Swagbucks is a broader platform that combines surveys with videos, shopping, and tasks. The best option depends on what you are looking for: simplicity or variety.',
+      criteria: [
+        { label: 'Ease of getting started', app1: 'Very simple. Download the app, create an account, and surveys start arriving from day one.', app2: 'Slightly more complex due to the variety of sections, but intuitive once you get to know it.', winner: 'app1' },
+        { label: 'Survey availability', app1: 'Varies by country and profile. Some dry spells with few surveys available.', app2: 'Higher volume thanks to the combination with other tasks like videos and offers.', winner: 'app2' },
+        { label: 'Pay per survey', app1: 'Direct cash payment for each completed survey, no conversions needed.', app2: 'SB points that are later redeemed. The real value is slightly less transparent.', winner: 'app1' },
+        { label: 'Minimum withdrawal', app1: 'From $2–$3. One of the lowest thresholds in the market.', app2: 'From $3 via PayPal, though gift card options can be cheaper.', winner: 'tie' },
+        { label: 'Payment methods', app1: 'PayPal and gift cards.', app2: 'PayPal, gift cards from Amazon, Netflix, and 50+ stores.', winner: 'app2' },
+        { label: 'Mobile experience', app1: 'Native app for iOS and Android, highly rated and smooth.', app2: 'App available but the main experience is optimised for web.', winner: 'app1' },
+        { label: 'Additional earnings', app1: 'Surveys only.', app2: 'Surveys, videos, online shopping, daily tasks, and app offers.', winner: 'app2' },
+        { label: 'Welcome bonus', app1: '$0.50 credited instantly when you sign up, no conditions attached.', app2: '300 SB ($3) but only after you earn your first 300 SB — you have to work for it first.', winner: 'app1' },
+        { label: 'Disqualification rate', app1: 'Being survey-focused means profile matching tends to be slightly better.', app2: 'Similar disqualification rate, though the variety of tasks softens the frustration when it happens.', winner: 'tie' },
+      ],
+      verdict: 'Attapoll wins by a narrow margin. It is the cleanest, most direct option and the best optimised for mobile if what you want is to do surveys in the simplest way possible. Swagbucks wins on variety and payment methods, and is a good complementary option for those who want more ways to accumulate income. Using both together is the most common approach.',
+      bestFor1: 'Anyone who wants the simplest and most direct survey app for mobile use.',
+      bestFor2: 'Anyone who wants variety in how they earn and does not mind working with a points system.',
+    },
+  },
+
+  /* ── GAMING: Gemsloot (5★) vs Freecash (3★) → Gemsloot 5-2 empates 1 ── */
+  {
+    slug: 'gemsloot-vs-freecash',
+    app1Slug: 'gemsloot',
+    app2Slug: 'freecash',
+    es: {
+      title: 'Gemsloot vs Freecash: ¿cuál paga más por jugar y completar tareas?',
+      intro: 'Gemsloot y Freecash son dos plataformas de gaming rewards muy populares, pero con enfoques distintos. Gemsloot destaca por sus opciones con criptomonedas y sus cajas de recompensa; Freecash tiene una de las comunidades más grandes del sector y paga bien por misiones de apps. Esta comparativa te ayuda a decidir con cuál empezar o si vale la pena usar las dos.',
+      criteria: [
+        { label: 'Facilidad para empezar', app1: 'Registro sencillo y caja gratuita de bienvenida al instante.', app2: 'Registro rápido, aunque la interfaz tiene más secciones que explorar.', winner: 'app1' },
+        { label: 'Bono de bienvenida', app1: 'Caja gratuita al registrarse con premios de hasta $250.', app2: 'Posibilidad de abrir cajas gratis con premios de hasta $50.', winner: 'app1' },
+        { label: 'Variedad de tareas', app1: 'Juegos, ofertas, encuestas y ruletas. Buena variedad general.', app2: 'Misiones de apps, juegos y offerwalls de múltiples redes. Mayor volumen de ofertas.', winner: 'app2' },
+        { label: 'Opciones de retiro', app1: 'PayPal, criptomonedas y gift cards. Muy completo para cripto.', app2: 'PayPal, criptomonedas y gift cards. Variedad similar.', winner: 'tie' },
+        { label: 'Pago por misiones de apps', app1: 'Buena remuneración, aunque algo inferior en algunas categorías.', app2: 'Una de las mejores tasas del mercado para misiones de aplicaciones.', winner: 'app2' },
+        { label: 'Valoraciones de la comunidad', app1: 'Muy bien valorada, con buenas reseñas en las principales plataformas.', app2: 'Gran comunidad activa pero con más quejas en períodos de alta demanda.', winner: 'app1' },
+        { label: 'Mínimo de retiro', app1: 'Mínimos bajos y retiro accesible desde el primer día.', app2: 'Mínimos similares pero el proceso puede ser algo más lento.', winner: 'app1' },
+        { label: 'Soporte', app1: 'Soporte ágil y bien valorado por los usuarios.', app2: 'Soporte funcional pero con tiempos de respuesta más variables.', winner: 'app1' },
+      ],
+      verdict: 'Gemsloot gana claramente en la mayoría de criterios: mejor bono de bienvenida, mejor experiencia de usuario, mejor soporte y opciones de retiro más ágiles. Freecash es superior en el volumen de misiones de apps, lo que puede resultar ventajoso si ese es tu tipo de tarea favorito. Para la mayoría de usuarios Gemsloot es la mejor opción principal, con Freecash como complemento.',
+      bestFor1: 'Quien quiere la mejor experiencia general de gaming rewards con buen soporte y opciones cripto.',
+      bestFor2: 'Quien prefiere un gran volumen de misiones de apps y una comunidad muy activa.',
+    },
+    en: {
+      title: 'Gemsloot vs Freecash: which pays more for gaming and completing tasks?',
+      intro: 'Gemsloot and Freecash are two very popular gaming rewards platforms, but with different approaches. Gemsloot stands out for its crypto options and reward cases; Freecash has one of the largest communities in the industry and pays well for app missions. This comparison helps you decide which one to start with or whether it is worth using both.',
+      criteria: [
+        { label: 'Ease of getting started', app1: 'Simple registration and instant free welcome case.', app2: 'Quick registration, though the interface has more sections to explore.', winner: 'app1' },
+        { label: 'Welcome bonus', app1: 'Free case on sign-up with prizes up to $250.', app2: 'Chance to open free cases with prizes up to $50.', winner: 'app1' },
+        { label: 'Task variety', app1: 'Games, offers, surveys, and spin wheels. Good overall variety.', app2: 'App missions, games, and offerwalls from multiple networks. Higher offer volume.', winner: 'app2' },
+        { label: 'Withdrawal options', app1: 'PayPal, crypto, and gift cards. Very solid for crypto users.', app2: 'PayPal, crypto, and gift cards. Similar variety.', winner: 'tie' },
+        { label: 'App mission payouts', app1: 'Good rates, though slightly lower in some categories.', app2: 'One of the best rates on the market for app-based missions.', winner: 'app2' },
+        { label: 'Community ratings', app1: 'Very well rated with strong reviews across major platforms.', app2: 'Large active community but more complaints during high-demand periods.', winner: 'app1' },
+        { label: 'Minimum withdrawal', app1: 'Low minimums and accessible withdrawals from day one.', app2: 'Similar minimums but the process can be slightly slower.', winner: 'app1' },
+        { label: 'Support', app1: 'Responsive support, well rated by users.', app2: 'Functional support but with more variable response times.', winner: 'app1' },
+      ],
+      verdict: 'Gemsloot wins clearly across most criteria: better welcome bonus, better user experience, better support, and more agile withdrawal options. Freecash is superior in app mission volume, which can be an advantage if that is your preferred task type. For most users Gemsloot is the better primary choice, with Freecash as a complement.',
+      bestFor1: 'Anyone who wants the best overall gaming rewards experience with good support and crypto options.',
+      bestFor2: 'Anyone who prefers a high volume of app missions and a very active community.',
+    },
+  },
+
+  /* ── RESEARCH: Prolific (4★) vs Respondent (5★) → Respondent 4-3 empates 2 ── */
+  {
+    slug: 'prolific-vs-respondent',
+    app1Slug: 'prolific',
+    app2Slug: 'respondent',
+    es: {
+      title: 'Prolific vs Respondent: ¿cuál paga más por estudios de investigación?',
+      intro: 'Prolific y Respondent son las dos plataformas de referencia para ganar dinero participando en estudios académicos y de mercado. Prolific tiene más volumen de estudios y es más accesible para perfiles generales; Respondent tiene menos proyectos pero los que hay pagan significativamente más. La elección correcta depende de tu perfil y de cuánto tiempo estás dispuesto a esperar entre proyectos.',
+      criteria: [
+        { label: 'Facilidad para empezar', app1: 'Registro sencillo y primeros estudios disponibles casi de inmediato.', app2: 'Proceso de perfil más detallado. Apunta a perfiles más profesionales.', winner: 'app1' },
+        { label: 'Volumen de estudios', app1: 'Alta disponibilidad constante. Siempre hay algo para casi cualquier perfil.', app2: 'Menor volumen pero cada proyecto está muy bien seleccionado.', winner: 'app1' },
+        { label: 'Pago por hora', app1: 'Media de $8 a $12 por hora de estudio activo. Estándar del sector.', app2: 'Proyectos de entrevistas que pueden superar los $100 por sesión de 45–60 minutos.', winner: 'app2' },
+        { label: 'Tipo de estudios', app1: 'Encuestas académicas, tests psicológicos y estudios online. Variado.', app2: 'Principalmente entrevistas en profundidad con empresas y marcas reales.', winner: 'app2' },
+        { label: 'Velocidad de pago', app1: 'Pago en 21 días a través de Circle o Paypal.', app2: 'Pago en 5–7 días tras completar el estudio. Más rápido.', winner: 'app2' },
+        { label: 'Seguridad y reputación', app1: 'Muy consolidada en el mundo académico. Pago garantizado siempre.', app2: 'Plataforma de confianza con clientes empresariales reales. Pago garantizado.', winner: 'tie' },
+        { label: 'Mínimo de retiro', app1: '£5 en Circle (antes PayPal). Accesible desde el principio.', app2: '$10 por PayPal. Muy accesible dado el tamaño de los proyectos.', winner: 'tie' },
+        { label: 'Potencial de ingresos', app1: 'Ingresos constantes pero limitados por el pago por hora del sector.', app2: 'Una sola sesión puede superar lo que ganas en una semana de encuestas.', winner: 'app2' },
+        { label: 'Perfil requerido', app1: 'Cualquier persona adulta. Cuanto más completo el perfil, mejor.', app2: 'Preferiblemente perfiles profesionales o con experiencia específica.', winner: 'app1' },
+      ],
+      verdict: 'Respondent gana por su potencial de ingresos significativamente mayor: una sola entrevista puede pagar más que semanas de encuestas convencionales. Prolific gana en accesibilidad y constancia de proyectos, siendo la mejor opción para quien quiere un flujo regular de estudios. Lo ideal es tener las dos: Prolific para el día a día y Respondent para los proyectos bien pagados.',
+      bestFor1: 'Quien quiere un flujo constante de estudios accesibles sin importar el perfil profesional.',
+      bestFor2: 'Quien tiene perfil profesional o especializado y prioriza la paga alta sobre la frecuencia.',
+    },
+    en: {
+      title: 'Prolific vs Respondent: which pays more for research studies?',
+      intro: 'Prolific and Respondent are the two reference platforms for earning money by participating in academic and market research studies. Prolific has more study volume and is more accessible for general profiles; Respondent has fewer projects but the ones available pay significantly more. The right choice depends on your profile and how long you are willing to wait between projects.',
+      criteria: [
+        { label: 'Ease of getting started', app1: 'Simple registration and first studies available almost immediately.', app2: 'More detailed profile process. Aimed at more professional profiles.', winner: 'app1' },
+        { label: 'Study volume', app1: 'Consistently high availability. Always something for almost any profile.', app2: 'Lower volume but each project is very well curated.', winner: 'app1' },
+        { label: 'Hourly pay', app1: 'Average of $8 to $12 per active study hour. Industry standard.', app2: 'Interview projects that can exceed $100 for a 45–60 minute session.', winner: 'app2' },
+        { label: 'Study type', app1: 'Academic surveys, psychological tests, and online studies. Varied.', app2: 'Primarily in-depth interviews with real companies and brands.', winner: 'app2' },
+        { label: 'Payment speed', app1: 'Payment within 21 days via Circle or PayPal.', app2: 'Payment within 5–7 days of completing the study. Faster.', winner: 'app2' },
+        { label: 'Safety and reputation', app1: 'Very well established in the academic world. Payment always guaranteed.', app2: 'Trusted platform with real business clients. Payment guaranteed.', winner: 'tie' },
+        { label: 'Minimum withdrawal', app1: '£5 via Circle. Accessible from the start.', app2: '$10 via PayPal. Very accessible given the size of the projects.', winner: 'tie' },
+        { label: 'Earnings potential', app1: 'Consistent earnings but capped by the industry hourly rate.', app2: 'A single session can exceed what you earn in a week of regular surveys.', winner: 'app2' },
+        { label: 'Profile required', app1: 'Any adult. The more complete the profile, the better the match.', app2: 'Preferably professional profiles or those with specific experience.', winner: 'app1' },
+      ],
+      verdict: 'Respondent wins due to its significantly higher earnings potential: a single interview can pay more than weeks of conventional surveys. Prolific wins on accessibility and project consistency, making it the better choice for those who want a regular flow of studies. Ideally use both: Prolific for everyday earnings and Respondent for the high-paying projects.',
+      bestFor1: 'Anyone who wants a consistent flow of accessible studies regardless of professional profile.',
+      bestFor2: 'Anyone with a professional or specialised profile who prioritises high pay over frequency.',
+    },
+  },
+
+  /* ── AI REMOTE: Outlier (4★) vs Mercor (5★) → Mercor 4-3 empates 2 ── */
+  {
+    slug: 'outlier-vs-mercor',
+    app1Slug: 'outlier',
+    app2Slug: 'mercor',
+    es: {
+      title: 'Outlier vs Mercor: ¿cuál es mejor para trabajar en IA y trabajo remoto?',
+      intro: 'Outlier y Mercor son dos plataformas muy distintas dentro del mundo del trabajo digital bien pagado. Outlier se especializa en tareas de entrenamiento y evaluación de modelos de IA para grandes empresas tecnológicas; Mercor conecta a desarrolladores y perfiles técnicos con trabajo remoto real en empresas. Ambas pagan notablemente por encima de la media pero apuntan a objetivos y perfiles diferentes.',
+      criteria: [
+        { label: 'Accesibilidad', app1: 'Proceso de acceso más sencillo. Varios tipos de perfil admitidos.', app2: 'Proceso de selección riguroso con entrevistas técnicas. Más exigente.', winner: 'app1' },
+        { label: 'Pago por hora', app1: 'Entre $15 y $50 por hora según la tarea y el perfil.', app2: 'Entre $30 y $100+ por hora para proyectos técnicos reales.', winner: 'app2' },
+        { label: 'Estabilidad de proyectos', app1: 'Los proyectos pueden ser irregulares. Períodos sin trabajo son comunes.', app2: 'Trabajo remoto real con mayor continuidad una vez dentro.', winner: 'app2' },
+        { label: 'Flexibilidad horaria', app1: 'Alta flexibilidad. Trabajas cuando quieres dentro de los plazos.', app2: 'Algo menos flexible al tratarse de proyectos con clientes reales.', winner: 'app1' },
+        { label: 'Variedad de tareas', app1: 'Evaluación de IA, redacción, programación y razonamiento lógico.', app2: 'Proyectos de desarrollo, diseño y otros perfiles técnicos. Variedad comparable.', winner: 'tie' },
+        { label: 'Potencial de ingresos', app1: 'Buen ingreso extra pero difícilmente sustituye un sueldo completo.', app2: 'Puede convertirse en el trabajo principal. Salarios de mercado completos.', winner: 'app2' },
+        { label: 'Perfil requerido', app1: 'Redacción, código, matemáticas o razonamiento. Varios perfiles válidos.', app2: 'Principalmente desarrolladores y perfiles STEM con experiencia demostrable.', winner: 'tie' },
+        { label: 'Proceso de pago', app1: 'Pago semanal o quincenal por las tareas completadas.', app2: 'Pago según el acuerdo con el cliente. Generalmente mensual.', winner: 'tie' },
+        { label: 'Reputación', app1: 'Muy consolidada para tareas de IA. Clientes como Google, Meta y OpenAI.', app2: 'Respaldo de grandes inversores y empresas tech de primer nivel. Creciendo rápidamente.', winner: 'app2' },
+      ],
+      verdict: 'Mercor gana para quienes buscan trabajo remoto estable y bien pagado a largo plazo: los salarios son más altos y los proyectos más continuos. Outlier gana en accesibilidad y flexibilidad, siendo la mejor entrada para quien quiere empezar en el sector IA sin pasar por un proceso de selección tan exigente. Para un ingreso extra flexible Outlier es superior; para convertirlo en trabajo principal Mercor es la mejor opción.',
+      bestFor1: 'Quien quiere un ingreso extra flexible trabajando en IA sin proceso de selección muy exigente.',
+      bestFor2: 'Desarrolladores y perfiles técnicos que buscan trabajo remoto real con salario de mercado.',
+    },
+    en: {
+      title: 'Outlier vs Mercor: which is better for AI work and remote jobs?',
+      intro: 'Outlier and Mercor are two very different platforms within the world of well-paid digital work. Outlier specialises in AI training and evaluation tasks for major tech companies; Mercor connects developers and technical profiles with real remote work at companies. Both pay well above average but target different goals and profiles.',
+      criteria: [
+        { label: 'Accessibility', app1: 'Simpler access process. Multiple profile types accepted.', app2: 'Rigorous selection process with technical interviews. More demanding.', winner: 'app1' },
+        { label: 'Hourly pay', app1: 'Between $15 and $50 per hour depending on the task and profile.', app2: 'Between $30 and $100+ per hour for real technical projects.', winner: 'app2' },
+        { label: 'Project stability', app1: 'Projects can be irregular. Periods without work are common.', app2: 'Real remote work with greater continuity once you are in.', winner: 'app2' },
+        { label: 'Schedule flexibility', app1: 'High flexibility. Work when you want within deadlines.', app2: 'Slightly less flexible since these are real client projects.', winner: 'app1' },
+        { label: 'Task variety', app1: 'AI evaluation, writing, coding, and logical reasoning.', app2: 'Development, design, and other technical profiles. Comparable variety.', winner: 'tie' },
+        { label: 'Earnings potential', app1: 'Good extra income but unlikely to replace a full salary.', app2: 'Can become your main job. Full market-rate salaries.', winner: 'app2' },
+        { label: 'Profile required', app1: 'Writing, coding, maths, or reasoning. Multiple valid profiles.', app2: 'Primarily developers and STEM profiles with demonstrable experience.', winner: 'tie' },
+        { label: 'Payment process', app1: 'Weekly or biweekly payment for completed tasks.', app2: 'Payment according to client agreement. Generally monthly.', winner: 'tie' },
+        { label: 'Reputation', app1: 'Very well established for AI tasks. Clients include Google, Meta, and OpenAI.', app2: 'Backed by major investors and top-tier tech companies. Growing fast.', winner: 'app2' },
+      ],
+      verdict: 'Mercor wins for those looking for stable, well-paid remote work long-term: salaries are higher and projects more continuous. Outlier wins on accessibility and flexibility, making it the best entry point for those who want to start in the AI sector without going through such a demanding selection process. For flexible extra income Outlier is better; for making it your main work Mercor is the best option.',
+      bestFor1: 'Anyone who wants flexible extra income working in AI without a very demanding selection process.',
+      bestFor2: 'Developers and technical profiles looking for real remote work at market-rate salaries.',
+    },
+  },
+
+  /* ── BANDWIDTH: Honeygain (5★) vs Pawns.app (4★) → Honeygain 4-3 empates 2 ── */
+  {
+    slug: 'honeygain-vs-pawns-app',
+    app1Slug: 'honeygain',
+    app2Slug: 'pawns-app',
+    es: {
+      title: 'Honeygain vs Pawns.app: ¿cuál paga más por compartir tu conexión?',
+      intro: 'Honeygain y Pawns.app son las dos apps de ancho de banda pasivo más populares y se pueden usar a la vez en el mismo dispositivo. Honeygain lleva más tiempo en el mercado y es más conocida; Pawns.app añade encuestas y juegos como fuentes de ingreso adicionales. Esta comparativa te ayuda a entender cuál da más y si merece la pena usar las dos.',
+      criteria: [
+        { label: 'Bono de bienvenida', app1: '$5 en saldo al registrarte. Uno de los mejores del sector.', app2: '$3 en saldo al registrarte. Bueno, aunque algo inferior.', winner: 'app1' },
+        { label: 'Ingresos pasivos puros', app1: 'Enfocada 100% en el ancho de banda. Sin distracciones.', app2: 'Ancho de banda es solo una de las tres fuentes de ingresos.', winner: 'app1' },
+        { label: 'Ingresos adicionales', app1: 'Solo ancho de banda (más Lucky Pot diario).', app2: 'Encuestas y juegos opcionales que pueden duplicar los ingresos.', winner: 'app2' },
+        { label: 'Mínimo de retiro', app1: '$20 en PayPal. Algo elevado para ingresos pequeños.', app2: '$5 mínimo. Mucho más accesible.', winner: 'app2' },
+        { label: 'Compatibilidad', app1: 'Windows, macOS, Linux, Android e iOS.', app2: 'Windows, macOS, Linux, Android e iOS. Igual de completo.', winner: 'tie' },
+        { label: 'Reputación y antigüedad', app1: 'Más de 6 años en el mercado. Marca de referencia del sector.', app2: 'Plataforma más reciente pero bien consolidada y con buenas reseñas.', winner: 'app1' },
+        { label: 'Facilidad de uso', app1: 'Instala y olvida. No hay nada que configurar.', app2: 'Similar en la parte de ancho de banda, más compleja si usas encuestas.', winner: 'app1' },
+        { label: 'Métodos de pago', app1: 'PayPal, criptomonedas y gift cards de Amazon.', app2: 'PayPal, Revolut, Wise, Bitcoin y gift cards.', winner: 'tie' },
+        { label: 'Potencial con varios dispositivos', app1: 'Escala bien con múltiples dispositivos. Más ganas cuantos más tienes.', app2: 'También escala bien, con el añadido de las encuestas por dispositivo.', winner: 'app2' },
+      ],
+      verdict: 'Honeygain gana como app de ancho de banda pura: mejor bono de bienvenida, más reputación y experiencia más simple. Pawns.app gana en mínimo de retiro y en potencial de ingresos si usas también las encuestas y los juegos. La realidad es que la mayoría de usuarios usan las dos a la vez en los mismos dispositivos, que es exactamente lo que recomendamos.',
+      bestFor1: 'Quien quiere la app de ancho de banda más consolidada y simple, sin nada más que configurar.',
+      bestFor2: 'Quien quiere maximizar ingresos pasivos combinando ancho de banda con encuestas y juegos.',
+    },
+    en: {
+      title: 'Honeygain vs Pawns.app: which pays more for sharing your connection?',
+      intro: 'Honeygain and Pawns.app are the two most popular passive bandwidth apps and can be used simultaneously on the same device. Honeygain has been on the market longer and is better known; Pawns.app adds surveys and games as additional income streams. This comparison helps you understand which pays more and whether it is worth using both.',
+      criteria: [
+        { label: 'Welcome bonus', app1: '$5 in balance when you sign up. One of the best in the industry.', app2: '$3 in balance when you sign up. Good, though slightly lower.', winner: 'app1' },
+        { label: 'Pure passive income', app1: '100% focused on bandwidth sharing. No distractions.', app2: 'Bandwidth is just one of three income sources.', winner: 'app1' },
+        { label: 'Additional earnings', app1: 'Bandwidth only (plus daily Lucky Pot).', app2: 'Optional surveys and games that can double your income.', winner: 'app2' },
+        { label: 'Minimum withdrawal', app1: '$20 via PayPal. Slightly high for small earnings.', app2: '$5 minimum. Much more accessible.', winner: 'app2' },
+        { label: 'Compatibility', app1: 'Windows, macOS, Linux, Android, and iOS.', app2: 'Windows, macOS, Linux, Android, and iOS. Equally complete.', winner: 'tie' },
+        { label: 'Reputation and track record', app1: 'Over 6 years on the market. The reference brand in the sector.', app2: 'More recent platform but well established with good reviews.', winner: 'app1' },
+        { label: 'Ease of use', app1: 'Install and forget. Nothing to configure.', app2: 'Similar for bandwidth sharing, more complex if you use surveys.', winner: 'app1' },
+        { label: 'Payment methods', app1: 'PayPal, crypto, and Amazon gift cards.', app2: 'PayPal, Revolut, Wise, Bitcoin, and gift cards.', winner: 'tie' },
+        { label: 'Multi-device potential', app1: 'Scales well with multiple devices. More devices means more earnings.', app2: 'Also scales well, with the added benefit of surveys per device.', winner: 'app2' },
+      ],
+      verdict: 'Honeygain wins as a pure bandwidth app: better welcome bonus, more reputation, and simpler experience. Pawns.app wins on minimum withdrawal and earnings potential if you also use the surveys and games. The reality is that most users run both simultaneously on the same devices, which is exactly what we recommend.',
+      bestFor1: 'Anyone who wants the most established and simple bandwidth app with nothing else to configure.',
+      bestFor2: 'Anyone who wants to maximise passive income by combining bandwidth sharing with surveys and games.',
+    },
+  },
+
+  /* ── MICROTASKS: Clickworker (5★) vs SproutGigs (4★) → Clickworker 4-3 empates 2 ── */
+  {
+    slug: 'clickworker-vs-sproutgigs',
+    app1Slug: 'clickworker',
+    app2Slug: 'sproutgigs',
+    es: {
+      title: 'Clickworker vs SproutGigs: ¿cuál paga más por microtareas online?',
+      intro: 'Clickworker y SproutGigs son dos enfoques muy distintos para las microtareas. Clickworker es una plataforma profesional con más de 15 años de historia que paga mejor pero requiere pasar evaluaciones; SproutGigs es un marketplace abierto sin evaluación donde se puede empezar el mismo día aunque con tarifas más bajas. Aquí te explicamos cuál encaja mejor según tu situación.',
+      criteria: [
+        { label: 'Facilidad para empezar', app1: 'Requiere pasar evaluaciones iniciales. Proceso de algunos días.', app2: 'Sin evaluación previa. Puedes empezar a hacer tareas el mismo día.', winner: 'app2' },
+        { label: 'Calidad de las tareas', app1: 'Tareas de mayor valor: transcripciones, redacción, clasificación de datos.', app2: 'Tareas más simples: seguir cuentas, dejar reseñas, probar apps.', winner: 'app1' },
+        { label: 'Pago por tarea', app1: 'Claramente superior. Las tareas de redacción y voz pagan muy bien.', app2: 'Más bajo por tarea individual, generalmente entre $0.05 y $1.', winner: 'app1' },
+        { label: 'Disponibilidad de tareas', app1: 'Varía según el país y la puntuación de calidad.', app2: 'Siempre hay algo disponible. El catálogo es prácticamente inagotable.', winner: 'app2' },
+        { label: 'Estabilidad de ingresos', app1: 'Más estable a largo plazo con buena puntuación de calidad.', app2: 'Más variable. Depende de los compradores activos en cada momento.', winner: 'app1' },
+        { label: 'Métodos de pago', app1: 'PayPal y transferencia bancaria SEPA. Pagos semanales automáticos.', app2: 'PayPal, Payoneer y criptomonedas. Retirada desde $5.', winner: 'tie' },
+        { label: 'Potencial de ingresos', app1: 'Hasta $150/mes siendo constante. Más con tareas de redacción.', app2: 'Realista esperar $20–$80/mes siendo constante.', winner: 'app1' },
+        { label: 'Riesgo de cuenta', app1: 'Puntuación baja = menos tareas. Hay que cuidar la calidad.', app2: 'Cuenta suspendida si hay muchos envíos incorrectos. Gestión del soporte variable.', winner: 'tie' },
+        { label: 'Variedad de categorías', app1: 'Transcripción, redacción, búsquedas, clasificación, voz y UHRS.', app2: 'Redes sociales, apps, webs, encuestas, capturas. Alta variedad.', winner: 'app2' },
+      ],
+      verdict: 'Clickworker gana como plataforma de microtareas seria: paga mejor, es más estable y tiene mayor potencial de ingresos para quien supera las evaluaciones y mantiene buena puntuación. SproutGigs gana en accesibilidad y variedad, siendo la mejor opción para empezar sin requisitos ni esperas. Para ingresos serios a largo plazo Clickworker es superior; para probar sin barreras SproutGigs es la entrada ideal.',
+      bestFor1: 'Quien quiere maximizar ingresos en microtareas y no le importa pasar evaluaciones iniciales.',
+      bestFor2: 'Quien quiere empezar a hacer microtareas sin evaluación y con disponibilidad inmediata.',
+    },
+    en: {
+      title: 'Clickworker vs SproutGigs: which pays more for online microtasks?',
+      intro: 'Clickworker and SproutGigs are two very different approaches to microtasks. Clickworker is a professional platform with over 15 years of history that pays better but requires passing assessments; SproutGigs is an open marketplace with no assessment where you can start the same day, though at lower rates. Here we explain which one fits better depending on your situation.',
+      criteria: [
+        { label: 'Ease of getting started', app1: 'Requires passing initial assessments. A process of a few days.', app2: 'No prior assessment. You can start doing tasks the same day.', winner: 'app2' },
+        { label: 'Task quality', app1: 'Higher-value tasks: transcription, writing, data categorisation.', app2: 'Simpler tasks: following accounts, leaving reviews, testing apps.', winner: 'app1' },
+        { label: 'Pay per task', app1: 'Clearly superior. Writing and voice tasks pay very well.', app2: 'Lower per individual task, generally between $0.05 and $1.', winner: 'app1' },
+        { label: 'Task availability', app1: 'Varies by country and quality score.', app2: 'Always something available. The catalogue is practically endless.', winner: 'app2' },
+        { label: 'Income stability', app1: 'More stable long-term with a good quality score.', app2: 'More variable. Depends on active buyers at any given moment.', winner: 'app1' },
+        { label: 'Payment methods', app1: 'PayPal and SEPA bank transfer. Automatic weekly payments.', app2: 'PayPal, Payoneer, and crypto. Withdrawal from $5.', winner: 'tie' },
+        { label: 'Earnings potential', app1: 'Up to $150/mo being consistent. More with writing tasks.', app2: 'Realistically $20–$80/mo being consistent.', winner: 'app1' },
+        { label: 'Account risk', app1: 'Low score = fewer tasks. Quality must be maintained.', app2: 'Account suspended for too many incorrect submissions. Variable support.', winner: 'tie' },
+        { label: 'Category variety', app1: 'Transcription, writing, web research, categorisation, voice, and UHRS.', app2: 'Social media, apps, websites, surveys, screenshots. High variety.', winner: 'app2' },
+      ],
+      verdict: 'Clickworker wins as a serious microtask platform: it pays better, is more stable, and has higher earnings potential for those who pass the assessments and maintain a good quality score. SproutGigs wins on accessibility and variety, being the best option to start with no requirements or waiting. For serious long-term earnings Clickworker is superior; for trying things out without barriers SproutGigs is the ideal entry point.',
+      bestFor1: 'Anyone who wants to maximise microtask earnings and does not mind passing initial assessments.',
+      bestFor2: 'Anyone who wants to start doing microtasks immediately with no assessment and instant availability.',
+    },
+  },
+
+  /* ── LANGUAGES: Preply (5★) vs iTalki (3★) → Preply 5-2 empates 1 ── */
+  {
+    slug: 'preply-vs-italki',
+    app1Slug: 'preply',
+    app2Slug: 'italki',
+    es: {
+      title: 'Preply vs iTalki: ¿cuál es mejor plataforma para dar clases de idiomas?',
+      intro: 'Preply e iTalki son las dos mayores plataformas de tutoría de idiomas online, pero tienen modelos de negocio bastante distintos. Preply asigna alumnos activamente y tiene un sistema de visibilidad que impulsa los perfiles nuevos; iTalki es un marketplace más libre donde tú controlas el precio y aceptas solo las reservas que quieres. La mejor opción depende de si prefieres más control o más alumnos.',
+      criteria: [
+        { label: 'Volumen de alumnos', app1: 'Millones de alumnos activos. Asignación activa por la plataforma.', app2: 'Gran base de alumnos pero tienes que atraerlos tú con el perfil.', winner: 'app1' },
+        { label: 'Visibilidad para nuevos tutores', app1: 'El algoritmo da visibilidad inicial a perfiles nuevos. Más fácil empezar.', app2: 'Sin impulso inicial. La visibilidad depende del número de reseñas.', winner: 'app1' },
+        { label: 'Control sobre el precio', app1: 'Pones tu tarifa pero la plataforma influye en el posicionamiento.', app2: 'Control total sobre precio, horario y condiciones. Sin restricciones.', winner: 'app2' },
+        { label: 'Comisión de la plataforma', app1: 'Comisión alta en las primeras horas con cada alumno (hasta 33%).', app2: 'Comisión fija del 15%. Más baja y predecible.', winner: 'app2' },
+        { label: 'Herramientas de enseñanza', app1: 'Aula virtual integrada con pizarra, materiales y seguimiento.', app2: 'Herramientas básicas. Muchos tutores usan Zoom externo.', winner: 'app1' },
+        { label: 'Retención de alumnos', app1: 'El sistema premia la retención: más alumnos que repiten = más visibilidad.', app2: 'Depende del tutor. No hay sistema de retención integrado.', winner: 'app1' },
+        { label: 'Velocidad de pago', app1: 'Pagos semanales por PayPal o Payoneer.', app2: 'Sistema de créditos. Retirada por PayPal, Payoneer o transferencia.', winner: 'tie' },
+        { label: 'Clase de prueba', app1: 'Permite ofrecer clase de prueba a precio reducido.', app2: 'Las Trial Lessons son una herramienta clave y muy usada.', winner: 'app1' },
+      ],
+      verdict: 'Preply gana claramente para la mayoría de tutores: más alumnos, mejor visibilidad desde el principio y mejores herramientas de enseñanza integradas. iTalki es mejor si valoras el control total sobre tus precios y condiciones y tienes paciencia para construir tu reputación desde cero. Para empezar rápido a conseguir alumnos y ingresos Preply es notablemente superior.',
+      bestFor1: 'Quien quiere empezar a tener alumnos rápido con apoyo de la plataforma.',
+      bestFor2: 'Quien quiere control total sobre sus precios, horario y condiciones sin restricciones.',
+    },
+    en: {
+      title: 'Preply vs iTalki: which is the better platform for teaching languages online?',
+      intro: 'Preply and iTalki are the two largest online language tutoring platforms, but they have quite different business models. Preply actively assigns students and has a visibility system that boosts new profiles; iTalki is a freer marketplace where you control the price and only accept the bookings you want. The best option depends on whether you prefer more control or more students.',
+      criteria: [
+        { label: 'Student volume', app1: 'Millions of active students. Active assignment by the platform.', app2: 'Large student base but you have to attract them yourself with your profile.', winner: 'app1' },
+        { label: 'Visibility for new tutors', app1: 'The algorithm gives initial visibility to new profiles. Easier to start.', app2: 'No initial boost. Visibility depends on the number of reviews.', winner: 'app1' },
+        { label: 'Price control', app1: 'You set your rate but the platform influences your ranking.', app2: 'Full control over price, schedule, and conditions. No restrictions.', winner: 'app2' },
+        { label: 'Platform commission', app1: 'High commission on the first hours with each student (up to 33%).', app2: 'Fixed 15% commission. Lower and more predictable.', winner: 'app2' },
+        { label: 'Teaching tools', app1: 'Integrated virtual classroom with whiteboard, materials, and tracking.', app2: 'Basic tools. Many tutors use external Zoom.', winner: 'app1' },
+        { label: 'Student retention', app1: 'The system rewards retention: more repeat students = more visibility.', app2: 'Depends on the tutor. No integrated retention system.', winner: 'app1' },
+        { label: 'Payment speed', app1: 'Weekly payments via PayPal or Payoneer.', app2: 'Credit system. Withdrawal via PayPal, Payoneer, or bank transfer.', winner: 'tie' },
+        { label: 'Trial lessons', app1: 'Allows offering a trial lesson at a reduced price.', app2: 'Trial Lessons are a key tool and widely used by tutors.', winner: 'app1' },
+      ],
+      verdict: 'Preply wins clearly for most tutors: more students, better visibility from the start, and better integrated teaching tools. iTalki is better if you value full control over your prices and conditions and have patience to build your reputation from scratch. For getting students and income quickly Preply is noticeably superior.',
+      bestFor1: 'Anyone who wants to start getting students quickly with platform support.',
+      bestFor2: 'Anyone who wants full control over their prices, schedule, and conditions without restrictions.',
+    },
+  },
+
+  /* ── CASHBACK: TopCashback (5★) vs iGraal (4★) → TopCashback 4-3 empates 2 ── */
+  {
+    slug: 'topcashback-vs-igraal',
+    app1Slug: 'topcashback',
+    app2Slug: 'igraal',
+    es: {
+      title: 'TopCashback vs iGraal: ¿cuál devuelve más dinero en tus compras?',
+      intro: 'TopCashback e iGraal son dos de las plataformas de cashback más populares en España, y muchos usuarios las usan a la vez para cubrir más tiendas. TopCashback destaca por tener las tasas de cashback más altas del mercado; iGraal tiene un catálogo especialmente fuerte en moda, viajes y supermercados online. Esta comparativa te ayuda a entender cuál encaja mejor con tus hábitos de compra.',
+      criteria: [
+        { label: 'Tasas de cashback', app1: 'Entre las más altas del mercado en la mayoría de categorías.', app2: 'Tasas competitivas, especialmente en moda, viajes y supermercados.', winner: 'app1' },
+        { label: 'Número de tiendas', app1: 'Más de 4.000 tiendas asociadas. Uno de los catálogos más grandes.', app2: 'Más de 1.800 tiendas. Menor catálogo pero bien seleccionado.', winner: 'app1' },
+        { label: 'Extensión del navegador', app1: 'Extensión disponible con alertas automáticas en tiendas compatibles.', app2: 'Extensión muy bien valorada con alertas claras y visuales.', winner: 'tie' },
+        { label: 'Cobertura en España', app1: 'Muy buena cobertura en tiendas internacionales y españolas.', app2: 'Especialmente fuerte en tiendas españolas y del mercado europeo.', winner: 'app2' },
+        { label: 'Velocidad de validación', app1: 'Variable según la tienda. Puede tardar semanas en algunas.', app2: 'Similar. Los tiempos de validación dependen del comercio.', winner: 'tie' },
+        { label: 'Facilidad de uso', app1: 'Interfaz clara y proceso de activación sencillo.', app2: 'Muy intuitiva. Bien valorada por usuarios principiantes.', winner: 'app2' },
+        { label: 'Métodos de cobro', app1: 'PayPal, transferencia bancaria y gift cards con bonus adicional.', app2: 'PayPal y otras opciones. También permite donar a causas sociales.', winner: 'app1' },
+        { label: 'Reputación', app1: 'Plataforma muy consolidada y con excelentes reseñas globales.', app2: 'Muy popular en España y Francia. Bien valorada localmente.', winner: 'app1' },
+        { label: 'Moda y viajes', app1: 'Buena cobertura en estas categorías.', app2: 'Especialmente fuerte. Mejores tasas en estas categorías concretas.', winner: 'app2' },
+      ],
+      verdict: 'TopCashback gana por sus tasas más altas y su mayor catálogo de tiendas, lo que la convierte en la mejor opción principal para la mayoría de usuarios. iGraal gana en facilidad de uso y en cobertura específica de moda y viajes. La estrategia más rentable es usar las dos: TopCashback como base general y comprobar iGraal para tiendas de moda y viajes donde puede ofrecer mejor tasa.',
+      bestFor1: 'Quien quiere el mayor cashback posible en el mayor número de tiendas.',
+      bestFor2: 'Quien compra mucho en moda, viajes o supermercados online y busca una interfaz muy sencilla.',
+    },
+    en: {
+      title: 'TopCashback vs iGraal: which gives back more money on your purchases?',
+      intro: 'TopCashback and iGraal are two of the most popular cashback platforms in Spain, and many users run both simultaneously to cover more stores. TopCashback stands out for having the highest cashback rates on the market; iGraal has a particularly strong catalogue in fashion, travel, and online supermarkets. This comparison helps you understand which one fits your shopping habits better.',
+      criteria: [
+        { label: 'Cashback rates', app1: 'Among the highest on the market across most categories.', app2: 'Competitive rates, especially in fashion, travel, and supermarkets.', winner: 'app1' },
+        { label: 'Number of stores', app1: 'Over 4,000 partner stores. One of the largest catalogues available.', app2: 'Over 1,800 stores. Smaller catalogue but well curated.', winner: 'app1' },
+        { label: 'Browser extension', app1: 'Extension available with automatic alerts on partner stores.', app2: 'Very well rated extension with clear visual alerts.', winner: 'tie' },
+        { label: 'Coverage in Spain', app1: 'Very good coverage across international and Spanish stores.', app2: 'Particularly strong in Spanish and European market stores.', winner: 'app2' },
+        { label: 'Validation speed', app1: 'Varies by store. Can take weeks in some cases.', app2: 'Similar. Validation times depend on the retailer.', winner: 'tie' },
+        { label: 'Ease of use', app1: 'Clear interface and simple activation process.', app2: 'Very intuitive. Well rated by beginner users.', winner: 'app2' },
+        { label: 'Payment methods', app1: 'PayPal, bank transfer, and gift cards with additional bonus.', app2: 'PayPal and other options. Also allows donating to social causes.', winner: 'app1' },
+        { label: 'Reputation', app1: 'Very well established with excellent global reviews.', app2: 'Very popular in Spain and France. Well rated locally.', winner: 'app1' },
+        { label: 'Fashion and travel', app1: 'Good coverage in these categories.', app2: 'Particularly strong. Better rates in these specific categories.', winner: 'app2' },
+      ],
+      verdict: 'TopCashback wins for its higher rates and larger store catalogue, making it the best primary option for most users. iGraal wins on ease of use and specific coverage of fashion and travel. The most profitable strategy is to use both: TopCashback as the general base and checking iGraal for fashion and travel stores where it may offer a better rate.',
+      bestFor1: 'Anyone who wants the highest possible cashback across the largest number of stores.',
+      bestFor2: 'Anyone who buys a lot in fashion, travel, or online supermarkets and wants a very simple interface.',
+    },
+  },
+
+  /* ── FREELANCE: Upwork (4★) vs Fiverr (4★) → Upwork 4-3 empates 2 ── */
+  {
+    slug: 'upwork-vs-fiverr',
+    app1Slug: 'upwork',
+    app2Slug: 'fiverr',
+    es: {
+      title: 'Upwork vs Fiverr: ¿cuál es mejor plataforma para trabajar como freelancer?',
+      intro: 'Upwork y Fiverr son las dos plataformas de freelance más conocidas del mundo, pero funcionan de formas muy distintas. En Upwork tú aplicas a proyectos publicados por clientes; en Fiverr publicas tus servicios y esperas a que los clientes te compren. La elección correcta depende de tu disciplina, tu forma de trabajar y el tipo de servicios que ofreces.',
+      criteria: [
+        { label: 'Potencial de ingresos', app1: 'Sin techo. Proyectos de cualquier tamaño, desde pequeños a contratos largos.', app2: 'Alto pero más limitado por el formato de gig. Escalable con extras y paquetes.', winner: 'app1' },
+        { label: 'Facilidad para empezar', app1: 'Perfil y propuestas. Los primeros contratos sin reseñas son difíciles.', app2: 'Publica un gig y espera. Más pasivo y accesible para principiantes.', winner: 'app2' },
+        { label: 'Tipo de proyectos', app1: 'Proyectos grandes, relaciones largas con clientes y trabajo por horas.', app2: 'Servicios concretos, empaquetados y con precio fijo. Ideal para creativos digitales.', winner: 'app2' },
+        { label: 'Comisión de la plataforma', app1: 'Del 20% al 5% según la facturación acumulada con cada cliente.', app2: '20% fija sobre cada venta, sin reducción progresiva.', winner: 'app1' },
+        { label: 'Protección de pagos', app1: 'Sistema de escrow integrado. Pago garantizado por horas con Time Tracker.', app2: 'Pago retenido 14 días como garantía antes de liberar.', winner: 'app1' },
+        { label: 'Visibilidad orgánica', app1: 'Difícil sin reseñas. Las propuestas personalizadas son clave.', app2: 'El algoritmo puede posicionarte si el gig está bien optimizado.', winner: 'app2' },
+        { label: 'Clientes recurrentes', app1: 'Excelente para relaciones largas. La comisión baja al 5% con el tiempo.', app2: 'Los compradores habituales también repiten en Fiverr con buenos vendedores.', winner: 'tie' },
+        { label: 'Alcance internacional', app1: 'Global, con clientes de empresas grandes y startups.', app2: 'Global, con una base de compradores muy diversa.', winner: 'tie' },
+        { label: 'Perfil ideal', app1: 'Freelancers con habilidades definidas que buscan proyectos de mayor envergadura.', app2: 'Creativos y técnicos con servicios concretos y repetibles que quieren ingresos pasivos.', winner: 'tie' },
+      ],
+      verdict: 'Upwork gana por margen ajustado gracias a su mayor potencial de ingresos, mejores condiciones de comisión a largo plazo y mayor adecuación para proyectos serios. Fiverr gana en accesibilidad para empezar y en la posibilidad de recibir pedidos sin buscar activamente clientes. Para freelancers que buscan trabajo estable y relaciones largas Upwork es superior; para quienes quieren lanzar servicios concretos de forma rápida Fiverr es la mejor entrada.',
+      bestFor1: 'Freelancers que buscan proyectos de mayor envergadura y relaciones largas con clientes.',
+      bestFor2: 'Creativos y técnicos que quieren lanzar servicios con precio fijo y recibir pedidos sin buscar clientes.',
+    },
+    en: {
+      title: 'Upwork vs Fiverr: which is the better platform for working as a freelancer?',
+      intro: 'Upwork and Fiverr are the two most well-known freelance platforms in the world, but they work in very different ways. On Upwork you apply to projects posted by clients; on Fiverr you publish your services and wait for clients to buy from you. The right choice depends on your discipline, your working style, and the type of services you offer.',
+      criteria: [
+        { label: 'Earnings potential', app1: 'No ceiling. Projects of any size, from small tasks to long contracts.', app2: 'High but more limited by the gig format. Scalable with extras and packages.', winner: 'app1' },
+        { label: 'Ease of getting started', app1: 'Profile and proposals. First contracts without reviews are hard to land.', app2: 'Publish a gig and wait. More passive and accessible for beginners.', winner: 'app2' },
+        { label: 'Project type', app1: 'Large projects, long client relationships, and hourly work.', app2: 'Specific, packaged services at a fixed price. Ideal for digital creatives.', winner: 'app2' },
+        { label: 'Platform commission', app1: 'From 20% down to 5% based on cumulative billing with each client.', app2: 'Fixed 20% on every sale, no progressive reduction.', winner: 'app1' },
+        { label: 'Payment protection', app1: 'Integrated escrow system. Guaranteed hourly payment with Time Tracker.', app2: 'Payment held for 14 days as a guarantee before being released.', winner: 'app1' },
+        { label: 'Organic visibility', app1: 'Hard without reviews. Personalised proposals are key.', app2: 'The algorithm can rank you if the gig is well optimised.', winner: 'app2' },
+        { label: 'Recurring clients', app1: 'Excellent for long relationships. Commission drops to 5% over time.', app2: 'Regular buyers also repeat with good Fiverr sellers.', winner: 'tie' },
+        { label: 'International reach', app1: 'Global, with clients from large companies and startups.', app2: 'Global, with a very diverse buyer base.', winner: 'tie' },
+        { label: 'Ideal profile', app1: 'Freelancers with defined skills looking for larger-scale projects.', app2: 'Creatives and technical people with specific repeatable services seeking passive income.', winner: 'tie' },
+      ],
+      verdict: 'Upwork wins by a narrow margin thanks to its higher earnings potential, better long-term commission terms, and greater suitability for serious projects. Fiverr wins on accessibility for getting started and the ability to receive orders without actively searching for clients. For freelancers seeking stable work and long client relationships Upwork is superior; for those who want to launch specific services quickly Fiverr is the better entry point.',
+      bestFor1: 'Freelancers looking for larger-scale projects and long-term client relationships.',
+      bestFor2: 'Creatives and technical people who want to launch fixed-price services and receive orders without searching for clients.',
+    },
+  },
+
+  /* ── FINTECH: Trade Republic (5★) vs Revolut (5★) → empate 4-4 empates 1 ── */
+  {
+    slug: 'trade-republic-vs-revolut',
+    app1Slug: 'trade-republic',
+    app2Slug: 'revolut',
+    es: {
+      title: 'Trade Republic vs Revolut: ¿cuál es mejor para ahorrar e invertir?',
+      intro: 'Trade Republic y Revolut son dos de las apps financieras más populares en Europa, pero con enfoques distintos. Trade Republic nació como bróker de inversión y añadió una cuenta remunerada al 2% anual; Revolut nació como cuenta bancaria digital y fue añadiendo inversión y ahorro progresivamente. Ambas tienen 5 estrellas porque son muy complementarias y difíciles de comparar en igualdad.',
+      criteria: [
+        { label: 'Interés sobre el saldo', app1: '2% anual sobre todo el efectivo, acreditado diariamente. Muy transparente.', app2: '1.26% anual. Algo inferior pero disponible en la cuenta de ahorro.', winner: 'app1' },
+        { label: 'Acceso a inversión', app1: 'Acciones, ETFs, bonos y criptomonedas. Es el núcleo principal de la plataforma.', app2: 'Acciones, ETFs y criptomonedas integrados como complemento en la app.', winner: 'app1' },
+        { label: 'Funciones bancarias diarias', app1: 'Cuenta y tarjeta disponibles pero más orientada a ahorro e inversión a largo plazo.', app2: 'Excelente cuenta corriente completa con transferencias inmediatas e IBAN propio.', winner: 'app2' },
+        { label: 'Tarjeta', app1: 'Tarjeta básica útil con el programa de Saveback para inversión automática.', app2: 'Insuperable: tarjetas virtuales desechables, control de seguridad total y notificaciones al segundo.', winner: 'app2' },
+        { label: 'Regulación y seguridad', app1: 'Regulado por BaFin. Saldo protegido hasta 100.000€ por el fondo europeo.', app2: 'Licencia bancaria en la UE. Depósitos protegidos bajo normativa europea.', winner: 'tie' },
+        { label: 'Facilidad de uso', app1: 'App muy limpia, minimalista e intuitiva. Diseñada para operar sin distracciones.', app2: 'App moderna, rapidísima y con una de las mejores interfaces del mundo financiero.', winner: 'tie' },
+        { label: 'Comisiones de inversión', app1: 'Un euro por operación y planes de ahorro gratuitos. De las más bajas.', app2: 'Plan gratuito incluye operaciones limitadas, luego hay comisiones o planes de pago.', winner: 'app1' },
+        { label: 'Viajes y uso internacional', app1: 'Tarjeta funcional en el extranjero pero sin grandes ventajas de cambio de divisa.', app2: 'Cambio de divisa sin coste al tipo real. La mejor opción indiscutible para viajeros.', winner: 'app2' },
+        { label: 'Para principiantes', app1: 'Muy recomendada para empezar a invertir con su sistema de ahorro planificado.', app2: 'Fantástica como tu primera cuenta digital para llevar el control diario y presupuestos.', winner: 'tie' },
+      ],
+      verdict: 'Es un empate técnico entre dos herramientas que se complementan a la perfección. Trade Republic gana en interés sobre el saldo, comisiones de inversión y facilidad para empezar a invertir. Revolut gana como cuenta bancaria del día a día y para quienes viajan frecuentemente. La combinación más habitual y recomendada es usar Trade Republic para el ahorro e inversión y Revolut para el día a día.',
+      bestFor1: 'Quien quiere maximizar el interés sobre su ahorro y empezar a invertir de forma sencilla.',
+      bestFor2: 'Quien quiere una cuenta bancaria digital completa para el día a día con ventajas de viaje.',
+    },
+    en: {
+      title: 'Trade Republic vs Revolut: which is better for saving and investing?',
+      intro: 'Trade Republic and Revolut are two of the most popular financial apps in Europe, but with different approaches. Trade Republic was born as an investment broker and added a 2% annual interest cash account; Revolut was born as a digital bank account and progressively added investing and savings features. Both have 5 stars because they are highly complementary and difficult to compare head-to-head.',
+      criteria: [
+        { label: 'Interest on balance', app1: '2% annual on all cash, credited daily. Highly transparent.', app2: '1.26% annual. Slightly lower but available in the savings account.', winner: 'app1' },
+        { label: 'Access to investing', app1: 'Stocks, ETFs, bonds, and crypto. It is the platform\'s main focus.', app2: 'Stocks, ETFs, and crypto integrated as an add-on feature.', winner: 'app1' },
+        { label: 'Everyday banking', app1: 'Account and card available, but mostly geared towards saving and investing.', app2: 'Excellent checking account with instant transfers and dedicated IBAN.', winner: 'app2' },
+        { label: 'Card', app1: 'Basic functional card with the Saveback program for automated investing.', app2: 'Unbeatable: disposable virtual cards, full security control, and instant alerts.', winner: 'app2' },
+        { label: 'Regulation and security', app1: 'Regulated by BaFin. Balance protected up to €100,000 under the European guarantee fund.', app2: 'EU banking licence. Deposits protected under European regulations.', winner: 'tie' },
+        { label: 'Ease of use', app1: 'Clean, minimalist, and very intuitive app designed for focused operations.', app2: 'Modern, blazing-fast app featuring one of the best UIs in finance.', winner: 'tie' },
+        { label: 'Investment fees', app1: 'One euro per trade and free savings plans. Among the lowest.', app2: 'Free plan limits trades; thereafter fees or paid tiers apply.', winner: 'app1' },
+        { label: 'Travel and international use', app1: 'Functional card abroad but lacks significant FX perks.', app2: 'Zero-fee FX at real market rate. The undisputed best choice for travellers.', winner: 'app2' },
+        { label: 'For beginners', app1: 'Highly recommended for starting out investing with guided savings plans.', app2: 'Fantastic as your first digital account for budgeting and daily checking.', winner: 'tie' },
+      ],
+      verdict: 'It is a technical tie between two tools that complement each other perfectly. Trade Republic wins on interest rate, investment fees, and ease of getting started with investing. Revolut wins as an everyday banking account and for frequent travellers. The most common and recommended combination is to use Trade Republic for savings and investing and Revolut for day-to-day spending.',
+      bestFor1: 'Anyone who wants to maximise interest on their savings and start investing simply.',
+      bestFor2: 'Anyone who wants a complete digital bank account for everyday use with travel benefits.',
+    },
+  },
+
+  /* ── PHOTOGRAPHY: Shutterstock (3★) vs Adobe Stock (3★) → empate 4-4 empates 1 ── */
+  {
+    slug: 'shutterstock-vs-adobe-stock',
+    app1Slug: 'shutterstock',
+    app2Slug: 'adobe-stock',
+    es: {
+      title: 'Shutterstock vs Adobe Stock: ¿cuál paga más por vender tus fotos?',
+      intro: 'Shutterstock y Adobe Stock son las dos mayores plataformas de stock del mundo. Shutterstock es la más grande en volumen de compradores; Adobe Stock paga comisiones más altas y está integrada en el ecosistema Adobe donde trabajan millones de creativos. Ambas tienen 3 estrellas porque los ingresos son modestos al principio y escalan lentamente. Esta comparativa te ayuda a priorizar cuál trabajar primero.',
+      criteria: [
+        { label: 'Comisión por descarga', app1: 'Entre el 15% y el 40% según el plan del comprador y tu nivel.', app2: 'Entre el 33% y el 35% por descarga. Más alta y consistente.', winner: 'app2' },
+        { label: 'Volumen de compradores', app1: 'La mayor base de compradores activos del mercado de stock.', app2: 'Millones de creativos dentro del ecosistema Adobe, algo menor al total de Shutter.', winner: 'app1' },
+        { label: 'Facilidad de registro', app1: 'Registro sencillo y aprobación de tu cuenta relativamente rápida.', app2: 'Registro con Adobe ID igual de sencillo. Proceso muy similar.', winner: 'tie' },
+        { label: 'Proceso de revisión', app1: 'Revisiones rápidas y estables. Los curadores humanos fallan poco.', app2: 'Revisiones muy ágiles con gran apoyo de IA automatizada.', winner: 'tie' },
+        { label: 'Herramientas de metadata', app1: 'El panel web es extremadamente veloz para editar por lotes.', app2: 'Su panel web es más lento, pero subir desde Bridge/Lightroom es perfecto.', winner: 'tie' },
+        { label: 'Mínimo de retiro', app1: '$25 por PayPal o Skrill. Bastante razonable y rápido de alcanzar.', app2: '$25 por PayPal o Payoneer. Exactamente igual de accesible.', winner: 'tie' },
+        { label: 'Tipos de contenido', app1: 'Fotos, vídeos, vectores, música e ilustraciones tradicionales.', app2: 'Acepta todo lo anterior y además lidera aceptando imágenes generadas por IA.', winner: 'app2' },
+        { label: 'Exclusividad requerida', app1: 'No requiere exclusividad. Puedes subir en varias plataformas.', app2: 'No requiere exclusividad en absoluto. Eres dueño de tu obra.', winner: 'tie' },
+        { label: 'Visibilidad para nuevos', app1: 'El inmenso tráfico corporativo ayuda a vender pronto si tienes temas comerciales.', app2: 'Mercado más selecto; si tu obra no es muy precisa, cuesta más ganar tracción inicial.', winner: 'app1' },
+      ],
+      verdict: 'Es un empate muy ajustado entre dos plataformas complementarias. Adobe Stock gana en comisiones, proceso de revisión y herramientas para creadores dentro del ecosistema Adobe. Shutterstock gana en volumen de compradores y visibilidad inicial. La estrategia recomendada es subir el mismo contenido a las dos desde el principio, ya que no hay exclusividad y cada descarga cuenta.',
+      bestFor1: 'Quien quiere el mayor volumen de compradores potenciales para su contenido.',
+      bestFor2: 'Quien ya usa herramientas Adobe y quiere las mejores comisiones con un proceso de revisión más ágil.',
+    },
+    en: {
+      title: 'Shutterstock vs Adobe Stock: which pays more for selling your photos?',
+      intro: 'Shutterstock and Adobe Stock are the two largest stock platforms in the world. Shutterstock has the biggest buyer volume; Adobe Stock pays higher commissions and is integrated into the Adobe ecosystem where millions of creatives work. Both have 3 stars because earnings are modest at first and scale slowly. This comparison helps you prioritise which one to focus on first.',
+      criteria: [
+        { label: 'Commission per download', app1: 'Between 15% and 40% depending on the buyer\'s plan and your level.', app2: 'Between 33% and 35% per download. Higher and more consistent.', winner: 'app2' },
+        { label: 'Buyer volume', app1: 'The largest active buyer base in the stock market.', app2: 'Millions of creatives in the Adobe ecosystem, slightly fewer than Shutter overall.', winner: 'app1' },
+        { label: 'Registration ease', app1: 'Simple registration and relatively quick account approval.', app2: 'Sign up with an Adobe ID is just as simple. Very similar process.', winner: 'tie' },
+        { label: 'Review process', app1: 'Fast and stable reviews. Human curators perform reliably.', app2: 'Very agile reviews with strong automated AI support.', winner: 'tie' },
+        { label: 'Metadata tools', app1: 'The web dashboard is extraordinarily fast for batch editing.', app2: 'Web upload is slower, but uploading via Bridge/Lightroom is perfect.', winner: 'tie' },
+        { label: 'Minimum withdrawal', app1: '$25 via PayPal or Skrill. Quite fair and quick to reach.', app2: '$25 via PayPal or Payoneer. Just as accessible.', winner: 'tie' },
+        { label: 'Content types', app1: 'Photos, videos, vectors, music, and traditional illustrations.', app2: 'Accepts all the above and continues to lead by accepting AI-generated images.', winner: 'app2' },
+        { label: 'Exclusivity required', app1: 'No exclusivity required. You can upload to multiple platforms.', app2: 'Absolutely no exclusivity required. You own your work.', winner: 'tie' },
+        { label: 'Visibility for newcomers', app1: 'Huge corporate traffic helps you sell quickly if your themes are highly commercial.', app2: 'More specialist market; if your work isn\'t highly precise, gaining early traction is harder.', winner: 'app1' },
+      ],
+      verdict: 'It is a very tight tie between two complementary platforms. Adobe Stock wins on commissions, review process, and creator tools within the Adobe ecosystem. Shutterstock wins on buyer volume and initial visibility. The recommended strategy is to upload the same content to both from the start, since there is no exclusivity and every download counts.',
+      bestFor1: 'Anyone who wants the largest pool of potential buyers for their content.',
+      bestFor2: 'Anyone already using Adobe tools who wants the best commissions with a more agile review process.',
+    },
+  },
+
+];
+
+export function getComparison(slug: string): Comparison | undefined {
+  return comparisons.find((c) => c.slug === slug);
+}
+
+export function getComparisonByApps(app1Slug: string, app2Slug: string): Comparison | undefined {
+  return comparisons.find(
+    (c) => (c.app1Slug === app1Slug && c.app2Slug === app2Slug) ||
+            (c.app1Slug === app2Slug && c.app2Slug === app1Slug)
+  );
+}

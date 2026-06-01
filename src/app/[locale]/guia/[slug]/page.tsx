@@ -58,6 +58,7 @@ export async function generateMetadata({
     alternates: {
       canonical: `${SITE_URL}/${locale}/guia/${slug}`,
       languages: {
+        'x-default': `${SITE_URL}/es/guia/${slug}`,
         es: `${SITE_URL}/es/guia/${slug}`,
         en: `${SITE_URL}/en/guia/${slug}`,
       },
@@ -130,7 +131,7 @@ export default async function GuidePage({
           <span className="text-2xl font-extrabold text-emerald-600 dark:text-emerald-400">{app.earningsRange}</span>
           <span className="text-sm text-emerald-700 dark:text-emerald-300 font-medium">
             {isEs ? 'ingresos estimados' : 'estimated earnings'}{' '}
-            {app.periodKey === 'month' ? (isEs ? 'al mes' : 'per month') : app.periodKey === 'hour' ? (isEs ? 'por hora' : 'per hour') : (isEs ? 'por sesión' : 'per session')}
+            {app.periodKey === 'month' ? (isEs ? 'al mes' : 'per month') : app.periodKey === 'hour' ? (isEs ? 'por hora' : 'per hour') : app.periodKey === 'year' ? (isEs ? 'al año' : 'per year') : (isEs ? 'por sesión' : 'per session')}
           </span>
           <div className="ml-auto flex gap-0.5">
             {[1,2,3,4,5].map((i) => (

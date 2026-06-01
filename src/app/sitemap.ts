@@ -1,11 +1,18 @@
 import type { MetadataRoute } from 'next';
 import { categories } from '@/data/methods';
 import { guides } from '@/data/guides';
+import { comparisons } from '@/data/comparisons';
 
 const SITE_URL = process.env.NEXT_PUBLIC_SITE_URL ?? 'https://extraearnings.co';
 
 export default function sitemap(): MetadataRoute.Sitemap {
   const homePages: MetadataRoute.Sitemap = [
+    {
+      url: SITE_URL,
+      lastModified: new Date(),
+      changeFrequency: 'weekly',
+      priority: 1,
+    },
     {
       url: `${SITE_URL}/es`,
       lastModified: new Date(),
@@ -35,19 +42,9 @@ export default function sitemap(): MetadataRoute.Sitemap {
     },
   ]);
 
-  const staticPages: MetadataRoute.Sitemap = [
-    {
-      url: `${SITE_URL}/es/privacy`,
-      lastModified: new Date(),
-      changeFrequency: 'yearly',
-      priority: 0.3,
-    },
-    {
-      url: `${SITE_URL}/en/privacy`,
-      lastModified: new Date(),
-      changeFrequency: 'yearly',
-      priority: 0.3,
-    },
+  const startGuidePages: MetadataRoute.Sitemap = [
+    { url: `${SITE_URL}/es/empezar`, lastModified: new Date(), changeFrequency: 'monthly' as const, priority: 0.8 },
+    { url: `${SITE_URL}/en/empezar`, lastModified: new Date(), changeFrequency: 'monthly' as const, priority: 0.8 },
   ];
 
   const guidePages: MetadataRoute.Sitemap = Object.keys(guides).flatMap((slug) => [
@@ -55,5 +52,15 @@ export default function sitemap(): MetadataRoute.Sitemap {
     { url: `${SITE_URL}/en/guia/${slug}`, lastModified: new Date(), changeFrequency: 'monthly' as const, priority: 0.7 },
   ]);
 
-  return [...homePages, ...categoryPages, ...guidePages, ...staticPages];
+  const comparisonPages: MetadataRoute.Sitemap = comparisons.flatMap((c) => [
+    { url: `${SITE_URL}/es/comparativa/${c.slug}`, lastModified: new Date(), changeFrequency: 'monthly' as const, priority: 0.7 },
+    { url: `${SITE_URL}/en/comparativa/${c.slug}`, lastModified: new Date(), changeFrequency: 'monthly' as const, priority: 0.7 },
+  ]);
+
+  const staticPages: MetadataRoute.Sitemap = [
+    { url: `${SITE_URL}/es/privacy`, lastModified: new Date(), changeFrequency: 'yearly' as const, priority: 0.3 },
+    { url: `${SITE_URL}/en/privacy`, lastModified: new Date(), changeFrequency: 'yearly' as const, priority: 0.3 },
+  ];
+
+  return [...homePages, ...startGuidePages, ...categoryPages, ...guidePages, ...comparisonPages, ...staticPages];
 }

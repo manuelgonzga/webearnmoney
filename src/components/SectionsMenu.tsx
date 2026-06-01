@@ -58,6 +58,39 @@ const ICONS: JSX.Element[] = [
     <path d="M8.53 16.11a6 6 0 0 1 6.95 0" />
     <circle cx="12" cy="20" r="1" fill="currentColor" stroke="none" />
   </svg>,
+  // Microtareas
+  <svg key="microtasks" xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24"
+    fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round">
+    <path d="M16 4h2a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h2" />
+    <rect x="8" y="2" width="8" height="4" rx="1" ry="1" />
+    <line x1="9" y1="12" x2="15" y2="12" />
+    <line x1="9" y1="16" x2="13" y2="16" />
+  </svg>,
+  // Idiomas
+  <svg key="languages" xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24"
+    fill="currentColor">
+    <text x="12" y="18" textAnchor="middle" fontSize="18" fontFamily="system-ui, sans-serif">文</text>
+  </svg>,
+  // Cashback
+  <svg key="cashback" xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24"
+    fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round">
+    <circle cx="12" cy="12" r="10" />
+    <path d="M15 9l-6 6" />
+    <circle cx="9.5" cy="9.5" r="1.5" fill="currentColor" stroke="none" />
+    <circle cx="14.5" cy="14.5" r="1.5" fill="currentColor" stroke="none" />
+  </svg>,
+  // Freelance
+  <svg key="freelance" xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24"
+    fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round">
+    <rect x="2" y="7" width="20" height="14" rx="2" />
+    <path d="M16 7V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v2" />
+  </svg>,
+  // Ahorro e inversión
+  <svg key="fintech" xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24"
+    fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round">
+    <polyline points="22 7 13.5 15.5 8.5 10.5 2 17" />
+    <polyline points="16 7 22 7 22 13" />
+  </svg>,
   // Fotografía
   <svg key="photo" xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24"
     fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round">

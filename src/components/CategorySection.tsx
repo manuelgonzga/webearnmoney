@@ -1,6 +1,8 @@
 import { getTranslations, getLocale } from 'next-intl/server';
 import { AppCard } from './AppCard';
+import { AppLogo } from './AppLogo';
 import type { Category } from '@/data/methods';
+import { getComparisonByApps } from '@/data/comparisons';
 
 /* ── Category SVG icons ──────────────────────────── */
 
@@ -71,6 +73,59 @@ function PhotographyIcon() {
   );
 }
 
+function FreelanceIcon() {
+  return (
+    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24"
+      fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round">
+      <rect x="2" y="7" width="20" height="14" rx="2" />
+      <path d="M16 7V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v2" />
+    </svg>
+  );
+}
+
+function FintechIcon() {
+  return (
+    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24"
+      fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round">
+      <polyline points="22 7 13.5 15.5 8.5 10.5 2 17" />
+      <polyline points="16 7 22 7 22 13" />
+    </svg>
+  );
+}
+
+function LanguagesIcon() {
+  return (
+    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24"
+      fill="currentColor">
+      <text x="12" y="18" textAnchor="middle" fontSize="18" fontFamily="system-ui, sans-serif">文</text>
+    </svg>
+  );
+}
+
+function CashbackIcon() {
+  return (
+    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24"
+      fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round">
+      <circle cx="12" cy="12" r="10" />
+      <path d="M15 9l-6 6" />
+      <circle cx="9.5" cy="9.5" r="1.5" fill="currentColor" stroke="none" />
+      <circle cx="14.5" cy="14.5" r="1.5" fill="currentColor" stroke="none" />
+    </svg>
+  );
+}
+
+function MicrotasksIcon() {
+  return (
+    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24"
+      fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round">
+      <path d="M16 4h2a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h2" />
+      <rect x="8" y="2" width="8" height="4" rx="1" ry="1" />
+      <line x1="9" y1="12" x2="15" y2="12" />
+      <line x1="9" y1="16" x2="13" y2="16" />
+    </svg>
+  );
+}
+
 function BandwidthIcon() {
   return (
     <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24"
@@ -88,6 +143,11 @@ const categoryIcons: Record<string, React.ReactNode> = {
   research: <ResearchIcon />,
   aiRemote: <AIIcon />,
   gaming: <GamingIcon />,
+  microtasks: <MicrotasksIcon />,
+  languages: <LanguagesIcon />,
+  freelance: <FreelanceIcon />,
+  fintech: <FintechIcon />,
+  cashback: <CashbackIcon />,
   photography: <PhotographyIcon />,
   bandwidth: <BandwidthIcon />,
 };
@@ -127,20 +187,43 @@ export async function CategorySection({ category }: Props) {
         ))}
       </div>
 
-      {/* ── Tip / Recommendation box ── */}
-      <div className="flex gap-3 rounded-xl border border-emerald-100 dark:border-emerald-900/50 bg-emerald-50/60 dark:bg-emerald-950/30 p-4">
-        <span className="text-emerald-500 dark:text-emerald-400">
-          <LightbulbIcon />
-        </span>
-        <div className="flex-1">
-          <span className="text-xs font-bold uppercase tracking-wider text-emerald-600 dark:text-emerald-500">
-            {t('ui.tipLabel')}
-          </span>
-          <p className="mt-1 text-sm text-gray-700 dark:text-gray-300 leading-relaxed">
-            {t(category.tipKey)}
-          </p>
-        </div>
-      </div>
+      {/* ── Comparison button ── */}
+      {category.apps.length === 2 && (() => {
+        const comparison = getComparisonByApps(category.apps[0].slug, category.apps[1].slug);
+        if (!comparison) return null;
+        const app1 = category.apps[0];
+        const app2 = category.apps[1];
+        return (
+          <a
+            href={`/${locale}/comparativa/${comparison.slug}`}
+            target="_blank"
+            rel="noopener noreferrer"
+            className="group flex items-center gap-4 rounded-xl border border-gray-200 dark:border-gray-800 bg-white dark:bg-gray-900 hover:border-emerald-300 dark:hover:border-emerald-700 hover:shadow-md transition-all p-4"
+          >
+            <div className="flex items-center gap-2 shrink-0">
+              <span className="w-9 h-9 rounded-xl bg-gray-50 dark:bg-gray-800 border border-gray-200 dark:border-gray-700 flex items-center justify-center overflow-hidden">
+                <AppLogo domain={app1.iconDomain ?? app1.domain} name={app1.name} size={28} />
+              </span>
+              <span className="text-xs font-black text-gray-300 dark:text-gray-600">VS</span>
+              <span className="w-9 h-9 rounded-xl bg-gray-50 dark:bg-gray-800 border border-gray-200 dark:border-gray-700 flex items-center justify-center overflow-hidden">
+                <AppLogo domain={app2.iconDomain ?? app2.domain} name={app2.name} size={28} />
+              </span>
+            </div>
+            <div className="flex-1 min-w-0">
+              <p className="text-sm font-semibold text-gray-900 dark:text-gray-100">
+                {app1.name} vs {app2.name}
+              </p>
+              <p className="text-xs text-gray-500 dark:text-gray-400 mt-0.5">
+                {locale === 'es' ? '¿Cuál es mejor para ti? Ver comparativa completa' : 'Which one is better for you? See full comparison'}
+              </p>
+            </div>
+            <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.2" strokeLinecap="round" strokeLinejoin="round" className="text-gray-400 group-hover:text-emerald-500 transition-colors shrink-0">
+              <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6" />
+              <polyline points="15 3 21 3 21 9" /><line x1="10" y1="14" x2="21" y2="3" />
+            </svg>
+          </a>
+        );
+      })()}
     </section>
   );
 }
