@@ -196,32 +196,31 @@ export default async function ComparisonPage({
         </div>
 
         {/* CTAs */}
-        <div className="flex flex-col sm:flex-row gap-3 justify-center">
-          <a
-            href={app1.url}
-            target="_blank"
-            rel="noopener noreferrer sponsored"
-            className="inline-flex items-center justify-center gap-2 px-6 py-3 rounded-xl bg-gradient-to-r from-emerald-500 to-teal-500 text-white font-bold text-sm shadow-lg shadow-emerald-500/25 hover:shadow-xl hover:-translate-y-0.5 transition-all"
-          >
-            {isEs ? `Registrarse en ${app1.name}` : `Sign up on ${app1.name}`}
+        {(() => {
+          const overallWinner = app1Wins > app2Wins ? 'app1' : app2Wins > app1Wins ? 'app2' : 'tie';
+          const linkIcon = (
             <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.5" strokeLinecap="round" strokeLinejoin="round">
               <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6" />
               <polyline points="15 3 21 3 21 9" /><line x1="10" y1="14" x2="21" y2="3" />
             </svg>
-          </a>
-          <a
-            href={app2.url}
-            target="_blank"
-            rel="noopener noreferrer sponsored"
-            className="inline-flex items-center justify-center gap-2 px-6 py-3 rounded-xl border border-gray-300 dark:border-gray-700 text-gray-700 dark:text-gray-300 font-bold text-sm hover:bg-gray-50 dark:hover:bg-gray-800 hover:-translate-y-0.5 transition-all"
-          >
-            {isEs ? `Registrarse en ${app2.name}` : `Sign up on ${app2.name}`}
-            <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.5" strokeLinecap="round" strokeLinejoin="round">
-              <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6" />
-              <polyline points="15 3 21 3 21 9" /><line x1="10" y1="14" x2="21" y2="3" />
-            </svg>
-          </a>
-        </div>
+          );
+          const greenClass = "inline-flex items-center justify-center gap-2 px-6 py-3 rounded-xl bg-gradient-to-r from-emerald-500 to-teal-500 text-white font-bold text-sm shadow-lg shadow-emerald-500/25 hover:shadow-xl hover:-translate-y-0.5 transition-all";
+          const grayClass = "inline-flex items-center justify-center gap-2 px-6 py-3 rounded-xl border border-gray-300 dark:border-gray-700 text-gray-700 dark:text-gray-300 font-bold text-sm hover:bg-gray-50 dark:hover:bg-gray-800 hover:-translate-y-0.5 transition-all";
+          return (
+            <div className="flex flex-col sm:flex-row gap-3 justify-center">
+              <a href={app1.url} target="_blank" rel="noopener noreferrer sponsored"
+                className={overallWinner === 'app1' ? greenClass : grayClass}>
+                {isEs ? `Registrarse en ${app1.name}` : `Sign up on ${app1.name}`}
+                {linkIcon}
+              </a>
+              <a href={app2.url} target="_blank" rel="noopener noreferrer sponsored"
+                className={overallWinner === 'app2' ? greenClass : grayClass}>
+                {isEs ? `Registrarse en ${app2.name}` : `Sign up on ${app2.name}`}
+                {linkIcon}
+              </a>
+            </div>
+          );
+        })()}
 
       </main>
       <Footer />
