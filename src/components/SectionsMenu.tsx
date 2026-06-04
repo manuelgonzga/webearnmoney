@@ -5,6 +5,14 @@ import { createPortal } from 'react-dom';
 
 type Item = { href: string; label: string };
 
+const ABOUT_ICON = (
+  <svg key="about" xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24"
+    fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round">
+    <path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2" />
+    <circle cx="12" cy="7" r="4" />
+  </svg>
+);
+
 function MenuIcon() {
   return (
     <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24"
@@ -99,7 +107,7 @@ const ICONS: JSX.Element[] = [
   </svg>,
 ];
 
-export function SectionsMenu({ items, menuTitle, sectionsLabel }: { items: Item[]; menuTitle: string; sectionsLabel: string }) {
+export function SectionsMenu({ items, menuTitle, sectionsLabel, aboutItem }: { items: Item[]; menuTitle: string; sectionsLabel: string; aboutItem?: Item }) {
   const [open, setOpen] = useState(false);
   const [mounted, setMounted] = useState(false);
   const drawerRef = useRef<HTMLDivElement>(null);
@@ -180,8 +188,20 @@ export function SectionsMenu({ items, menuTitle, sectionsLabel }: { items: Item[
             ))}
           </div>
 
-          {/* FAQ at the bottom */}
-          <div className="mt-auto px-3 py-4 border-t border-gray-100 dark:border-gray-800">
+          {/* About + FAQ at the bottom */}
+          <div className="mt-auto px-3 py-4 border-t border-gray-100 dark:border-gray-800 flex flex-col gap-0.5">
+            {aboutItem && (
+              <a
+                href={aboutItem.href}
+                onClick={() => setOpen(false)}
+                className="group flex items-center gap-3 px-3 py-2.5 rounded-xl text-sm font-medium text-gray-600 dark:text-gray-400 hover:bg-emerald-50 dark:hover:bg-emerald-950/40 hover:text-emerald-600 dark:hover:text-emerald-400 transition-colors"
+              >
+                <span className="flex items-center justify-center w-8 h-8 rounded-lg bg-gray-100 dark:bg-gray-800 text-gray-500 dark:text-gray-400 group-hover:bg-emerald-100 dark:group-hover:bg-emerald-900/50 group-hover:text-emerald-600 dark:group-hover:text-emerald-400 transition-colors shrink-0">
+                  {ABOUT_ICON}
+                </span>
+                {aboutItem.label}
+              </a>
+            )}
             <a
               href={faqItem.href}
               onClick={() => setOpen(false)}

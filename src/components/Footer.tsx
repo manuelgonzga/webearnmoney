@@ -23,13 +23,20 @@ export async function Footer() {
           {t('affiliate')}
         </p>
 
-        {/* Privacy + Contact */}
+        {/* Privacy + About + Contact */}
         <div className="flex items-center gap-4">
           <a
             href={`/${locale}/privacy`}
             className="text-xs text-gray-400 dark:text-gray-600 hover:text-emerald-600 dark:hover:text-emerald-400 transition-colors"
           >
             {locale === 'es' ? 'Política de Privacidad' : 'Privacy Policy'}
+          </a>
+          <span className="text-gray-300 dark:text-gray-700">·</span>
+          <a
+            href={`/${locale}/about`}
+            className="text-xs text-gray-400 dark:text-gray-600 hover:text-emerald-600 dark:hover:text-emerald-400 transition-colors"
+          >
+            {locale === 'es' ? 'Sobre esta web' : 'About'}
           </a>
           <span className="text-gray-300 dark:text-gray-700">·</span>
           <a
