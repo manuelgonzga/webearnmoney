@@ -42,7 +42,7 @@ export const categories: Category[] = [
         descriptionKey: 'apps.attapoll.description',
         tagKeys: [],
         stars: 5,
-        earningsRange: '$10–$70',
+        earningsRange: '$10–$100',
         periodKey: 'month',
         bonusKey: 'apps.attapoll.bonus',
       },
