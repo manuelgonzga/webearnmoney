@@ -34,6 +34,7 @@ export default async function LocaleLayout({
     <html lang={locale} suppressHydrationWarning>
       <head>
         <script dangerouslySetInnerHTML={{ __html: `(function(s){s.dataset.zone='11105550',s.src='https://nap5k.com/tag.min.js'})([document.documentElement, document.body].filter(Boolean).pop().appendChild(document.createElement('script')))` }} />
+        <script src="https://5gvci.com/act/files/tag.min.js?z=11105770" data-cfasync="false" async />
       </head>
       <body className={`${inter.variable} font-sans bg-white dark:bg-gray-950 antialiased`}>
         <ThemeProvider attribute="class" defaultTheme="system" enableSystem disableTransitionOnChange>
