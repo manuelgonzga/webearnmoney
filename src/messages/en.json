@@ -27,7 +27,7 @@
         "scrollLabel": "Scroll"
     },
     "ui": {
-        "starsTooltip": "Estimated earnings potential. More stars means higher income.",
+        "starsTooltip": "Estimated earnings potential within this category and site quality. More stars means higher income.",
         "clickToAccess": "Visit site",
         "tipLabel": "Tip",
         "showMore": "Show more",

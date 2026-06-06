@@ -27,7 +27,7 @@
         "scrollLabel": "Bajar"
     },
     "ui": {
-        "starsTooltip": "Potencial de ingresos estimado. Más estrellas significa mayor rentabilidad.",
+        "starsTooltip": "Potencial de ingresos estimado dentro de esta categoría y calidad del sitio. Más estrellas significa mayor rentabilidad.",
         "clickToAccess": "Visitar sitio",
         "tipLabel": "Consejo",
         "showMore": "Ver más",
