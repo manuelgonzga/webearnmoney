@@ -104,8 +104,8 @@
         },
         "fintech": {
             "title": "Savings & Investing",
-            "description": "Open an account in minutes and start earning a return on money you already have sitting idle. These platforms offer an annual percentage on your balance from day one, plus access to stocks, ETFs, and other financial products if you decide to go further. No maintenance fees, no high minimums.",
-            "tip": "Trade Republic stands out for its cash account with daily interest and its very simple interface. Revolut adds perks like fee-free currency exchange and cashback on purchases. They complement each other well — many users keep both."
+            "description": "Open an account in minutes and start putting your money to work. These platforms let you buy cryptocurrencies and activate staking to generate variable returns depending on the asset. No maintenance fees, no high minimums. This section is informational: we do not provide investment advice.",
+            "tip": "Binance stands out for its massive asset selection and variable staking rewards depending on the asset. Coinbase is the simplest and most regulated option for getting started with crypto. They complement each other well — Coinbase to start, Binance to go further."
         },
         "photography": {
             "title": "Selling Photos",
@@ -144,7 +144,7 @@
         },
         "freecash": {
             "description": "One of the best-paying platforms for playing games and testing apps on Android and iOS. Complete missions, install apps, or hit in-game levels and get paid through PayPal, crypto, or gift cards. Clean interface, responsive support, and a large active community.",
-            "bonus": "a chance to open free cases with prizes up to $50."
+            "bonus": "a free case on sign-up with prizes ranging from $0.05 to $250."
         },
         "honeygain": {
             "description": "Install the app, leave it running in the background, and earn money while your internet connection does the work. Honeygain uses your unused bandwidth for business intelligence networks and CDN. No setup, no tasks: just passive income month after month.",
@@ -164,11 +164,11 @@
         },
         "preply": {
             "description": "One of the largest online tutoring platforms in the world with millions of active students. You set your hourly rate, your availability, and the language you teach. The platform assigns students to you directly and handles payments, reminders, and the virtual classroom. No mandatory qualification, though having one improves your ranking.",
-            "bonus": "direct access to the tutor registration process to start receiving students."
+            "bonus": "70% off your trial lesson."
         },
         "italki": {
             "description": "A global language learning marketplace where you can sign up as a Community Tutor (no qualifications needed) or as a Professional Teacher. You set your own price, accept the bookings you want, and get paid directly for each lesson. Over 5 million active students across more than 150 languages.",
-            "bonus": "direct access to the platform to create your tutor profile and start receiving bookings."
+            "bonus": "$5 credit when you spend $20 on lessons."
         },
         "upwork": {
             "description": "The world's largest freelance platform for professional projects. You can offer services by the hour or per project across categories like coding, design, marketing, writing, finance, and more. Clients are businesses and individuals from around the world with real budgets.",
@@ -178,21 +178,21 @@
             "description": "A marketplace where you publish your services as fixed-price 'gigs' starting from $5. Perfect for concrete, repeatable services: logos, translations, copywriting, video editing, voiceover, SEO, and much more. You define the service, the price, and the extras.",
             "bonus": "direct and free access to create your account and publish your first gig."
         },
-        "traderepublic": {
-            "description": "A cash account with daily interest on your balance, no maintenance fee, and no minimum to open. Also gives access to stocks, ETFs, crypto, and other investment products with very low commissions. Regulated by the German BaFin and with balances protected up to €100,000 under the European deposit guarantee scheme.",
-            "bonus": "direct, free and secure access to open your account, plus an exclusive welcome bonus for signing up from here."
+        "binance": {
+            "description": "The world's largest cryptocurrency exchange by trading volume. Buy, sell, and trade over 350 cryptocurrencies with some of the lowest fees on the market. Binance Earn lets you generate variable returns through staking and savings products, depending on the asset and market conditions.",
+            "bonus": "a trading fee rebate coupon of up to $1,000 USD when you trade more than $100 USD on the spot or Convert market."
         },
-        "revolut": {
-            "description": "A digital bank account with a card included, fee-free currency exchange, and 1.26% annual interest on your savings balance. Includes no-cost international payments and access to stocks and crypto. One of the most complete financial apps available.",
-            "bonus": "direct, free and secure access to open your account, plus an exclusive welcome bonus for signing up from here."
+        "coinbase": {
+            "description": "The most regulated cryptocurrency platform in the western world, listed on Nasdaq. Very simple interface ideal for beginners. Offers staking of ETH and other selected cryptocurrencies with variable returns depending on the asset, with no technical knowledge required.",
+            "bonus": "$20 in Bitcoin when you sign up and make your first trade of $20 or more."
         },
         "topcashback": {
             "description": "One of the highest-commission cashback platforms on the market. Over 4,000 partner stores including Amazon, Booking, Nike, and hundreds more. Cashback is credited automatically and you can withdraw via PayPal, bank transfer, or gift cards.",
-            "bonus": "an extra welcome bonus when you complete your first purchase through the platform."
+            "bonus": "a $5 welcome bonus when you sign up."
         },
         "igraal": {
             "description": "A very popular cashback platform in Spain and France with over 1,800 partner stores. Particularly strong in fashion, travel, and online supermarkets. Has a browser extension that alerts you automatically when you land on a store with available cashback.",
-            "bonus": "free welcome credit when you activate your account and complete your first purchase."
+            "bonus": "$5 welcome credit."
         },
         "shutterstock": {
             "description": "One of the biggest stock platforms in the world, with millions of active buyers. Earn a commission every time someone downloads your photo, vector, or video. The more you upload, the more your monthly passive income builds up.",

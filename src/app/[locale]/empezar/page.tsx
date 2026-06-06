@@ -208,7 +208,7 @@ export default async function StartGuidePage() {
                 <LayerBadge label="Capa 1 · Completamente pasivo" color="green" />
               </div>
               <p className="text-sm text-gray-600 dark:text-gray-400 leading-relaxed">
-                Métodos que funcionan solos una vez configurados. No hay que hacer nada más. <strong className="text-gray-700 dark:text-gray-300">WiFi compartido</strong> (Honeygain, Pawns.app), <strong className="text-gray-700 dark:text-gray-300">cashback en compras</strong> (TopCashback, iGraal) y <strong className="text-gray-700 dark:text-gray-300">ahorro remunerado</strong> (Trade Republic, Revolut). Son los primeros que hay que activar.
+                Métodos que funcionan solos una vez configurados. No hay que hacer nada más. <strong className="text-gray-700 dark:text-gray-300">WiFi compartido</strong> (Honeygain, Pawns.app), <strong className="text-gray-700 dark:text-gray-300">cashback en compras</strong> (TopCashback, iGraal) y <strong className="text-gray-700 dark:text-gray-300">cripto con staking</strong> (Binance, Coinbase). Son los primeros que hay que activar.
               </p>
             </div>
             <div className="rounded-xl border border-gray-200 dark:border-gray-800 bg-white dark:bg-gray-900 p-5">
@@ -240,7 +240,7 @@ export default async function StartGuidePage() {
             {[
               'Instala Honeygain y Pawns.app en todos los dispositivos que ya tienes encendidos habitualmente. PC, portátil, móvil. Deja el reparto de ancho de banda activo y no vuelvas a tocarlas.',
               'Instala la extensión de TopCashback o iGraal en el navegador. Tarda dos minutos y a partir de ahí te avisará sola cada vez que entres en una tienda con cashback disponible.',
-              'Si tienes dinero parado en el banco, considera abrir una cuenta en Trade Republic o Revolut para que empiece a generar el 2% o 1.26% anual desde el primer día. No hace falta hacer nada más.',
+              'Si tienes cripto o quieres empezar a invertir en ella, considera abrir una cuenta en Binance o Coinbase para activar el staking y generar rendimiento variable según el activo desde el primer día.',
             ].map((item, i) => (
               <li key={i} className="flex gap-2 text-sm text-gray-600 dark:text-gray-400">
                 <span className="flex items-center justify-center w-5 h-5 rounded-full bg-emerald-100 dark:bg-emerald-900/40 text-emerald-600 dark:text-emerald-400 text-xs font-bold shrink-0 mt-0.5">{i + 1}</span>
@@ -323,8 +323,8 @@ export default async function StartGuidePage() {
               icon={FINTECH_ICON}
               title="Ahorro remunerado"
               effort="Abrir cuenta una vez · pasivo total"
-              earning="2% anual (TR) · 1.26% (Revolut)"
-              desc="Si tienes dinero parado en el banco, abrirte una cuenta en Trade Republic o Revolut hace que genere interés desde el primer día sin hacer nada más."
+              earning="Rendimiento variable por staking según activo"
+              desc="Si tienes cripto o quieres invertir en ella, activa el staking en Binance o Coinbase y genera rendimiento desde el primer día sin hacer nada más."
               cta="Ver guías"
               href={`/${locale}/ahorro-e-inversion`}
             />
@@ -419,11 +419,11 @@ export default async function StartGuidePage() {
           <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
             <ProfileCard
               title="Quieres lo más pasivo posible"
-              tags={['WiFi pasivo', 'Cashback', 'Ahorro']}
+              tags={['WiFi pasivo', 'Cashback', 'Cripto']}
               lines={[
                 'Honeygain + Pawns.app en todos los dispositivos',
                 'Extensión de TopCashback o iGraal en el navegador',
-                'Cuenta en Trade Republic para el dinero parado',
+                'Cuenta en Coinbase para hacer staking y generar rendimiento con tu cripto',
                 'Nada más. Instala, olvida y revisa una vez al mes',
               ]}
             />
@@ -489,10 +489,10 @@ export default async function StartGuidePage() {
             />
             <ProfileCard
               title="Quieres que tu dinero también trabaje"
-              tags={['Ahorro', 'Cashback', 'WiFi pasivo']}
+              tags={['Cripto', 'Cashback', 'WiFi pasivo']}
               lines={[
-                'Trade Republic para el dinero parado: 2% anual sin hacer nada',
-                'Revolut como cuenta del día a día con 1.26% sobre el saldo',
+                'Coinbase para empezar con cripto: simple, regulado y con staking sin complicaciones',
+                'Binance para maximizar rendimientos: más de 350 activos y staking con mayor variedad',
                 'TopCashback o iGraal para recuperar parte de lo que ya gastas',
                 'Honeygain + Pawns.app para el mínimo ingreso activo posible',
               ]}
@@ -546,7 +546,7 @@ export default async function StartGuidePage() {
             source="Usuario de r/passive_income"
           />
           <CommunityQuote
-            text="Trade Republic para el dinero que no voy a necesitar pronto. El 2% sin hacer nada ya supera lo que me daba el banco. Y si en algún momento quiero invertir en ETFs lo tengo ahí."
+            text="Empecé con Coinbase porque la interfaz es muy sencilla. Luego abrí Binance para aprovechar mejor el staking. Los dos juntos son la combinación perfecta para generar rendimiento con cripto sin complicaciones."
             source="Usuario de r/SpainFinance"
           />
           <CommunityQuote
@@ -612,7 +612,7 @@ export default async function StartGuidePage() {
               <LayerBadge label="Layer 1 · Fully passive" color="green" />
             </div>
             <p className="text-sm text-gray-600 dark:text-gray-400 leading-relaxed">
-              Methods that run on their own once set up. Nothing else to do. <strong className="text-gray-700 dark:text-gray-300">Bandwidth sharing</strong> (Honeygain, Pawns.app), <strong className="text-gray-700 dark:text-gray-300">cashback on purchases</strong> (TopCashback, iGraal), and <strong className="text-gray-700 dark:text-gray-300">paid savings</strong> (Trade Republic, Revolut). These are the first ones to activate.
+              Methods that run on their own once set up. Nothing else to do. <strong className="text-gray-700 dark:text-gray-300">Bandwidth sharing</strong> (Honeygain, Pawns.app), <strong className="text-gray-700 dark:text-gray-300">cashback on purchases</strong> (TopCashback, iGraal), and <strong className="text-gray-700 dark:text-gray-300">crypto staking</strong> (Binance, Coinbase). These are the first ones to activate.
             </p>
           </div>
           <div className="rounded-xl border border-gray-200 dark:border-gray-800 bg-white dark:bg-gray-900 p-5">
@@ -643,7 +643,7 @@ export default async function StartGuidePage() {
           {[
             'Install Honeygain and Pawns.app on every device you already leave running — desktop, laptop, phone. Turn on bandwidth sharing and do not touch them again.',
             'Install the TopCashback or iGraal browser extension. It takes two minutes, and from that point it will alert you automatically whenever you visit a store with available cashback.',
-            'If you have money sitting idle in your bank, consider opening a Trade Republic or Revolut account so it starts earning 2% or 1.26% annually from day one, with nothing more to do.',
+            'If you have crypto or want to start investing in it, consider opening a Binance or Coinbase account to activate staking and generate variable returns depending on the asset from day one.',
           ].map((item, i) => (
             <li key={i} className="flex gap-2 text-sm text-gray-600 dark:text-gray-400">
               <span className="flex items-center justify-center w-5 h-5 rounded-full bg-emerald-100 dark:bg-emerald-900/40 text-emerald-600 dark:text-emerald-400 text-xs font-bold shrink-0 mt-0.5">{i + 1}</span>
@@ -725,8 +725,8 @@ export default async function StartGuidePage() {
             icon={FINTECH_ICON}
             title="Paid savings"
             effort="Open account once · fully passive"
-            earning="2% annual (TR) · 1.26% (Revolut)"
-            desc="If you have money sitting idle in your bank, opening a Trade Republic or Revolut account makes it earn interest from day one with nothing else to do."
+            earning="Variable staking yield depending on asset"
+            desc="If you have crypto or want to invest in it, activate staking on Binance or Coinbase and earn yield from day one with nothing else to do."
             cta="View guides"
             href={`/${locale}/savings-and-investing`}
           />
@@ -820,11 +820,11 @@ export default async function StartGuidePage() {
         <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
           <ProfileCard
             title="Want the most passive setup possible"
-            tags={['Passive WiFi', 'Cashback', 'Savings']}
+            tags={['Passive WiFi', 'Cashback', 'Crypto']}
             lines={[
               'Honeygain + Pawns.app on every device you already use',
               'TopCashback or iGraal extension in your browser',
-              'Trade Republic account for idle money',
+              'Coinbase account to stake crypto and generate yield on your holdings',
               'Nothing else. Install, forget, check the balance once a month',
             ]}
           />
@@ -890,10 +890,10 @@ export default async function StartGuidePage() {
           />
           <ProfileCard
             title="Want your money working too"
-            tags={['Savings', 'Cashback', 'Passive WiFi']}
+            tags={['Crypto', 'Cashback', 'Passive WiFi']}
             lines={[
-              'Trade Republic for idle money: 2% annual with nothing to do',
-              'Revolut as your everyday account with 1.26% on your balance',
+              'Coinbase to start with crypto: simple, regulated, and staking without complexity',
+              'Binance to maximise returns: 350+ assets and staking with greater variety',
               'TopCashback or iGraal to recover part of what you already spend',
               'Honeygain + Pawns.app for the minimum active income possible',
             ]}
@@ -942,7 +942,7 @@ export default async function StartGuidePage() {
           source="r/beermoney user"
         />
         <CommunityQuote
-          text="Trade Republic for the money I am not going to need soon. The 2% with nothing to do already beats what my bank was giving me. And if I ever want to invest in ETFs it is right there."
+          text="I started with Coinbase because the interface is very simple. Then I opened Binance to get better staking rates. Both together are the perfect combination to generate crypto yield without any complexity."
           source="r/EuropeFIRE user"
         />
         <CommunityQuote

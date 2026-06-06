@@ -1,0 +1,121 @@
+<h2>¿Qué estilo visual te llama más?</h2>
+<p class="subtitle">El sitio actual usa esmeralda/verde sobre fondo claro. ¿Hacia dónde quieres ir?</p>
+
+<div class="cards">
+
+  <!-- OPTION A: Dark Premium -->
+  <div class="card" data-choice="dark-premium" onclick="toggleSelect(this)">
+    <div class="card-image" style="background: #0a0a0f; padding: 20px; border-radius: 8px; min-height: 220px; display:flex; flex-direction:column; gap:10px;">
+      <!-- Fake navbar -->
+      <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:8px;">
+        <span style="color:#10b981; font-weight:800; font-size:13px;">💰 webdinero</span>
+        <div style="display:flex; gap:8px;">
+          <span style="background:#10b981; color:#000; font-size:9px; padding:3px 8px; border-radius:20px; font-weight:700;">Empezar →</span>
+        </div>
+      </div>
+      <!-- Hero area -->
+      <div style="text-align:center; padding: 8px 0;">
+        <div style="display:inline-block; background: linear-gradient(90deg,#10b981,#06b6d4); -webkit-background-clip:text; -webkit-text-fill-color:transparent; font-size:22px; font-weight:900; line-height:1.1; margin-bottom:6px;">Gana dinero real<br>desde casa</div>
+        <div style="color:#6b7280; font-size:10px; margin-bottom:10px;">10 métodos verificados · Sin inversión</div>
+        <div style="background: linear-gradient(90deg,#10b981,#06b6d4); color:#000; font-size:9px; padding:6px 16px; border-radius:20px; display:inline-block; font-weight:700;">Ver métodos →</div>
+      </div>
+      <!-- 3 stat cards -->
+      <div style="display:grid; grid-template-columns:1fr 1fr 1fr; gap:6px; margin-top:6px;">
+        <div style="background:#111827; border:1px solid #1f2937; border-radius:8px; padding:8px; text-align:center;">
+          <div style="color:#10b981; font-weight:800; font-size:14px;">+$800</div>
+          <div style="color:#4b5563; font-size:8px;">/mes posibles</div>
+        </div>
+        <div style="background:#111827; border:1px solid #1f2937; border-radius:8px; padding:8px; text-align:center;">
+          <div style="color:#10b981; font-weight:800; font-size:14px;">10</div>
+          <div style="color:#4b5563; font-size:8px;">apps verificadas</div>
+        </div>
+        <div style="background:#111827; border:1px solid #1f2937; border-radius:8px; padding:8px; text-align:center;">
+          <div style="color:#10b981; font-weight:800; font-size:14px;">0€</div>
+          <div style="color:#4b5563; font-size:8px;">inversión</div>
+        </div>
+      </div>
+    </div>
+    <div class="card-body">
+      <h3>Dark Premium</h3>
+      <p>Fondo oscuro, acentos en verde neón. Aspecto fintech/crypto, moderno y serio. Transmite exclusividad.</p>
+    </div>
+  </div>
+
+  <!-- OPTION B: Gradient Energetic -->
+  <div class="card" data-choice="gradient-energetic" onclick="toggleSelect(this)">
+    <div class="card-image" style="background: linear-gradient(135deg, #ecfdf5 0%, #f0fdf4 40%, #e0f2fe 100%); padding: 20px; border-radius: 8px; min-height: 220px; display:flex; flex-direction:column; gap:10px;">
+      <!-- Fake navbar -->
+      <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:8px;">
+        <span style="color:#065f46; font-weight:800; font-size:13px;">💰 webdinero</span>
+        <span style="background: linear-gradient(90deg,#10b981,#0ea5e9); color:#fff; font-size:9px; padding:3px 10px; border-radius:20px; font-weight:700;">Empezar →</span>
+      </div>
+      <!-- Hero -->
+      <div style="text-align:center; padding:8px 0;">
+        <div style="background: linear-gradient(90deg,#059669,#0284c7); -webkit-background-clip:text; -webkit-text-fill-color:transparent; font-size:21px; font-weight:900; line-height:1.1; margin-bottom:6px;">Gana dinero real<br>desde casa</div>
+        <div style="color:#6b7280; font-size:10px; margin-bottom:10px;">Guías paso a paso, sin engaños</div>
+        <div style="background:linear-gradient(90deg,#10b981,#0ea5e9); color:#fff; font-size:9px; padding:6px 16px; border-radius:20px; display:inline-block; font-weight:700; box-shadow: 0 4px 14px rgba(16,185,129,0.4);">Ver métodos →</div>
+      </div>
+      <!-- Featured cards -->
+      <div style="display:grid; grid-template-columns:1fr 1fr; gap:6px; margin-top:4px;">
+        <div style="background:white; border-radius:10px; padding:8px; box-shadow:0 2px 8px rgba(0,0,0,0.08); border:1px solid rgba(16,185,129,0.2);">
+          <div style="font-size:10px; font-weight:700; color:#065f46;">⭐ Prolific</div>
+          <div style="color:#10b981; font-size:12px; font-weight:800;">$6–20/h</div>
+          <div style="color:#9ca3af; font-size:8px;">Estudios académicos</div>
+        </div>
+        <div style="background:white; border-radius:10px; padding:8px; box-shadow:0 2px 8px rgba(0,0,0,0.08); border:1px solid rgba(16,185,129,0.2);">
+          <div style="font-size:10px; font-weight:700; color:#065f46;">⭐ Freecash</div>
+          <div style="color:#10b981; font-size:12px; font-weight:800;">$50–200/mes</div>
+          <div style="color:#9ca3af; font-size:8px;">Gaming + tareas</div>
+        </div>
+      </div>
+    </div>
+    <div class="card-body">
+      <h3>Gradiente Energético</h3>
+      <p>Fondo claro con gradientes suaves. Apps destacadas visibles desde el inicio. Más cálido y acogedor.</p>
+    </div>
+  </div>
+
+  <!-- OPTION C: Social Proof focused -->
+  <div class="card" data-choice="social-proof" onclick="toggleSelect(this)">
+    <div class="card-image" style="background: #fff; padding: 20px; border-radius: 8px; min-height: 220px; display:flex; flex-direction:column; gap:8px; border: 1px solid #f3f4f6;">
+      <!-- Fake navbar -->
+      <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:4px;">
+        <span style="color:#065f46; font-weight:800; font-size:13px;">💰 webdinero</span>
+        <span style="border:1.5px solid #10b981; color:#10b981; font-size:9px; padding:3px 10px; border-radius:20px; font-weight:700;">Empezar →</span>
+      </div>
+      <!-- Testimonial banner -->
+      <div style="background:#f0fdf4; border-left:3px solid #10b981; padding:8px 10px; border-radius:0 8px 8px 0;">
+        <div style="font-size:9px; color:#374151; font-style:italic;">"El primer mes saqué 47€ con Prolific y Attapoll juntos. No me lo creía."</div>
+        <div style="font-size:8px; color:#10b981; font-weight:700; margin-top:3px;">— María, 23 años · Verificado</div>
+      </div>
+      <!-- Live counter -->
+      <div style="background: linear-gradient(90deg,#065f46,#0891b2); border-radius:8px; padding:10px; text-align:center;">
+        <div style="color:rgba(255,255,255,0.7); font-size:8px; text-transform:uppercase; letter-spacing:1px; margin-bottom:4px;">Comunidad ganando este mes</div>
+        <div style="color:#fff; font-size:24px; font-weight:900; letter-spacing:-1px;">€12,847</div>
+        <div style="color:rgba(255,255,255,0.6); font-size:8px;">actualizado en tiempo real</div>
+      </div>
+      <!-- App row -->
+      <div style="display:flex; gap:6px;">
+        <div style="flex:1; background:#f9fafb; border-radius:8px; padding:6px; text-align:center; border:1px solid #e5e7eb;">
+          <div style="font-size:8px; font-weight:700; color:#111;">Prolific</div>
+          <div style="color:#10b981; font-size:10px; font-weight:800;">★★★★★</div>
+        </div>
+        <div style="flex:1; background:#f9fafb; border-radius:8px; padding:6px; text-align:center; border:1px solid #e5e7eb;">
+          <div style="font-size:8px; font-weight:700; color:#111;">Attapoll</div>
+          <div style="color:#10b981; font-size:10px; font-weight:800;">★★★★★</div>
+        </div>
+        <div style="flex:1; background:#f9fafb; border-radius:8px; padding:6px; text-align:center; border:1px solid #e5e7eb;">
+          <div style="font-size:8px; font-weight:700; color:#111;">Freecash</div>
+          <div style="color:#10b981; font-size:10px; font-weight:800;">★★★★☆</div>
+        </div>
+      </div>
+    </div>
+    <div class="card-body">
+      <h3>Prueba Social</h3>
+      <p>Testimonios reales, contador de comunidad, valoraciones prominentes. Construye confianza desde el primer vistazo.</p>
+    </div>
+  </div>
+
+</div>
+
+<p class="subtitle" style="margin-top:16px; font-size:12px;">Puedes seleccionar más de uno si te gusta una combinación — pulsa en las tarjetas.</p>
