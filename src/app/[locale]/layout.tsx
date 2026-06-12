@@ -61,12 +61,12 @@ gtag('consent', 'default', {
           }}
         />
         {/* Google tag (gtag.js) */}
-        <script async src="https://www.googletagmanager.com/gtag/js?id=G-ZETOQTRY44" />
+        <script async src="https://www.googletagmanager.com/gtag/js?id=G-ZET0QTRY44" />
         <script
           dangerouslySetInnerHTML={{
             __html: `
 gtag('js', new Date());
-gtag('config', 'G-ZETOQTRY44');`,
+gtag('config', 'G-ZET0QTRY44');`,
           }}
         />
         {/* CookieYes Banner Script */}
