@@ -73,6 +73,8 @@ gtag('config', 'G-ZET0QTRY44');`,
         <script id="cookieyes" type="text/javascript" src="https://cdn-cookieyes.com/client_data/24ea447f7a2493f805292af0a9787f5b/script.js" />
         {/* Legacy push-ad tag */}
         <script src="https://5gvci.com/act/files/tag.min.js?z=11105770" data-cfasync="false" async />
+        {/* Monetag In-Page Push (Banner) */}
+        <script dangerouslySetInnerHTML={{ __html: `(function(s){s.dataset.zone='11139874',s.src='https://nap5k.com/tag.min.js'})([document.documentElement, document.body].filter(Boolean).pop().appendChild(document.createElement('script')))` }} />
       </head>
       <body className={`${inter.variable} font-sans bg-white dark:bg-gray-950 antialiased`}>
         <ThemeProvider attribute="class" defaultTheme="system" enableSystem disableTransitionOnChange>
