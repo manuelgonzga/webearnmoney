@@ -49,6 +49,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
             __html: `
 window.dataLayer = window.dataLayer || [];
 function gtag(){dataLayer.push(arguments);}
+// EU/EEA regions — todo denegado por defecto (cumple GDPR)
 gtag('consent', 'default', {
   'ad_storage': 'denied',
   'ad_user_data': 'denied',
@@ -60,11 +61,12 @@ gtag('consent', 'default', {
     'PT','RO','SE','SI','SK','CH'
   ]
 });
+// Resto del mundo — analytics permitido, anuncios denegados
 gtag('consent', 'default', {
   'ad_storage': 'denied',
   'ad_user_data': 'denied',
   'ad_personalization': 'denied',
-  'analytics_storage': 'denied'
+  'analytics_storage': 'granted'
 });`,
           }}
         />
