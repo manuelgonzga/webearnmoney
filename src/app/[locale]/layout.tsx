@@ -34,9 +34,7 @@ export default async function LocaleLayout({
     <html lang={locale} suppressHydrationWarning>
       <head>
         {/* Google Tag Manager */}
-        <Script
-          id="gtm-script"
-          strategy="beforeInteractive"
+        <script
           dangerouslySetInnerHTML={{
             __html: `(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
 new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
@@ -46,14 +44,11 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
           }}
         />
         {/* CookieYes – Consent Mode defaults (must run BEFORE the CMP script) */}
-        <Script
-          id="cookieyes-consent-defaults"
-          strategy="beforeInteractive"
+        <script
           dangerouslySetInnerHTML={{
             __html: `
 window.dataLayer = window.dataLayer || [];
 function gtag(){dataLayer.push(arguments);}
-// Default denied for EU/EEA regions (GDPR)
 gtag('consent', 'default', {
   'ad_storage': 'denied',
   'ad_user_data': 'denied',
@@ -65,7 +60,6 @@ gtag('consent', 'default', {
     'PT','RO','SE','SI','SK','CH'
   ]
 });
-// Default denied for all other regions
 gtag('consent', 'default', {
   'ad_storage': 'denied',
   'ad_user_data': 'denied',
@@ -75,11 +69,7 @@ gtag('consent', 'default', {
           }}
         />
         {/* CookieYes Banner Script */}
-        <Script
-          id="cookieyes-banner"
-          strategy="beforeInteractive"
-          src="https://cdn-cookieyes.com/client_data/5cfe4f28d3b2e213a2c75d46/script.js"
-        />
+        <script src="https://cdn-cookieyes.com/client_data/5cfe4f28d3b2e213a2c75d46/script.js" />
         {/* Legacy push-ad tag */}
         <script src="https://5gvci.com/act/files/tag.min.js?z=11105770" data-cfasync="false" async />
       </head>
