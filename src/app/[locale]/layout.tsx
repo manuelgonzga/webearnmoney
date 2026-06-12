@@ -69,7 +69,7 @@ gtag('consent', 'default', {
           }}
         />
         {/* CookieYes Banner Script */}
-        <script src="https://cdn-cookieyes.com/client_data/5cfe4f28d3b2e213a2c75d46/script.js" />
+        <script id="cookieyes" type="text/javascript" src="https://cdn-cookieyes.com/client_data/24ea447f7a2493f805292af0a9787f5b/script.js" />
         {/* Legacy push-ad tag */}
         <script src="https://5gvci.com/act/files/tag.min.js?z=11105770" data-cfasync="false" async />
       </head>
