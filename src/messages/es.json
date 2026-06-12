@@ -111,6 +111,11 @@
             "title": "Venta de fotos",
             "description": "Si tienes buena cámara o sabes crear imágenes digitales con herramientas de diseño o inteligencia artificial, puedes venderlas como recursos de stock en las principales plataformas del mundo. Cada descarga te genera una comisión automática y tus archivos siguen trabajando por ti aunque no estés activo.",
             "tip": "Sube contenido con regularidad y usa etiquetas descriptivas y concretas para que te encuentren antes. Cuantos más archivos tengas subidos, mayor es tu ingreso pasivo mensual acumulado."
+        },
+        "webTesting": {
+            "title": "Tester web",
+            "description": "Cobra por navegar webs y apps como un usuario real y dar tu opinión. Las empresas necesitan saber si sus productos son fáciles de usar antes de lanzarlos, y pagan bien por ese feedback. Sin conocimientos técnicos: solo necesitas un ordenador, auriculares y ser capaz de expresar lo que piensas mientras navegas.",
+            "tip": "UserTesting es el mejor punto de entrada: los tests son cortos y fáciles de hacer. Test IO paga más pero requiere un enfoque más metódico para encontrar bugs. Con las dos activas tendrás más oportunidades de trabajo y podrás ir especializándote en el tipo de testing que mejor se te da."
         }
     },
     "apps": {
@@ -201,6 +206,14 @@
         "adobestock": {
             "description": "Vende tus fotos, ilustraciones y vídeos a creativos, diseñadores y empresas de todo el mundo. Al estar dentro del ecosistema Adobe, tu contenido llega a una base de compradores mucho mayor. Cobras una comisión por cada descarga y tus archivos generan ingresos pasivos de forma continua.",
             "bonus": "acceso directo y seguro al portal de creadores de Adobe."
+        },
+        "usertesting": {
+            "description": "Plataforma líder de pruebas de usabilidad donde empresas como Google, Microsoft o Amazon pagan por ver cómo usuarios reales navegan sus webs y apps. Cada test dura entre 15 y 20 minutos: navegas, realizas tareas y vas comentando en voz alta lo que piensas. Sin conocimientos técnicos, solo tu opinión honesta.",
+            "bonus": "acceso directo al formulario de registro para empezar a recibir tests cuanto antes."
+        },
+        "testio": {
+            "description": "Plataforma profesional de testing donde empresas de software pagan a testers freelance por encontrar bugs y evaluar la calidad de sus productos antes del lanzamiento. Puedes especializarte en testing exploratorio, funcional o de regresión. Cuanto más metódico seas y más bugs válidos reportes, mayores serán tus ingresos.",
+            "bonus": "acceso inmediato al panel de testers para empezar a recibir misiones de testing."
         }
     },
     "tags": {

@@ -493,6 +493,49 @@ export const comparisons: Comparison[] = [
     },
   },
 
+  /* ── WEB TESTING: UserTesting (4★) vs Test IO (5★) ── */
+  {
+    slug: 'usertesting-vs-testio',
+    app1Slug: 'usertesting',
+    app2Slug: 'testio',
+    es: {
+      title: 'UserTesting vs Test IO: ¿cuál es mejor para ganar dinero probando webs?',
+      intro: 'UserTesting y Test IO son las dos plataformas de testing más reconocidas, pero con enfoques muy distintos. UserTesting se centra en pruebas de usabilidad grabadas donde narras tu experiencia navegando; Test IO es una plataforma de QA profesional donde buscas bugs concretos en software real. La primera es más fácil de empezar; la segunda paga más pero exige más rigor técnico.',
+      criteria: [
+        { label: 'Facilidad para empezar', app1: 'Solo necesitas superar un test de práctica grabado. Sin conocimientos técnicos.', app2: 'Requiere entender cómo documentar bugs y familiarizarse con los criterios de aceptación.', winner: 'app1' },
+        { label: 'Pago por test o por bug', app1: '$10 por test de 20 minutos. Entrevistas en vivo desde $30 hasta $120.', app2: 'Entre $5 y $30 por bug válido aceptado según severidad. Sin techo claro.', winner: 'app2' },
+        { label: 'Potencial de ingresos mensual', app1: 'Variable: depende de cuántos tests lleguen a tu perfil. Media de $30–$100 al mes.', app2: 'Mayor potencial para testers activos y con buena reputación: $50–$250 al mes.', winner: 'app2' },
+        { label: 'Regularidad del trabajo', app1: 'Tests irregulares: algunos meses hay muchos, otros pocos. Depende del perfil demográfico.', app2: 'Ciclos de testing con demanda variable, pero más constante para testers con buena puntuación.', winner: 'tie' },
+        { label: 'Conocimientos necesarios', app1: 'Ninguno. Solo hay que navegar y hablar.', app2: 'Capacidad de análisis, atención al detalle y saber documentar errores con precisión.', winner: 'app1' },
+        { label: 'Velocidad de pago', app1: 'Pago por PayPal a los 7 días de completar cada test.', app2: 'Pago mensual por PayPal o transferencia bancaria.', winner: 'app1' },
+        { label: 'Crecimiento con el tiempo', app1: 'Poco margen: el pago por test es fijo y no escala con la experiencia.', app2: 'Gran margen: más reputación implica misiones más exclusivas y mejor pagadas.', winner: 'app2' },
+        { label: 'Variedad de plataformas a probar', app1: 'Webs, apps móviles y prototipos. El tipo de producto lo elige la empresa, no tú.', app2: 'Webs, apps iOS y Android, software de escritorio. Tú eliges las misiones según tus dispositivos.', winner: 'app2' },
+        { label: 'Compatibilidad con otros ingresos', app1: 'Compatible con cualquier otra plataforma o trabajo.', app2: 'Compatible con cualquier otra plataforma o trabajo.', winner: 'tie' },
+      ],
+      verdict: 'Test IO gana en potencial de ingresos y crecimiento a largo plazo para quienes se toman el testing en serio. UserTesting es la mejor opción para empezar sin ningún conocimiento previo y recibir dinero rápido. La estrategia ideal es usar UserTesting para ganar desde el primer día y desarrollar Test IO en paralelo para ir aumentando los ingresos conforme se adquiere experiencia.',
+      bestFor1: 'Quien quiere empezar a ganar dinero desde el primer día sin ningún conocimiento técnico previo.',
+      bestFor2: 'Quien tiene capacidad analítica, paciencia para aprender y quiere maximizar ingresos a medio plazo.',
+    },
+    en: {
+      title: 'UserTesting vs Test IO: which is better for earning money testing websites?',
+      intro: 'UserTesting and Test IO are the two most recognised testing platforms, but with very different approaches. UserTesting focuses on recorded usability tests where you narrate your experience as you browse; Test IO is a professional QA platform where you find specific bugs in real software. The first is easier to get started with; the second pays more but demands more technical rigour.',
+      criteria: [
+        { label: 'Ease of getting started', app1: 'You only need to pass a recorded practice test. No technical knowledge required.', app2: 'You need to understand how to document bugs and get familiar with acceptance criteria.', winner: 'app1' },
+        { label: 'Pay per test or bug', app1: '$10 per 20-minute test. Live interviews from $30 to $120.', app2: 'Between $5 and $30 per valid accepted bug depending on severity. No hard ceiling.', winner: 'app2' },
+        { label: 'Monthly earnings potential', app1: 'Variable: depends on how many tests reach your profile. Average $30–$100 per month.', app2: 'Higher potential for active testers with strong reputations: $50–$250 per month.', winner: 'app2' },
+        { label: 'Work regularity', app1: 'Irregular tests: some months have many, others few. Depends on your demographic profile.', app2: 'Testing cycles with variable demand, but more consistent for well-rated testers.', winner: 'tie' },
+        { label: 'Skills required', app1: 'None. You just need to browse and narrate.', app2: 'Analytical thinking, attention to detail, and the ability to document bugs precisely.', winner: 'app1' },
+        { label: 'Payment speed', app1: 'PayPal payment 7 days after completing each test.', app2: 'Monthly payment via PayPal or bank transfer.', winner: 'app1' },
+        { label: 'Growth over time', app1: 'Limited upside: pay per test is fixed and does not scale with experience.', app2: 'Strong upside: more reputation means more exclusive and better-paid missions.', winner: 'app2' },
+        { label: 'Platform variety', app1: 'Websites, mobile apps, and prototypes. The type of product is chosen by the company, not you.', app2: 'Websites, iOS and Android apps, desktop software. You choose missions based on your own devices.', winner: 'app2' },
+        { label: 'Compatibility with other income', app1: 'Compatible with any other platform or job.', app2: 'Compatible with any other platform or job.', winner: 'tie' },
+      ],
+      verdict: 'Test IO wins on earning potential and long-term growth for those who take testing seriously. UserTesting is the best option to start earning with zero prior knowledge and receive payment quickly. The ideal strategy is to use UserTesting to earn from day one while developing Test IO in parallel to grow income as experience builds.',
+      bestFor1: 'Anyone who wants to start earning from day one without any prior technical knowledge.',
+      bestFor2: 'Anyone with analytical ability, patience to learn, and a goal to maximise income over the medium term.',
+    },
+  },
+
 ];
 
 export function getComparison(slug: string): Comparison | undefined {

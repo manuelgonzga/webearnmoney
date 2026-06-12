@@ -124,6 +124,7 @@ const LANGUAGES_ICON = <svg xmlns="http://www.w3.org/2000/svg" width="18" height
 const CASHBACK_ICON = <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round"><circle cx="12" cy="12" r="10"/><path d="M15 9l-6 6"/><circle cx="9.5" cy="9.5" r="1.5" fill="currentColor" stroke="none"/><circle cx="14.5" cy="14.5" r="1.5" fill="currentColor" stroke="none"/></svg>;
 const FREELANCE_ICON = <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round"><rect x="2" y="7" width="20" height="14" rx="2"/><path d="M16 7V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v2"/></svg>;
 const FINTECH_ICON = <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round"><polyline points="22 7 13.5 15.5 8.5 10.5 2 17"/><polyline points="16 7 22 7 22 13"/></svg>;
+const WEBTESTING_ICON = <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round"><rect x="2" y="3" width="20" height="14" rx="2"/><path d="M8 21h8"/><path d="M12 17v4"/><path d="M9 10l2 2 4-4"/></svg>;
 
 function ProfileCard({
   title, tags, lines,
@@ -208,7 +209,7 @@ export default async function StartGuidePage() {
                 <LayerBadge label="Capa 1 · Completamente pasivo" color="green" />
               </div>
               <p className="text-sm text-gray-600 dark:text-gray-400 leading-relaxed">
-                Métodos que funcionan solos una vez configurados. No hay que hacer nada más. <strong className="text-gray-700 dark:text-gray-300">WiFi compartido</strong> (Honeygain, Pawns.app), <strong className="text-gray-700 dark:text-gray-300">cashback en compras</strong> (TopCashback, iGraal) y <strong className="text-gray-700 dark:text-gray-300">cripto con staking</strong> (Binance, Coinbase). Son los primeros que hay que activar.
+                Métodos que funcionan solos o que aprovechan tiempo que ya pierdes sin hacer nada. <strong className="text-gray-700 dark:text-gray-300">WiFi compartido</strong> (Honeygain, Pawns.app), <strong className="text-gray-700 dark:text-gray-300">cashback en compras</strong> (TopCashback, iGraal), <strong className="text-gray-700 dark:text-gray-300">cripto con staking</strong> (Binance, Coinbase) y <strong className="text-gray-700 dark:text-gray-300">encuestas en ratos libres</strong> (Attapoll, Swagbucks) — mientras vas en el metro, ves una serie o esperas en cualquier sitio. Son los primeros que hay que activar.
               </p>
             </div>
             <div className="rounded-xl border border-gray-200 dark:border-gray-800 bg-white dark:bg-gray-900 p-5">
@@ -216,7 +217,7 @@ export default async function StartGuidePage() {
                 <LayerBadge label="Capa 2 · Activo ligero" color="blue" />
               </div>
               <p className="text-sm text-gray-600 dark:text-gray-400 leading-relaxed">
-                Métodos que requieren pequeñas acciones cotidianas, sin compromisos de tiempo fijos. <strong className="text-gray-700 dark:text-gray-300">Encuestas</strong> (Attapoll, Swagbucks), <strong className="text-gray-700 dark:text-gray-300">microtareas</strong> (Clickworker, SproutGigs), <strong className="text-gray-700 dark:text-gray-300">juegos</strong> (Gemsloot, Freecash) y <strong className="text-gray-700 dark:text-gray-300">estudios de investigación</strong> (Prolific, Respondent). Los haces cuando tienes un rato y los dejas cuando no.
+                Métodos que requieren pequeñas acciones con un mínimo de atención, sin compromisos de tiempo fijos. <strong className="text-gray-700 dark:text-gray-300">Microtareas</strong> (Clickworker, SproutGigs), <strong className="text-gray-700 dark:text-gray-300">juegos</strong> (Gemsloot, Freecash), <strong className="text-gray-700 dark:text-gray-300">estudios de investigación</strong> (Prolific, Respondent) y <strong className="text-gray-700 dark:text-gray-300">tester web</strong> (UserTesting, Test IO). Los haces cuando tienes un rato y los dejas cuando no.
               </p>
             </div>
             <div className="rounded-xl border border-gray-200 dark:border-gray-800 bg-white dark:bg-gray-900 p-5">
@@ -276,6 +277,7 @@ export default async function StartGuidePage() {
               'Si tienes perfil técnico (programación, matemáticas, redacción avanzada), lee la guía de Outlier o Mercor. La paga por hora es notablemente superior a cualquier otra categoría.',
               'Si tienes habilidades digitales (diseño, código, marketing, redacción), considera abrir un perfil en Fiverr o Upwork. Los primeros clientes tardan en llegar pero la curva de ingresos no tiene techo.',
               'Si te interesa la investigación, activa una cuenta en Prolific y Respondent. Un vistazo diario de 2 minutos es suficiente para no perder las oportunidades cuando aparecen.',
+              'Si eres observador y te gusta dar opiniones detalladas, prueba UserTesting: supera el test de práctica y empieza a recibir tests de webs reales a $10 cada uno. Si quieres ir más lejos, Test IO paga más por encontrar bugs de forma sistemática.',
             ].map((item, i) => (
               <li key={i} className="flex gap-2 text-sm text-gray-600 dark:text-gray-400">
                 <span className="flex items-center justify-center w-5 h-5 rounded-full bg-emerald-100 dark:bg-emerald-900/40 text-emerald-600 dark:text-emerald-400 text-xs font-bold shrink-0 mt-0.5">{i + 1}</span>
@@ -328,19 +330,19 @@ export default async function StartGuidePage() {
               cta="Ver guías"
               href={`/${locale}/ahorro-e-inversion`}
             />
+            <CategoryCard
+              icon={SURVEY_ICON}
+              title="Encuestas en ratos libres"
+              effort="Metro, series, esperas · sin esfuerzo real"
+              earning="$30 a $90/mes"
+              desc="Instala la app y responde cuando el móvil ya está en tu mano sin hacer nada: en el metro, viendo una serie, esperando en cualquier sitio. Sin agenda, sin obligación: si no hay encuestas, no hay encuestas."
+              cta="Ver guías"
+              href={`/${locale}/encuestas-remuneradas`}
+            />
           </div>
 
           <p className="text-xs font-bold uppercase tracking-widest text-blue-600 dark:text-blue-400 mb-3">Capa 2 · Activo ligero</p>
           <div className="grid grid-cols-1 sm:grid-cols-2 gap-4 mb-8">
-            <CategoryCard
-              icon={SURVEY_ICON}
-              title="Encuestas en el móvil"
-              effort="Ratos muertos · 20–30 min/día"
-              earning="$30 a $90/mes"
-              desc="La mejor combinación para el día a día. Siempre 1 o 2 apps en el móvil para responder cuando estás esperando o en el transporte. Sin obsesionarse: si no hay encuestas, no hay encuestas."
-              cta="Ver guías"
-              href={`/${locale}/encuestas-remuneradas`}
-            />
             <CategoryCard
               icon={MICROTASKS_ICON}
               title="Microtareas online"
@@ -367,6 +369,15 @@ export default async function StartGuidePage() {
               desc="2 minutos de vistazo al día. Cuando aparece un estudio que encaja, la paga por hora es muy superior a cualquier encuesta. Requiere perfil completo y paciencia."
               cta="Ver guías"
               href={`/${locale}/estudios-de-investigacion`}
+            />
+            <CategoryCard
+              icon={WEBTESTING_ICON}
+              title="Tester web"
+              effort="Por sesión · sin horario fijo"
+              earning="$10 a $100/mes"
+              desc="Navega webs y apps como usuario real y narra lo que piensas en voz alta. UserTesting paga $10 por test de 20 minutos. Test IO paga por bugs encontrados y tiene más potencial para quien se implica."
+              cta="Ver guías"
+              href={`/${locale}/pruebas-de-usabilidad`}
             />
           </div>
 
@@ -497,6 +508,16 @@ export default async function StartGuidePage() {
                 'Honeygain + Pawns.app para el mínimo ingreso activo posible',
               ]}
             />
+            <ProfileCard
+              title="Eres observador y te fijas en los detalles"
+              tags={['Tester web', 'Encuestas', 'WiFi pasivo']}
+              lines={[
+                'UserTesting como punto de entrada: supera el test de práctica y ya empiezas a recibir tests',
+                'Test IO para cuando quieras más ingresos: busca bugs de forma sistemática y cobra por los válidos',
+                'Attapoll en el móvil para complementar con encuestas en ratos muertos',
+                'WiFi pasivo y cashback de fondo como base sin esfuerzo',
+              ]}
+            />
           </div>
 
           {/* Lo que dice la comunidad */}
@@ -552,6 +573,14 @@ export default async function StartGuidePage() {
           <CommunityQuote
             text="Lo que me funcionó fue empezar solo con el WiFi pasivo el primer mes. Sin hacer nada más. Cuando vi que el dinero se acumulaba solo, me animé a probar las encuestas. Así es como se empieza."
             source="Usuario de r/passive_income"
+          />
+          <CommunityQuote
+            text="UserTesting me sorprendió. El test de práctica es fácil si hablas con naturalidad mientras navegas. Desde entonces hago 3 o 4 tests a la semana cuando me avisan. Son 20 minutos y $10 cada vez."
+            source="Usuario de r/beermoney"
+          />
+          <CommunityQuote
+            text="Test IO requiere más paciencia que UserTesting pero los meses buenos triplico lo que gano con encuestas. La clave es aprender a documentar bien los bugs desde el principio."
+            source="Usuario de r/WorkOnline"
           />
 
           <div className="mt-12 text-center">
@@ -612,7 +641,7 @@ export default async function StartGuidePage() {
               <LayerBadge label="Layer 1 · Fully passive" color="green" />
             </div>
             <p className="text-sm text-gray-600 dark:text-gray-400 leading-relaxed">
-              Methods that run on their own once set up. Nothing else to do. <strong className="text-gray-700 dark:text-gray-300">Bandwidth sharing</strong> (Honeygain, Pawns.app), <strong className="text-gray-700 dark:text-gray-300">cashback on purchases</strong> (TopCashback, iGraal), and <strong className="text-gray-700 dark:text-gray-300">crypto staking</strong> (Binance, Coinbase). These are the first ones to activate.
+              Methods that run on their own or make use of time you were already wasting. <strong className="text-gray-700 dark:text-gray-300">Bandwidth sharing</strong> (Honeygain, Pawns.app), <strong className="text-gray-700 dark:text-gray-300">cashback on purchases</strong> (TopCashback, iGraal), <strong className="text-gray-700 dark:text-gray-300">crypto staking</strong> (Binance, Coinbase), and <strong className="text-gray-700 dark:text-gray-300">surveys during idle moments</strong> (Attapoll, Swagbucks) — on the commute, watching a series, waiting anywhere. These are the first ones to activate.
             </p>
           </div>
           <div className="rounded-xl border border-gray-200 dark:border-gray-800 bg-white dark:bg-gray-900 p-5">
@@ -620,7 +649,7 @@ export default async function StartGuidePage() {
               <LayerBadge label="Layer 2 · Light active" color="blue" />
             </div>
             <p className="text-sm text-gray-600 dark:text-gray-400 leading-relaxed">
-              Methods that require small daily actions with no fixed time commitment. <strong className="text-gray-700 dark:text-gray-300">Surveys</strong> (Attapoll, Swagbucks), <strong className="text-gray-700 dark:text-gray-300">microtasks</strong> (Clickworker, SproutGigs), <strong className="text-gray-700 dark:text-gray-300">gaming</strong> (Gemsloot, Freecash), and <strong className="text-gray-700 dark:text-gray-300">research studies</strong> (Prolific, Respondent). You do them when you have a moment and skip them when you do not.
+              Methods that require small actions with a minimum of attention, and no fixed time commitment. <strong className="text-gray-700 dark:text-gray-300">Microtasks</strong> (Clickworker, SproutGigs), <strong className="text-gray-700 dark:text-gray-300">gaming</strong> (Gemsloot, Freecash), <strong className="text-gray-700 dark:text-gray-300">research studies</strong> (Prolific, Respondent), and <strong className="text-gray-700 dark:text-gray-300">web testing</strong> (UserTesting, Test IO). You do them when you have a moment and skip them when you do not.
             </p>
           </div>
           <div className="rounded-xl border border-gray-200 dark:border-gray-800 bg-white dark:bg-gray-900 p-5">
@@ -679,6 +708,7 @@ export default async function StartGuidePage() {
             'If you have a technical background (coding, maths, advanced writing), read the Outlier or Mercor guide. The hourly rate is noticeably above any other category.',
             'If you have digital skills (design, code, marketing, writing), consider opening a profile on Fiverr or Upwork. The first clients take a while to come, but the income curve has no ceiling.',
             'If research interests you, activate an account on Prolific and Respondent. A 2-minute daily check is enough to catch opportunities when they come up.',
+            'If you are observant and like giving detailed feedback, try UserTesting: pass the practice test and start receiving real website tests at $10 each. If you want to go further, Test IO pays more for finding bugs systematically.',
           ].map((item, i) => (
             <li key={i} className="flex gap-2 text-sm text-gray-600 dark:text-gray-400">
               <span className="flex items-center justify-center w-5 h-5 rounded-full bg-emerald-100 dark:bg-emerald-900/40 text-emerald-600 dark:text-emerald-400 text-xs font-bold shrink-0 mt-0.5">{i + 1}</span>
@@ -730,19 +760,19 @@ export default async function StartGuidePage() {
             cta="View guides"
             href={`/${locale}/savings-and-investing`}
           />
+          <CategoryCard
+            icon={SURVEY_ICON}
+            title="Surveys during idle time"
+            effort="Commute, series, waiting · no real effort"
+            earning="$30 to $90/mo"
+            desc="Install the app and answer when your phone is already in your hand with nothing to do: on the commute, watching a series, waiting anywhere. No schedule, no obligation — if there are no surveys, there are no surveys."
+            cta="View guides"
+            href={`/${locale}/paid-surveys`}
+          />
         </div>
 
         <p className="text-xs font-bold uppercase tracking-widest text-blue-600 dark:text-blue-400 mb-3">Layer 2 · Light active</p>
         <div className="grid grid-cols-1 sm:grid-cols-2 gap-4 mb-8">
-          <CategoryCard
-            icon={SURVEY_ICON}
-            title="Mobile surveys"
-            effort="Idle moments · 20–30 min/day"
-            earning="$30 to $90/mo"
-            desc="The best everyday fit. Keep 1 or 2 apps on your phone and answer surveys while waiting or commuting. No obsessing — if there are no surveys, there are no surveys."
-            cta="View guides"
-            href={`/${locale}/paid-surveys`}
-          />
           <CategoryCard
             icon={MICROTASKS_ICON}
             title="Online microtasks"
@@ -769,6 +799,15 @@ export default async function StartGuidePage() {
             desc="A 2-minute daily check. When a matching study comes up, the hourly rate is well above any survey. Requires a complete profile and patience."
             cta="View guides"
             href={`/${locale}/research-studies`}
+          />
+          <CategoryCard
+            icon={WEBTESTING_ICON}
+            title="Web testing"
+            effort="Per session · no fixed schedule"
+            earning="$10 to $100/mo"
+            desc="Browse websites and apps as a real user and narrate your thoughts out loud. UserTesting pays $10 per 20-minute test. Test IO pays per bug found and has higher potential for those who go deep."
+            cta="View guides"
+            href={`/${locale}/usability-testing`}
           />
         </div>
 
@@ -898,6 +937,16 @@ export default async function StartGuidePage() {
               'Honeygain + Pawns.app for the minimum active income possible',
             ]}
           />
+          <ProfileCard
+            title="You are observant and detail-oriented"
+            tags={['Web testing', 'Surveys', 'Passive WiFi']}
+            lines={[
+              'UserTesting as the entry point: pass the practice test and start receiving tests straight away',
+              'Test IO for higher earnings: find bugs systematically and get paid per valid report',
+              'Attapoll on your phone to complement with surveys during idle moments',
+              'Passive WiFi and cashback running in the background as the effortless base',
+            ]}
+          />
         </div>
 
         <SectionTitle>What the community says</SectionTitle>
@@ -948,6 +997,14 @@ export default async function StartGuidePage() {
         <CommunityQuote
           text="What worked for me was starting with just the passive WiFi apps for the first month. Nothing else. When I saw the money building up on its own, I felt motivated to try surveys. That is how you ease into it."
           source="r/passive_income user"
+        />
+        <CommunityQuote
+          text="UserTesting surprised me. The practice test is easy if you talk naturally while browsing. I now do 3 or 4 tests a week whenever I get a notification. Twenty minutes and $10 each time."
+          source="r/beermoney user"
+        />
+        <CommunityQuote
+          text="Test IO takes more patience than UserTesting but in good months I triple what I make from surveys. The key is learning to document bugs properly from the start."
+          source="r/WorkOnline user"
         />
 
         <div className="mt-12 text-center">

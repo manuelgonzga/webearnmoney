@@ -1286,6 +1286,120 @@ export const guides: AppGuides = {
       ctaText: 'Get started on SproutGigs',
     },
   },
+
+  usertesting: {
+    es: {
+      tagline: 'Cobra por navegar webs y apps como usuario real y decir lo que piensas',
+      intro: 'UserTesting es la plataforma líder mundial de pruebas de usabilidad. Las empresas más grandes del planeta pagan para ver cómo usuarios reales interactúan con sus webs, apps y prototipos antes de lanzarlos al público. Tu trabajo es navegar, completar tareas concretas y narrar en voz alta lo que vas pensando y sintiendo. Sin conocimientos técnicos: solo necesitas expresarte con claridad. Cada test dura entre 15 y 20 minutos y paga $10 de media.',
+      steps: [
+        { title: 'Regístrate y completa el test de práctica', text: 'Accede a usertesting.com y crea tu cuenta gratuita. Antes de recibir tests reales tendrás que hacer un test de práctica que evalúa tu capacidad de hablar mientras navegas. Es el único requisito de entrada: si superas esta prueba ya puedes empezar a recibir oportunidades reales.' },
+        { title: 'Rellena tu perfil demográfico con exactitud', text: 'UserTesting asigna tests en función de tu perfil: edad, género, país, nivel de ingresos, ocupación, dispositivos que usas y hábitos de compra. Cuanto más detallado y preciso sea tu perfil, mejor encajarás en los filtros de las empresas. No inventes datos: las empresas buscan perfiles reales y concretos.' },
+        { title: 'Prepara el equipo necesario', text: 'Para tests en escritorio necesitas un ordenador con micrófono y una conexión estable. Para tests móviles necesitas instalar la app de UserTesting en tu teléfono. Algunos tests también requieren cámara web para grabar tu cara mientras navegas, así que tener una mejora las oportunidades que recibirás.' },
+        { title: 'Acepta los tests rápido cuando lleguen', text: 'Las notificaciones de tests llegan a muchos usuarios a la vez. Los primeros en aceptar son los que consiguen el test. Activa las notificaciones por email y por la app para no perder ninguna oportunidad. La rapidez importa más de lo que parece.' },
+        { title: 'Habla durante todo el test sin parar', text: 'El principal error de los nuevos testers es quedarse en silencio mientras navegan. Las empresas pagan por escuchar tus pensamientos: di lo que ves, lo que esperas, lo que te confunde y lo que harías distinto. Un tester que verbaliza bien recibe más invitaciones a tests exclusivos con mayor pago.' },
+        { title: 'Cobra por PayPal a los 7 días', text: 'Cada test completado y aprobado se paga a los 7 días directamente a tu cuenta de PayPal. El pago estándar es de $10 por test de 20 minutos. Las entrevistas en vivo o los tests de mayor duración pueden pagar entre $30 y $120.' },
+      ],
+      pros: [
+        'Sin conocimientos técnicos: solo hay que navegar y hablar',
+        '$10 por cada test de 20 minutos, con tests de mayor pago disponibles',
+        'Pagos seguros por PayPal a los 7 días de completar',
+        'Plataforma consolidada usada por las mayores empresas del mundo',
+        'Acceso a entrevistas en vivo con pagos de entre $30 y $120',
+      ],
+      cons: [
+        'El número de tests disponibles es irregular y depende de tu perfil demográfico',
+        'La competencia para aceptar tests es alta: hay que reaccionar rápido',
+        'Los tests rechazados o de baja calidad no se pagan',
+        'Los ingresos no son estables: pueden variar mucho de un mes a otro',
+      ],
+      tips: 'La clave para recibir más tests es hablar mucho y con detalle durante cada sesión. UserTesting valora a los testers que verbalizan bien: si tu primera tanda de tests recibe buenas valoraciones internas, el sistema te enviará más oportunidades. Evita los silencios, la monotonía y las respuestas genéricas. Actúa como si le estuvieras explicando la web a alguien que no puede verla: ese es el nivel de detalle que más valoran las empresas.',
+      ctaText: 'Registrarse en UserTesting',
+    },
+    en: {
+      tagline: 'Get paid to browse websites and apps as a real user and share what you think',
+      intro: 'UserTesting is the world\'s leading usability testing platform. The biggest companies on the planet pay to watch real users interact with their websites, apps, and prototypes before launching them publicly. Your job is to navigate, complete specific tasks, and narrate out loud what you are thinking and feeling as you go. No technical knowledge needed — you just need to express yourself clearly. Each test lasts 15 to 20 minutes and pays $10 on average.',
+      steps: [
+        { title: 'Sign up and complete the practice test', text: 'Go to usertesting.com and create your free account. Before receiving real tests you will need to complete a practice test that evaluates your ability to speak while navigating. This is the only entry requirement: if you pass this test you can start receiving real opportunities.' },
+        { title: 'Fill in your demographic profile accurately', text: 'UserTesting assigns tests based on your profile: age, gender, country, income level, occupation, devices you use, and shopping habits. The more detailed and accurate your profile, the better you will match the filters companies set. Do not fabricate data — companies are looking for real, specific profiles.' },
+        { title: 'Set up the required equipment', text: 'For desktop tests you need a computer with a microphone and a stable connection. For mobile tests you need to install the UserTesting app on your phone. Some tests also require a webcam to record your face while navigating, so having one increases the opportunities you will receive.' },
+        { title: 'Accept tests quickly when they arrive', text: 'Test notifications go out to many users at once. The first to accept get the test. Enable email and in-app notifications so you do not miss any opportunity. Speed matters more than most people expect.' },
+        { title: 'Talk throughout the entire test without stopping', text: 'The main mistake new testers make is going silent while navigating. Companies pay to hear your thoughts: say what you see, what you expect, what confuses you, and what you would do differently. A tester who verbalises well receives more invitations to exclusive tests with higher pay.' },
+        { title: 'Get paid via PayPal after 7 days', text: 'Each completed and approved test is paid 7 days later directly to your PayPal account. The standard rate is $10 for a 20-minute test. Live interviews or longer tests can pay between $30 and $120.' },
+      ],
+      pros: [
+        'No technical knowledge needed: just browse and talk',
+        '$10 per 20-minute test, with higher-paying tests available',
+        'Secure PayPal payments 7 days after completing',
+        'Established platform used by the world\'s largest companies',
+        'Access to live interviews paying between $30 and $120',
+      ],
+      cons: [
+        'Test availability is irregular and depends on your demographic profile',
+        'Competition to accept tests is high: you need to react quickly',
+        'Rejected or low-quality tests are not paid',
+        'Income is not stable: it can vary significantly month to month',
+      ],
+      tips: 'The key to receiving more tests is talking a lot and in detail during each session. UserTesting values testers who verbalise well — if your first batch of tests gets good internal ratings, the system will send you more opportunities. Avoid silences, monotone delivery, and generic answers. Act as if you are explaining the website to someone who cannot see it: that is the level of detail companies value most.',
+      ctaText: 'Sign up on UserTesting',
+    },
+  },
+
+  testio: {
+    es: {
+      tagline: 'Encuentra bugs en software real y cobra como tester freelance profesional',
+      intro: 'Test IO es una plataforma de testing profesional que conecta a empresas de software con testers freelance de todo el mundo. Las empresas publican misiones de testing para probar webs, apps móviles y software antes de cada lanzamiento o actualización. Tu trabajo es ejecutar casos de prueba definidos o realizar testing exploratorio libre para detectar errores reales. Cuantos más bugs válidos encuentres y mejor los documentes, mayores serán tus ingresos y más misiones de alta prioridad recibirás.',
+      steps: [
+        { title: 'Regístrate y completa el proceso de incorporación', text: 'Accede a test.io y crea tu cuenta como tester freelance. El proceso incluye una formación inicial sobre cómo documentar bugs correctamente y cómo evaluar la severidad de los errores. Dedica tiempo a este módulo: la calidad de tus reportes desde el principio determina la velocidad a la que asciendes en la plataforma.' },
+        { title: 'Configura tus dispositivos de prueba', text: 'Test IO paga más a quienes tienen más dispositivos disponibles: navegadores distintos, sistemas operativos diferentes, móviles Android e iOS, tablets. Indica en tu perfil todos los dispositivos y sistemas operativos que tienes acceso a: cada uno amplía el tipo de misiones que puedes recibir.' },
+        { title: 'Acepta misiones y lee el brief con atención', text: 'Cada misión incluye un brief con el alcance del test, las funciones a probar y los criterios de aceptación. Léelo completo antes de empezar. Muchos testers nuevos fallan porque reportan bugs fuera del alcance o ya conocidos, lo que reduce su puntuación interna.' },
+        { title: 'Documenta cada bug con precisión y detalle', text: 'Un bug mal documentado es un bug no pagado. Cada reporte debe incluir: pasos exactos para reproducirlo, resultado esperado, resultado real, capturas de pantalla o vídeo y nivel de severidad. Cuanto más claro y reproducible sea el reporte, más probabilidades tiene de ser aceptado y pagado.' },
+        { title: 'Realiza también el testing exploratorio', text: 'Además de los casos de prueba definidos, Test IO valora el testing exploratorio: probar el producto de forma libre buscando errores inesperados. Este tipo de testing es el que mejor paga porque requiere experiencia y criterio. Con el tiempo aprendes qué áreas de un producto suelen tener más fallos.' },
+        { title: 'Cobra por bugs aceptados y por tiempo de testing', text: 'Test IO paga de dos formas: por cada bug válido aceptado (entre $5 y $30 según la severidad) y a veces por el tiempo dedicado al test en ciclos de testing más extensos. Los pagos se realizan mensualmente por PayPal o transferencia bancaria.' },
+      ],
+      pros: [
+        'Ingresos potenciales mucho más altos que otras plataformas de testing',
+        'Trabajo real con software de empresas que pagan bien por calidad',
+        'Desarrollas habilidades de QA profesionales que tienen valor en el mercado laboral',
+        'Flexibilidad total: decides cuándo y cuánto trabajas',
+        'Sistema de reputación que da acceso a misiones mejor pagadas con el tiempo',
+      ],
+      cons: [
+        'Requiere un enfoque más metódico y técnico que otras plataformas',
+        'Los reportes mal documentados no se pagan y afectan a tu puntuación',
+        'Las misiones no son constantes: hay ciclos de alta y baja demanda',
+        'La curva de aprendizaje inicial es más pronunciada que en otras plataformas',
+      ],
+      tips: 'La calidad siempre supera a la cantidad en Test IO. Es mejor enviar cinco reportes perfectamente documentados que veinte reportes mediocres. Los testers que ascienden más rápido son los que consiguen una tasa de aceptación alta desde el principio: estudia bien las guías de documentación de bugs, practica con los ciclos de prueba de menor exigencia y especialízate en el tipo de plataforma (web, iOS, Android) donde más cómodo te sientas. Con el tiempo, los testers con buena reputación reciben invitaciones directas a misiones exclusivas.',
+      ctaText: 'Unirse como tester en Test IO',
+    },
+    en: {
+      tagline: 'Find bugs in real software and get paid as a professional freelance tester',
+      intro: 'Test IO is a professional testing platform that connects software companies with freelance testers worldwide. Companies publish testing missions to check websites, mobile apps, and software before each release or update. Your job is to execute defined test cases or conduct free exploratory testing to detect real errors. The more valid bugs you find and the better you document them, the higher your earnings and the more high-priority missions you will receive.',
+      steps: [
+        { title: 'Sign up and complete the onboarding process', text: 'Go to test.io and create your freelance tester account. The process includes initial training on how to document bugs correctly and how to assess error severity. Take your time with this module: the quality of your reports from the start determines how quickly you advance on the platform.' },
+        { title: 'Set up your test devices', text: 'Test IO pays more to testers who have more devices available: different browsers, different operating systems, Android and iOS phones, tablets. List all the devices and operating systems you have access to in your profile — each one expands the types of missions you can receive.' },
+        { title: 'Accept missions and read the brief carefully', text: 'Each mission includes a brief with the test scope, functions to test, and acceptance criteria. Read it in full before starting. Many new testers fail because they report bugs that are out of scope or already known, which lowers their internal score.' },
+        { title: 'Document every bug with precision and detail', text: 'A poorly documented bug is an unpaid bug. Every report must include: exact steps to reproduce it, expected result, actual result, screenshots or video, and severity level. The clearer and more reproducible the report, the more likely it is to be accepted and paid.' },
+        { title: 'Also carry out exploratory testing', text: 'In addition to defined test cases, Test IO values exploratory testing: freely testing the product to find unexpected errors. This type of testing pays the best because it requires experience and judgment. Over time you learn which areas of a product tend to have the most issues.' },
+        { title: 'Get paid for accepted bugs and testing time', text: 'Test IO pays in two ways: for each valid accepted bug (between $5 and $30 depending on severity) and sometimes for time spent testing in more extensive testing cycles. Payments are made monthly via PayPal or bank transfer.' },
+      ],
+      pros: [
+        'Much higher earning potential than other testing platforms',
+        'Real work with software from companies that pay well for quality',
+        'You develop professional QA skills that have real market value',
+        'Complete flexibility: you decide when and how much you work',
+        'Reputation system that gives access to better-paying missions over time',
+      ],
+      cons: [
+        'Requires a more methodical and technical approach than other platforms',
+        'Poorly documented reports are not paid and affect your score',
+        'Missions are not constant: there are cycles of high and low demand',
+        'The initial learning curve is steeper than on other platforms',
+      ],
+      tips: 'Quality always beats quantity on Test IO. Five perfectly documented reports are worth more than twenty mediocre ones. The testers who advance fastest are those who achieve a high acceptance rate from the start: study the bug documentation guides carefully, practise with lower-demand test cycles, and specialise in the type of platform (web, iOS, Android) where you feel most comfortable. Over time, testers with a strong reputation receive direct invitations to exclusive missions.',
+      ctaText: 'Join as a tester on Test IO',
+    },
+  },
 };
 
 export function getGuide(slug: string, locale: string): AppGuide | undefined {

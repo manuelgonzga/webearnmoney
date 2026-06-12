@@ -33,9 +33,66 @@ export default async function LocaleLayout({
   return (
     <html lang={locale} suppressHydrationWarning>
       <head>
+        {/* Google Tag Manager */}
+        <Script
+          id="gtm-script"
+          strategy="beforeInteractive"
+          dangerouslySetInnerHTML={{
+            __html: `(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
+new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
+j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
+'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
+})(window,document,'script','dataLayer','GTM-MJBFBJJ6');`,
+          }}
+        />
+        {/* CookieYes – Consent Mode defaults (must run BEFORE the CMP script) */}
+        <Script
+          id="cookieyes-consent-defaults"
+          strategy="beforeInteractive"
+          dangerouslySetInnerHTML={{
+            __html: `
+window.dataLayer = window.dataLayer || [];
+function gtag(){dataLayer.push(arguments);}
+// Default denied for EU/EEA regions (GDPR)
+gtag('consent', 'default', {
+  'ad_storage': 'denied',
+  'ad_user_data': 'denied',
+  'ad_personalization': 'denied',
+  'analytics_storage': 'denied',
+  'regions': [
+    'AT','BE','BG','CY','CZ','DE','DK','EE','ES','FI','FR','GB','GR',
+    'HR','HU','IE','IS','IT','LI','LT','LU','LV','MT','NL','NO','PL',
+    'PT','RO','SE','SI','SK','CH'
+  ]
+});
+// Default denied for all other regions
+gtag('consent', 'default', {
+  'ad_storage': 'denied',
+  'ad_user_data': 'denied',
+  'ad_personalization': 'denied',
+  'analytics_storage': 'denied'
+});`,
+          }}
+        />
+        {/* CookieYes Banner Script */}
+        <Script
+          id="cookieyes-banner"
+          strategy="beforeInteractive"
+          src="https://cdn-cookieyes.com/client_data/5cfe4f28d3b2e213a2c75d46/script.js"
+        />
+        {/* Legacy push-ad tag */}
         <script src="https://5gvci.com/act/files/tag.min.js?z=11105770" data-cfasync="false" async />
       </head>
       <body className={`${inter.variable} font-sans bg-white dark:bg-gray-950 antialiased`}>
+        {/* Google Tag Manager (noscript) */}
+        <noscript>
+          <iframe
+            src="https://www.googletagmanager.com/ns.html?id=GTM-MJBFBJJ6"
+            height="0"
+            width="0"
+            style={{ display: 'none', visibility: 'hidden' }}
+          />
+        </noscript>
         <ThemeProvider attribute="class" defaultTheme="system" enableSystem disableTransitionOnChange>
           <NextIntlClientProvider messages={messages}>
             {/* Ambient background blobs — only visible in desktop margins */}

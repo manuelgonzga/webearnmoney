@@ -126,6 +126,18 @@ function BandwidthIcon() {
   );
 }
 
+function WebTestingIcon() {
+  return (
+    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24"
+      fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round">
+      <rect x="2" y="3" width="20" height="14" rx="2" />
+      <path d="M8 21h8" />
+      <path d="M12 17v4" />
+      <path d="M9 10l2 2 4-4" />
+    </svg>
+  );
+}
+
 const categoryIcons: Record<string, React.ReactNode> = {
   surveys: <SurveysIcon />,
   research: <ResearchIcon />,
@@ -138,6 +150,7 @@ const categoryIcons: Record<string, React.ReactNode> = {
   cashback: <CashbackIcon />,
   photography: <PhotographyIcon />,
   bandwidth: <BandwidthIcon />,
+  webTesting: <WebTestingIcon />,
 };
 
 type Props = {
