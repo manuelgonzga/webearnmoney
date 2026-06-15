@@ -8,10 +8,6 @@ export type App = {
   tagKeys: string[];
   /** 1-5 rentabilidad estimada */
   stars: number;
-  /** Rango estimado de ingresos en dólares, ej: "$60-$120" */
-  earningsRange: string;
-  /** Clave del período para traducción: 'month' | 'hour' | 'session' | 'year' */
-  periodKey: 'month' | 'hour' | 'session' | 'year';
   /** Clave de traducción del bonus al acceder */
   bonusKey: string;
 };
@@ -42,8 +38,6 @@ export const categories: Category[] = [
         descriptionKey: 'apps.attapoll.description',
         tagKeys: [],
         stars: 5,
-        earningsRange: '$10–$100',
-        periodKey: 'month',
         bonusKey: 'apps.attapoll.bonus',
       },
       {
@@ -54,8 +48,6 @@ export const categories: Category[] = [
         descriptionKey: 'apps.swagbucks.description',
         tagKeys: [],
         stars: 4,
-        earningsRange: '$20–$90',
-        periodKey: 'month',
         bonusKey: 'apps.swagbucks.bonus',
       },
     ],
@@ -75,8 +67,6 @@ export const categories: Category[] = [
         descriptionKey: 'apps.gemsloot.description',
         tagKeys: [],
         stars: 5,
-        earningsRange: '$15–$120',
-        periodKey: 'month',
         bonusKey: 'apps.gemsloot.bonus',
       },
       {
@@ -87,8 +77,6 @@ export const categories: Category[] = [
         descriptionKey: 'apps.freecash.description',
         tagKeys: [],
         stars: 3,
-        earningsRange: '$15–$100',
-        periodKey: 'month',
         bonusKey: 'apps.freecash.bonus',
       },
     ],
@@ -108,8 +96,6 @@ export const categories: Category[] = [
         descriptionKey: 'apps.prolific.description',
         tagKeys: [],
         stars: 4,
-        earningsRange: '$20–$150',
-        periodKey: 'month',
         bonusKey: 'apps.prolific.bonus',
       },
       {
@@ -120,8 +106,6 @@ export const categories: Category[] = [
         descriptionKey: 'apps.respondent.description',
         tagKeys: [],
         stars: 5,
-        earningsRange: '$25–$200',
-        periodKey: 'session',
         bonusKey: 'apps.respondent.bonus',
       },
     ],
@@ -141,8 +125,6 @@ export const categories: Category[] = [
         descriptionKey: 'apps.outlier.description',
         tagKeys: [],
         stars: 4,
-        earningsRange: '$20–$80',
-        periodKey: 'hour',
         bonusKey: 'apps.outlier.bonus',
       },
       {
@@ -153,8 +135,6 @@ export const categories: Category[] = [
         descriptionKey: 'apps.mercor.description',
         tagKeys: [],
         stars: 5,
-        earningsRange: '$20–$150',
-        periodKey: 'hour',
         bonusKey: 'apps.mercor.bonus',
       },
     ],
@@ -174,8 +154,6 @@ export const categories: Category[] = [
         descriptionKey: 'apps.honeygain.description',
         tagKeys: [],
         stars: 5,
-        earningsRange: '$3–$50',
-        periodKey: 'month',
         bonusKey: 'apps.honeygain.bonus',
       },
       {
@@ -186,8 +164,6 @@ export const categories: Category[] = [
         descriptionKey: 'apps.pawnsapp.description',
         tagKeys: [],
         stars: 4,
-        earningsRange: '$5–$35',
-        periodKey: 'month',
         bonusKey: 'apps.pawnsapp.bonus',
       },
     ],
@@ -207,8 +183,6 @@ export const categories: Category[] = [
         descriptionKey: 'apps.clickworker.description',
         tagKeys: [],
         stars: 5,
-        earningsRange: '$10–$150',
-        periodKey: 'month',
         bonusKey: 'apps.clickworker.bonus',
       },
       {
@@ -219,8 +193,6 @@ export const categories: Category[] = [
         descriptionKey: 'apps.sproutgigs.description',
         tagKeys: [],
         stars: 4,
-        earningsRange: '$8–$80',
-        periodKey: 'month',
         bonusKey: 'apps.sproutgigs.bonus',
       },
     ],
@@ -240,8 +212,6 @@ export const categories: Category[] = [
         descriptionKey: 'apps.preply.description',
         tagKeys: [],
         stars: 5,
-        earningsRange: '$10–$50',
-        periodKey: 'hour',
         bonusKey: 'apps.preply.bonus',
       },
       {
@@ -252,8 +222,6 @@ export const categories: Category[] = [
         descriptionKey: 'apps.italki.description',
         tagKeys: [],
         stars: 3,
-        earningsRange: '$9–$50',
-        periodKey: 'hour',
         bonusKey: 'apps.italki.bonus',
       },
     ],
@@ -273,8 +241,6 @@ export const categories: Category[] = [
         descriptionKey: 'apps.topcashback.description',
         tagKeys: [],
         stars: 5,
-        earningsRange: '$5–$150',
-        periodKey: 'month',
         bonusKey: 'apps.topcashback.bonus',
       },
       {
@@ -286,8 +252,6 @@ export const categories: Category[] = [
         descriptionKey: 'apps.igraal.description',
         tagKeys: [],
         stars: 4,
-        earningsRange: '$5–$80',
-        periodKey: 'month',
         bonusKey: 'apps.igraal.bonus',
       },
     ],
@@ -307,8 +271,6 @@ export const categories: Category[] = [
         descriptionKey: 'apps.upwork.description',
         tagKeys: [],
         stars: 4,
-        earningsRange: '$12–$120',
-        periodKey: 'hour',
         bonusKey: 'apps.upwork.bonus',
       },
       {
@@ -319,8 +281,6 @@ export const categories: Category[] = [
         descriptionKey: 'apps.fiverr.description',
         tagKeys: [],
         stars: 5,
-        earningsRange: '$5–$500',
-        periodKey: 'session',
         bonusKey: 'apps.fiverr.bonus',
       },
     ],
@@ -340,8 +300,6 @@ export const categories: Category[] = [
         descriptionKey: 'apps.binance.description',
         tagKeys: [],
         stars: 4,
-        earningsRange: '2%–10%',
-        periodKey: 'year',
         bonusKey: 'apps.binance.bonus',
       },
       {
@@ -352,8 +310,6 @@ export const categories: Category[] = [
         descriptionKey: 'apps.coinbase.description',
         tagKeys: [],
         stars: 5,
-        earningsRange: '2%–10%',
-        periodKey: 'year',
         bonusKey: 'apps.coinbase.bonus',
       },
     ],
@@ -373,8 +329,6 @@ export const categories: Category[] = [
         descriptionKey: 'apps.usertesting.description',
         tagKeys: [],
         stars: 4,
-        earningsRange: '$10–$100',
-        periodKey: 'month',
         bonusKey: 'apps.usertesting.bonus',
       },
       {
@@ -385,8 +339,6 @@ export const categories: Category[] = [
         descriptionKey: 'apps.testio.description',
         tagKeys: [],
         stars: 5,
-        earningsRange: '$50–$250',
-        periodKey: 'month',
         bonusKey: 'apps.testio.bonus',
       },
     ],
@@ -406,8 +358,6 @@ export const categories: Category[] = [
         descriptionKey: 'apps.shutterstock.description',
         tagKeys: [],
         stars: 3,
-        earningsRange: '$3–$60',
-        periodKey: 'month',
         bonusKey: 'apps.shutterstock.bonus',
       },
       {
@@ -419,8 +369,6 @@ export const categories: Category[] = [
         descriptionKey: 'apps.adobestock.description',
         tagKeys: [],
         stars: 3,
-        earningsRange: '$5–$80',
-        periodKey: 'month',
         bonusKey: 'apps.adobestock.bonus',
       },
     ],

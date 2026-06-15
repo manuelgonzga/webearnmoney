@@ -126,20 +126,13 @@ export default async function GuidePage({
           </div>
         </div>
 
-        {/* Earnings badge */}
-        <div className="flex items-center gap-3 mb-8 p-4 rounded-xl bg-emerald-50 dark:bg-emerald-950/40 border border-emerald-100 dark:border-emerald-900/50">
-          <span className="text-2xl font-extrabold text-emerald-600 dark:text-emerald-400">{app.earningsRange}</span>
-          <span className="text-sm text-emerald-700 dark:text-emerald-300 font-medium">
-            {isEs ? 'ingresos estimados' : 'estimated earnings'}{' '}
-            {app.periodKey === 'month' ? (isEs ? 'al mes' : 'per month') : app.periodKey === 'hour' ? (isEs ? 'por hora' : 'per hour') : app.periodKey === 'year' ? (isEs ? 'al año' : 'per year') : (isEs ? 'por sesión' : 'per session')}
-          </span>
-          <div className="ml-auto flex gap-0.5">
-            {[1,2,3,4,5].map((i) => (
-              <svg key={i} width="14" height="14" viewBox="0 0 24 24" fill={i <= app.stars ? 'currentColor' : 'none'} stroke="currentColor" strokeWidth="1.5" className={i <= app.stars ? 'text-amber-400' : 'text-gray-300 dark:text-gray-600'}>
-                <polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2" />
-              </svg>
-            ))}
-          </div>
+        {/* Stars */}
+        <div className="flex items-center gap-1 mb-8">
+          {[1,2,3,4,5].map((i) => (
+            <svg key={i} width="16" height="16" viewBox="0 0 24 24" fill={i <= app.stars ? 'currentColor' : 'none'} stroke="currentColor" strokeWidth="1.5" className={i <= app.stars ? 'text-amber-400' : 'text-gray-300 dark:text-gray-600'}>
+              <polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2" />
+            </svg>
+          ))}
         </div>
 
         {/* Intro */}

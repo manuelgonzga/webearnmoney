@@ -18,8 +18,8 @@
         "badge3": "Actualizado 2026",
         "stat1Value": "20+",
         "stat1Label": "Métodos verificados",
-        "stat2Value": "+$500",
-        "stat2Label": "Al mes combinando apps",
+        "stat2Value": "Impulsa tus",
+        "stat2Label": "ingresos mensuales",
         "stat3Value": "100%",
         "stat3Label": "Gratis para empezar",
         "accessNote": "Haz clic en cualquier tarjeta para acceder directamente al sitio",
@@ -47,14 +47,8 @@
     },
     "footer": {
         "text": "Contenido verificado · Actualizado en 2026",
-        "disclaimer": "Los rangos de ingresos son estimaciones orientativas basadas en experiencias de usuarios reales.",
+        "disclaimer": "Los resultados varían. Todas las plataformas listadas son gratuitas para unirse.",
         "affiliate": "Aviso: Algunos enlaces de esta web son referidos. Si te registras a través de ellos, podemos recibir una pequeña comisión sin coste extra. Esto nos ayuda a mantener el proyecto."
-    },
-    "period": {
-        "month": "/mes",
-        "hour": "/h",
-        "session": "/sesión",
-        "year": "/año"
     },
     "categories": {
         "surveys": {

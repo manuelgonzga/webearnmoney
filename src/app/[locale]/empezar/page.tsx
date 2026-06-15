@@ -86,9 +86,9 @@ function CommunityQuote({ text, source }: { text: string; source: string }) {
 }
 
 function CategoryCard({
-  icon, title, effort, earning, desc, cta, href,
+  icon, title, effort, desc, cta, href,
 }: {
-  icon: React.ReactNode; title: string; effort: string; earning: string; desc: string; cta: string; href: string;
+  icon: React.ReactNode; title: string; effort: string; desc: string; cta: string; href: string;
 }) {
   return (
     <div className="flex flex-col rounded-xl border border-gray-200 dark:border-gray-800 bg-white dark:bg-gray-900 p-5">
@@ -100,7 +100,6 @@ function CategoryCard({
           <p className="font-bold text-gray-900 dark:text-gray-100">{title}</p>
           <div className="flex flex-wrap gap-2 mt-1.5">
             <span className="text-xs px-2 py-0.5 rounded-full bg-gray-100 dark:bg-gray-800 text-gray-600 dark:text-gray-400">{effort}</span>
-            <span className="text-xs px-2 py-0.5 rounded-full bg-emerald-100 dark:bg-emerald-900/40 text-emerald-700 dark:text-emerald-400">{earning}</span>
           </div>
         </div>
       </div>
@@ -307,7 +306,6 @@ export default async function StartGuidePage() {
               icon={WIFI_ICON}
               title="WiFi pasivo"
               effort="Instalar una vez y olvidar"
-              earning="$5 a $50/mes"
               desc="Instálalas en todos los dispositivos que ya dejes encendidos. Honeygain y Pawns.app se pueden usar a la vez en el mismo equipo. No hace falta elegir."
               cta="Ver guías"
               href={`/${locale}/ingresos-pasivos-internet`}
@@ -316,7 +314,6 @@ export default async function StartGuidePage() {
               icon={CASHBACK_ICON}
               title="Cashback en compras"
               effort="Extensión instalada · 0 esfuerzo"
-              earning="Variable según tus compras"
               desc="Instala la extensión del navegador una vez y ya está. Te avisará sola cuando entres en una tienda con cashback. El dinero vuelve automáticamente después de cada compra."
               cta="Ver guías"
               href={`/${locale}/cashback-compras`}
@@ -325,7 +322,6 @@ export default async function StartGuidePage() {
               icon={FINTECH_ICON}
               title="Ahorro remunerado"
               effort="Abrir cuenta una vez · pasivo total"
-              earning="Rendimiento variable por staking según activo"
               desc="Si tienes cripto o quieres invertir en ella, activa el staking en Binance o Coinbase y genera rendimiento desde el primer día sin hacer nada más."
               cta="Ver guías"
               href={`/${locale}/ahorro-e-inversion`}
@@ -334,7 +330,6 @@ export default async function StartGuidePage() {
               icon={SURVEY_ICON}
               title="Encuestas en ratos libres"
               effort="Metro, series, esperas · sin esfuerzo real"
-              earning="$30 a $90/mes"
               desc="Instala la app y responde cuando el móvil ya está en tu mano sin hacer nada: en el metro, viendo una serie, esperando en cualquier sitio. Sin agenda, sin obligación: si no hay encuestas, no hay encuestas."
               cta="Ver guías"
               href={`/${locale}/encuestas-remuneradas`}
@@ -347,7 +342,6 @@ export default async function StartGuidePage() {
               icon={MICROTASKS_ICON}
               title="Microtareas online"
               effort="Cuando tengas un rato · flexible"
-              earning="$20 a $150/mes"
               desc="Tareas cortas y variadas: clasificar imágenes, transcribir audio, hacer búsquedas. Clickworker paga mejor pero requiere evaluación; SproutGigs es más accesible para empezar."
               cta="Ver guías"
               href={`/${locale}/microtareas-online`}
@@ -356,7 +350,6 @@ export default async function StartGuidePage() {
               icon={GAMING_ICON}
               title="Apps de juegos"
               effort="Solo si ya juegas · 0 esfuerzo extra"
-              earning="$30 a $90/mes"
               desc="Solo merece la pena si ya pasas tiempo jugando. Úsala para ratos entre partidas o descansos. Con una sola app tienes suficiente: no intentes completar varias a la vez."
               cta="Ver guías"
               href={`/${locale}/ganar-jugando`}
@@ -365,7 +358,6 @@ export default async function StartGuidePage() {
               icon={RESEARCH_ICON}
               title="Estudios de investigación"
               effort="Vistazo diario · alta rentabilidad/hora"
-              earning="$40 a $200/sesión"
               desc="2 minutos de vistazo al día. Cuando aparece un estudio que encaja, la paga por hora es muy superior a cualquier encuesta. Requiere perfil completo y paciencia."
               cta="Ver guías"
               href={`/${locale}/estudios-de-investigacion`}
@@ -374,7 +366,6 @@ export default async function StartGuidePage() {
               icon={WEBTESTING_ICON}
               title="Tester web"
               effort="Por sesión · sin horario fijo"
-              earning="$10 a $100/mes"
               desc="Navega webs y apps como usuario real y narra lo que piensas en voz alta. UserTesting paga $10 por test de 20 minutos. Test IO paga por bugs encontrados y tiene más potencial para quien se implica."
               cta="Ver guías"
               href={`/${locale}/pruebas-de-usabilidad`}
@@ -387,7 +378,6 @@ export default async function StartGuidePage() {
               icon={AI_ICON}
               title="IA y trabajo remoto"
               effort="Requiere perfil técnico"
-              earning="$15 a $100/h"
               desc="La mejor paga de todo el listado, pero no es para todos. Lee la guía antes de inscribirte. Si tu perfil encaja, puede convertirse en algo mucho más serio que un ingreso extra."
               cta="Ver guías"
               href={`/${locale}/entrenamiento-ia-trabajo-remoto`}
@@ -396,7 +386,6 @@ export default async function StartGuidePage() {
               icon={LANGUAGES_ICON}
               title="Clases de idiomas"
               effort="Requiere nivel avanzado en un idioma"
-              earning="$15 a $40/h"
               desc="Si dominas un idioma puedes cobrar por enseñarlo desde casa. Preply tiene más volumen de alumnos; iTalki te da más control sobre tus tarifas. Las primeras valoraciones son el punto de inflexión."
               cta="Ver guías"
               href={`/${locale}/clases-de-idiomas`}
@@ -405,7 +394,6 @@ export default async function StartGuidePage() {
               icon={FREELANCE_ICON}
               title="Trabajo freelance"
               effort="Requiere habilidades digitales"
-              earning="$10 a $500/proyecto"
               desc="Diseño, código, redacción, marketing, traducción. Fiverr para servicios concretos con precio fijo; Upwork para proyectos más grandes y clientes recurrentes. Sin techo de ingresos."
               cta="Ver guías"
               href={`/${locale}/trabajo-freelance`}
@@ -414,7 +402,6 @@ export default async function StartGuidePage() {
               icon={PHOTO_ICON}
               title="Venta de fotos"
               effort="Solo si ya creas contenido visual"
-              earning="$10 a $50/mes"
               desc="Solo tiene sentido si ya haces fotografía o diseño. No es para hacerse rico rápido. Es construir un catálogo que genera ingresos pasivos con el tiempo si ya tienes el hábito de crear."
               cta="Ver guías"
               href={`/${locale}/venta-de-fotos`}
@@ -737,7 +724,6 @@ export default async function StartGuidePage() {
             icon={WIFI_ICON}
             title="Passive WiFi"
             effort="Install once, forget it"
-            earning="$5 to $50/mo"
             desc="Install on every device you already leave running. Honeygain and Pawns.app can run simultaneously on the same machine. No need to choose between them."
             cta="View guides"
             href={`/${locale}/passive-internet-income`}
@@ -746,7 +732,6 @@ export default async function StartGuidePage() {
             icon={CASHBACK_ICON}
             title="Cashback shopping"
             effort="Extension installed · zero effort"
-            earning="Varies with your spending"
             desc="Install the browser extension once and you are done. It alerts you automatically when you visit a store with cashback. Money comes back automatically after every purchase."
             cta="View guides"
             href={`/${locale}/cashback-shopping`}
@@ -755,7 +740,6 @@ export default async function StartGuidePage() {
             icon={FINTECH_ICON}
             title="Paid savings"
             effort="Open account once · fully passive"
-            earning="Variable staking yield depending on asset"
             desc="If you have crypto or want to invest in it, activate staking on Binance or Coinbase and earn yield from day one with nothing else to do."
             cta="View guides"
             href={`/${locale}/savings-and-investing`}
@@ -764,7 +748,6 @@ export default async function StartGuidePage() {
             icon={SURVEY_ICON}
             title="Surveys during idle time"
             effort="Commute, series, waiting · no real effort"
-            earning="$30 to $90/mo"
             desc="Install the app and answer when your phone is already in your hand with nothing to do: on the commute, watching a series, waiting anywhere. No schedule, no obligation — if there are no surveys, there are no surveys."
             cta="View guides"
             href={`/${locale}/paid-surveys`}
@@ -777,7 +760,6 @@ export default async function StartGuidePage() {
             icon={MICROTASKS_ICON}
             title="Online microtasks"
             effort="Whenever you have time · flexible"
-            earning="$20 to $150/mo"
             desc="Short varied tasks: sorting images, transcribing audio, web lookups. Clickworker pays better but requires an assessment; SproutGigs is more accessible to start with."
             cta="View guides"
             href={`/${locale}/online-microtasks`}
@@ -786,7 +768,6 @@ export default async function StartGuidePage() {
             icon={GAMING_ICON}
             title="Gaming apps"
             effort="Only if you already play · zero extra effort"
-            earning="$30 to $90/mo"
             desc="Only worth it if you already spend time gaming. Use it between matches or during breaks. One app is enough — do not try to run several at once."
             cta="View guides"
             href={`/${locale}/gaming-rewards`}
@@ -795,7 +776,6 @@ export default async function StartGuidePage() {
             icon={RESEARCH_ICON}
             title="Research studies"
             effort="Daily glance · high hourly value"
-            earning="$40 to $200/session"
             desc="A 2-minute daily check. When a matching study comes up, the hourly rate is well above any survey. Requires a complete profile and patience."
             cta="View guides"
             href={`/${locale}/research-studies`}
@@ -804,7 +784,6 @@ export default async function StartGuidePage() {
             icon={WEBTESTING_ICON}
             title="Web testing"
             effort="Per session · no fixed schedule"
-            earning="$10 to $100/mo"
             desc="Browse websites and apps as a real user and narrate your thoughts out loud. UserTesting pays $10 per 20-minute test. Test IO pays per bug found and has higher potential for those who go deep."
             cta="View guides"
             href={`/${locale}/usability-testing`}
@@ -817,7 +796,6 @@ export default async function StartGuidePage() {
             icon={AI_ICON}
             title="AI & remote work"
             effort="Requires a technical profile"
-            earning="$15 to $100/hr"
             desc="The best pay on the entire list, but not for everyone. Read the guide before signing up. If your profile fits, this can become far more than side income."
             cta="View guides"
             href={`/${locale}/ai-training-remote-work`}
@@ -826,7 +804,6 @@ export default async function StartGuidePage() {
             icon={LANGUAGES_ICON}
             title="Language tutoring"
             effort="Requires advanced level in a language"
-            earning="$15 to $40/hr"
             desc="If you speak a language well you can charge to teach it from home. Preply has more student volume; iTalki gives more control over your rates. First reviews are the turning point."
             cta="View guides"
             href={`/${locale}/language-tutoring`}
@@ -835,7 +812,6 @@ export default async function StartGuidePage() {
             icon={FREELANCE_ICON}
             title="Freelance work"
             effort="Requires digital skills"
-            earning="$10 to $500/project"
             desc="Design, code, writing, marketing, translation. Fiverr for specific packaged services; Upwork for larger projects and recurring clients. No income ceiling."
             cta="View guides"
             href={`/${locale}/freelance-work`}
@@ -844,7 +820,6 @@ export default async function StartGuidePage() {
             icon={PHOTO_ICON}
             title="Selling photos"
             effort="Only if you already create visual content"
-            earning="$10 to $50/mo"
             desc="Only makes sense if you already do photography or design and enjoy it. Not a way to make money fast. It is about building a catalogue that earns passively if you already have the creative habit."
             cta="View guides"
             href={`/${locale}/selling-photos`}

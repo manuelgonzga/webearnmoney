@@ -18,11 +18,6 @@ const messages = {
     clickToAccess: 'Visitar sitio',
     starsTooltip: 'Rentabilidad estimada',
   },
-  period: {
-    month: '/mes',
-    hour: '/h',
-    session: '/sesión',
-  },
 };
 
 const defaultProps = {
@@ -32,8 +27,6 @@ const defaultProps = {
   descriptionKey: 'apps.attapoll.description',
   tagKeys: [] as string[],
   stars: 5,
-  earningsRange: '$30–$90',
-  periodKey: 'month' as const,
   bonusKey: 'apps.attapoll.bonus',
 };
 

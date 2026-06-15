@@ -12,8 +12,6 @@ type Props = {
   descriptionKey: string;
   tagKeys: string[];
   stars: number;
-  earningsRange: string;
-  periodKey: 'month' | 'hour' | 'session' | 'year';
   bonusKey: string;
   guideHref?: string;
 };
@@ -113,7 +111,7 @@ function ChevronUpIcon() {
   );
 }
 
-export function AppCard({ name, domain, iconDomain, url, descriptionKey, earningsRange, periodKey, stars, bonusKey, guideHref }: Props) {
+export function AppCard({ name, domain, iconDomain, url, descriptionKey, stars, bonusKey, guideHref }: Props) {
   const t = useTranslations();
   const [imgError, setImgError] = useState(false);
   const [imgLoaded, setImgLoaded] = useState(false);
@@ -242,11 +240,8 @@ export function AppCard({ name, domain, iconDomain, url, descriptionKey, earning
         </button>
       </div>
 
-      {/* ── Footer: earnings + stars ── */}
-      <div className="flex items-center justify-between pt-1 border-t border-gray-100 dark:border-gray-800">
-        <span className="text-sm font-bold text-emerald-600 dark:text-emerald-400 tabular-nums">
-          {earningsRange}{t(`period.${periodKey}`)}
-        </span>
+      {/* ── Footer: stars ── */}
+      <div className="flex items-center justify-end pt-1 border-t border-gray-100 dark:border-gray-800">
 
         {/* Stars with animated tooltip */}
         <div
