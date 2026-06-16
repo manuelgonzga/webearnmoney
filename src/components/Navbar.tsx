@@ -11,9 +11,6 @@ export async function Navbar() {
   const t = await getTranslations('nav');
   const otherLocale = locale === 'es' ? 'en' : 'es';
 
-  const [titleFirst, ...titleRest] = t('title').split(' ');
-  const titleSecondary = titleRest.join(' ');
-
   const tAll = await getTranslations();
   const menuItems = [
     { href: '#faq', label: t('faqLink') },

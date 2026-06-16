@@ -170,6 +170,17 @@ export default async function StartGuidePage() {
   if (isEs) {
     return (
       <>
+        <div className="max-w-3xl mx-auto px-4 pt-8 pb-0">
+          <a
+            href={`/${locale}`}
+            className="inline-flex items-center gap-2 text-sm font-medium text-gray-500 dark:text-gray-400 hover:text-emerald-600 dark:hover:text-emerald-400 transition-colors"
+          >
+            <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.5" strokeLinecap="round" strokeLinejoin="round">
+              <polyline points="15 18 9 12 15 6" />
+            </svg>
+            Volver al inicio
+          </a>
+        </div>
         <main className="max-w-3xl mx-auto px-4 py-12 pb-20">
 
           {/* Hero */}
@@ -593,6 +604,17 @@ export default async function StartGuidePage() {
   /* ── ENGLISH ── */
   return (
     <>
+      <div className="max-w-3xl mx-auto px-4 pt-8 pb-0">
+        <a
+          href={`/${locale}`}
+          className="inline-flex items-center gap-2 text-sm font-medium text-gray-500 dark:text-gray-400 hover:text-emerald-600 dark:hover:text-emerald-400 transition-colors"
+        >
+          <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.5" strokeLinecap="round" strokeLinejoin="round">
+            <polyline points="15 18 9 12 15 6" />
+          </svg>
+          Back to home
+        </a>
+      </div>
       <main className="max-w-3xl mx-auto px-4 py-12 pb-20">
 
         <div className="mb-10">
