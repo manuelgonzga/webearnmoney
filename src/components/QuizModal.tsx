@@ -441,7 +441,7 @@ export function QuizModal() {
               {/* Back */}
               <button
                 onClick={goBack}
-                className="mt-4 flex items-center gap-1 text-[11px] text-gray-400 dark:text-white/22
+                className="mt-4 w-full flex items-center justify-center gap-1 text-[11px] text-gray-400 dark:text-white/22
                   hover:text-gray-600 dark:hover:text-white/48 transition-colors duration-200"
               >
                 <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.5" strokeLinecap="round" strokeLinejoin="round">
