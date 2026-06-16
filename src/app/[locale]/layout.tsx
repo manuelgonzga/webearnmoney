@@ -6,6 +6,8 @@ import { Inter } from 'next/font/google';
 import Script from 'next/script';
 import { Navbar } from '@/components/Navbar';
 import { ReferralNudge } from '@/components/ReferralNudge';
+import { QuizModal } from '@/components/QuizModal';
+import { SparkleEffect } from '@/components/SparkleEffect';
 import { routing } from '@/i18n/routing';
 import '@/app/globals.css';
 
@@ -84,6 +86,8 @@ gtag('config', 'G-ZET0QTRY44');`,
               <div className="animate-blob animation-delay-4000 absolute -bottom-40 left-1/4 w-[500px] h-[500px] rounded-full bg-emerald-200/20 dark:bg-emerald-600/8 blur-3xl" />
             </div>
             <Navbar />
+            <QuizModal />
+            <SparkleEffect />
             {children}
             <ReferralNudge />
           </NextIntlClientProvider>

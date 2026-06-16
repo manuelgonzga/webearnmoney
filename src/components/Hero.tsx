@@ -163,8 +163,8 @@ export async function Hero() {
               <p className="text-xs text-gray-500 dark:text-gray-400 mt-0.5">{t('stat1Label')}</p>
             </div>
 
-            {/* Bubble: boost income — lado izquierdo, mitad baja */}
-            <div className="absolute top-[68%] -left-10 bg-white dark:bg-gray-900 rounded-2xl px-4 py-3 shadow-lg border border-gray-100 dark:border-gray-800">
+            {/* Bubble: earn from home — lado izquierdo, zona inferior */}
+            <div className="absolute top-[78%] -left-10 bg-white dark:bg-gray-900 rounded-2xl px-4 py-3 shadow-lg border border-gray-100 dark:border-gray-800">
               <p className="text-xs text-gray-500 dark:text-gray-400 leading-none">{t('stat2Value')}</p>
               <p className="text-xl font-extrabold text-emerald-600 dark:text-emerald-400 mt-0.5 leading-none">{t('stat2Label')}</p>
             </div>

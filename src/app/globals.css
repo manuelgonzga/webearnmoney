@@ -18,6 +18,17 @@ html {
   to   { opacity: 1; transform: translateY(0); }
 }
 
+@keyframes quiz-fade-up {
+  from { opacity: 0; }
+  to   { opacity: 1; }
+}
+
+@keyframes star-burst {
+  0%   { opacity: 1; transform: translate(0, 0) scale(1.2); }
+  55%  { opacity: 1; }
+  100% { opacity: 0; transform: translate(var(--tx), var(--ty)) scale(0.25); }
+}
+
 @keyframes shimmer {
   0%   { background-position: -200% center; }
   100% { background-position: 200% center; }
@@ -39,6 +50,17 @@ html {
   .animation-delay-100 { animation-delay: 100ms; }
   .animation-delay-200 { animation-delay: 200ms; }
   .animation-delay-300 { animation-delay: 300ms; }
+
+  /* Quiz modal transitions */
+  .animate-quiz-fade-up {
+    animation: quiz-fade-up 0.45s cubic-bezier(0.22, 1, 0.36, 1) both;
+  }
+
+  .animate-star-burst {
+    animation: star-burst 0.65s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+    pointer-events: none;
+    user-select: none;
+  }
 
   /* Gradient text shimmer */
   .gradient-text {

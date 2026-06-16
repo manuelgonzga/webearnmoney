@@ -2,6 +2,7 @@ import Link from 'next/link';
 import { getLocale, getTranslations } from 'next-intl/server';
 import { ThemeToggle } from './ThemeToggle';
 import { SectionsMenu } from './SectionsMenu';
+import { QuizNavButton } from './QuizNavButton';
 import { categories } from '@/data/methods';
 
 function HomeIcon() {
@@ -79,6 +80,7 @@ export async function Navbar() {
 
         {/* Right controls */}
         <div className="flex items-center gap-2">
+          <QuizNavButton />
           <Link
             href={`/${locale}/empezar`}
             className="text-sm font-semibold px-3 py-1.5 rounded-lg
