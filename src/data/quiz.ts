@@ -555,9 +555,14 @@ export function getRecommendations(answers: Record<string, string[]>): Recommend
   const seen = new Set<string>();
   const results: RecommendedApp[] = [];
 
+  // Reserve 1 slot for Attapoll, fill 3 more from top scoring categories
+  const attapoll = appPool.surveys[0];
+  seen.add(attapoll.slug);
+
   for (const cat of sortedCats) {
-    if (results.length >= 6) break;
+    if (results.length >= 3) break;
     if (scores[cat] === 0) continue;
+    if (cat === 'surveys') continue; // Attapoll already covers this category
     for (const app of appPool[cat]) {
       if (!seen.has(app.slug)) {
         seen.add(app.slug);
@@ -568,7 +573,5 @@ export function getRecommendations(answers: Record<string, string[]>): Recommend
   }
 
   // Attapoll always first
-  const attapoll = appPool.surveys[0];
-  const withoutAttapoll = results.filter((a) => a.slug !== attapoll.slug);
-  return [attapoll, ...withoutAttapoll].slice(0, 6);
+  return [attapoll, ...results].slice(0, 4);
 }

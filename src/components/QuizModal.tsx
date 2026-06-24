@@ -14,10 +14,10 @@ const TOTAL = quizQuestions.length;
 
 const UI = {
   es: {
-    badge: '10 preguntas · menos de 3 minutos',
-    title: 'Encuentra tu camino',
-    subtitle: 'Te decimos exactamente qué plataformas usar según tu perfil, objetivos y estilo de vida.',
-    cta: 'Comenzar el test',
+    badge: 'Menos de 3 minutos · resultado instantáneo',
+    title: '¿Cuánto podrías estar ganando ya?',
+    subtitle: '10 preguntas sobre tu estilo de vida y te decimos exactamente qué apps instalar primero para empezar a generar ingresos esta semana.',
+    cta: 'Descubrir mis apps',
     skip: 'Prefiero explorar por mi cuenta',
     stepOf: (c: number, t: number) => `Pregunta ${c} de ${t}`,
     hint_multi: 'Selecciona todas las que apliquen',
@@ -25,16 +25,16 @@ const UI = {
     continue: 'Continuar',
     back: 'Atrás',
     resultsTitle: 'Tu hoja de ruta personalizada',
-    resultsSubtitle: 'Seleccionadas entre más de 20 opciones según tus respuestas',
+    resultsSubtitle: 'Las 4 mejores apps para tu perfil, ordenadas por prioridad',
     visit: 'Acceder',
     close: 'Explorar todas las opciones',
     restart: 'Repetir el test',
   },
   en: {
-    badge: '10 questions · less than 3 minutes',
-    title: 'Find your path',
-    subtitle: 'We tell you exactly which platforms to use based on your profile, goals, and lifestyle.',
-    cta: 'Start the quiz',
+    badge: 'Less than 3 minutes · instant result',
+    title: 'How much could you already be earning?',
+    subtitle: '10 questions about your lifestyle and we tell you exactly which apps to install first to start making money this week.',
+    cta: 'Find my apps',
     skip: 'I prefer to explore on my own',
     stepOf: (c: number, t: number) => `Question ${c} of ${t}`,
     hint_multi: 'Select all that apply',
@@ -42,7 +42,7 @@ const UI = {
     continue: 'Continue',
     back: 'Back',
     resultsTitle: 'Your personalized roadmap',
-    resultsSubtitle: 'Selected from over 20 options based on your answers',
+    resultsSubtitle: 'The 4 best apps for your profile, ranked by priority',
     visit: 'Access now',
     close: 'Explore all options',
     restart: 'Retake the quiz',
@@ -308,21 +308,41 @@ export function QuizModal() {
 
           {/* ── INTRO ── */}
           {screen === 'intro' && (
-            <div key="intro" className="px-6 py-8 text-center animate-quiz-fade-up">
-              <div className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full mb-6
+            <div key="intro" className="px-6 py-7 text-center animate-quiz-fade-up">
+              {/* Badge */}
+              <div className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full mb-5
                 bg-emerald-500/[0.09] dark:bg-emerald-500/[0.1]
-                border border-emerald-500/20 dark:border-emerald-500/20
+                border border-emerald-500/20
                 text-emerald-600 dark:text-emerald-400 text-[11px] font-semibold tracking-wide">
                 <span className="w-1.5 h-1.5 rounded-full bg-emerald-500 animate-pulse" />
                 {t.badge}
               </div>
 
-              <h2 className="text-[1.7rem] font-black tracking-tight text-gray-900 dark:text-white leading-[1.15] mb-3">
+              {/* Headline */}
+              <h2 className="text-[1.65rem] font-black tracking-tight text-gray-900 dark:text-white leading-[1.15] mb-3">
                 {t.title}
               </h2>
-              <p className="text-[13px] text-gray-500 dark:text-white/38 leading-[1.65] mb-8 max-w-[270px] mx-auto">
+              <p className="text-[13px] text-gray-500 dark:text-white/38 leading-[1.65] mb-5 max-w-[280px] mx-auto">
                 {t.subtitle}
               </p>
+
+              {/* Value props */}
+              <div className="flex flex-col gap-2 mb-6 text-left">
+                {(lang === 'es' ? [
+                  { svg: <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.2" strokeLinecap="round" strokeLinejoin="round"><circle cx="12" cy="12" r="10"/><circle cx="12" cy="12" r="4"/><line x1="21.17" y1="8" x2="12" y2="8"/><line x1="3.95" y1="6.06" x2="8.54" y2="14"/><line x1="10.88" y1="21.94" x2="15.46" y2="14"/></svg>, text: 'Tu lista personalizada de apps en 3 minutos' },
+                  { svg: <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.2" strokeLinecap="round" strokeLinejoin="round"><polyline points="20 6 9 17 4 12"/></svg>, text: 'Sin instalarlo todo: solo lo que encaja contigo' },
+                  { svg: <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.2" strokeLinecap="round" strokeLinejoin="round"><line x1="12" y1="20" x2="12" y2="4"/><polyline points="6 10 12 4 18 10"/></svg>, text: 'Ordenadas de mejor a peor encaje con tu perfil' },
+                ] : [
+                  { svg: <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.2" strokeLinecap="round" strokeLinejoin="round"><circle cx="12" cy="12" r="10"/><circle cx="12" cy="12" r="4"/><line x1="21.17" y1="8" x2="12" y2="8"/><line x1="3.95" y1="6.06" x2="8.54" y2="14"/><line x1="10.88" y1="21.94" x2="15.46" y2="14"/></svg>, text: 'Your personalized app list in 3 minutes' },
+                  { svg: <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.2" strokeLinecap="round" strokeLinejoin="round"><polyline points="20 6 9 17 4 12"/></svg>, text: 'No clutter: only what actually fits you' },
+                  { svg: <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.2" strokeLinecap="round" strokeLinejoin="round"><line x1="12" y1="20" x2="12" y2="4"/><polyline points="6 10 12 4 18 10"/></svg>, text: 'Sorted from best to worst fit for your profile' },
+                ]).map((item, i) => (
+                  <div key={i} className="flex items-center gap-2.5 px-3 py-2 rounded-lg bg-gray-50 dark:bg-white/[0.03] border border-gray-100 dark:border-white/[0.05]">
+                    <span className="text-emerald-500 shrink-0">{item.svg}</span>
+                    <span className="text-[12px] font-medium text-gray-700 dark:text-white/60 leading-snug">{item.text}</span>
+                  </div>
+                ))}
+              </div>
 
               <button
                 onClick={() => { setScreen('question'); setAnimKey((k) => k + 1); }}
