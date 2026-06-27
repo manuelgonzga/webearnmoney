@@ -109,7 +109,7 @@
         "webTesting": {
             "title": "Web Testing",
             "description": "Get paid to browse websites and apps as a real user and share your feedback. Companies need to know if their products are easy to use before they launch, and they pay well for that insight. No technical skills required — just a computer, headphones, and the ability to say what you think as you navigate.",
-            "tip": "UserTesting is the best entry point: tests are short and straightforward. Test IO pays more but requires a more systematic approach to finding bugs. With both active you will have more work opportunities and can specialise in whichever type of testing suits you best."
+            "tip": "SerpClix is the best entry point: you get paid to search keywords on Google and click on results, no technical skills needed. Test IO requires more methodology but pays more per bug found. With both active you maximise your opportunities."
         }
     },
     "apps": {
@@ -201,9 +201,9 @@
             "description": "Sell your photos, illustrations, and videos to creatives, designers, and businesses all over the world. Being part of the Adobe ecosystem puts your work in front of a much bigger pool of buyers. You earn a commission per download and your files just keep generating income.",
             "bonus": "direct and secure access to the Adobe Creators portal."
         },
-        "usertesting": {
-            "description": "The leading usability testing platform where companies like Google, Microsoft, and Amazon pay to watch real users navigate their websites and apps. Each test lasts 15 to 20 minutes: you browse, complete tasks, and narrate your thoughts out loud. No technical knowledge needed, just your honest opinion.",
-            "bonus": "direct access to the sign-up form to start receiving tests as soon as possible."
+        "serpclix": {
+            "description": "A platform where SEO companies pay real users to search keywords on Google and click on their results. No technical knowledge required: you search, click, and get paid per completed mission. Payments go through PayPal and each task takes under a minute.",
+            "bonus": "direct access to the clicker dashboard to start receiving missions from day one."
         },
         "testio": {
             "description": "A professional testing platform where software companies pay freelance testers to find bugs and assess product quality before launch. You can specialise in exploratory, functional, or regression testing. The more systematic you are and the more valid bugs you report, the higher your earnings.",
