@@ -1400,6 +1400,69 @@ export const guides: AppGuides = {
       ctaText: 'Join as a tester on Test IO',
     },
   },
+
+  serpclix: {
+    es: {
+      tagline: 'Gana dinero haciendo clics en Google sin ningún conocimiento técnico',
+      intro:
+        'SerpClix es una plataforma donde empresas de SEO pagan a usuarios reales para que busquen palabras clave en Google y hagan clic en resultados específicos. Sin formación técnica ni horarios: recibes una tarea, buscas la palabra clave en Google, haces clic en el enlace señalado y esperas a que el temporizador finalice. Los pagos van por PayPal el día 1 de cada mes. La mayoría de usuarios gana entre $20 y $60 al mes; los que están conectados varias horas al día pueden superar los $100. Los ingresos varían bastante según el país y el proveedor de internet.',
+      steps: [
+        { title: 'Regístrate y descarga la extensión', text: 'Crea tu cuenta en serpclix.com y descarga la extensión del navegador. La extensión es la forma más cómoda de recibir notificaciones cuando llega una nueva tarea. Instálala en un navegador dedicado exclusivamente a SerpClix, sin sesión activa de Google.' },
+        { title: 'Usa un navegador separado', text: 'El consejo más importante de la comunidad: usa Firefox u otro navegador secundario solo para SerpClix, sin iniciar sesión en ninguna cuenta de Google. De esta forma proteges tu cuenta de Gmail y separas completamente tu actividad normal de la de la plataforma.' },
+        { title: 'Entiende cómo funciona una tarea', text: 'Cuando llega una orden, ves la palabra clave que debes buscar en Google. Buscas esa frase, localizas el enlace resaltado en los resultados y haces clic. El sitio se abre y debes mantenerlo activo hasta que el temporizador termine. Cada clic vale entre $0.05 y $0.10 según el país de origen del tráfico.' },
+        { title: 'Aprende a encontrar enlaces difíciles', text: 'Algunos enlaces no aparecen en la primera página de resultados. Si el enlace está en la página pero no está resaltado, haz clic en "Imágenes" y vuelve a "Todos": normalmente fuerza el resaltado. Para búsquedas exactas que no aparecen, usa Herramientas → Verbatim en Google. Para ver más resultados en una sola página, la extensión InfyScroll ayuda a cargar la página 2 y 3 automáticamente.' },
+        { title: 'Gestiona las tareas de mapas', text: 'Las tareas de mapas son las más difíciles porque el enlace a veces no se resalta al hacer scroll. Haz clic en cada resultado del mapa para ver el panel lateral: cuando carga el panel, el enlace correcto suele resaltarse si es el objetivo. Con práctica, las tareas repetidas se hacen en segundos.' },
+        { title: 'Cobra por PayPal', text: 'SerpClix paga el día 1 de cada mes por PayPal con un mínimo de $20. También hay opción de Bitcoin. Los pagos son automáticos al alcanzar el umbral: no hay que solicitar el retiro manualmente.' },
+      ],
+      pros: [
+        'Sin conocimientos técnicos ni formación previa',
+        'Funciona en segundo plano mientras haces otras cosas',
+        'Las tareas repetidas se aprenden y se hacen en segundos',
+        'Ingresos constantes y predecibles mes a mes',
+        'Pago automático el día 1 por PayPal',
+      ],
+      cons: [
+        'Los ingresos varían mucho según el país y el proveedor de internet',
+        'El pago por clic es bajo: entre $0.05 y $0.10',
+        'No hay soporte si te banean: el baneo es por IP y sin aviso',
+        'Prohibido usar VPN o multi-cuentas bajo riesgo de baneo permanente',
+        'Las tareas no son constantes: puede haber momentos sin órdenes disponibles',
+        'Hay que mantener el navegador abierto mientras dura el temporizador de cada tarea',
+      ],
+      tips: 'Los usuarios más experimentados apuntan dos claves para maximizar ingresos: estar conectado en las horas de mayor volumen de tareas (alrededor de la 1:00 UTC suele haber más órdenes) y aprender a resolver las tareas difíciles la primera vez, porque la misma búsqueda se repite con frecuencia. Una vez que sabes cómo encontrar un enlace difícil, lo resolverás en segundos cada vez que vuelva a aparecer. Nunca uses autoclickers para recargar la página: varios usuarios han reportado que eso activa sistemas de detección y puede resultar en la suspensión de la cuenta.',
+      ctaText: 'Empezar en SerpClix',
+    },
+    en: {
+      tagline: 'Earn money clicking on Google with zero technical knowledge',
+      intro:
+        'SerpClix is a platform where SEO companies pay real users to search keywords on Google and click on specific results. No training or fixed hours required: you receive a task, search the keyword on Google, click the highlighted link, and wait for the timer to finish. Payments go out via PayPal on the 1st of each month. Most users earn between $20 and $60 a month; those who are online for several hours a day can exceed $100. Earnings vary considerably depending on your country and internet provider.',
+      steps: [
+        { title: 'Sign up and install the extension', text: 'Create your account at serpclix.com and download the browser extension. The extension is the easiest way to get notified when a new task arrives. Install it in a browser dedicated exclusively to SerpClix, with no active Google session.' },
+        { title: 'Use a separate browser', text: 'The most important tip from the community: use Firefox or another secondary browser only for SerpClix, without logging into any Google account. This protects your Gmail account and completely separates your normal activity from the platform.' },
+        { title: 'Understand how a task works', text: 'When an order arrives, you see the keyword to search on Google. You search that phrase, locate the highlighted link in the results, and click it. The site opens and you must keep it active until the timer ends. Each click is worth between $0.05 and $0.10 depending on the country of origin of the traffic.' },
+        { title: 'Learn how to find difficult links', text: 'Some links do not appear on the first page of results. If the link is on the page but not highlighted, click "Images" and go back to "All": this usually forces the highlight. For exact phrases that do not show up, use Tools → Verbatim on Google. To load more results in a single view, the InfyScroll extension helps load pages 2 and 3 automatically.' },
+        { title: 'Handle map tasks', text: 'Map tasks are the trickiest because the link sometimes does not highlight on scroll. Click each map result to open the side panel: once the panel loads, the correct URL will usually highlight if it is the target. With practice, repeat tasks take just seconds.' },
+        { title: 'Get paid via PayPal', text: 'SerpClix pays on the 1st of each month via PayPal with a $20 minimum. Bitcoin is also available. Payments are automatic once you reach the threshold: no manual withdrawal request needed.' },
+      ],
+      pros: [
+        'No technical skills or prior training needed',
+        'Works in the background while you do other things',
+        'Repeat tasks are learned once and done in seconds after that',
+        'Consistent and predictable income month to month',
+        'Automatic payment on the 1st via PayPal',
+      ],
+      cons: [
+        'Earnings vary significantly by country and internet provider',
+        'Pay per click is low: between $0.05 and $0.10',
+        'No support if you get banned: bans are by IP with no warning or appeal',
+        'VPN and multi-accounting are prohibited under risk of permanent ban',
+        'Tasks are not constant: there can be periods with no orders available',
+        'You must keep the browser open while each task timer runs',
+      ],
+      tips: 'The most experienced users point to two keys for maximising earnings: being online during peak task hours (around 1:00 UTC tends to have more orders) and learning how to solve difficult tasks the first time, since the same search appears repeatedly. Once you know how to find a tricky link, you will resolve it in seconds every time it comes back. Never use autoclickers to reload the page: several users have reported this triggers detection systems and can result in account suspension.',
+      ctaText: 'Get started on SerpClix',
+    },
+  },
 };
 
 export function getGuide(slug: string, locale: string): AppGuide | undefined {
