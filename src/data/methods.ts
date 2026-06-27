@@ -238,7 +238,7 @@ export const categories: Category[] = [
         name: 'SerpClix',
         slug: 'serpclix',
         domain: 'serpclix.com',
-        url: 'https://serpclix.com',
+        url: 'https://serpclix.com/users/referrals/UGWN2CTTWXLK7551EIQGHJRXE',
         descriptionKey: 'apps.serpclix.description',
         tagKeys: [],
         stars: 5,
