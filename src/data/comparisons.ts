@@ -450,6 +450,49 @@ export const comparisons: Comparison[] = [
     },
   },
 
+  /* ── WEB TESTING: SerpClix (5★) vs Test IO (4★) → SerpClix 5-3 empates 1 ── */
+  {
+    slug: 'serpclix-vs-testio',
+    app1Slug: 'serpclix',
+    app2Slug: 'testio',
+    es: {
+      title: 'SerpClix vs Test IO: ¿cuál es mejor para ganar dinero probando la web?',
+      intro: 'SerpClix y Test IO son dos formas muy distintas de ganar dinero online relacionadas con el mundo digital. SerpClix paga a usuarios reales para que busquen palabras clave en Google y hagan clic en resultados específicos, sin ningún conocimiento técnico. Test IO es una plataforma profesional de QA donde encuentras bugs en software real antes de su lanzamiento. La primera es accesible para cualquiera; la segunda paga más pero exige más metodología.',
+      criteria: [
+        { label: 'Facilidad para empezar', app1: 'Registro inmediato y primeras misiones disponibles el mismo día. Sin requisitos.', app2: 'Necesitas entender cómo documentar bugs y familiarizarte con los criterios de aceptación.', winner: 'app1' },
+        { label: 'Conocimientos necesarios', app1: 'Ninguno. Solo necesitas saber usar Google.', app2: 'Capacidad analítica, atención al detalle y documentación precisa de errores.', winner: 'app1' },
+        { label: 'Regularidad de tareas', app1: 'Misiones disponibles de forma más constante y predecible.', app2: 'Ciclos de testing con demanda variable. Más misiones cuanto mejor es tu reputación.', winner: 'app1' },
+        { label: 'Pago por tarea', app1: 'Pequeño pero constante: centavos por clic, acumulables fácilmente.', app2: 'Entre $5 y $30 por bug válido aceptado según gravedad. Sin techo claro.', winner: 'app2' },
+        { label: 'Potencial mensual', app1: 'Modesto pero fiable. Ideal como complemento a otros métodos.', app2: 'Mayor potencial para testers activos con buena reputación: $50–$250/mes.', winner: 'app2' },
+        { label: 'Velocidad de pago', app1: 'Pagos por PayPal relativamente rápidos al alcanzar el mínimo.', app2: 'Pago mensual por PayPal o transferencia bancaria.', winner: 'app1' },
+        { label: 'Crecimiento con el tiempo', app1: 'Poco margen: el pago por clic es fijo y no escala con la experiencia.', app2: 'Gran margen: más reputación implica misiones más exclusivas y mejor pagadas.', winner: 'app2' },
+        { label: 'Compatibilidad con otros ingresos', app1: 'Compatible con cualquier otra plataforma o trabajo.', app2: 'Compatible con cualquier otra plataforma o trabajo.', winner: 'tie' },
+        { label: 'Perfil ideal', app1: 'Cualquier persona sin habilidades técnicas que quiera un ingreso extra sencillo.', app2: 'Personas con capacidad analítica que quieran maximizar ingresos a medio plazo.', winner: 'app1' },
+      ],
+      verdict: 'SerpClix gana en accesibilidad, regularidad y facilidad: cualquiera puede empezar sin conocimientos y recibir sus primeros pagos rápido. Test IO gana en potencial de ingresos y crecimiento para quienes se toman el testing en serio. La combinación ideal es usar SerpClix para ingresos constantes sin esfuerzo y desarrollar Test IO en paralelo para aumentar las ganancias conforme se adquiere experiencia.',
+      bestFor1: 'Quien quiere empezar a ganar dinero online sin ningún conocimiento técnico de forma inmediata.',
+      bestFor2: 'Quien tiene capacidad analítica y quiere maximizar ingresos en testing a medio plazo.',
+    },
+    en: {
+      title: 'SerpClix vs Test IO: which is better for earning money online?',
+      intro: 'SerpClix and Test IO are two very different ways of earning money online in the digital space. SerpClix pays real users to search keywords on Google and click on specific results, with no technical knowledge required. Test IO is a professional QA platform where you find bugs in real software before launch. The first is accessible to anyone; the second pays more but demands more methodology.',
+      criteria: [
+        { label: 'Ease of getting started', app1: 'Immediate sign-up and first missions available the same day. No requirements.', app2: 'You need to understand how to document bugs and get familiar with acceptance criteria.', winner: 'app1' },
+        { label: 'Skills required', app1: 'None. You just need to know how to use Google.', app2: 'Analytical thinking, attention to detail, and precise bug documentation.', winner: 'app1' },
+        { label: 'Task regularity', app1: 'Missions available more consistently and predictably.', app2: 'Testing cycles with variable demand. More missions as your reputation grows.', winner: 'app1' },
+        { label: 'Pay per task', app1: 'Small but consistent: cents per click, easy to accumulate.', app2: 'Between $5 and $30 per valid accepted bug depending on severity. No clear ceiling.', winner: 'app2' },
+        { label: 'Monthly potential', app1: 'Modest but reliable. Ideal as a complement to other methods.', app2: 'Higher potential for active testers with strong reputations: $50–$250 per month.', winner: 'app2' },
+        { label: 'Payment speed', app1: 'PayPal payments relatively quickly once the minimum is reached.', app2: 'Monthly payment via PayPal or bank transfer.', winner: 'app1' },
+        { label: 'Growth over time', app1: 'Limited upside: pay per click is fixed and does not scale with experience.', app2: 'Strong upside: more reputation means more exclusive and better-paid missions.', winner: 'app2' },
+        { label: 'Compatibility with other income', app1: 'Compatible with any other platform or job.', app2: 'Compatible with any other platform or job.', winner: 'tie' },
+        { label: 'Ideal profile', app1: 'Anyone without technical skills who wants a simple extra income.', app2: 'People with analytical ability who want to maximise earnings over the medium term.', winner: 'app1' },
+      ],
+      verdict: 'SerpClix wins on accessibility, regularity, and ease: anyone can get started with no knowledge and receive their first payments quickly. Test IO wins on earnings potential and growth for those who take testing seriously. The ideal combination is using SerpClix for consistent effortless income while developing Test IO in parallel to grow earnings as experience builds.',
+      bestFor1: 'Anyone who wants to start earning money online immediately with zero technical knowledge.',
+      bestFor2: 'Anyone with analytical ability who wants to maximise testing income over the medium term.',
+    },
+  },
+
   /* ── PHOTOGRAPHY: Shutterstock (3★) vs Adobe Stock (3★) → empate 4-4 empates 1 ── */
   {
     slug: 'shutterstock-vs-adobe-stock',
@@ -490,49 +533,6 @@ export const comparisons: Comparison[] = [
       verdict: 'It is a very tight tie between two complementary platforms. Adobe Stock wins on commissions, review process, and creator tools within the Adobe ecosystem. Shutterstock wins on buyer volume and initial visibility. The recommended strategy is to upload the same content to both from the start, since there is no exclusivity and every download counts.',
       bestFor1: 'Anyone who wants the largest pool of potential buyers for their content.',
       bestFor2: 'Anyone already using Adobe tools who wants the best commissions with a more agile review process.',
-    },
-  },
-
-  /* ── WEB TESTING: UserTesting (4★) vs Test IO (5★) ── */
-  {
-    slug: 'usertesting-vs-testio',
-    app1Slug: 'usertesting',
-    app2Slug: 'testio',
-    es: {
-      title: 'UserTesting vs Test IO: ¿cuál es mejor para ganar dinero probando webs?',
-      intro: 'UserTesting y Test IO son las dos plataformas de testing más reconocidas, pero con enfoques muy distintos. UserTesting se centra en pruebas de usabilidad grabadas donde narras tu experiencia navegando; Test IO es una plataforma de QA profesional donde buscas bugs concretos en software real. La primera es más fácil de empezar; la segunda paga más pero exige más rigor técnico.',
-      criteria: [
-        { label: 'Facilidad para empezar', app1: 'Solo necesitas superar un test de práctica grabado. Sin conocimientos técnicos.', app2: 'Requiere entender cómo documentar bugs y familiarizarse con los criterios de aceptación.', winner: 'app1' },
-        { label: 'Pago por test o por bug', app1: '$10 por test de 20 minutos. Entrevistas en vivo desde $30 hasta $120.', app2: 'Entre $5 y $30 por bug válido aceptado según severidad. Sin techo claro.', winner: 'app2' },
-        { label: 'Potencial de ingresos mensual', app1: 'Variable: depende de cuántos tests lleguen a tu perfil. Media de $30–$100 al mes.', app2: 'Mayor potencial para testers activos y con buena reputación: $50–$250 al mes.', winner: 'app2' },
-        { label: 'Regularidad del trabajo', app1: 'Tests irregulares: algunos meses hay muchos, otros pocos. Depende del perfil demográfico.', app2: 'Ciclos de testing con demanda variable, pero más constante para testers con buena puntuación.', winner: 'tie' },
-        { label: 'Conocimientos necesarios', app1: 'Ninguno. Solo hay que navegar y hablar.', app2: 'Capacidad de análisis, atención al detalle y saber documentar errores con precisión.', winner: 'app1' },
-        { label: 'Velocidad de pago', app1: 'Pago por PayPal a los 7 días de completar cada test.', app2: 'Pago mensual por PayPal o transferencia bancaria.', winner: 'app1' },
-        { label: 'Crecimiento con el tiempo', app1: 'Poco margen: el pago por test es fijo y no escala con la experiencia.', app2: 'Gran margen: más reputación implica misiones más exclusivas y mejor pagadas.', winner: 'app2' },
-        { label: 'Variedad de plataformas a probar', app1: 'Webs, apps móviles y prototipos. El tipo de producto lo elige la empresa, no tú.', app2: 'Webs, apps iOS y Android, software de escritorio. Tú eliges las misiones según tus dispositivos.', winner: 'app2' },
-        { label: 'Compatibilidad con otros ingresos', app1: 'Compatible con cualquier otra plataforma o trabajo.', app2: 'Compatible con cualquier otra plataforma o trabajo.', winner: 'tie' },
-      ],
-      verdict: 'Test IO gana en potencial de ingresos y crecimiento a largo plazo para quienes se toman el testing en serio. UserTesting es la mejor opción para empezar sin ningún conocimiento previo y recibir dinero rápido. La estrategia ideal es usar UserTesting para ganar desde el primer día y desarrollar Test IO en paralelo para ir aumentando los ingresos conforme se adquiere experiencia.',
-      bestFor1: 'Quien quiere empezar a ganar dinero desde el primer día sin ningún conocimiento técnico previo.',
-      bestFor2: 'Quien tiene capacidad analítica, paciencia para aprender y quiere maximizar ingresos a medio plazo.',
-    },
-    en: {
-      title: 'UserTesting vs Test IO: which is better for earning money testing websites?',
-      intro: 'UserTesting and Test IO are the two most recognised testing platforms, but with very different approaches. UserTesting focuses on recorded usability tests where you narrate your experience as you browse; Test IO is a professional QA platform where you find specific bugs in real software. The first is easier to get started with; the second pays more but demands more technical rigour.',
-      criteria: [
-        { label: 'Ease of getting started', app1: 'You only need to pass a recorded practice test. No technical knowledge required.', app2: 'You need to understand how to document bugs and get familiar with acceptance criteria.', winner: 'app1' },
-        { label: 'Pay per test or bug', app1: '$10 per 20-minute test. Live interviews from $30 to $120.', app2: 'Between $5 and $30 per valid accepted bug depending on severity. No hard ceiling.', winner: 'app2' },
-        { label: 'Monthly earnings potential', app1: 'Variable: depends on how many tests reach your profile. Average $30–$100 per month.', app2: 'Higher potential for active testers with strong reputations: $50–$250 per month.', winner: 'app2' },
-        { label: 'Work regularity', app1: 'Irregular tests: some months have many, others few. Depends on your demographic profile.', app2: 'Testing cycles with variable demand, but more consistent for well-rated testers.', winner: 'tie' },
-        { label: 'Skills required', app1: 'None. You just need to browse and narrate.', app2: 'Analytical thinking, attention to detail, and the ability to document bugs precisely.', winner: 'app1' },
-        { label: 'Payment speed', app1: 'PayPal payment 7 days after completing each test.', app2: 'Monthly payment via PayPal or bank transfer.', winner: 'app1' },
-        { label: 'Growth over time', app1: 'Limited upside: pay per test is fixed and does not scale with experience.', app2: 'Strong upside: more reputation means more exclusive and better-paid missions.', winner: 'app2' },
-        { label: 'Platform variety', app1: 'Websites, mobile apps, and prototypes. The type of product is chosen by the company, not you.', app2: 'Websites, iOS and Android apps, desktop software. You choose missions based on your own devices.', winner: 'app2' },
-        { label: 'Compatibility with other income', app1: 'Compatible with any other platform or job.', app2: 'Compatible with any other platform or job.', winner: 'tie' },
-      ],
-      verdict: 'Test IO wins on earning potential and long-term growth for those who take testing seriously. UserTesting is the best option to start earning with zero prior knowledge and receive payment quickly. The ideal strategy is to use UserTesting to earn from day one while developing Test IO in parallel to grow income as experience builds.',
-      bestFor1: 'Anyone who wants to start earning from day one without any prior technical knowledge.',
-      bestFor2: 'Anyone with analytical ability, patience to learn, and a goal to maximise income over the medium term.',
     },
   },
 
