@@ -217,7 +217,7 @@ export function SectionsMenu({ items, menuTitle, sectionsLabel, quizLabels }: {
 
           {/* FAQ at the bottom */}
           <div className="mt-auto px-3 py-4 border-t border-gray-100 dark:border-gray-800 flex flex-col gap-0.5">
-            <
+            <a
               href={faqItem.href}
               onClick={() => setOpen(false)}
               className="group flex items-center gap-3 px-3 py-2.5 rounded-xl text-sm font-medium text-gray-600 dark:text-gray-400 hover:bg-emerald-50 dark:hover:bg-emerald-950/40 hover:text-emerald-600 dark:hover:text-emerald-400 transition-colors"
