@@ -18,12 +18,12 @@ export async function generateMetadata({
   const pageUrl = `${SITE_URL}/${locale}`;
 
   const title = isEs
-    ? 'Ganar desde casa · Más de 20 métodos verificados para ganar dinero online en 2026'
-    : 'Earn from home · 20+ verified methods to make money online in 2026';
+    ? 'Ganar desde casa · Más de 10 apps verificadas para ganar dinero online en 2026'
+    : 'Earn from home · 10+ verified apps to make money online in 2026';
 
   const description = isEs
-    ? 'Descubre más de 20 métodos verificados para ganar dinero desde casa: encuestas pagadas, estudios de investigación, entrenamiento de IA y más. Sin inversión, sin engaños. Actualizado 2026.'
-    : 'Discover 20+ verified methods to earn money from home: paid surveys, research studies, AI training, gaming rewards, and more. No investment required. Updated 2026.';
+    ? 'Descubre más de 10 apps verificadas para ganar dinero desde casa: encuestas pagadas, juegos, ancho de banda compartido, cashback, microtareas y más. Sin inversión, sin engaños. Actualizado 2026.'
+    : 'Discover 10+ verified apps to earn money from home: paid surveys, gaming rewards, bandwidth sharing, cashback, microtasks, and more. No investment required. Updated 2026.';
 
   const keywords = isEs
     ? 'ganar dinero desde casa, encuestas remuneradas, trabajo remoto, ganar dinero online, ganar dinero sin inversión, apps para ganar dinero, attapoll, swagbucks, prolific, freecash'

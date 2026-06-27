@@ -16,8 +16,8 @@
         "badge1": "No investment required",
         "badge2": "Verified methods",
         "badge3": "Updated 2026",
-        "stat1Value": "20+",
-        "stat1Label": "Verified methods",
+        "stat1Value": "10+",
+        "stat1Label": "Verified apps",
         "stat2Value": "Earn extra",
         "stat2Label": "from home",
         "stat3Value": "100%",
@@ -99,7 +99,7 @@
         "fintech": {
             "title": "Crypto Mining",
             "description": "Earn cryptocurrency using your computer's processing power while you are not using it. These platforms install mining software that runs your GPU or CPU to generate passive income automatically. No technical knowledge needed: install, activate, and start earning.",
-            "tip": "Ember stands out for its simplicity and clean interface, perfect for getting started from scratch. Kryptex is more established and offers more configuration options for advanced users. You can run both on different machines with no issues."
+            "tip": "Ember is a mobile app where you tap a button once a day to earn Bitcoin satoshis — no hardware or technical knowledge needed. Kryptex is real PC mining with a GPU, with higher potential earnings but requiring a powerful computer. They work great together: use Ember on your phone and Kryptex on your PC."
         },
         "photography": {
             "title": "Selling Photos",
@@ -178,8 +178,8 @@
             "bonus": "direct and free access to create your account and publish your first gig."
         },
         "ember": {
-            "description": "A crypto mining app designed to be as simple as possible. Install the software, activate it, and your computer starts generating crypto automatically using your GPU or CPU power. Earnings accumulate in your account and you can withdraw once you reach the minimum threshold.",
-            "bonus": "direct access to the platform to start mining from day one."
+            "description": "A mobile Bitcoin rewards app available for iOS and Android. The mechanic is simple: open it once a day, tap the 'mining' button, and small amounts of satoshis accumulate in your account automatically. No hardware, no setup, no technical knowledge required. Also includes tournaments, games, and sports predictions to earn extra satoshis.",
+            "bonus": "direct access to the app to start stacking your first satoshis for free."
         },
         "kryptex": {
             "description": "One of the most established and well-known crypto mining apps on the market. Kryptex automatically mines the most profitable cryptocurrency at any given moment based on your hardware, maximising income without any manual configuration. You can get paid in Bitcoin, dollars, or directly to PayPal.",

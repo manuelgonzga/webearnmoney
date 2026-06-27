@@ -5,7 +5,8 @@ export type QuizCategory =
   | 'microtasks'
   | 'cashback'
   | 'freelance'
-  | 'fintech';
+  | 'fintech'
+  | 'webTesting';
 
 type ScoreMap = Record<QuizCategory, number>;
 
@@ -20,264 +21,366 @@ export type QuizQuestion = {
   type: 'single' | 'multi';
   question: { es: string; en: string };
   hint?: { es: string; en: string };
-  options: QuizOption[];
+  options: QuizOption[]
 };
 
 export const quizQuestions: QuizQuestion[] = [
+  // Q1 — Automatismo: distingue passive/fintech/cashback vs activos
   {
-    id: 'time',
+    id: 'automation',
     type: 'single',
     question: {
-      es: '¿Cuánto tiempo libre tienes a la semana?',
-      en: 'How much free time do you have per week?',
+      es: '¿Cómo prefieres ganar dinero extra?',
+      en: 'How do you prefer to earn extra money?',
     },
     options: [
       {
-        id: 'low',
-        label: { es: 'Menos de 2 horas en total', en: 'Less than 2 hours total' },
-        scores: { passive: 5, cashback: 3 },
+        id: 'auto',
+        label: {
+          es: 'Que funcione solo en segundo plano, sin que yo haga nada',
+          en: 'Running automatically in the background with no effort from me',
+        },
+        scores: { passive: 7, fintech: 3, cashback: 2 },
       },
       {
-        id: 'mid',
-        label: { es: 'Entre 2 y 5 horas semanales', en: 'Between 2 and 5 hours a week' },
-        scores: { surveys: 4, gaming: 3, microtasks: 3 },
+        id: 'moments',
+        label: {
+          es: 'Dedicarle unos minutos cuando me apetece',
+          en: 'Spending a few minutes on it whenever I feel like it',
+        },
+        scores: { surveys: 5, gaming: 5, fintech: 3, webTesting: 3 },
       },
       {
-        id: 'high',
-        label: { es: 'Más de 5 horas, tengo bastante margen', en: 'More than 5 hours, I have plenty of time' },
-        scores: { tech: 3, languages: 3, freelance: 3, research: 3, fintech: 2 },
+        id: 'work',
+        label: {
+          es: 'Trabajar de verdad en ello si la recompensa es buena',
+          en: 'Really working at it if the reward is good enough',
+        },
+        scores: { freelance: 7, microtasks: 5 },
       },
     ],
   },
-  {
-    id: 'goal',
-    type: 'single',
-    question: {
-      es: '¿Qué objetivo te describe mejor ahora mismo?',
-      en: 'Which goal describes you best right now?',
-    },
-    options: [
-      {
-        id: 'passive',
-        label: { es: 'Quiero ingresos pasivos que entren solos', en: 'I want passive income that comes in automatically' },
-        scores: { passive: 6, cashback: 3 },
-      },
-      {
-        id: 'quick',
-        label: { es: 'Prefiero ganar dinero en mis ratos libres', en: 'I prefer earning money in my spare time' },
-        scores: { surveys: 5, gaming: 4, microtasks: 4 },
-      },
-      {
-        id: 'skills',
-        label: { es: 'Quiero monetizar lo que ya sé hacer', en: 'I want to monetize skills I already have' },
-        scores: { freelance: 6 },
-      },
-    ],
-  },
-  {
-    id: 'devices',
-    type: 'single',
-    question: {
-      es: '¿Qué dispositivos tienes siempre disponibles?',
-      en: 'Which devices do you always have available?',
-    },
-    options: [
-      {
-        id: 'computer',
-        label: { es: 'Ordenador o portátil', en: 'Computer or laptop' },
-        scores: { freelance: 2, fintech: 1 },
-      },
-      {
-        id: 'smartphone',
-        label: { es: 'Smartphone', en: 'Smartphone' },
-        scores: { surveys: 2, gaming: 2, passive: 2, cashback: 1 },
-      },
-      {
-        id: 'both',
-        label: { es: 'Los dos siempre encendidos', en: 'Both always on' },
-        scores: { passive: 2, surveys: 1, freelance: 1 },
-      },
-    ],
-  },
+
+  // Q2 — Compras online: discrimina cashback con mucha precisión
   {
     id: 'shopping',
     type: 'single',
     question: {
       es: '¿Con qué frecuencia compras por internet?',
-      en: 'How often do you shop online?',
+      en: 'How often do you buy things online?',
     },
     options: [
       {
         id: 'often',
-        label: { es: 'Muy seguido, casi cada semana', en: 'Very often, almost every week' },
-        scores: { cashback: 7 },
+        label: {
+          es: 'Con bastante frecuencia, es algo habitual para mí',
+          en: 'Quite often, it is something I do regularly',
+        },
+        scores: { cashback: 9 },
       },
       {
         id: 'sometimes',
-        label: { es: 'De vez en cuando', en: 'From time to time' },
+        label: {
+          es: 'Alguna vez, sin una frecuencia fija',
+          en: 'Sometimes, but not on a regular basis',
+        },
         scores: { cashback: 3 },
       },
       {
         id: 'rarely',
-        label: { es: 'Apenas compro online', en: 'I barely shop online' },
-        scores: { cashback: 0 },
+        label: {
+          es: 'Casi nunca, prefiero las tiendas físicas',
+          en: 'Hardly ever, I prefer physical stores',
+        },
+        scores: { surveys: 1, gaming: 1 },
       },
     ],
   },
+
+  // Q3 — Dispositivo/infraestructura: separa passive (PC encendido) de móvil-first
   {
-    id: 'skills',
-    type: 'multi',
-    question: {
-      es: '¿Tienes habilidades en alguna de estas áreas?',
-      en: 'Do you have skills in any of these areas?',
-    },
-    hint: { es: 'Selecciona todas las que apliquen', en: 'Select all that apply' },
-    options: [
-      {
-        id: 'tech',
-        label: { es: 'Programación o tecnología', en: 'Programming or technology' },
-        scores: { fintech: 2, freelance: 3 },
-      },
-      {
-        id: 'writing',
-        label: { es: 'Redacción o creatividad', en: 'Writing or creativity' },
-        scores: { freelance: 4 },
-      },
-      {
-        id: 'none',
-        label: { es: 'Ninguna de las anteriores', en: 'None of the above' },
-        scores: { surveys: 3, gaming: 2, microtasks: 2 },
-      },
-    ],
-  },
-  {
-    id: 'barrier',
+    id: 'device',
     type: 'single',
     question: {
-      es: '¿Qué te preocupa más al empezar?',
-      en: 'What worries you most about getting started?',
+      es: '¿Qué tienes siempre disponible y encendido?',
+      en: 'What device do you always have available and switched on?',
     },
     options: [
       {
-        id: 'complexity',
-        label: { es: 'Que sea complicado de gestionar', en: 'That it will be complicated to manage' },
-        scores: { passive: 4, surveys: 2 },
+        id: 'pc_on',
+        label: {
+          es: 'Un ordenador o portátil que está encendido muchas horas al día',
+          en: 'A computer or laptop that is on for many hours a day',
+        },
+        scores: { passive: 6, microtasks: 3, webTesting: 3, freelance: 2 },
       },
       {
-        id: 'choice',
-        label: { es: 'No saber qué plataforma elegir', en: "Not knowing which platform to choose" },
-        scores: { surveys: 3, gaming: 3, microtasks: 2 },
+        id: 'mobile',
+        label: {
+          es: 'Mi móvil, que siempre llevo encima',
+          en: 'My phone, which I always carry with me',
+        },
+        scores: { surveys: 4, gaming: 4, fintech: 4, cashback: 1 },
       },
       {
-        id: 'worth',
-        label: { es: 'Que el esfuerzo no valga la pena', en: "That the effort won't be worth it" },
-        scores: { freelance: 4, fintech: 3 },
+        id: 'both',
+        label: {
+          es: 'Los dos, móvil y ordenador todo el día',
+          en: 'Both, phone and computer all day long',
+        },
+        scores: { passive: 4, surveys: 3, fintech: 3, webTesting: 2 },
       },
     ],
   },
+
+  // Q4 — Crypto/Bitcoin: señal muy fuerte para fintech (Ember)
   {
-    id: 'investing',
+    id: 'crypto',
     type: 'single',
     question: {
-      es: '¿Tienes interés en las inversiones o la crypto?',
-      en: 'Are you interested in investing or crypto?',
+      es: '¿Qué opinas de Bitcoin y las criptomonedas?',
+      en: 'What do you think about Bitcoin and cryptocurrencies?',
+    },
+    options: [
+      {
+        id: 'interested',
+        label: {
+          es: 'Me interesa y me gustaría tener algo de Bitcoin',
+          en: 'I am interested and would like to have some Bitcoin',
+        },
+        scores: { fintech: 9 },
+      },
+      {
+        id: 'curious',
+        label: {
+          es: 'Tengo curiosidad pero no sé muy bien cómo funciona',
+          en: 'I am curious but do not fully understand how it works',
+        },
+        scores: { fintech: 4, gaming: 1 },
+      },
+      {
+        id: 'no',
+        label: {
+          es: 'No me llama nada, prefiero cobrar en euros o PayPal',
+          en: 'Not for me, I prefer to be paid in euros or PayPal',
+        },
+        scores: { surveys: 2, passive: 2, cashback: 2, microtasks: 1 },
+      },
+    ],
+  },
+
+  // Q5 — Gaming: señal directa para Gemsloot
+  {
+    id: 'gaming',
+    type: 'single',
+    question: {
+      es: '¿Juegas a videojuegos o juegos en el móvil?',
+      en: 'Do you play video games or mobile games?',
     },
     options: [
       {
         id: 'yes',
-        label: { es: 'Sí, me interesa bastante', en: 'Yes, quite a lot' },
-        scores: { fintech: 7 },
+        label: {
+          es: 'Sí, es algo que hago habitualmente',
+          en: 'Yes, it is something I do regularly',
+        },
+        scores: { gaming: 8 },
       },
       {
-        id: 'curious',
-        label: { es: 'Tengo curiosidad pero no he empezado', en: "I'm curious but haven't started yet" },
-        scores: { fintech: 3 },
+        id: 'sometimes',
+        label: {
+          es: 'A veces, si el juego me engancha',
+          en: 'Sometimes, if the game hooks me',
+        },
+        scores: { gaming: 4, surveys: 1 },
       },
       {
         id: 'no',
-        label: { es: 'No, prefiero sin riesgo financiero', en: 'No, I prefer no financial risk' },
+        label: {
+          es: 'No, los juegos no son lo mío',
+          en: 'No, gaming is not really my thing',
+        },
         scores: { surveys: 2, passive: 2, microtasks: 1 },
       },
     ],
   },
+
+  // Q6 — Habilidades: señal muy clara para freelance (Fiverr) y microtasks (Clickworker)
   {
-    id: 'values',
-    type: 'multi',
+    id: 'skills',
+    type: 'single',
     question: {
-      es: '¿Qué valoras más en una plataforma?',
-      en: 'What do you value most in a platform?',
+      es: '¿Tienes alguna habilidad que podrías ofrecer como servicio?',
+      en: 'Do you have any skills you could offer as a service?',
     },
-    hint: { es: 'Puedes elegir hasta 2 opciones', en: 'You can choose up to 2 options' },
     options: [
       {
-        id: 'stability',
-        label: { es: 'Que sea estable y siempre funcione', en: 'That it is stable and always works' },
-        scores: { surveys: 3, passive: 3, microtasks: 2 },
+        id: 'yes',
+        label: {
+          es: 'Sí: diseño, programación, redacción, marketing, vídeo u otras',
+          en: 'Yes: design, coding, writing, marketing, video, or similar',
+        },
+        scores: { freelance: 9, microtasks: 3 },
       },
       {
-        id: 'potential',
-        label: { es: 'Alto potencial económico', en: 'High earning potential' },
-        scores: { freelance: 5, fintech: 5 },
+        id: 'partial',
+        label: {
+          es: 'Algo de experiencia con tareas digitales básicas',
+          en: 'Some experience with basic digital tasks',
+        },
+        scores: { microtasks: 5, webTesting: 3, freelance: 2 },
       },
       {
-        id: 'ease',
-        label: { es: 'Que sea rápida y fácil de usar', en: 'That it is quick and easy to use' },
-        scores: { surveys: 3, gaming: 3, passive: 2, cashback: 2 },
-      },
-      {
-        id: 'flexibility',
-        label: { es: 'Flexibilidad total de horario', en: 'Total schedule flexibility' },
-        scores: { freelance: 3, surveys: 2, microtasks: 2 },
+        id: 'no',
+        label: {
+          es: 'No tengo nada especial, prefiero algo sin requisitos',
+          en: 'Nothing specific, I prefer something with no requirements',
+        },
+        scores: { surveys: 3, gaming: 3, passive: 3, fintech: 2 },
       },
     ],
   },
+
+  // Q7 — Tiempo disponible: separa muy bien freelance/microtasks de todo lo demás
   {
-    id: 'tech_level',
+    id: 'time',
     type: 'single',
     question: {
-      es: '¿Cómo defines tu nivel con la tecnología?',
-      en: 'How would you describe your tech level?',
+      es: '¿Cuánto tiempo real puedes dedicar a esto cada semana?',
+      en: 'How much real time can you put into this each week?',
     },
     options: [
       {
-        id: 'basic',
-        label: { es: 'Básico, prefiero cosas simples', en: 'Basic, I prefer simple things' },
-        scores: { surveys: 3, passive: 3, gaming: 2, cashback: 2 },
+        id: 'none',
+        label: {
+          es: 'Prácticamente ninguno, necesito algo automático',
+          en: 'Practically none, I need something automatic',
+        },
+        scores: { passive: 6, fintech: 4, cashback: 2 },
       },
       {
-        id: 'mid',
-        label: { es: 'Intermedio, me manejo bastante bien', en: 'Intermediate, I get around pretty well' },
-        scores: { microtasks: 3, surveys: 2, gaming: 2 },
+        id: 'little',
+        label: {
+          es: 'Entre 15 minutos y 1 hora al día',
+          en: 'Between 15 minutes and 1 hour a day',
+        },
+        scores: { surveys: 5, gaming: 4, webTesting: 4, fintech: 2 },
       },
       {
-        id: 'advanced',
-        label: { es: 'Avanzado, lo técnico no me asusta', en: "Advanced, technical things don't scare me" },
-        scores: { freelance: 3, fintech: 3 },
+        id: 'lots',
+        label: {
+          es: 'Varias horas, si merece la pena me comprometo',
+          en: 'Several hours a week, I commit if it is worth it',
+        },
+        scores: { freelance: 7, microtasks: 5 },
       },
     ],
   },
+
+  // Q8 — Opinión vs tareas: separa encuestas (Attapoll) de microtareas (Clickworker/SerpClix)
   {
-    id: 'longterm',
+    id: 'style',
     type: 'single',
     question: {
-      es: '¿Cuál es tu objetivo a largo plazo?',
-      en: 'What is your long-term goal?',
+      es: 'Si tuvieras que hacer algo, ¿qué preferirías?',
+      en: 'If you had to do something, which would you prefer?',
     },
     options: [
       {
-        id: 'modest',
-        label: { es: 'Unos ingresos extra modestos pero seguros', en: 'A modest but reliable extra income' },
-        scores: { surveys: 3, passive: 3, cashback: 3, microtasks: 2 },
+        id: 'opinion',
+        label: {
+          es: 'Responder preguntas y dar mi opinión sobre temas del día a día',
+          en: 'Answering questions and sharing my opinion on everyday topics',
+        },
+        scores: { surveys: 7, webTesting: 2 },
       },
       {
-        id: 'significant',
-        label: { es: 'Construir una fuente de ingresos significativa', en: 'Build a significant income stream' },
-        scores: { freelance: 5, fintech: 4 },
+        id: 'tasks',
+        label: {
+          es: 'Hacer pequeñas tareas concretas y bien definidas',
+          en: 'Completing small, concrete, well-defined tasks',
+        },
+        scores: { microtasks: 6, webTesting: 5, gaming: 2 },
       },
       {
-        id: 'explore',
-        label: { es: 'Explorar primero y decidir después', en: 'Explore first and decide later' },
-        scores: { surveys: 3, gaming: 3, microtasks: 2 },
+        id: 'project',
+        label: {
+          es: 'Trabajar en algo con más fondo donde pueda lucirme',
+          en: 'Working on something more substantial where I can show what I can do',
+        },
+        scores: { freelance: 7, microtasks: 2 },
+      },
+    ],
+  },
+
+  // Q9 — Conexión a internet: señal específica para Honeygain (passive)
+  {
+    id: 'connection',
+    type: 'single',
+    question: {
+      es: '¿Cómo es tu conexión a internet en casa?',
+      en: 'How is your internet connection at home?',
+    },
+    options: [
+      {
+        id: 'fast_always',
+        label: {
+          es: 'Buena y estable, el router está encendido siempre',
+          en: 'Good and stable, the router is always on',
+        },
+        scores: { passive: 6, webTesting: 2, freelance: 1 },
+      },
+      {
+        id: 'normal',
+        label: {
+          es: 'Normal, suficiente para navegar sin problemas',
+          en: 'Normal, enough to browse without issues',
+        },
+        scores: { surveys: 3, gaming: 3, fintech: 2, microtasks: 2 },
+      },
+      {
+        id: 'mobile_data',
+        label: {
+          es: 'Uso sobre todo datos del móvil',
+          en: 'I mainly use mobile data',
+        },
+        scores: { surveys: 3, gaming: 3, fintech: 3 },
+      },
+    ],
+  },
+
+  // Q10 — Objetivo económico: cierra bien la distinción entre ingresos simbólicos vs reales
+  {
+    id: 'income_goal',
+    type: 'single',
+    question: {
+      es: '¿Qué esperas ganar de forma realista al mes?',
+      en: 'What do you realistically expect to earn per month?',
+    },
+    options: [
+      {
+        id: 'symbolic',
+        label: {
+          es: 'Algo simbólico: café, una suscripción, algún capricho',
+          en: 'Something symbolic: a coffee, a subscription, a small treat',
+        },
+        scores: { surveys: 4, gaming: 4, passive: 3, fintech: 3, cashback: 3 },
+      },
+      {
+        id: 'supplement',
+        label: {
+          es: 'Un complemento real: entre 50€ y 200€ al mes',
+          en: 'A real supplement: between €50 and €200 a month',
+        },
+        scores: { microtasks: 5, webTesting: 4, passive: 3, surveys: 2 },
+      },
+      {
+        id: 'serious',
+        label: {
+          es: 'Ingresos serios: más de 200€, estoy dispuesto a trabajarlo',
+          en: 'Serious income: over €200, I am willing to work for it',
+        },
+        scores: { freelance: 8, microtasks: 3 },
       },
     ],
   },
@@ -292,158 +395,94 @@ export type RecommendedApp = {
   reason: { es: string; en: string };
 };
 
-export const appPool: Record<QuizCategory, RecommendedApp[]> = {
-  surveys: [
-    {
-      slug: 'attapoll',
-      name: 'Attapoll',
-      domain: 'attapoll.com',
-      url: 'https://attapoll.app/join/ykerm',
-      reason: {
-        es: 'La app de encuestas mejor valorada. Pagos diarios a PayPal, sin mínimo elevado y compatible con cualquier estilo de vida.',
-        en: 'The top-rated survey app. Daily PayPal payouts, no high minimum, and fits any lifestyle.',
-      },
+// One app per category — the one with the most stars
+export const appPool: Record<QuizCategory, RecommendedApp> = {
+  surveys: {
+    slug: 'attapoll',
+    name: 'Attapoll',
+    domain: 'attapoll.com',
+    url: 'https://attapoll.app/join/ykerm',
+    reason: {
+      es: 'La app de encuestas mejor valorada. Pagos rápidos a PayPal, sin mínimo elevado y sin ningún requisito previo.',
+      en: 'The top-rated survey app. Fast PayPal payouts, no high minimum, and no requirements whatsoever.',
     },
-    {
-      slug: 'swagbucks',
-      name: 'Swagbucks',
-      domain: 'swagbucks.com',
-      url: 'https://www.swagbucks.com/p/register?rb=234753090',
-      reason: {
-        es: 'Más que encuestas: vídeos, cashback y ofertas diarias. Acumulas puntos de varias formas a la vez.',
-        en: 'More than surveys: videos, cashback, and daily offers. Earn points from multiple sources at once.',
-      },
+  },
+  gaming: {
+    slug: 'gemsloot',
+    name: 'Gemsloot',
+    domain: 'gemsloot.com',
+    url: 'https://gemsloot.com/?aff=kenkaxnds',
+    reason: {
+      es: 'Completa misiones en juegos y gana dinero real. Retiros rápidos por PayPal o criptomonedas.',
+      en: 'Complete in-game missions and earn real money. Fast withdrawals via PayPal or crypto.',
     },
-  ],
-  gaming: [
-    {
-      slug: 'gemsloot',
-      name: 'Gemsloot',
-      domain: 'gemsloot.com',
-      url: 'https://gemsloot.com/?aff=kenkaxnds',
-      reason: {
-        es: 'Completa misiones en juegos que ya tienes o que puedes probar gratis. Retiros rápidos y sistema transparente.',
-        en: 'Complete missions in games you already have or can try for free. Fast withdrawals and a transparent system.',
-      },
+  },
+  passive: {
+    slug: 'honeygain',
+    name: 'Honeygain',
+    domain: 'honeygain.com',
+    url: 'https://join.honeygain.com/MANUEAD602',
+    reason: {
+      es: 'Funciona en segundo plano mientras duermes. Tu conexión genera ingresos pasivos sin que hagas nada.',
+      en: 'Runs in the background while you sleep. Your connection earns passive income with zero effort from you.',
     },
-    {
-      slug: 'freecash',
-      name: 'Freecash',
-      domain: 'freecash.com',
-      url: 'https://freecash.com/r/2OIQHA',
-      reason: {
-        es: 'Tareas, encuestas y ofertas en una sola plataforma. Uno de los mejores ratios pago por tiempo del mercado.',
-        en: 'Tasks, surveys, and offers in one platform. One of the best pay-per-time ratios on the market.',
-      },
+  },
+  microtasks: {
+    slug: 'clickworker',
+    name: 'Clickworker',
+    domain: 'clickworker.com',
+    url: 'https://www.clickworker.com/clickworker?customer=false&utm_source=27688065&utm_campaign=CW4CW&utm_medium=email',
+    reason: {
+      es: 'Microtareas bien pagadas de empresas reales: transcripciones, redacción y clasificación de datos. Sin horario fijo.',
+      en: 'Well-paid microtasks from real companies: transcription, writing, and data categorisation. No fixed schedule.',
     },
-  ],
-  passive: [
-    {
-      slug: 'honeygain',
-      name: 'Honeygain',
-      domain: 'honeygain.com',
-      url: 'https://join.honeygain.com/MANUEAD602',
-      reason: {
-        es: 'Funciona en segundo plano mientras duermes. Tu conexión genera ingresos pasivos sin que hagas nada.',
-        en: 'Runs in the background while you sleep. Your connection earns passive income with zero effort.',
-      },
+  },
+  cashback: {
+    slug: 'topcashback',
+    name: 'TopCashback',
+    domain: 'topcashback.es',
+    url: 'https://www.topcashback.es/ref/member5538219251',
+    reason: {
+      es: 'Recupera dinero en cada compra online que ya harías de todas formas. Los porcentajes de cashback más altos del mercado.',
+      en: 'Get money back on every online purchase you would make anyway. The highest cashback rates on the market.',
     },
-    {
-      slug: 'pawns-app',
-      name: 'Pawns.app',
-      domain: 'pawns.app',
-      url: 'https://pawns.app/?r=19788865',
-      reason: {
-        es: 'Comparte ancho de banda sin percibirlo y cobra en crypto o PayPal. Lo más pasivo que existe.',
-        en: 'Share unused bandwidth invisibly and get paid in crypto or PayPal. As passive as it gets.',
-      },
+  },
+  freelance: {
+    slug: 'fiverr',
+    name: 'Fiverr',
+    domain: 'fiverr.com',
+    url: 'https://go.fiverr.com/visit/?bta=1169491&brand=fiverrmarketplace&landingPage=https%253A%252F%252Fwww.fiverr.com%252Fsellers%252Ffreelance-jobs',
+    reason: {
+      es: 'Vende cualquier habilidad digital desde cero. La mayor plataforma freelance del mundo con demanda constante.',
+      en: "Sell any digital skill from scratch. The world's largest freelance platform with constant demand.",
     },
-  ],
-  microtasks: [
-    {
-      slug: 'clickworker',
-      name: 'Clickworker',
-      domain: 'clickworker.com',
-      url: 'https://www.clickworker.com/clickworker?customer=false&utm_source=27688065&utm_campaign=CW4CW&utm_medium=email',
-      reason: {
-        es: 'Microtareas bien pagadas de empresas reales. Sin horarios fijos, trabajas cuando quieres.',
-        en: 'Well-paid microtasks from real companies. No fixed schedule, work whenever you want.',
-      },
+  },
+  fintech: {
+    slug: 'ember',
+    name: 'Ember',
+    domain: 'emberfund.io',
+    url: 'https://emberfund.onelink.me/ljTI/g5epzm7y?mining_referrer_id=MNG75OAMVAI',
+    reason: {
+      es: 'App móvil gratuita para acumular satoshis de Bitcoin. Un toque al día, sin hardware ni conocimientos técnicos.',
+      en: 'Free mobile app to stack Bitcoin satoshis. One tap a day, no hardware or technical knowledge needed.',
     },
-    {
-      slug: 'sproutgigs',
-      name: 'SproutGigs',
-      domain: 'sproutgigs.com',
-      url: 'https://sproutgigs.com/?a=63c4536b',
-      reason: {
-        es: 'Pequeñas tareas digitales que se completan en minutos. Ideal para ingresos constantes sin habilidades técnicas.',
-        en: 'Small digital tasks that take minutes to complete. Ideal for steady income with no technical skills needed.',
-      },
+  },
+  webTesting: {
+    slug: 'serpclix',
+    name: 'SerpClix',
+    domain: 'serpclix.com',
+    url: 'https://serpclix.com/users/referrals/UGWN2CTTWXLK7551EIQGHJRXE',
+    reason: {
+      es: 'Cobra por hacer búsquedas en Google y clicar en resultados. Sin habilidades técnicas, desde cualquier ordenador.',
+      en: 'Get paid to search on Google and click on results. No technical skills needed, works from any computer.',
     },
-  ],
-  cashback: [
-    {
-      slug: 'topcashback',
-      name: 'TopCashback',
-      domain: 'topcashback.es',
-      url: 'https://www.topcashback.es/ref/member5538219251',
-      reason: {
-        es: 'Recupera dinero en cada compra online que ya harías. Los porcentajes de cashback más altos del mercado.',
-        en: 'Get cash back on every online purchase you would make anyway. The highest cashback rates on the market.',
-      },
-    },
-    {
-      slug: 'igraal',
-      name: 'iGraal',
-      domain: 'es.igraal.com',
-      iconDomain: 'igraal.com',
-      url: 'https://es.igraal.com/padrinazgo?padrino=78w6yKen&utm_medium=raf&utm_source=refer_friend',
-      reason: {
-        es: 'Cashback en miles de tiendas europeas. Si ya compras online, este dinero es tuyo sin esfuerzo adicional.',
-        en: 'Cashback at thousands of European stores. If you shop online, this money is already yours.',
-      },
-    },
-  ],
-  freelance: [
-    {
-      slug: 'fiverr',
-      name: 'Fiverr',
-      domain: 'fiverr.com',
-      url: 'https://go.fiverr.com/visit/?bta=1169491&brand=fiverrmarketplace&landingPage=https%253A%252F%252Fwww.fiverr.com%252Fsellers%252Ffreelance-jobs',
-      reason: {
-        es: 'Vende cualquier habilidad digital desde cero. La mayor plataforma freelance del mundo con demanda constante.',
-        en: "Sell any digital skill from scratch. The world's largest freelance platform with constant demand.",
-      },
-    },
-  ],
-  fintech: [
-    {
-      slug: 'ember',
-      name: 'Ember',
-      domain: 'embermine.com',
-      url: 'https://embermine.com',
-      reason: {
-        es: 'Minería de criptomonedas sin complicaciones. Tu ordenador genera ingresos pasivos de forma automática mientras no lo usas.',
-        en: 'Hassle-free crypto mining. Your computer generates passive income automatically while you are not using it.',
-      },
-    },
-    {
-      slug: 'kryptex',
-      name: 'Kryptex',
-      domain: 'kryptex.com',
-      url: 'https://www.kryptex.com/?ref=extraearnings',
-      reason: {
-        es: 'App de minería veterana que elige automáticamente la cripto más rentable para tu hardware. Paga en Bitcoin o PayPal.',
-        en: 'Established mining app that automatically picks the most profitable crypto for your hardware. Pay out in Bitcoin or PayPal.',
-      },
-    },
-  ],
+  },
 };
 
 export function getRecommendations(answers: Record<string, string[]>): RecommendedApp[] {
   const scores: ScoreMap = {
-    passive: 0, surveys: 0, gaming: 0, microtasks: 0, cashback: 0,
-    freelance: 0, fintech: 0,
+    passive: 0, surveys: 0, gaming: 0, microtasks: 0,
+    cashback: 0, freelance: 0, fintech: 0, webTesting: 0,
   };
 
   quizQuestions.forEach((q) => {
@@ -459,26 +498,13 @@ export function getRecommendations(answers: Record<string, string[]>): Recommend
 
   const sortedCats = (Object.keys(scores) as QuizCategory[]).sort((a, b) => scores[b] - scores[a]);
 
-  const seen = new Set<string>();
   const results: RecommendedApp[] = [];
 
-  // Reserve 1 slot for Attapoll, fill 3 more from top scoring categories
-  const attapoll = appPool.surveys[0];
-  seen.add(attapoll.slug);
-
   for (const cat of sortedCats) {
-    if (results.length >= 3) break;
+    if (results.length >= 4) break;
     if (scores[cat] === 0) continue;
-    if (cat === 'surveys') continue; // Attapoll already covers this category
-    for (const app of appPool[cat]) {
-      if (!seen.has(app.slug)) {
-        seen.add(app.slug);
-        results.push(app);
-        break;
-      }
-    }
+    results.push(appPool[cat]);
   }
 
-  // Attapoll always first
-  return [attapoll, ...results].slice(0, 4);
+  return results;
 }

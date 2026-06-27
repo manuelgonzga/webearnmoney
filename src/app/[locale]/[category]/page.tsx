@@ -147,7 +147,7 @@ export default async function CategoryPage({
                   {other.id === 'languages' && (isEs ? 'Idiomas' : 'Languages')}
                   {other.id === 'freelance' && (isEs ? 'Freelance' : 'Freelance')}
                   {other.id === 'cashback' && (isEs ? 'Cashback' : 'Cashback')}
-                  {other.id === 'fintech' && (isEs ? 'Ahorro e inversión' : 'Savings & Investing')}
+                  {other.id === 'fintech' && (isEs ? 'Criptomonedas' : 'Crypto')}
                   {other.id === 'webTesting' && (isEs ? 'Tester web' : 'Web Testing')}
                 </a>
               );

@@ -16,8 +16,8 @@
         "badge1": "Sin inversión inicial",
         "badge2": "Métodos verificados",
         "badge3": "Actualizado 2026",
-        "stat1Value": "20+",
-        "stat1Label": "Métodos verificados",
+        "stat1Value": "10+",
+        "stat1Label": "Apps verificadas",
         "stat2Value": "Gana más",
         "stat2Label": "desde casa",
         "stat3Value": "100%",
@@ -99,7 +99,7 @@
         "fintech": {
             "title": "Minería de criptomonedas",
             "description": "Gana criptomonedas usando la potencia de tu ordenador mientras no lo estás usando. Estas plataformas instalan un software de minería que aprovecha tu GPU o CPU para generar ingresos pasivos de forma automática. Sin conocimientos técnicos: instalas, activas y empiezas a acumular.",
-            "tip": "Ember destaca por su facilidad de uso y su interfaz limpia, perfecta para empezar desde cero. Kryptex es más veterana y tiene más opciones de configuración para usuarios avanzados. Puedes tener las dos activas en equipos distintos sin ningún problema."
+            "tip": "Ember es una app móvil donde acumulas satoshis de Bitcoin pulsando un botón cada día, sin hardware ni conocimientos técnicos. Kryptex sí es minería real de PC con GPU, con ingresos mayores pero que requieren un ordenador potente. Perfectamente compatibles: usa Ember desde el móvil y Kryptex en el ordenador."
         },
         "photography": {
             "title": "Venta de fotos",
@@ -178,8 +178,8 @@
             "bonus": "acceso directo y gratuito para crear tu cuenta y publicar tu primer gig."
         },
         "ember": {
-            "description": "App de minería de criptomonedas diseñada para ser lo más sencilla posible. Instalas el software, lo activas y tu ordenador empieza a generar cripto automáticamente usando la potencia de tu GPU o CPU. Los ingresos se acumulan en tu cuenta y puedes retirarlos cuando alcances el mínimo establecido.",
-            "bonus": "acceso directo a la plataforma para empezar a minar desde el primer día."
+            "description": "App móvil de recompensas en Bitcoin disponible para iOS y Android. Su mecánica es sencilla: entras una vez al día, pulsas el botón de 'minería' y acumulas pequeñas cantidades de satoshis automáticamente. Sin hardware, sin configuración, sin conocimientos técnicos. Incluye además torneos, juegos y predicciones deportivas para ganar satoshis extra.",
+            "bonus": "acceso directo a la app para empezar a acumular tus primeros satoshis gratis."
         },
         "kryptex": {
             "description": "Una de las apps de minería de criptomonedas más veteranas y reconocidas del mercado. Kryptex mina automáticamente la criptomoneda más rentable en cada momento según tu hardware, maximizando los ingresos sin que tengas que configurar nada. Puedes cobrar en Bitcoin, dólares o directamente a PayPal.",
