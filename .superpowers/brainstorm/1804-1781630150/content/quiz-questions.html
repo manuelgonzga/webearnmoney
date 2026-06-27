@@ -1,0 +1,79 @@
+<h2>Estructura del quiz — 5 preguntas</h2>
+<p class="subtitle">Cada respuesta suma puntos a diferentes apps. Attapoll siempre aparece. ¿Te parece bien este flujo?</p>
+
+<div style="display:flex; flex-direction:column; gap:10px; margin-top:16px;">
+
+  <div style="background:#0f1117; border:1px solid #1f2937; border-radius:12px; padding:16px 20px; display:flex; align-items:flex-start; gap:14px;">
+    <div style="background:#10b981; color:#000; font-size:11px; font-weight:800; min-width:28px; height:28px; border-radius:50%; display:flex; align-items:center; justify-content:center;">1</div>
+    <div>
+      <div style="color:#f9fafb; font-weight:700; font-size:14px; margin-bottom:4px;">¿Cuánto tiempo libre tienes a la semana?</div>
+      <div style="color:#6b7280; font-size:12px; line-height:1.5;">Menos de 2h / 2 a 5h / Más de 5h<br>
+      <span style="color:#374151; font-size:11px;">→ Determina apps de alta o baja frecuencia de uso</span></div>
+    </div>
+  </div>
+
+  <div style="background:#0f1117; border:1px solid #1f2937; border-radius:12px; padding:16px 20px; display:flex; align-items:flex-start; gap:14px;">
+    <div style="background:#10b981; color:#000; font-size:11px; font-weight:800; min-width:28px; height:28px; border-radius:50%; display:flex; align-items:center; justify-content:center;">2</div>
+    <div>
+      <div style="color:#f9fafb; font-weight:700; font-size:14px; margin-bottom:4px;">¿Cuál es tu objetivo principal?</div>
+      <div style="color:#6b7280; font-size:12px; line-height:1.5;">Ingresos extra rápidos / Ingresos pasivos / Usar mis habilidades<br>
+      <span style="color:#374151; font-size:11px;">→ Activo vs pasivo vs skills</span></div>
+    </div>
+  </div>
+
+  <div style="background:#0f1117; border:1px solid #1f2937; border-radius:12px; padding:16px 20px; display:flex; align-items:flex-start; gap:14px;">
+    <div style="background:#10b981; color:#000; font-size:11px; font-weight:800; min-width:28px; height:28px; border-radius:50%; display:flex; align-items:center; justify-content:center;">3</div>
+    <div>
+      <div style="color:#f9fafb; font-weight:700; font-size:14px; margin-bottom:4px;">¿Tienes alguna habilidad especial?</div>
+      <div style="color:#6b7280; font-size:12px; line-height:1.5;">Idiomas / Tecnología / Fotografía / Ninguna en particular<br>
+      <span style="color:#374151; font-size:11px;">→ Preply/iTalki, Outlier/Mercor, Shutterstock, opciones generales</span></div>
+    </div>
+  </div>
+
+  <div style="background:#0f1117; border:1px solid #1f2937; border-radius:12px; padding:16px 20px; display:flex; align-items:flex-start; gap:14px;">
+    <div style="background:#10b981; color:#000; font-size:11px; font-weight:800; min-width:28px; height:28px; border-radius:50%; display:flex; align-items:center; justify-content:center;">4</div>
+    <div>
+      <div style="color:#f9fafb; font-weight:700; font-size:14px; margin-bottom:4px;">¿Con qué frecuencia compras online?</div>
+      <div style="color:#6b7280; font-size:12px; line-height:1.5;">Muy seguido / A veces / Casi nunca<br>
+      <span style="color:#374151; font-size:11px;">→ TopCashback / iGraal suben o bajan en el ranking</span></div>
+    </div>
+  </div>
+
+  <div style="background:#0f1117; border:1px solid #1f2937; border-radius:12px; padding:16px 20px; display:flex; align-items:flex-start; gap:14px;">
+    <div style="background:#10b981; color:#000; font-size:11px; font-weight:800; min-width:28px; height:28px; border-radius:50%; display:flex; align-items:center; justify-content:center;">5</div>
+    <div>
+      <div style="color:#f9fafb; font-weight:700; font-size:14px; margin-bottom:4px;">¿Te interesa el mundo de la inversión o la tecnología?</div>
+      <div style="color:#6b7280; font-size:12px; line-height:1.5;">Me interesa la inversión / Me interesa la IA / No, prefiero algo simple<br>
+      <span style="color:#374151; font-size:11px;">→ Binance/Coinbase, Outlier/Mercor/Test IO, encuestas y microtareas</span></div>
+    </div>
+  </div>
+
+</div>
+
+<div style="margin-top:20px; background:#0a1628; border:1px solid #10b981; border-radius:12px; padding:16px 20px;">
+  <div style="color:#10b981; font-size:11px; font-weight:700; text-transform:uppercase; letter-spacing:2px; margin-bottom:8px;">Pantalla de resultados</div>
+  <div style="color:#d1d5db; font-size:13px; line-height:1.6;">
+    Se muestran <strong style="color:#fff;">5-6 apps ordenadas</strong> por puntuación, cada una con:<br>
+    — Logo + nombre<br>
+    — 2 frases de por qué te la recomendamos<br>
+    — Botón de acceso directo<br>
+    — Attapoll siempre en primera posición
+  </div>
+</div>
+
+<div class="options" style="margin-top:20px;">
+  <div class="option" data-choice="approve" onclick="toggleSelect(this)">
+    <div class="letter">A</div>
+    <div class="content">
+      <h3>Apruebo este flujo</h3>
+      <p>5 preguntas, lógica de puntos, 5-6 resultados con Attapoll fijo primero</p>
+    </div>
+  </div>
+  <div class="option" data-choice="change" onclick="toggleSelect(this)">
+    <div class="letter">B</div>
+    <div class="content">
+      <h3>Quiero cambiar algo</h3>
+      <p>Dímelo en el terminal: más/menos preguntas, otras preguntas, diferente lógica</p>
+    </div>
+  </div>
+</div>

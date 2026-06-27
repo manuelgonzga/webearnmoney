@@ -55,16 +55,6 @@ export async function Navbar() {
             <QuizNavButton />
           </div>
           <Link
-            href={`/${locale}/empezar`}
-            className="hidden sm:inline-flex text-sm font-semibold px-3 py-1.5 rounded-lg
-              text-emerald-600 dark:text-emerald-400
-              border border-emerald-400 dark:border-emerald-500
-              hover:bg-emerald-500 hover:text-white dark:hover:bg-emerald-500 dark:hover:text-white
-              transition-all duration-200"
-          >
-            {t('startGuideLink')}
-          </Link>
-          <Link
             href={`/${otherLocale}`}
             className="text-sm font-semibold px-3 py-1.5 rounded-lg
               text-gray-500 dark:text-gray-400
@@ -80,7 +70,6 @@ export async function Navbar() {
             menuTitle={t('navMenuTitle')}
             sectionsLabel={t('navMenuSections')}
             aboutItem={aboutItem}
-            startItem={{ href: `/${locale}/empezar`, label: t('startGuideLink') }}
             quizLabels={locale === 'es'
               ? { quiz: 'Test rápido', profile: 'Tu perfil' }
               : { quiz: 'Quick quiz', profile: 'Your profile' }}

@@ -4,12 +4,8 @@ export type QuizCategory =
   | 'gaming'
   | 'microtasks'
   | 'cashback'
-  | 'languages'
-  | 'tech'
   | 'freelance'
-  | 'photo'
-  | 'fintech'
-  | 'research';
+  | 'fintech';
 
 type ScoreMap = Record<QuizCategory, number>;
 
@@ -74,7 +70,7 @@ export const quizQuestions: QuizQuestion[] = [
       {
         id: 'skills',
         label: { es: 'Quiero monetizar lo que ya sé hacer', en: 'I want to monetize skills I already have' },
-        scores: { languages: 5, tech: 4, freelance: 6, photo: 4 },
+        scores: { freelance: 6 },
       },
     ],
   },
@@ -89,7 +85,7 @@ export const quizQuestions: QuizQuestion[] = [
       {
         id: 'computer',
         label: { es: 'Ordenador o portátil', en: 'Computer or laptop' },
-        scores: { tech: 2, freelance: 2, research: 2, fintech: 1 },
+        scores: { freelance: 2, fintech: 1 },
       },
       {
         id: 'smartphone',
@@ -99,7 +95,7 @@ export const quizQuestions: QuizQuestion[] = [
       {
         id: 'both',
         label: { es: 'Los dos siempre encendidos', en: 'Both always on' },
-        scores: { passive: 2, surveys: 1, tech: 1, freelance: 1 },
+        scores: { passive: 2, surveys: 1, freelance: 1 },
       },
     ],
   },
@@ -138,24 +134,14 @@ export const quizQuestions: QuizQuestion[] = [
     hint: { es: 'Selecciona todas las que apliquen', en: 'Select all that apply' },
     options: [
       {
-        id: 'languages',
-        label: { es: 'Idiomas, inglés u otro', en: 'Languages, English or other' },
-        scores: { languages: 7 },
-      },
-      {
         id: 'tech',
         label: { es: 'Programación o tecnología', en: 'Programming or technology' },
-        scores: { tech: 6, fintech: 2 },
-      },
-      {
-        id: 'photo',
-        label: { es: 'Fotografía o diseño', en: 'Photography or design' },
-        scores: { photo: 6 },
+        scores: { fintech: 2, freelance: 3 },
       },
       {
         id: 'writing',
         label: { es: 'Redacción o creatividad', en: 'Writing or creativity' },
-        scores: { research: 4, freelance: 4 },
+        scores: { freelance: 4 },
       },
       {
         id: 'none',
@@ -185,7 +171,7 @@ export const quizQuestions: QuizQuestion[] = [
       {
         id: 'worth',
         label: { es: 'Que el esfuerzo no valga la pena', en: "That the effort won't be worth it" },
-        scores: { freelance: 4, tech: 3, fintech: 3, research: 4 },
+        scores: { freelance: 4, fintech: 3 },
       },
     ],
   },
@@ -231,7 +217,7 @@ export const quizQuestions: QuizQuestion[] = [
       {
         id: 'potential',
         label: { es: 'Alto potencial económico', en: 'High earning potential' },
-        scores: { freelance: 5, tech: 4, fintech: 5, research: 4 },
+        scores: { freelance: 5, fintech: 5 },
       },
       {
         id: 'ease',
@@ -241,7 +227,7 @@ export const quizQuestions: QuizQuestion[] = [
       {
         id: 'flexibility',
         label: { es: 'Flexibilidad total de horario', en: 'Total schedule flexibility' },
-        scores: { freelance: 3, languages: 3, surveys: 2, microtasks: 2 },
+        scores: { freelance: 3, surveys: 2, microtasks: 2 },
       },
     ],
   },
@@ -261,12 +247,12 @@ export const quizQuestions: QuizQuestion[] = [
       {
         id: 'mid',
         label: { es: 'Intermedio, me manejo bastante bien', en: 'Intermediate, I get around pretty well' },
-        scores: { microtasks: 3, surveys: 2, gaming: 2, tech: 2 },
+        scores: { microtasks: 3, surveys: 2, gaming: 2 },
       },
       {
         id: 'advanced',
         label: { es: 'Avanzado, lo técnico no me asusta', en: "Advanced, technical things don't scare me" },
-        scores: { tech: 5, freelance: 3, fintech: 3, research: 3 },
+        scores: { freelance: 3, fintech: 3 },
       },
     ],
   },
@@ -286,7 +272,7 @@ export const quizQuestions: QuizQuestion[] = [
       {
         id: 'significant',
         label: { es: 'Construir una fuente de ingresos significativa', en: 'Build a significant income stream' },
-        scores: { freelance: 5, tech: 4, fintech: 4, research: 3, languages: 3 },
+        scores: { freelance: 5, fintech: 4 },
       },
       {
         id: 'explore',
@@ -418,50 +404,6 @@ export const appPool: Record<QuizCategory, RecommendedApp[]> = {
       },
     },
   ],
-  languages: [
-    {
-      slug: 'preply',
-      name: 'Preply',
-      domain: 'preply.com',
-      url: 'https://preply.com/es/?pref=MjY4MTA2MDE=&id=1780256312.425638&ep=w2',
-      reason: {
-        es: 'Da clases de tu idioma nativo a estudiantes de todo el mundo. Horario flexible y pagos semanales garantizados.',
-        en: 'Teach your native language to students worldwide. Flexible schedule and guaranteed weekly payments.',
-      },
-    },
-    {
-      slug: 'italki',
-      name: 'iTalki',
-      domain: 'italki.com',
-      url: 'https://www.italki.com/es/i/ref/A6bBbE0',
-      reason: {
-        es: 'Millones de alumnos activos en más de 150 idiomas. Tú fijas tu precio y tu disponibilidad.',
-        en: 'Millions of active students across 150+ languages. You set your own price and availability.',
-      },
-    },
-  ],
-  tech: [
-    {
-      slug: 'mercor',
-      name: 'Mercor',
-      domain: 'mercor.com',
-      url: 'https://t.mercor.com/xylZU',
-      reason: {
-        es: 'Conecta tu perfil tecnológico con proyectos de IA bien remunerados de empresas líderes.',
-        en: 'Connect your tech profile with well-paid AI projects from leading companies.',
-      },
-    },
-    {
-      slug: 'testio',
-      name: 'Test IO',
-      domain: 'test.io',
-      url: 'https://tester.test.io/referral/fee41b01cba6386e8bd9fc437144398d',
-      reason: {
-        es: 'Testea apps reales y cobra por cada bug encontrado. Sin experiencia previa, solo atención al detalle.',
-        en: 'Test real apps and get paid per bug found. No experience needed, just attention to detail.',
-      },
-    },
-  ],
   freelance: [
     {
       slug: 'fiverr',
@@ -471,29 +413,6 @@ export const appPool: Record<QuizCategory, RecommendedApp[]> = {
       reason: {
         es: 'Vende cualquier habilidad digital desde cero. La mayor plataforma freelance del mundo con demanda constante.',
         en: "Sell any digital skill from scratch. The world's largest freelance platform with constant demand.",
-      },
-    },
-  ],
-  photo: [
-    {
-      slug: 'shutterstock',
-      name: 'Shutterstock',
-      domain: 'shutterstock.com',
-      url: 'https://submit.shutterstock.com',
-      reason: {
-        es: 'Vende tus fotos una vez y cobra regalías indefinidamente. La mayor agencia de imágenes del mundo.',
-        en: "Sell your photos once and earn royalties indefinitely. The world's largest image agency.",
-      },
-    },
-    {
-      slug: 'adobe-stock',
-      name: 'Adobe Stock',
-      domain: 'stock.adobe.com',
-      iconDomain: 'adobe.com',
-      url: 'https://contributor.stock.adobe.com',
-      reason: {
-        es: 'Integrado con Adobe Creative Cloud. Si ya usas Photoshop o Lightroom, subir fotos te lleva minutos.',
-        en: 'Integrated with Adobe Creative Cloud. If you already use Photoshop or Lightroom, uploading takes minutes.',
       },
     },
   ],
@@ -519,24 +438,12 @@ export const appPool: Record<QuizCategory, RecommendedApp[]> = {
       },
     },
   ],
-  research: [
-    {
-      slug: 'respondent',
-      name: 'Respondent',
-      domain: 'respondent.io',
-      url: 'https://app.respondent.io/r/manuelgonzalezgamito-09234ed27465',
-      reason: {
-        es: 'Estudios de investigación bien pagados. Empresas y universidades pagan hasta 200€ por sesión.',
-        en: 'Well-paid research studies. Companies and universities pay up to €200 per session.',
-      },
-    },
-  ],
 };
 
 export function getRecommendations(answers: Record<string, string[]>): RecommendedApp[] {
   const scores: ScoreMap = {
     passive: 0, surveys: 0, gaming: 0, microtasks: 0, cashback: 0,
-    languages: 0, tech: 0, freelance: 0, photo: 0, fintech: 0, research: 0,
+    freelance: 0, fintech: 0,
   };
 
   quizQuestions.forEach((q) => {

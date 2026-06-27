@@ -26,7 +26,7 @@ function MenuIcon() {
   );
 }
 
-// Index 0 = FAQ, 1–6 = categories in order
+// Index 0 = FAQ, then categories in order: surveys, gaming, bandwidth, microtasks, cashback, freelance, fintech, webTesting
 const ICONS: JSX.Element[] = [
   // FAQ
   <svg key="faq" xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24"
@@ -47,19 +47,6 @@ const ICONS: JSX.Element[] = [
     <path d="M6 12h4" /><path d="M8 10v4" />
     <circle cx="15" cy="13" r="1" /><circle cx="18" cy="11" r="1" />
   </svg>,
-  // Investigación
-  <svg key="research" xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24"
-    fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round">
-    <path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z" />
-    <path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z" />
-  </svg>,
-  // IA & Remoto
-  <svg key="ai" xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24"
-    fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round">
-    <rect x="2" y="2" width="20" height="8" rx="2" />
-    <rect x="2" y="14" width="20" height="8" rx="2" />
-    <line x1="6" y1="6" x2="6.01" y2="6" /><line x1="6" y1="18" x2="6.01" y2="18" />
-  </svg>,
   // Alquila tu conexión
   <svg key="bandwidth" xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24"
     fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round">
@@ -75,11 +62,6 @@ const ICONS: JSX.Element[] = [
     <rect x="8" y="2" width="8" height="4" rx="1" ry="1" />
     <line x1="9" y1="12" x2="15" y2="12" />
     <line x1="9" y1="16" x2="13" y2="16" />
-  </svg>,
-  // Idiomas
-  <svg key="languages" xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24"
-    fill="currentColor">
-    <text x="12" y="18" textAnchor="middle" fontSize="18" fontFamily="system-ui, sans-serif">文</text>
   </svg>,
   // Cashback
   <svg key="cashback" xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24"
@@ -108,20 +90,7 @@ const ICONS: JSX.Element[] = [
     <path d="M8 21h8" /><path d="M12 17v4" />
     <path d="M9 10l2 2 4-4" />
   </svg>,
-  // Fotografía
-  <svg key="photo" xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24"
-    fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round">
-    <path d="M23 19a2 2 0 0 1-2 2H3a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h4l2-3h6l2 3h4a2 2 0 0 1 2 2z" />
-    <circle cx="12" cy="13" r="4" />
-  </svg>,
 ];
-
-const START_ICON = (
-  <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24"
-    fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round">
-    <polygon points="5 3 19 12 5 21 5 3" />
-  </svg>
-);
 
 const QUIZ_ICON = (
   <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24"
@@ -131,12 +100,11 @@ const QUIZ_ICON = (
   </svg>
 );
 
-export function SectionsMenu({ items, menuTitle, sectionsLabel, aboutItem, startItem, quizLabels }: {
+export function SectionsMenu({ items, menuTitle, sectionsLabel, aboutItem, quizLabels }: {
   items: Item[];
   menuTitle: string;
   sectionsLabel: string;
   aboutItem?: Item;
-  startItem?: Item;
   quizLabels?: { quiz: string; profile: string };
 }) {
   const [open, setOpen] = useState(false);
@@ -213,7 +181,7 @@ export function SectionsMenu({ items, menuTitle, sectionsLabel, aboutItem, start
 
         <nav className="flex-1 overflow-y-auto flex flex-col">
           {/* Mobile-only quick actions */}
-          {(quizLabels || startItem) && (
+          {quizLabels && (
             <div className="sm:hidden px-3 pt-3 pb-3 border-b border-gray-100 dark:border-gray-800 flex flex-col gap-1.5">
               {quizLabels && (
                 <button
@@ -228,21 +196,6 @@ export function SectionsMenu({ items, menuTitle, sectionsLabel, aboutItem, start
                   </span>
                   {hasQuizResults ? quizLabels.profile : quizLabels.quiz}
                 </button>
-              )}
-              {startItem && (
-                <a
-                  href={startItem.href}
-                  onClick={() => setOpen(false)}
-                  className="flex items-center gap-3 px-3 py-2.5 rounded-xl text-sm font-semibold
-                    text-emerald-600 dark:text-emerald-400
-                    bg-emerald-50 dark:bg-emerald-950/50
-                    hover:bg-emerald-100 dark:hover:bg-emerald-900/50 transition-colors"
-                >
-                  <span className="flex items-center justify-center w-8 h-8 rounded-lg bg-emerald-100 dark:bg-emerald-900/60 text-emerald-600 dark:text-emerald-400 shrink-0">
-                    {START_ICON}
-                  </span>
-                  {startItem.label}
-                </a>
               )}
             </div>
           )}

@@ -27,11 +27,19 @@
       "Bash(git -C \"c:\\\\Proyectos\\\\webdinero\" add src/components/CategorySection.tsx)",
       "Bash(git -C 'c:\\\\Proyectos\\\\webdinero' commit -m 'fix: remove unused LightbulbIcon component *)",
       "Bash(git -C \"c:\\\\Proyectos\\\\webdinero\" add src/components/AppCard.tsx)",
-      "Bash(git -C 'c:\\\\Proyectos\\\\webdinero' commit -m 'fix: add '\\\\''year'\\\\'' to AppCard periodKey type *)"
+      "Bash(git -C 'c:\\\\Proyectos\\\\webdinero' commit -m 'fix: add '\\\\''year'\\\\'' to AppCard periodKey type *)",
+      "Bash(C:/Users/manue/.claude/plugins/cache/claude-plugins-official/superpowers/5.1.0/skills/brainstorming/scripts/start-server.sh --project-dir \"c:/Proyectos/webdinero\")",
+      "Bash(python -c \"import json,sys; d=json.load\\(sys.stdin\\); print\\(d.get\\('dependencies',{}\\)\\)\")",
+      "Bash(ls \"C:\\\\Users\\\\manue\\\\OneDrive\\\\Escritorio\\\\Startup\\\\moneyweb\")",
+      "Read(//c/Users/manue/OneDrive/Escritorio/Startup/moneyweb/**)",
+      "Bash(cp \"C:\\\\Users\\\\manue\\\\OneDrive\\\\Escritorio\\\\Startup\\\\moneyweb\\\\logo1200x1200.PNG\" \"c:\\\\Proyectos\\\\webdinero\\\\public\\\\logo.png\")",
+      "Bash(favicon\")",
+      "PowerShell(Get-ChildItem \"c:\\\\Proyectos\\\\webdinero\\\\src\\\\app\\\\\" | Where-Object { $_.Name -match \"icon|favicon\" })"
     ],
     "additionalDirectories": [
       "c:\\Proyectos\\webdinero\\src\\app\\[locale]",
-      "c:\\Proyectos\\webdinero\\src\\app\\[locale]\\comparativa"
+      "c:\\Proyectos\\webdinero\\src\\app\\[locale]\\comparativa",
+      "C:\\Users\\manue\\OneDrive\\Escritorio\\Startup\\moneyweb"
     ]
   }
 }
