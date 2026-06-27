@@ -97,9 +97,9 @@
             "tip": "Upwork funciona mejor para proyectos de mayor envergadura y clientes recurrentes; Fiverr es ideal para servicios concretos y empezar a construir reputación rápido. Muchos freelancers usan las dos: Fiverr para atraer los primeros clientes y Upwork para escalar los ingresos."
         },
         "fintech": {
-            "title": "Ahorro e inversión",
-            "description": "Abre una cuenta en minutos y empieza a sacarle rendimiento al dinero que ya tienes parado. Estas plataformas permiten comprar criptomonedas y activar el staking para generar rendimiento variable según el activo. Sin comisiones de mantenimiento, sin mínimos elevados. Esta sección es informativa: no ofrecemos asesoramiento de inversión.",
-            "tip": "Binance destaca por su enorme selección de activos y su staking con rendimiento variable según el activo. Coinbase es la opción más sencilla y regulada para empezar con cripto. Son complementarias: Coinbase para empezar, Binance para ir más lejos."
+            "title": "Minería de criptomonedas",
+            "description": "Gana criptomonedas usando la potencia de tu ordenador mientras no lo estás usando. Estas plataformas instalan un software de minería que aprovecha tu GPU o CPU para generar ingresos pasivos de forma automática. Sin conocimientos técnicos: instalas, activas y empiezas a acumular.",
+            "tip": "Ember destaca por su facilidad de uso y su interfaz limpia, perfecta para empezar desde cero. Kryptex es más veterana y tiene más opciones de configuración para usuarios avanzados. Puedes tener las dos activas en equipos distintos sin ningún problema."
         },
         "photography": {
             "title": "Venta de fotos",
@@ -177,13 +177,13 @@
             "description": "Marketplace donde publicas tus servicios como 'gigs' con precio fijo desde $5 en adelante. Ideal para servicios concretos y repetibles: logos, traducciones, textos, edición de vídeo, voz en off, SEO y mucho más. Tú defines el servicio, el precio y los extras.",
             "bonus": "acceso directo y gratuito para crear tu cuenta y publicar tu primer gig."
         },
-        "binance": {
-            "description": "El mayor exchange de criptomonedas del mundo por volumen de operaciones. Compra, vende e intercambia más de 350 criptomonedas con unas de las comisiones más bajas del mercado. Binance Earn permite generar rendimiento variable a través de staking y productos de ahorro, según el activo y las condiciones del mercado.",
-            "bonus": "un cupón de devolución de comisión de hasta 1.000 USD al operar más de 100 USD en el mercado spot o Convert."
+        "ember": {
+            "description": "App de minería de criptomonedas diseñada para ser lo más sencilla posible. Instalas el software, lo activas y tu ordenador empieza a generar cripto automáticamente usando la potencia de tu GPU o CPU. Los ingresos se acumulan en tu cuenta y puedes retirarlos cuando alcances el mínimo establecido.",
+            "bonus": "acceso directo a la plataforma para empezar a minar desde el primer día."
         },
-        "coinbase": {
-            "description": "La plataforma de criptomonedas más regulada del mundo occidental, cotizada en Nasdaq. Interfaz muy sencilla, ideal para principiantes. Ofrece staking de ETH y otras criptomonedas seleccionadas con rendimiento variable según el activo, sin conocimientos técnicos previos.",
-            "bonus": "$20 en Bitcoin al registrarte y realizar tu primera operación de $20 o más."
+        "kryptex": {
+            "description": "Una de las apps de minería de criptomonedas más veteranas y reconocidas del mercado. Kryptex mina automáticamente la criptomoneda más rentable en cada momento según tu hardware, maximizando los ingresos sin que tengas que configurar nada. Puedes cobrar en Bitcoin, dólares o directamente a PayPal.",
+            "bonus": "acceso directo a la plataforma de minería."
         },
         "topcashback": {
             "description": "Una de las plataformas de cashback con las comisiones más altas del mercado. Más de 4.000 tiendas asociadas incluyendo Amazon, Booking, Nike, El Corte Inglés y cientos más. El cashback se acredita automáticamente y puedes retirar por PayPal, transferencia bancaria o gift cards.",

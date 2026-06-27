@@ -97,9 +97,9 @@
             "tip": "Upwork works better for larger projects and recurring clients; Fiverr is ideal for specific packaged services and building a reputation quickly. Many freelancers use both: Fiverr to land the first clients and Upwork to scale up income."
         },
         "fintech": {
-            "title": "Savings & Investing",
-            "description": "Open an account in minutes and start putting your money to work. These platforms let you buy cryptocurrencies and activate staking to generate variable returns depending on the asset. No maintenance fees, no high minimums. This section is informational: we do not provide investment advice.",
-            "tip": "Binance stands out for its massive asset selection and variable staking rewards depending on the asset. Coinbase is the simplest and most regulated option for getting started with crypto. They complement each other well — Coinbase to start, Binance to go further."
+            "title": "Crypto Mining",
+            "description": "Earn cryptocurrency using your computer's processing power while you are not using it. These platforms install mining software that runs your GPU or CPU to generate passive income automatically. No technical knowledge needed: install, activate, and start earning.",
+            "tip": "Ember stands out for its simplicity and clean interface, perfect for getting started from scratch. Kryptex is more established and offers more configuration options for advanced users. You can run both on different machines with no issues."
         },
         "photography": {
             "title": "Selling Photos",
@@ -177,13 +177,13 @@
             "description": "A marketplace where you publish your services as fixed-price 'gigs' starting from $5. Perfect for concrete, repeatable services: logos, translations, copywriting, video editing, voiceover, SEO, and much more. You define the service, the price, and the extras.",
             "bonus": "direct and free access to create your account and publish your first gig."
         },
-        "binance": {
-            "description": "The world's largest cryptocurrency exchange by trading volume. Buy, sell, and trade over 350 cryptocurrencies with some of the lowest fees on the market. Binance Earn lets you generate variable returns through staking and savings products, depending on the asset and market conditions.",
-            "bonus": "a trading fee rebate coupon of up to $1,000 USD when you trade more than $100 USD on the spot or Convert market."
+        "ember": {
+            "description": "A crypto mining app designed to be as simple as possible. Install the software, activate it, and your computer starts generating crypto automatically using your GPU or CPU power. Earnings accumulate in your account and you can withdraw once you reach the minimum threshold.",
+            "bonus": "direct access to the platform to start mining from day one."
         },
-        "coinbase": {
-            "description": "The most regulated cryptocurrency platform in the western world, listed on Nasdaq. Very simple interface ideal for beginners. Offers staking of ETH and other selected cryptocurrencies with variable returns depending on the asset, with no technical knowledge required.",
-            "bonus": "$20 in Bitcoin when you sign up and make your first trade of $20 or more."
+        "kryptex": {
+            "description": "One of the most established and well-known crypto mining apps on the market. Kryptex automatically mines the most profitable cryptocurrency at any given moment based on your hardware, maximising income without any manual configuration. You can get paid in Bitcoin, dollars, or directly to PayPal.",
+            "bonus": "direct access to the mining platform."
         },
         "topcashback": {
             "description": "One of the highest-commission cashback platforms on the market. Over 4,000 partner stores including Amazon, Booking, Nike, and hundreds more. Cashback is credited automatically and you can withdraw via PayPal, bank transfer, or gift cards.",

@@ -1401,6 +1401,120 @@ export const guides: AppGuides = {
     },
   },
 
+  ember: {
+    es: {
+      tagline: 'Minería de criptomonedas sin complicaciones desde tu ordenador',
+      intro:
+        'Ember es una aplicación de minería de criptomonedas diseñada para ser lo más accesible posible. Instalas el software, lo activas y tu ordenador empieza a generar cripto de forma automática usando la potencia de tu GPU o CPU mientras está encendido y no lo estás usando al máximo. Sin conocimientos técnicos: el proceso es guiado de principio a fin y los ingresos se acumulan de forma pasiva.',
+      steps: [
+        { title: 'Regístrate y descarga el software', text: 'Crea tu cuenta en embermine.com y descarga el instalador para Windows. El proceso de instalación es guiado y no requiere ninguna configuración técnica previa.' },
+        { title: 'Instala y ejecuta el minero', text: 'Una vez instalado, abre Ember y activa la minería. La aplicación detecta automáticamente tu hardware (GPU o CPU) y empieza a minar de forma óptima. Puedes ajustar la intensidad para que no afecte al rendimiento de tu ordenador cuando lo uses.' },
+        { title: 'Configura los límites de uso', text: 'Lo más recomendable es configurar Ember para que mine solo cuando el ordenador esté inactivo o por encima de un umbral de recursos libre. Así no notarás ningún impacto cuando estés trabajando o jugando.' },
+        { title: 'Revisa tus ganancias en el dashboard', text: 'El panel de control muestra en tiempo real cuánto estás generando, el hashrate de tu equipo y el historial de ganancias acumuladas. No tienes que hacer nada: solo revisar de vez en cuando.' },
+        { title: 'Alcanza el mínimo y retira', text: 'Cuando alcances el mínimo de retiro, solicita el pago en Bitcoin u otras criptomonedas disponibles. Los pagos se procesan de forma regular según los ciclos de la plataforma.' },
+      ],
+      pros: [
+        'Sin configuración técnica: funciona desde el primer minuto',
+        'Ingresos pasivos reales sin ninguna acción diaria',
+        'Interfaz limpia y muy fácil de entender',
+        'Se puede ajustar para no afectar al rendimiento del equipo',
+        'Compatible con GPU y CPU',
+      ],
+      cons: [
+        'Los ingresos dependen mucho del hardware: equipos más potentes generan más',
+        'La minería consume electricidad: en tarifas eléctricas altas puede reducir el beneficio neto',
+        'Plataforma más reciente, con menos historial verificable que otras alternativas',
+        'Solo disponible para Windows',
+      ],
+      tips: 'El mayor factor que determina tus ingresos en Ember es la potencia de tu GPU. Una tarjeta gráfica de gama media puede generar significativamente más que una CPU estándar. Si tienes un ordenador de gaming o de trabajo con buena tarjeta, el ingreso pasivo es notable. Configura Ember para que arranque automáticamente con Windows y mine siempre que el equipo esté encendido y no en uso: es la forma más sencilla de maximizar ganancias sin pensar en ello.',
+      ctaText: 'Empezar a minar con Ember',
+    },
+    en: {
+      tagline: 'Hassle-free crypto mining from your computer',
+      intro:
+        'Ember is a crypto mining app designed to be as accessible as possible. You install the software, activate it, and your computer starts generating crypto automatically using your GPU or CPU power while it is on and not being used at full capacity. No technical knowledge needed: the process is guided from start to finish and earnings accumulate passively.',
+      steps: [
+        { title: 'Sign up and download the software', text: 'Create your account at embermine.com and download the Windows installer. The installation process is guided and requires no prior technical configuration.' },
+        { title: 'Install and run the miner', text: 'Once installed, open Ember and activate mining. The app automatically detects your hardware (GPU or CPU) and starts mining optimally. You can adjust the intensity so it does not affect your computer performance while you use it.' },
+        { title: 'Set usage limits', text: 'The most recommended approach is to configure Ember to mine only when the computer is idle or when resources are above a free threshold. This way you will not notice any impact when working or gaming.' },
+        { title: 'Check your earnings in the dashboard', text: 'The control panel shows in real time how much you are generating, your hardware hashrate, and your accumulated earnings history. There is nothing to do: just check in from time to time.' },
+        { title: 'Reach the minimum and withdraw', text: 'Once you reach the minimum withdrawal amount, request payment in Bitcoin or other available cryptocurrencies. Payments are processed regularly according to the platform cycles.' },
+      ],
+      pros: [
+        'No technical setup: works from the first minute',
+        'Real passive income with no daily action required',
+        'Clean and very easy to understand interface',
+        'Can be adjusted to not affect machine performance',
+        'Compatible with both GPU and CPU',
+      ],
+      cons: [
+        'Earnings depend heavily on hardware: more powerful machines generate more',
+        'Mining uses electricity: high energy rates can reduce net profit',
+        'Newer platform with less verifiable track record than some alternatives',
+        'Windows only',
+      ],
+      tips: 'The biggest factor determining your Ember earnings is your GPU power. A mid-range graphics card can generate significantly more than a standard CPU. If you have a gaming or work PC with a decent card, the passive income is meaningful. Configure Ember to launch automatically with Windows and mine whenever the machine is on and idle: it is the easiest way to maximise earnings without thinking about it.',
+      ctaText: 'Start mining with Ember',
+    },
+  },
+
+  kryptex: {
+    es: {
+      tagline: 'Minería automática que siempre elige la cripto más rentable para tu hardware',
+      intro:
+        'Kryptex es una de las aplicaciones de minería de criptomonedas más veteranas y reconocidas del mercado. Funciona instalando un software en tu ordenador que mina automáticamente la criptomoneda más rentable en cada momento según tu hardware específico. La gran ventaja respecto a otras plataformas es la flexibilidad de retiro: puedes cobrar en Bitcoin, en dólares directamente o por PayPal, lo que la hace especialmente práctica para quien no quiere gestionar criptomonedas.',
+      steps: [
+        { title: 'Regístrate y descarga Kryptex', text: 'Crea tu cuenta en kryptex.com y descarga la aplicación para Windows. El instalador te guía paso a paso. No necesitas ningún conocimiento técnico para completar la instalación.' },
+        { title: 'Completa el benchmark inicial', text: 'Al arrancar por primera vez, Kryptex ejecuta un test de rendimiento de tu hardware para determinar qué algoritmos y criptomonedas son más rentables para tu equipo específico. Este proceso tarda unos minutos y es completamente automático.' },
+        { title: 'Activa la minería automática', text: 'Una vez completado el benchmark, activa la minería. Kryptex selecciona en tiempo real la criptomoneda más rentable para tu GPU o CPU y cambia automáticamente si otra se vuelve más lucrativa. Sin intervención manual.' },
+        { title: 'Ajusta la intensidad', text: 'Desde el panel de control puedes ajustar el porcentaje de recursos que Kryptex usa. Si quieres seguir usando el ordenador con normalidad, baja la intensidad. Si el equipo va a estar inactivo, ponlo al máximo para maximizar ganancias.' },
+        { title: 'Elige cómo cobrar', text: 'Kryptex te permite retirar en Bitcoin, en dólares transferidos a tu cuenta bancaria o directamente por PayPal. Esta flexibilidad es una de sus mayores ventajas frente a la competencia.' },
+      ],
+      pros: [
+        'Selecciona automáticamente la criptomoneda más rentable para tu hardware',
+        'Retiro en Bitcoin, dólares o PayPal directamente',
+        'Compatible con GPU y CPU, incluso en equipos sin tarjeta gráfica dedicada',
+        'Panel de estadísticas detallado con historial y proyecciones',
+        'Plataforma consolidada con años de actividad y comunidad activa',
+      ],
+      cons: [
+        'Los ingresos dependen del precio de las criptomonedas: puede variar mes a mes',
+        'El consumo eléctrico reduce el beneficio neto, especialmente con CPU',
+        'La interfaz tiene más opciones que pueden abrumar a usuarios muy principiantes',
+        'Solo disponible para Windows',
+      ],
+      tips: 'Kryptex paga en función del hashrate de tu equipo multiplicado por el precio de la cripto en cada momento, así que los ingresos son más variables que en otras plataformas de ingresos online. La forma más inteligente de usarlo es en equipos que ya tienes encendidos habitualmente como el PC de escritorio, el portátil de trabajo o un NAS. Activa la opción de arranque automático con Windows para no tener que pensar en ello. Si tienes dudas sobre si es rentable con tu consumo eléctrico, Kryptex incluye una calculadora de rentabilidad que lo calcula automáticamente.',
+      ctaText: 'Empezar a minar con Kryptex',
+    },
+    en: {
+      tagline: 'Automatic mining that always picks the most profitable crypto for your hardware',
+      intro:
+        'Kryptex is one of the most established and well-known crypto mining apps on the market. It works by installing software on your computer that automatically mines the most profitable cryptocurrency at any given moment based on your specific hardware. The big advantage over other platforms is withdrawal flexibility: you can get paid in Bitcoin, in dollars directly, or via PayPal — making it especially practical for those who do not want to manage cryptocurrencies.',
+      steps: [
+        { title: 'Sign up and download Kryptex', text: 'Create your account at kryptex.com and download the Windows app. The installer walks you through step by step. No technical knowledge required to complete the installation.' },
+        { title: 'Complete the initial benchmark', text: 'On first launch, Kryptex runs a performance test on your hardware to determine which algorithms and cryptocurrencies are most profitable for your specific machine. This takes a few minutes and is completely automatic.' },
+        { title: 'Activate automatic mining', text: 'Once the benchmark is done, activate mining. Kryptex selects in real time the most profitable cryptocurrency for your GPU or CPU, and switches automatically if another becomes more lucrative. No manual intervention needed.' },
+        { title: 'Adjust the intensity', text: 'From the control panel you can adjust the percentage of resources Kryptex uses. If you want to keep using your computer normally, lower the intensity. If the machine will be idle, set it to maximum to maximise earnings.' },
+        { title: 'Choose how to get paid', text: 'Kryptex lets you withdraw in Bitcoin, in dollars transferred to your bank account, or directly via PayPal. This flexibility is one of its biggest advantages over competitors.' },
+      ],
+      pros: [
+        'Automatically selects the most profitable cryptocurrency for your hardware',
+        'Withdraw in Bitcoin, dollars, or PayPal directly',
+        'Compatible with both GPU and CPU, even on machines without a dedicated graphics card',
+        'Detailed stats panel with history and projections',
+        'Established platform with years of activity and an active community',
+      ],
+      cons: [
+        'Earnings depend on crypto prices: can vary month to month',
+        'Power consumption reduces net profit, especially with CPU mining',
+        'The interface has more options that can overwhelm very new users',
+        'Windows only',
+      ],
+      tips: 'Kryptex pays based on your machine hashrate multiplied by the crypto price at any given moment, so earnings are more variable than on other online income platforms. The smartest way to use it is on machines you already have running regularly — your desktop PC, work laptop, or a NAS. Enable the auto-start with Windows option so you never have to think about it. If you are unsure whether it is profitable given your electricity costs, Kryptex includes a built-in profitability calculator that works it out automatically.',
+      ctaText: 'Start mining with Kryptex',
+    },
+  },
+
   serpclix: {
     es: {
       tagline: 'Gana dinero haciendo clics en Google sin ningún conocimiento técnico',
