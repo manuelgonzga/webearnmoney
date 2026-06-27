@@ -20,8 +20,6 @@ export async function Navbar() {
     })),
   ];
 
-  const aboutItem = { href: `/${locale}/about`, label: t('aboutLink') };
-
   return (
     <nav className="sticky top-0 z-50 border-b border-gray-200/70 dark:border-gray-800/70 bg-white/80 dark:bg-gray-950/80 backdrop-blur-md">
       <div className="max-w-5xl mx-auto px-4 h-16 flex items-center justify-between">
@@ -69,7 +67,6 @@ export async function Navbar() {
             items={menuItems}
             menuTitle={t('navMenuTitle')}
             sectionsLabel={t('navMenuSections')}
-            aboutItem={aboutItem}
             quizLabels={locale === 'es'
               ? { quiz: 'Test rápido', profile: 'Tu perfil' }
               : { quiz: 'Quick quiz', profile: 'Your profile' }}
