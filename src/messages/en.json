@@ -41,8 +41,7 @@
     "nudge": {
         "title": "A small detail worth knowing",
         "body": "If you access any platform through this site, you'll automatically receive a welcome bonus when you sign up — and on some, you'll even skip the waiting list. It's the same platform, exactly the same service, just with a small extra for starting from here.",
-        "hintBefore": "You can see which bonus each app includes by tapping the",
-        "hintAfter": "on its card. And it helps us keep growing so we can keep bringing you the best platforms out there. Thank you!",
+        "hint": "You can see which bonus each app includes directly on its card. And it helps us keep growing so we can keep bringing you the best platforms out there. Thank you!",
         "cta": "Got it, thanks"
     },
     "footer": {
@@ -143,15 +142,15 @@
         },
         "freecash": {
             "description": "One of the best-paying platforms for playing games and testing apps on Android and iOS. Complete missions, install apps, or hit in-game levels and get paid through PayPal, crypto, or gift cards. Clean interface, responsive support, and a large active community.",
-            "bonus": "a free case on sign-up with prizes ranging from $0.05 to $250."
+            "bonus": "a free Mystery Reward Box on sign-up with prizes up to $250. Plus, if you earn $1.00 within your first 48 hours, you get an extra 15% bonus."
         },
         "honeygain": {
             "description": "Install the app, leave it running in the background, and earn money while your internet connection does the work. Honeygain uses your unused bandwidth for business intelligence networks and CDN. No setup, no tasks: just passive income month after month.",
-            "bonus": "$5 welcome credit added to your balance the moment you sign up."
+            "bonus": "$3.00 welcome credit added to your balance the moment you sign up."
         },
         "pawnsapp": {
             "description": "Share your spare bandwidth and earn automatically every month. Pawns.app also offers optional surveys if you want to boost your earnings further. Works on Windows, Mac, Linux, Android, and iOS.",
-            "bonus": "$3 welcome credit added to your balance the moment you sign up."
+            "bonus": "$1.00 welcome credit added to your balance the moment you sign up."
         },
         "clickworker": {
             "description": "A microtask platform with over 15 years of activity and millions of completed jobs. Tasks include transcription, data categorisation, short writing, web research, and content evaluation. Pays via bank transfer or PayPal and has a steady supply of work once you clear the initial assessment.",
@@ -179,7 +178,7 @@
         },
         "ember": {
             "description": "A mobile Bitcoin rewards app available for iOS and Android. The mechanic is simple: open it once a day, tap the 'mining' button, and small amounts of satoshis accumulate in your account automatically. No hardware, no setup, no technical knowledge required. Also includes tournaments, games, and sports predictions to earn extra satoshis.",
-            "bonus": "direct access to the app to start stacking your first satoshis for free."
+            "bonus": "a boost to your base Bitcoin (satoshi) mining speed."
         },
         "kryptex": {
             "description": "One of the most established and well-known crypto mining apps on the market. Kryptex automatically mines the most profitable cryptocurrency at any given moment based on your hardware, maximising income without any manual configuration. You can get paid in Bitcoin, dollars, or directly to PayPal.",
@@ -191,7 +190,7 @@
         },
         "igraal": {
             "description": "A very popular cashback platform in Spain and France with over 1,800 partner stores. Particularly strong in fashion, travel, and online supermarkets. Has a browser extension that alerts you automatically when you land on a store with available cashback.",
-            "bonus": "$5 welcome credit."
+            "bonus": "a €3.00 welcome bonus automatically added to your balance after verifying your account."
         },
         "shutterstock": {
             "description": "One of the biggest stock platforms in the world, with millions of active buyers. Earn a commission every time someone downloads your photo, vector, or video. The more you upload, the more your monthly passive income builds up.",

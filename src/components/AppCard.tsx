@@ -167,35 +167,41 @@ export function AppCard({ name, domain, iconDomain, url, descriptionKey, stars, 
         hover:border-emerald-400 dark:hover:border-emerald-600
         transition-all duration-300 hover:-translate-y-0.5 cursor-pointer"
     >
-      {/* ── Header: logo + name ── */}
-      <div className="flex items-center gap-3">
-        <div className="relative w-10 h-10 rounded-xl bg-gray-100 dark:bg-gray-800 border border-gray-100 dark:border-gray-700 flex items-center justify-center overflow-hidden shrink-0">
-          {!imgLoaded && (
-            <div className="absolute inset-0 rounded-xl bg-gray-200 dark:bg-gray-700 animate-pulse" />
-          )}
-          <Image
-            src={iconSrc}
-            alt={name}
-            width={32}
-            height={32}
-            className={`rounded-lg object-contain transition-opacity duration-300 ${imgLoaded ? 'opacity-100' : 'opacity-0'}`}
-            onLoad={() => setImgLoaded(true)}
-            onError={handleError}
-            unoptimized={imgError}
-          />
+      {/* ── Header: logo + name + short bonus badge ── */}
+      <div className="flex items-center justify-between gap-2">
+        <div className="flex items-center gap-3 min-w-0">
+          <div className="relative w-10 h-10 rounded-xl bg-gray-100 dark:bg-gray-800 border border-gray-100 dark:border-gray-700 flex items-center justify-center overflow-hidden shrink-0">
+            {!imgLoaded && (
+              <div className="absolute inset-0 rounded-xl bg-gray-200 dark:bg-gray-700 animate-pulse" />
+            )}
+            <Image
+              src={iconSrc}
+              alt={name}
+              width={32}
+              height={32}
+              className={`rounded-lg object-contain transition-opacity duration-300 ${imgLoaded ? 'opacity-100' : 'opacity-0'}`}
+              onLoad={() => setImgLoaded(true)}
+              onError={handleError}
+              unoptimized={imgError}
+            />
+          </div>
+          <span className="font-bold text-base text-gray-900 dark:text-gray-100 leading-tight truncate">
+            {name}
+          </span>
         </div>
-        <span className="font-bold text-base text-gray-900 dark:text-gray-100 leading-tight">
-          {name}
-        </span>
+
+        <div className="flex items-center gap-1 px-2 py-1 rounded-full bg-emerald-50 dark:bg-emerald-950/40 border border-emerald-200 dark:border-emerald-800/60 text-emerald-700 dark:text-emerald-400 shrink-0">
+          <GiftIcon />
+          <span className="text-[11px] font-bold uppercase tracking-wide">
+            {t('ui.bonusTitle')}
+          </span>
+        </div>
       </div>
 
-      {/* ── Bonus badge (always visible) ── */}
-      <div className="flex items-center gap-1.5 px-2.5 py-1.5 rounded-lg bg-emerald-50 dark:bg-emerald-950/40 border border-emerald-200 dark:border-emerald-800/60 text-emerald-700 dark:text-emerald-400">
-        <GiftIcon />
-        <span className="text-xs font-semibold leading-snug">
-          {t('ui.bonusPrefix')}<span className="font-bold">{t(bonusKey)}</span>
-        </span>
-      </div>
+      {/* ── Bonus detail (always visible) ── */}
+      <p className="-mt-2 text-xs text-emerald-700 dark:text-emerald-400 leading-relaxed">
+        {t('ui.bonusPrefix')}<span className="font-semibold">{t(bonusKey)}</span>
+      </p>
 
       {/* ── Description with expand ── */}
       <div>

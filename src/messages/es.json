@@ -41,8 +41,7 @@
     "nudge": {
         "title": "Un pequeño detalle que vale la pena saber",
         "body": "Si accedes a cualquier plataforma desde esta web recibirás un bono de bienvenida automático al registrarte, y en algunas incluso te saltarás la lista de espera. Es la misma plataforma, exactamente el mismo servicio, solo que con un pequeño extra por empezar desde aquí.",
-        "hintBefore": "Puedes ver qué bono incluye cada app tocando el",
-        "hintAfter": "en su tarjeta. Y a nosotros nos ayuda a seguir creciendo y poder traerte siempre los mejores sitios. ¡Gracias!",
+        "hint": "Puedes ver qué bono incluye cada app directamente en su tarjeta. Y a nosotros nos ayuda a seguir creciendo y poder traerte siempre los mejores sitios. ¡Gracias!",
         "cta": "Entendido, gracias"
     },
     "footer": {
@@ -143,15 +142,15 @@
         },
         "freecash": {
             "description": "Una de las plataformas que mejor paga por jugar a juegos y probar aplicaciones en Android e iOS. Completa misiones, instala apps o alcanza niveles en juegos y recibe tus ganancias por PayPal, criptomonedas o gift cards. Interfaz moderna, soporte activo y una comunidad muy grande.",
-            "bonus": "una caja gratuita al registrarte con premios que van desde $0.05 hasta $250."
+            "bonus": "una Caja de Recompensas (Mystery Box) gratuita al registrarte, con premios de hasta $250. Además, si ganas $1.00 en tus primeras 48 horas, recibes un 15% extra de bonus."
         },
         "honeygain": {
             "description": "Instala la app, déjala activa en segundo plano y gana dinero mientras tu conexión a internet trabaja por ti. Honeygain utiliza tu ancho de banda no usado para redes de inteligencia empresarial y CDN. Sin configuración, sin tareas: solo ingresos pasivos mes a mes.",
-            "bonus": "$5 de bienvenida gratis en tu saldo nada más registrarte."
+            "bonus": "$3.00 de bienvenida gratis en tu saldo nada más registrarte."
         },
         "pawnsapp": {
             "description": "Comparte tu ancho de banda sobrante y gana dinero de forma automática cada mes. Pawns.app ofrece además encuestas opcionales para aumentar tus ingresos si lo deseas. Compatible con Windows, Mac, Linux, Android e iOS.",
-            "bonus": "$3 de bienvenida gratis en tu saldo nada más registrarte."
+            "bonus": "$1.00 de bienvenida gratis en tu saldo nada más registrarte."
         },
         "clickworker": {
             "description": "Plataforma de microtareas con más de 15 años de actividad y millones de encargos completados. Transcripciones, clasificación de datos, redacción corta, búsquedas web y evaluación de contenidos. Paga por transferencia bancaria o PayPal y tiene disponibilidad constante de tareas si apruebas la evaluación inicial.",
@@ -179,7 +178,7 @@
         },
         "ember": {
             "description": "App móvil de recompensas en Bitcoin disponible para iOS y Android. Su mecánica es sencilla: entras una vez al día, pulsas el botón de 'minería' y acumulas pequeñas cantidades de satoshis automáticamente. Sin hardware, sin configuración, sin conocimientos técnicos. Incluye además torneos, juegos y predicciones deportivas para ganar satoshis extra.",
-            "bonus": "acceso directo a la app para empezar a acumular tus primeros satoshis gratis."
+            "bonus": "un aumento en tu velocidad de minado base de Bitcoin (satoshis)."
         },
         "kryptex": {
             "description": "Una de las apps de minería de criptomonedas más veteranas y reconocidas del mercado. Kryptex mina automáticamente la criptomoneda más rentable en cada momento según tu hardware, maximizando los ingresos sin que tengas que configurar nada. Puedes cobrar en Bitcoin, dólares o directamente a PayPal.",
@@ -191,7 +190,7 @@
         },
         "igraal": {
             "description": "Plataforma de cashback muy popular en España y Francia con más de 1.800 tiendas asociadas. Especialmente fuerte en moda, viajes y supermercados online. Tiene extensión de navegador que te avisa automáticamente cuando estás en una tienda con cashback disponible.",
-            "bonus": "$5 de bienvenida."
+            "bonus": "3,00 € de bienvenida automáticos en tu saldo tras verificar la cuenta."
         },
         "shutterstock": {
             "description": "Una de las mayores plataformas de stock del mundo, con millones de compradores activos. Gana una comisión cada vez que alguien descarga tu foto, vector o vídeo. Cuantos más archivos subas, mayor es tu ingreso pasivo acumulado mes a mes.",
