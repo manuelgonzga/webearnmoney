@@ -1,6 +1,6 @@
 'use client';
 
-import { useState, useEffect } from 'react';
+import { useState } from 'react';
 import Image from 'next/image';
 
 type Props = {
@@ -13,21 +13,10 @@ type Props = {
 export function AppLogo({ domain, name, size = 48, className = '' }: Props) {
   const [imgError, setImgError] = useState(false);
   const [imgLoaded, setImgLoaded] = useState(false);
-  const [reloadKey, setReloadKey] = useState(0);
 
   const src = imgError
     ? `https://www.google.com/s2/favicons?domain=${domain}&sz=128`
-    : `https://logo.clearbit.com/${domain}${reloadKey > 0 ? `?r=${reloadKey}` : ''}`;
-
-  useEffect(() => {
-    if (imgLoaded) return;
-    const timer = setTimeout(() => {
-      setImgError(false);
-      setImgLoaded(false);
-      setReloadKey((k) => k + 1);
-    }, 4000);
-    return () => clearTimeout(timer);
-  }, [imgLoaded, reloadKey]);
+    : `https://logo.clearbit.com/${domain}`;
 
   return (
     <div className={`relative ${className}`} style={{ width: size, height: size }}>

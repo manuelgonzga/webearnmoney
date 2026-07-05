@@ -1,6 +1,6 @@
 'use client';
 
-import { useState, useEffect } from 'react';
+import { useState } from 'react';
 import Image from 'next/image';
 import { useTranslations } from 'next-intl';
 
@@ -19,6 +19,7 @@ type Props = {
     source: string;
   };
   monthlyEarningsKey: string;
+  recommended?: boolean;
 };
 
 declare global {
@@ -113,27 +114,16 @@ function ChevronUpIcon() {
   );
 }
 
-export function AppCard({ name, domain, iconDomain, url, descriptionKey, bonusKey, guideHref, publicRating, monthlyEarningsKey }: Props) {
+export function AppCard({ name, domain, iconDomain, url, descriptionKey, bonusKey, guideHref, publicRating, monthlyEarningsKey, recommended }: Props) {
   const t = useTranslations();
   const [imgError, setImgError] = useState(false);
   const [imgLoaded, setImgLoaded] = useState(false);
-  const [reloadKey, setReloadKey] = useState(0);
   const [expanded, setExpanded] = useState(false);
 
   const resolvedIconDomain = iconDomain ?? domain;
   const iconSrc = imgError
     ? `https://www.google.com/s2/favicons?domain=${resolvedIconDomain}&sz=128`
-    : `https://logo.clearbit.com/${resolvedIconDomain}${reloadKey > 0 ? `?r=${reloadKey}` : ''}`;
-
-  useEffect(() => {
-    if (imgLoaded) return;
-    const timer = setTimeout(() => {
-      setImgError(false);
-      setImgLoaded(false);
-      setReloadKey((k) => k + 1);
-    }, 4000);
-    return () => clearTimeout(timer);
-  }, [imgLoaded, reloadKey]);
+    : `https://logo.clearbit.com/${resolvedIconDomain}`;
 
   const handleError = () => {
     setImgLoaded(false);
@@ -146,12 +136,22 @@ export function AppCard({ name, domain, iconDomain, url, descriptionKey, bonusKe
         trackReferralClick(name);
         window.open(url, '_blank', 'noopener,noreferrer');
       }}
-      className="group relative flex flex-col gap-4 rounded-2xl border border-gray-200 dark:border-gray-800
+      className={`group relative flex flex-col gap-4 rounded-2xl border
         bg-white dark:bg-gray-900
         p-5 hover:shadow-xl hover:shadow-emerald-500/10
         hover:border-emerald-400 dark:hover:border-emerald-600
-        transition-all duration-300 hover:-translate-y-0.5 cursor-pointer"
+        transition-all duration-300 hover:-translate-y-0.5 cursor-pointer
+        ${recommended
+          ? 'border-emerald-400 dark:border-emerald-600 ring-1 ring-emerald-400/40 dark:ring-emerald-600/40'
+          : 'border-gray-200 dark:border-gray-800'
+        }`}
     >
+      {recommended && (
+        <span className="absolute -top-2.5 left-4 px-2.5 py-0.5 rounded-full bg-emerald-500 text-white text-[10px] font-bold uppercase tracking-wide shadow-sm">
+          {t('ui.recommended')}
+        </span>
+      )}
+
       {/* ── Header: logo + name + short bonus badge ── */}
       <div className="flex items-center justify-between gap-2">
         <div className="flex items-center gap-3 min-w-0">

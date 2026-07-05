@@ -183,8 +183,8 @@ export async function CategorySection({ category }: Props) {
 
       {/* ── App cards grid ── */}
       <div className="grid grid-cols-1 sm:grid-cols-2 gap-4 mb-6">
-        {category.apps.map((app) => (
-          <AppCard key={app.name} {...app} guideHref={`/${locale}/guia/${app.slug}`} />
+        {category.apps.map((app, index) => (
+          <AppCard key={app.name} {...app} guideHref={`/${locale}/guia/${app.slug}`} recommended={index === 0} />
         ))}
       </div>
 
