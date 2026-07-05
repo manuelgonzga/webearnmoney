@@ -16,6 +16,20 @@ type Props = {
   guideHref?: string;
 };
 
+declare global {
+  interface Window {
+    dataLayer?: unknown[];
+  }
+}
+
+function trackReferralClick(appName: string) {
+  if (typeof window === 'undefined' || !window.dataLayer) return;
+  window.dataLayer.push({
+    event: 'click_referral',
+    app_name: appName,
+  });
+}
+
 function InfoIcon() {
   return (
     <svg
@@ -142,7 +156,10 @@ export function AppCard({ name, domain, iconDomain, url, descriptionKey, stars, 
 
   return (
     <div
-      onClick={() => window.open(url, '_blank', 'noopener,noreferrer')}
+      onClick={() => {
+        trackReferralClick(name);
+        window.open(url, '_blank', 'noopener,noreferrer');
+      }}
       className="group relative flex flex-col gap-4 rounded-2xl border border-gray-200 dark:border-gray-800
         bg-white dark:bg-gray-900
         p-5 hover:shadow-xl hover:shadow-emerald-500/10
@@ -286,7 +303,10 @@ export function AppCard({ name, domain, iconDomain, url, descriptionKey, stars, 
           href={url}
           target="_blank"
           rel="noopener noreferrer sponsored"
-          onClick={(e) => e.stopPropagation()}
+          onClick={(e) => {
+            e.stopPropagation();
+            trackReferralClick(name);
+          }}
           className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-emerald-500 hover:bg-emerald-600 active:bg-emerald-700 text-white text-xs font-bold shadow-sm shadow-emerald-500/30 hover:shadow-emerald-500/50 hover:-translate-y-px transition-all duration-150"
         >
           {t('ui.clickToAccess')}
