@@ -18,14 +18,13 @@ type Props = {
 
 declare global {
   interface Window {
-    dataLayer?: unknown[];
+    gtag?: (...args: unknown[]) => void;
   }
 }
 
 function trackReferralClick(appName: string) {
-  if (typeof window === 'undefined' || !window.dataLayer) return;
-  window.dataLayer.push({
-    event: 'click_referral',
+  if (typeof window === 'undefined' || !window.gtag) return;
+  window.gtag('event', 'click_referral', {
     app_name: appName,
   });
 }
