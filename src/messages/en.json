@@ -114,11 +114,13 @@
     "apps": {
         "attapoll": {
             "description": "A survey app for iOS, Android, and desktop with a clean and easy interface. Fast PayPal payouts with no high withdrawal minimum. A solid first step if you have never done this before, and a reliable way to build up a bit of passive income each month.",
-            "bonus": "$0.50 added to your balance the moment you sign up."
+            "bonus": "$0.50 added to your balance the moment you sign up.",
+            "monthlyEarnings": "$25–$50/month"
         },
         "swagbucks": {
             "description": "A well-established platform that has been running for over 10 years with millions of users. On top of surveys, you earn SB points by watching videos, shopping online, and doing daily tasks. Points cash out through PayPal or gift cards from Amazon, Netflix, and 50+ other stores.",
-            "bonus": "a free 300 SB ($3) bonus after you earn your first 300 SB."
+            "bonus": "a free 300 SB ($3) bonus after you earn your first 300 SB.",
+            "monthlyEarnings": "$20–$40/month"
         },
         "prolific": {
             "description": "The go-to platform for academic research teams looking for participants. Studies come from real universities worldwide, are clearly explained, and payment is always guaranteed. Average pay runs between $8 and $12 per active hour.",
@@ -138,27 +140,33 @@
         },
         "gemsloot": {
             "description": "A gaming rewards platform that mixes mobile games with short task offers. Earn points and cash them out via PayPal, crypto, or gift cards. No requirements to get started, works on Android and iOS, and you can withdraw from small amounts.",
-            "bonus": "a free case on sign-up with prizes ranging from $0.05 to $250."
+            "bonus": "a free Mystery Reward Box on sign-up with prizes up to $250.",
+            "monthlyEarnings": "$40–$180/month"
         },
         "freecash": {
             "description": "One of the best-paying platforms for playing games and testing apps on Android and iOS. Complete missions, install apps, or hit in-game levels and get paid through PayPal, crypto, or gift cards. Clean interface, responsive support, and a large active community.",
-            "bonus": "a free Mystery Reward Box on sign-up with prizes up to $250. Plus, if you earn $1.00 within your first 48 hours, you get an extra 15% bonus."
+            "bonus": "a free Mystery Reward Box on sign-up with prizes up to $250.",
+            "monthlyEarnings": "$30–$150/month"
         },
         "honeygain": {
             "description": "Install the app, leave it running in the background, and earn money while your internet connection does the work. Honeygain uses your unused bandwidth for business intelligence networks and CDN. No setup, no tasks: just passive income month after month.",
-            "bonus": "$3.00 welcome credit added to your balance the moment you sign up."
+            "bonus": "$3.00 welcome credit added to your balance the moment you sign up.",
+            "monthlyEarnings": "$5–$20/month"
         },
         "pawnsapp": {
             "description": "Share your spare bandwidth and earn automatically every month. Pawns.app also offers optional surveys if you want to boost your earnings further. Works on Windows, Mac, Linux, Android, and iOS.",
-            "bonus": "$1.00 welcome credit added to your balance the moment you sign up."
+            "bonus": "$1.00 welcome credit added to your balance the moment you sign up.",
+            "monthlyEarnings": "$5–$20/month"
         },
         "clickworker": {
             "description": "A microtask platform with over 15 years of activity and millions of completed jobs. Tasks include transcription, data categorisation, short writing, web research, and content evaluation. Pays via bank transfer or PayPal and has a steady supply of work once you clear the initial assessment.",
-            "bonus": "direct access to the official registration to start receiving tasks as soon as possible."
+            "bonus": "direct access to the official registration to start receiving tasks as soon as possible.",
+            "monthlyEarnings": "$30–$150/month"
         },
         "sproutgigs": {
             "description": "A microtask marketplace where businesses and individuals post small jobs: following accounts, leaving reviews, testing apps, filling out forms, or taking screenshots. No prior assessment needed, tasks are always available, and you can withdraw via PayPal, Payoneer, or crypto.",
-            "bonus": "immediate access to start completing tasks and stacking earnings from day one."
+            "bonus": "immediate access to start completing tasks and stacking earnings from day one.",
+            "monthlyEarnings": "$20–$100/month"
         },
         "preply": {
             "description": "One of the largest online tutoring platforms in the world with millions of active students. You set your hourly rate, your availability, and the language you teach. The platform assigns students to you directly and handles payments, reminders, and the virtual classroom. No mandatory qualification, though having one improves your ranking.",
@@ -170,27 +178,33 @@
         },
         "upwork": {
             "description": "The world's largest freelance platform for professional projects. You can offer services by the hour or per project across categories like coding, design, marketing, writing, finance, and more. Clients are businesses and individuals from around the world with real budgets.",
-            "bonus": "direct and free access to create your freelancer profile and start applying to projects."
+            "bonus": "direct and free access to create your freelancer profile and start applying to projects.",
+            "monthlyEarnings": "$100–$500/month"
         },
         "fiverr": {
             "description": "A marketplace where you publish your services as fixed-price 'gigs' starting from $5. Perfect for concrete, repeatable services: logos, translations, copywriting, video editing, voiceover, SEO, and much more. You define the service, the price, and the extras.",
-            "bonus": "direct and free access to create your account and publish your first gig."
+            "bonus": "direct and free access to create your account and publish your first gig.",
+            "monthlyEarnings": "$100–$500/month"
         },
         "ember": {
             "description": "A mobile Bitcoin rewards app available for iOS and Android. The mechanic is simple: open it once a day, tap the 'mining' button, and small amounts of satoshis accumulate in your account automatically. No hardware, no setup, no technical knowledge required. Also includes tournaments, games, and sports predictions to earn extra satoshis.",
-            "bonus": "a boost to your base Bitcoin (satoshi) mining speed."
+            "bonus": "a boost to your base Bitcoin (satoshi) mining speed.",
+            "monthlyEarnings": "$5–$20/month"
         },
         "kryptex": {
             "description": "One of the most established and well-known crypto mining apps on the market. Kryptex automatically mines the most profitable cryptocurrency at any given moment based on your hardware, maximising income without any manual configuration. You can get paid in Bitcoin, dollars, or directly to PayPal.",
-            "bonus": "direct access to the mining platform."
+            "bonus": "direct access to the mining platform.",
+            "monthlyEarnings": "$10–$40/month"
         },
         "topcashback": {
             "description": "One of the highest-commission cashback platforms on the market. Over 4,000 partner stores including Amazon, Booking, Nike, and hundreds more. Cashback is credited automatically and you can withdraw via PayPal, bank transfer, or gift cards.",
-            "bonus": "a $5 welcome bonus when you sign up."
+            "bonus": "a $5 welcome bonus when you sign up.",
+            "monthlyEarnings": "$10–$40/month"
         },
         "igraal": {
             "description": "A very popular cashback platform in Spain and France with over 1,800 partner stores. Particularly strong in fashion, travel, and online supermarkets. Has a browser extension that alerts you automatically when you land on a store with available cashback.",
-            "bonus": "a €3.00 welcome bonus automatically added to your balance after verifying your account."
+            "bonus": "a €3.00 welcome bonus automatically added to your balance after verifying your account.",
+            "monthlyEarnings": "€5–€25/month"
         },
         "shutterstock": {
             "description": "One of the biggest stock platforms in the world, with millions of active buyers. Earn a commission every time someone downloads your photo, vector, or video. The more you upload, the more your monthly passive income builds up.",
@@ -202,11 +216,13 @@
         },
         "serpclix": {
             "description": "A platform where SEO companies pay real users to search keywords on Google and click on their results. No technical knowledge required: you search, click, and get paid per completed mission. Payments go through PayPal and each task takes under a minute.",
-            "bonus": "direct access to the clicker dashboard to start receiving missions from day one."
+            "bonus": "direct access to the clicker dashboard to start receiving missions from day one.",
+            "monthlyEarnings": "$20–$60/month"
         },
         "testio": {
             "description": "A professional testing platform where software companies pay freelance testers to find bugs and assess product quality before launch. You can specialise in exploratory, functional, or regression testing. The more systematic you are and the more valid bugs you report, the higher your earnings.",
-            "bonus": "immediate access to the tester dashboard to start receiving testing missions."
+            "bonus": "immediate access to the tester dashboard to start receiving testing missions.",
+            "monthlyEarnings": "$50–$300/month"
         }
     },
     "tags": {

@@ -4,7 +4,7 @@ import { AppCard } from '@/components/AppCard';
 
 const messages = {
   apps: {
-    attapoll: { description: 'App de encuestas sencilla.', bonus: '$0.50 gratis.' },
+    attapoll: { description: 'App de encuestas sencilla.', bonus: '$0.50 gratis.', monthlyEarnings: '$20-$40/mes' },
   },
   tags: {
     free: 'Gratis',
@@ -26,8 +26,9 @@ const defaultProps = {
   url: 'https://attapoll.com',
   descriptionKey: 'apps.attapoll.description',
   tagKeys: [] as string[],
-  stars: 5,
   bonusKey: 'apps.attapoll.bonus',
+  publicRating: { score: 4.6, count: '344K', source: 'Google Play' },
+  monthlyEarningsKey: 'apps.attapoll.monthlyEarnings',
 };
 
 function Wrapper({ children }: { children: React.ReactNode }) {

@@ -10,6 +10,14 @@ export type App = {
   stars: number;
   /** Clave de traducción del bonus al acceder */
   bonusKey: string;
+  /** Valoración pública real y verificable (fuente externa) */
+  publicRating: {
+    score: number;
+    count: string;
+    source: string;
+  };
+  /** Clave de traducción del rango de ganancias mensuales estimadas */
+  monthlyEarningsKey: string;
 };
 
 export type Category = {
@@ -39,6 +47,8 @@ export const categories: Category[] = [
         tagKeys: [],
         stars: 5,
         bonusKey: 'apps.attapoll.bonus',
+        publicRating: { score: 4.6, count: '344K', source: 'Google Play' },
+        monthlyEarningsKey: 'apps.attapoll.monthlyEarnings',
       },
       {
         name: 'Swagbucks',
@@ -49,6 +59,8 @@ export const categories: Category[] = [
         tagKeys: [],
         stars: 4,
         bonusKey: 'apps.swagbucks.bonus',
+        publicRating: { score: 4.26, count: '440K', source: 'Google Play' },
+        monthlyEarningsKey: 'apps.swagbucks.monthlyEarnings',
       },
     ],
   },
@@ -68,6 +80,8 @@ export const categories: Category[] = [
         tagKeys: [],
         stars: 5,
         bonusKey: 'apps.gemsloot.bonus',
+        publicRating: { score: 4.4, count: '100+', source: 'Trustpilot' },
+        monthlyEarningsKey: 'apps.gemsloot.monthlyEarnings',
       },
       {
         name: 'Freecash',
@@ -78,6 +92,8 @@ export const categories: Category[] = [
         tagKeys: [],
         stars: 3,
         bonusKey: 'apps.freecash.bonus',
+        publicRating: { score: 4.7, count: '264K+', source: 'Trustpilot' },
+        monthlyEarningsKey: 'apps.freecash.monthlyEarnings',
       },
     ],
   },
@@ -97,6 +113,8 @@ export const categories: Category[] = [
         tagKeys: [],
         stars: 5,
         bonusKey: 'apps.honeygain.bonus',
+        publicRating: { score: 4.6, count: '23K+', source: 'Trustpilot' },
+        monthlyEarningsKey: 'apps.honeygain.monthlyEarnings',
       },
       {
         name: 'Pawns.app',
@@ -107,6 +125,8 @@ export const categories: Category[] = [
         tagKeys: [],
         stars: 4,
         bonusKey: 'apps.pawnsapp.bonus',
+        publicRating: { score: 4.4, count: '8.4K', source: 'Trustpilot' },
+        monthlyEarningsKey: 'apps.pawnsapp.monthlyEarnings',
       },
     ],
   },
@@ -126,6 +146,8 @@ export const categories: Category[] = [
         tagKeys: [],
         stars: 5,
         bonusKey: 'apps.clickworker.bonus',
+        publicRating: { score: 4.3, count: '', source: 'App Store' },
+        monthlyEarningsKey: 'apps.clickworker.monthlyEarnings',
       },
       {
         name: 'SproutGigs',
@@ -136,6 +158,8 @@ export const categories: Category[] = [
         tagKeys: [],
         stars: 4,
         bonusKey: 'apps.sproutgigs.bonus',
+        publicRating: { score: 3.1, count: '542', source: 'Sitejabber' },
+        monthlyEarningsKey: 'apps.sproutgigs.monthlyEarnings',
       },
     ],
   },
@@ -155,6 +179,8 @@ export const categories: Category[] = [
         tagKeys: [],
         stars: 5,
         bonusKey: 'apps.topcashback.bonus',
+        publicRating: { score: 4.6, count: '13K+', source: 'Trustpilot' },
+        monthlyEarningsKey: 'apps.topcashback.monthlyEarnings',
       },
       {
         name: 'iGraal',
@@ -166,6 +192,8 @@ export const categories: Category[] = [
         tagKeys: [],
         stars: 4,
         bonusKey: 'apps.igraal.bonus',
+        publicRating: { score: 4.6, count: '40K+', source: 'Trustpilot' },
+        monthlyEarningsKey: 'apps.igraal.monthlyEarnings',
       },
     ],
   },
@@ -177,16 +205,6 @@ export const categories: Category[] = [
     slugs: { es: 'trabajo-freelance', en: 'freelance-work' },
     apps: [
       {
-        name: 'Upwork',
-        slug: 'upwork',
-        domain: 'upwork.com',
-        url: 'https://www.upwork.com',
-        descriptionKey: 'apps.upwork.description',
-        tagKeys: [],
-        stars: 4,
-        bonusKey: 'apps.upwork.bonus',
-      },
-      {
         name: 'Fiverr',
         slug: 'fiverr',
         domain: 'fiverr.com',
@@ -195,6 +213,20 @@ export const categories: Category[] = [
         tagKeys: [],
         stars: 5,
         bonusKey: 'apps.fiverr.bonus',
+        publicRating: { score: 4.92, count: '570K', source: 'Google Play' },
+        monthlyEarningsKey: 'apps.fiverr.monthlyEarnings',
+      },
+      {
+        name: 'Upwork',
+        slug: 'upwork',
+        domain: 'upwork.com',
+        url: 'https://www.upwork.com',
+        descriptionKey: 'apps.upwork.description',
+        tagKeys: [],
+        stars: 4,
+        bonusKey: 'apps.upwork.bonus',
+        publicRating: { score: 4.64, count: '66K', source: 'App Store' },
+        monthlyEarningsKey: 'apps.upwork.monthlyEarnings',
       },
     ],
   },
@@ -214,6 +246,8 @@ export const categories: Category[] = [
         tagKeys: [],
         stars: 5,
         bonusKey: 'apps.ember.bonus',
+        publicRating: { score: 4.51, count: '36K', source: 'Google Play' },
+        monthlyEarningsKey: 'apps.ember.monthlyEarnings',
       },
       {
         name: 'Kryptex',
@@ -224,6 +258,8 @@ export const categories: Category[] = [
         tagKeys: [],
         stars: 4,
         bonusKey: 'apps.kryptex.bonus',
+        publicRating: { score: 4.8, count: '440', source: 'Trustpilot' },
+        monthlyEarningsKey: 'apps.kryptex.monthlyEarnings',
       },
     ],
   },
@@ -243,6 +279,8 @@ export const categories: Category[] = [
         tagKeys: [],
         stars: 5,
         bonusKey: 'apps.serpclix.bonus',
+        publicRating: { score: 4.0, count: '1.1K', source: 'Trustpilot' },
+        monthlyEarningsKey: 'apps.serpclix.monthlyEarnings',
       },
       {
         name: 'Test IO',
@@ -253,6 +291,8 @@ export const categories: Category[] = [
         tagKeys: [],
         stars: 4,
         bonusKey: 'apps.testio.bonus',
+        publicRating: { score: 4.3, count: '73', source: 'G2' },
+        monthlyEarningsKey: 'apps.testio.monthlyEarnings',
       },
     ],
   },

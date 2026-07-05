@@ -11,9 +11,14 @@ type Props = {
   url: string;
   descriptionKey: string;
   tagKeys: string[];
-  stars: number;
   bonusKey: string;
   guideHref?: string;
+  publicRating: {
+    score: number;
+    count: string;
+    source: string;
+  };
+  monthlyEarningsKey: string;
 };
 
 declare global {
@@ -48,25 +53,6 @@ function GiftIcon() {
       <line x1="12" y1="22" x2="12" y2="7" />
       <path d="M12 7H7.5a2.5 2.5 0 0 1 0-5C11 2 12 7 12 7z" />
       <path d="M12 7h4.5a2.5 2.5 0 0 0 0-5C13 2 12 7 12 7z" />
-    </svg>
-  );
-}
-
-function StarIcon({ filled }: { filled: boolean }) {
-  return (
-    <svg
-      xmlns="http://www.w3.org/2000/svg"
-      width="13"
-      height="13"
-      viewBox="0 0 24 24"
-      fill={filled ? 'currentColor' : 'none'}
-      stroke="currentColor"
-      strokeWidth="1.5"
-      strokeLinecap="round"
-      strokeLinejoin="round"
-      className={filled ? 'text-amber-400' : 'text-gray-300 dark:text-gray-600'}
-    >
-      <polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2" />
     </svg>
   );
 }
@@ -127,12 +113,11 @@ function ChevronUpIcon() {
   );
 }
 
-export function AppCard({ name, domain, iconDomain, url, descriptionKey, stars, bonusKey, guideHref }: Props) {
+export function AppCard({ name, domain, iconDomain, url, descriptionKey, bonusKey, guideHref, publicRating, monthlyEarningsKey }: Props) {
   const t = useTranslations();
   const [imgError, setImgError] = useState(false);
   const [imgLoaded, setImgLoaded] = useState(false);
   const [reloadKey, setReloadKey] = useState(0);
-  const [tooltipVisible, setTooltipVisible] = useState(false);
   const [expanded, setExpanded] = useState(false);
 
   const resolvedIconDomain = iconDomain ?? domain;
@@ -232,35 +217,15 @@ export function AppCard({ name, domain, iconDomain, url, descriptionKey, stars, 
         </button>
       </div>
 
-      {/* ── Footer: stars ── */}
-      <div className="flex items-center justify-end pt-1 border-t border-gray-100 dark:border-gray-800">
-
-        {/* Stars with animated tooltip */}
-        <div
-          className="relative"
-          onMouseEnter={() => setTooltipVisible(true)}
-          onMouseLeave={() => setTooltipVisible(false)}
-        >
-          <div className="flex items-center gap-0.5 cursor-help">
-            {[1, 2, 3, 4, 5].map((i) => (
-              <StarIcon key={i} filled={i <= stars} />
-            ))}
-          </div>
-
-          <div
-            className={`absolute bottom-full right-0 mb-3 w-56 px-3.5 py-2.5
-              bg-gray-900 dark:bg-gray-800 text-white text-xs rounded-xl
-              shadow-2xl border border-gray-700/50 z-20 pointer-events-none leading-relaxed
-              transition-all duration-200 ease-out origin-bottom-right
-              ${tooltipVisible
-                ? 'opacity-100 scale-100 translate-y-0'
-                : 'opacity-0 scale-95 translate-y-1'
-              }`}
-          >
-            {t('ui.starsTooltip')}
-            <div className="absolute top-full right-4 w-0 h-0 border-l-[6px] border-r-[6px] border-t-[6px] border-l-transparent border-r-transparent border-t-gray-900 dark:border-t-gray-800" />
-          </div>
-        </div>
+      {/* ── Footer: monthly earnings + public rating ── */}
+      <div className="flex items-center justify-between pt-1 border-t border-gray-100 dark:border-gray-800">
+        <span className="text-xs font-semibold text-gray-700 dark:text-gray-300">
+          {t(monthlyEarningsKey)}
+        </span>
+        <span className="text-xs text-gray-500 dark:text-gray-400">
+          <span className="font-bold text-gray-700 dark:text-gray-300">{publicRating.score.toFixed(1)}★</span>
+          {publicRating.count && ` (${publicRating.count})`} · {publicRating.source}
+        </span>
       </div>
 
       {/* ── Bottom row: visit link + guide link ── */}
