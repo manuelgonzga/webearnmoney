@@ -29,22 +29,25 @@ function trackReferralClick(appName: string) {
   });
 }
 
-function InfoIcon() {
+function GiftIcon() {
   return (
     <svg
       xmlns="http://www.w3.org/2000/svg"
-      width="18"
-      height="18"
+      width="14"
+      height="14"
       viewBox="0 0 24 24"
       fill="none"
       stroke="currentColor"
       strokeWidth="2"
       strokeLinecap="round"
       strokeLinejoin="round"
+      className="shrink-0"
     >
-      <circle cx="12" cy="12" r="10" />
-      <line x1="12" y1="16" x2="12" y2="12" />
-      <line x1="12" y1="8" x2="12.01" y2="8" />
+      <polyline points="20 12 20 22 4 22 4 12" />
+      <rect x="2" y="7" width="20" height="5" />
+      <line x1="12" y1="22" x2="12" y2="7" />
+      <path d="M12 7H7.5a2.5 2.5 0 0 1 0-5C11 2 12 7 12 7z" />
+      <path d="M12 7h4.5a2.5 2.5 0 0 0 0-5C13 2 12 7 12 7z" />
     </svg>
   );
 }
@@ -131,7 +134,6 @@ export function AppCard({ name, domain, iconDomain, url, descriptionKey, stars, 
   const [reloadKey, setReloadKey] = useState(0);
   const [tooltipVisible, setTooltipVisible] = useState(false);
   const [expanded, setExpanded] = useState(false);
-  const [bonusVisible, setBonusVisible] = useState(false);
 
   const resolvedIconDomain = iconDomain ?? domain;
   const iconSrc = imgError
@@ -165,48 +167,8 @@ export function AppCard({ name, domain, iconDomain, url, descriptionKey, stars, 
         hover:border-emerald-400 dark:hover:border-emerald-600
         transition-all duration-300 hover:-translate-y-0.5 cursor-pointer"
     >
-      {/* ── Bonus info icon ── */}
-      <div className="absolute top-4 right-4 z-10 flex flex-col items-end">
-        <button
-          onClick={(e) => {
-            e.preventDefault();
-            e.stopPropagation();
-            setBonusVisible((v) => {
-              if (!v) setTimeout(() => setBonusVisible(false), 4000);
-              return !v;
-            });
-          }}
-          className={`transition-all duration-200 p-1 rounded-full
-            ${bonusVisible
-              ? 'text-emerald-500 dark:text-emerald-400 scale-110'
-              : 'text-gray-300 dark:text-gray-600 hover:text-emerald-500 dark:hover:text-emerald-400 hover:scale-110'
-            }`}
-          aria-label="Bonus info"
-        >
-          <InfoIcon />
-        </button>
-        <div
-          onClick={(e) => { e.preventDefault(); e.stopPropagation(); }}
-          className={`absolute top-full right-0 mt-2 w-64 p-3.5
-            bg-gray-900 dark:bg-gray-800 rounded-xl shadow-2xl
-            border border-emerald-800/40 text-xs text-left z-20 cursor-default
-            transition-all duration-200 ease-out origin-top-right
-            ${bonusVisible
-              ? 'opacity-100 scale-100 translate-y-0 pointer-events-auto'
-              : 'opacity-0 scale-95 -translate-y-1 pointer-events-none'
-            }`}
-        >
-          <span className="block font-bold text-emerald-400 mb-1.5 text-[11px] uppercase tracking-wide">
-            {t('ui.bonusTitle')}
-          </span>
-          <span className="text-gray-300 font-medium leading-relaxed">
-            {t('ui.bonusPrefix')}<span className="font-bold text-white">{t(bonusKey)}</span>
-          </span>
-        </div>
-      </div>
-
       {/* ── Header: logo + name ── */}
-      <div className="flex items-center gap-3 pr-8">
+      <div className="flex items-center gap-3">
         <div className="relative w-10 h-10 rounded-xl bg-gray-100 dark:bg-gray-800 border border-gray-100 dark:border-gray-700 flex items-center justify-center overflow-hidden shrink-0">
           {!imgLoaded && (
             <div className="absolute inset-0 rounded-xl bg-gray-200 dark:bg-gray-700 animate-pulse" />
@@ -224,6 +186,14 @@ export function AppCard({ name, domain, iconDomain, url, descriptionKey, stars, 
         </div>
         <span className="font-bold text-base text-gray-900 dark:text-gray-100 leading-tight">
           {name}
+        </span>
+      </div>
+
+      {/* ── Bonus badge (always visible) ── */}
+      <div className="flex items-center gap-1.5 px-2.5 py-1.5 rounded-lg bg-emerald-50 dark:bg-emerald-950/40 border border-emerald-200 dark:border-emerald-800/60 text-emerald-700 dark:text-emerald-400">
+        <GiftIcon />
+        <span className="text-xs font-semibold leading-snug">
+          {t('ui.bonusPrefix')}<span className="font-bold">{t(bonusKey)}</span>
         </span>
       </div>
 
