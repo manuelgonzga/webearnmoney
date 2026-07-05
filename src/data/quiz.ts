@@ -479,7 +479,7 @@ export const appPool: Record<QuizCategory, RecommendedApp> = {
   },
 };
 
-export function getRecommendations(answers: Record<string, string[]>): RecommendedApp[] {
+export function getRecommendations(answers: Record<string, string[]>, isMobile: boolean = true): RecommendedApp[] {
   const scores: ScoreMap = {
     passive: 0, surveys: 0, gaming: 0, microtasks: 0,
     cashback: 0, freelance: 0, fintech: 0, webTesting: 0,
@@ -496,9 +496,13 @@ export function getRecommendations(answers: Record<string, string[]>): Recommend
     });
   });
 
-  const sortedCats = (Object.keys(scores) as QuizCategory[]).sort((a, b) => scores[b] - scores[a]);
+  const firstCat: QuizCategory = isMobile ? 'surveys' : 'passive';
 
-  const results: RecommendedApp[] = [];
+  const sortedCats = (Object.keys(scores) as QuizCategory[])
+    .filter((cat) => cat !== firstCat)
+    .sort((a, b) => scores[b] - scores[a]);
+
+  const results: RecommendedApp[] = [appPool[firstCat]];
 
   for (const cat of sortedCats) {
     if (results.length >= 4) break;

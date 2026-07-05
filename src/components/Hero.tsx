@@ -1,5 +1,6 @@
 import Image from 'next/image';
 import { getTranslations } from 'next-intl/server';
+import { HeroCta } from './HeroCta';
 
 function CheckIcon() {
   return (
@@ -35,25 +36,6 @@ function ArrowDownIcon() {
     >
       <line x1="12" y1="5" x2="12" y2="19" />
       <polyline points="19 12 12 19 5 12" />
-    </svg>
-  );
-}
-
-function ArrowRightIcon() {
-  return (
-    <svg
-      xmlns="http://www.w3.org/2000/svg"
-      width="18"
-      height="18"
-      viewBox="0 0 24 24"
-      fill="none"
-      stroke="currentColor"
-      strokeWidth="2"
-      strokeLinecap="round"
-      strokeLinejoin="round"
-    >
-      <line x1="5" y1="12" x2="19" y2="12" />
-      <polyline points="12 5 19 12 12 19" />
     </svg>
   );
 }
@@ -105,17 +87,7 @@ export async function Hero() {
 
           {/* CTA button */}
           <div className="animate-fade-in-up animation-delay-200 mt-10">
-            <a
-              href="#methods"
-              className="inline-flex items-center gap-3 px-8 py-4 rounded-2xl font-bold text-lg text-white
-                bg-gradient-to-r from-emerald-500 to-teal-500
-                hover:from-emerald-400 hover:to-teal-400
-                shadow-lg shadow-emerald-500/30 hover:shadow-emerald-500/50
-                transition-all duration-300 hover:-translate-y-0.5 hover:scale-105"
-            >
-              {t('cta')}
-              <ArrowRightIcon />
-            </a>
+            <HeroCta />
           </div>
 
 

@@ -27,6 +27,7 @@ const UI = {
     resultsTitle: 'Tu hoja de ruta personalizada',
     resultsSubtitle: 'Las 4 mejores apps para tu perfil, ordenadas por prioridad',
     visit: 'Acceder',
+    startFirst: 'Empezar con mi primer ingreso →',
     close: 'Explorar todas las opciones',
     restart: 'Repetir el test',
   },
@@ -44,6 +45,7 @@ const UI = {
     resultsTitle: 'Your personalized roadmap',
     resultsSubtitle: 'The 4 best apps for your profile, ranked by priority',
     visit: 'Access now',
+    startFirst: 'Start my first income →',
     close: 'Explore all options',
     restart: 'Retake the quiz',
   },
@@ -51,6 +53,11 @@ const UI = {
 
 const PANEL_SHADOW =
   '0 0 0 1px rgba(16,185,129,0.09), 0 32px 80px rgba(0,0,0,0.6), 0 0 120px -24px rgba(16,185,129,0.20)';
+
+const MOBILE_BREAKPOINT = 768;
+export function isMobileDevice(): boolean {
+  return typeof window !== 'undefined' && window.innerWidth < MOBILE_BREAKPOINT;
+}
 
 export function QuizModal() {
   const { isFirstVisit, dismiss } = useFirstVisit();
@@ -90,7 +97,7 @@ export function QuizModal() {
           if (stored) {
             const storedAnswers = JSON.parse(stored) as Record<string, string[]>;
             setAnswers(storedAnswers);
-            setRecommendations(getRecommendations(storedAnswers));
+            setRecommendations(getRecommendations(storedAnswers, isMobileDevice()));
             setScreen('results');
             setAnimKey((k) => k + 1);
             setVisible(true);
@@ -125,7 +132,7 @@ export function QuizModal() {
   }, [animating]);
 
   const finishQuiz = useCallback((finalAnswers: Record<string, string[]>) => {
-    const recs = getRecommendations(finalAnswers);
+    const recs = getRecommendations(finalAnswers, isMobileDevice());
     setRecommendations(recs);
     try { localStorage.setItem(ANSWERS_KEY, JSON.stringify(finalAnswers)); } catch { /* ignore */ }
     window.dispatchEvent(new CustomEvent('quiz:completed'));
@@ -491,15 +498,29 @@ export function QuizModal() {
               </div>
 
               <div className="mt-5 flex flex-col gap-2">
-                <button
-                  onClick={handleClose}
-                  className="w-full py-3 rounded-xl font-bold text-white text-[13px]
-                    bg-emerald-500 hover:bg-emerald-400 active:bg-emerald-600
-                    shadow-[0_4px_20px_rgba(16,185,129,0.32)] hover:shadow-[0_4px_28px_rgba(16,185,129,0.46)]
-                    hover:-translate-y-[1px] active:translate-y-0 transition-all duration-200"
-                >
-                  {t.close}
-                </button>
+                <div className="flex gap-2">
+                  {recommendations[0] && (
+                    <button
+                      onClick={() => window.open(recommendations[0].url, '_blank', 'noopener,noreferrer')}
+                      className="flex-1 py-3 rounded-xl font-bold text-white text-[13px]
+                        bg-gradient-to-r from-emerald-500 to-teal-500
+                        hover:from-emerald-400 hover:to-teal-400
+                        shadow-[0_4px_24px_rgba(16,185,129,0.4)] hover:shadow-[0_4px_32px_rgba(16,185,129,0.55)]
+                        hover:-translate-y-[1px] active:translate-y-0 transition-all duration-200"
+                    >
+                      {t.startFirst}
+                    </button>
+                  )}
+                  <button
+                    onClick={handleClose}
+                    className="flex-1 py-3 rounded-xl font-bold text-[13px]
+                      bg-gray-100 dark:bg-white/[0.06] text-gray-700 dark:text-white/70
+                      hover:bg-gray-200 dark:hover:bg-white/[0.1]
+                      transition-all duration-200"
+                  >
+                    {t.close}
+                  </button>
+                </div>
                 <button
                   onClick={handleRestart}
                   className="w-full py-2 text-[11px] text-gray-400 dark:text-white/20
