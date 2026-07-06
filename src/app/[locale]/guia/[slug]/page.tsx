@@ -1,6 +1,7 @@
 import { notFound } from 'next/navigation';
 import { Footer } from '@/components/Footer';
 import { AppLogo } from '@/components/AppLogo';
+import { TrackedAffiliateLink } from '@/components/TrackedAffiliateLink';
 import { categories, getAppBySlug, type App } from '@/data/methods';
 import { getGuide } from '@/data/guides';
 import type { Metadata } from 'next';
@@ -14,10 +15,10 @@ function renderText(text: string, app: App): React.ReactNode {
   while ((match = regex.exec(text)) !== null) {
     if (match.index > last) result.push(text.slice(last, match.index));
     result.push(
-      <a key={match.index} href={app.url} target="_blank" rel="noopener noreferrer sponsored"
+      <TrackedAffiliateLink key={match.index} href={app.url} appName={app.name}
         className="text-emerald-600 dark:text-emerald-400 underline underline-offset-2 hover:text-emerald-700 dark:hover:text-emerald-300 font-medium">
         {match[0]}
-      </a>
+      </TrackedAffiliateLink>
     );
     last = match.index + match[0].length;
   }
@@ -117,9 +118,9 @@ export default async function GuidePage({
 
         {/* Header */}
         <div className="flex items-center gap-4 mb-6">
-          <a href={app.url} target="_blank" rel="sponsored noopener noreferrer" className="w-16 h-16 rounded-2xl bg-gray-100 dark:bg-gray-800 border border-gray-200 dark:border-gray-700 flex items-center justify-center overflow-hidden shrink-0 hover:ring-2 hover:ring-emerald-400 transition-all">
+          <TrackedAffiliateLink href={app.url} appName={app.name} className="w-16 h-16 rounded-2xl bg-gray-100 dark:bg-gray-800 border border-gray-200 dark:border-gray-700 flex items-center justify-center overflow-hidden shrink-0 hover:ring-2 hover:ring-emerald-400 transition-all">
             <AppLogo domain={app.iconDomain ?? app.domain} name={app.name} size={48} />
-          </a>
+          </TrackedAffiliateLink>
           <div>
             <h1 className="text-3xl font-extrabold text-gray-900 dark:text-gray-100">{app.name}</h1>
             <p className="text-emerald-600 dark:text-emerald-400 font-medium text-sm mt-1">{guide.tagline}</p>
@@ -198,10 +199,9 @@ export default async function GuidePage({
 
         {/* CTA */}
         <div className="text-center">
-          <a
+          <TrackedAffiliateLink
             href={app.url}
-            target="_blank"
-            rel="noopener noreferrer sponsored"
+            appName={app.name}
             className="inline-flex items-center gap-2 px-8 py-4 rounded-2xl bg-gradient-to-r from-emerald-500 to-teal-500 text-white font-bold text-base shadow-lg shadow-emerald-500/25 hover:shadow-xl hover:shadow-emerald-500/40 hover:-translate-y-0.5 transition-all duration-200"
           >
             {guide.ctaText}
@@ -210,7 +210,7 @@ export default async function GuidePage({
               <polyline points="15 3 21 3 21 9" />
               <line x1="10" y1="14" x2="21" y2="3" />
             </svg>
-          </a>
+          </TrackedAffiliateLink>
         </div>
       </main>
 

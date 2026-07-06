@@ -1,6 +1,7 @@
 import { notFound } from 'next/navigation';
 import { Footer } from '@/components/Footer';
 import { AppLogo } from '@/components/AppLogo';
+import { TrackedAffiliateLink } from '@/components/TrackedAffiliateLink';
 import { getComparison, comparisons } from '@/data/comparisons';
 import { getAppBySlug } from '@/data/methods';
 import type { Metadata } from 'next';
@@ -98,10 +99,10 @@ export default async function ComparisonPage({
         {/* App logos VS */}
         <div className="flex items-center justify-center gap-6 mb-10 p-6 rounded-2xl bg-gray-50 dark:bg-gray-900 border border-gray-200 dark:border-gray-800">
           <div className="flex flex-col items-center gap-2">
-            <a href={app1.url} target="_blank" rel="noopener noreferrer sponsored"
+            <TrackedAffiliateLink href={app1.url} appName={app1.name}
               className="w-16 h-16 rounded-2xl bg-white dark:bg-gray-800 border border-gray-200 dark:border-gray-700 flex items-center justify-center overflow-hidden hover:ring-2 hover:ring-emerald-400 transition-all">
               <AppLogo domain={app1.iconDomain ?? app1.domain} name={app1.name} size={48} />
-            </a>
+            </TrackedAffiliateLink>
             <span className="font-bold text-gray-900 dark:text-gray-100 text-sm">{app1.name}</span>
             <span className="text-xs px-2 py-0.5 rounded-full bg-emerald-100 dark:bg-emerald-900/40 text-emerald-700 dark:text-emerald-400 font-medium">
               {app1Wins} {isEs ? 'puntos' : 'points'}
@@ -113,10 +114,10 @@ export default async function ComparisonPage({
           </div>
 
           <div className="flex flex-col items-center gap-2">
-            <a href={app2.url} target="_blank" rel="noopener noreferrer sponsored"
+            <TrackedAffiliateLink href={app2.url} appName={app2.name}
               className="w-16 h-16 rounded-2xl bg-white dark:bg-gray-800 border border-gray-200 dark:border-gray-700 flex items-center justify-center overflow-hidden hover:ring-2 hover:ring-emerald-400 transition-all">
               <AppLogo domain={app2.iconDomain ?? app2.domain} name={app2.name} size={48} />
-            </a>
+            </TrackedAffiliateLink>
             <span className="font-bold text-gray-900 dark:text-gray-100 text-sm">{app2.name}</span>
             <span className="text-xs px-2 py-0.5 rounded-full bg-emerald-100 dark:bg-emerald-900/40 text-emerald-700 dark:text-emerald-400 font-medium">
               {app2Wins} {isEs ? 'puntos' : 'points'}
@@ -208,16 +209,16 @@ export default async function ComparisonPage({
           const grayClass = "inline-flex items-center justify-center gap-2 px-6 py-3 rounded-xl border border-gray-300 dark:border-gray-700 text-gray-700 dark:text-gray-300 font-bold text-sm hover:bg-gray-50 dark:hover:bg-gray-800 hover:-translate-y-0.5 transition-all";
           return (
             <div className="flex flex-col sm:flex-row gap-3 justify-center">
-              <a href={app1.url} target="_blank" rel="noopener noreferrer sponsored"
+              <TrackedAffiliateLink href={app1.url} appName={app1.name}
                 className={overallWinner === 'app1' ? greenClass : grayClass}>
                 {isEs ? `Registrarse en ${app1.name}` : `Sign up on ${app1.name}`}
                 {linkIcon}
-              </a>
-              <a href={app2.url} target="_blank" rel="noopener noreferrer sponsored"
+              </TrackedAffiliateLink>
+              <TrackedAffiliateLink href={app2.url} appName={app2.name}
                 className={overallWinner === 'app2' ? greenClass : grayClass}>
                 {isEs ? `Registrarse en ${app2.name}` : `Sign up on ${app2.name}`}
                 {linkIcon}
-              </a>
+              </TrackedAffiliateLink>
             </div>
           );
         })()}

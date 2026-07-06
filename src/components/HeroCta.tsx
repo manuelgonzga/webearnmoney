@@ -4,6 +4,7 @@ import { useState, useEffect } from 'react';
 import { useTranslations } from 'next-intl';
 import { getRecommendations } from '@/data/quiz';
 import { isMobileDevice } from './QuizModal';
+import { trackReferralClick } from '@/lib/analytics';
 
 const ANSWERS_KEY = 'quiz_answers';
 
@@ -49,6 +50,7 @@ export function HeroCta() {
           const answers = JSON.parse(stored) as Record<string, string[]>;
           const recs = getRecommendations(answers, isMobileDevice());
           if (recs[0]) {
+            trackReferralClick(recs[0].name);
             window.open(recs[0].url, '_blank', 'noopener,noreferrer');
             return;
           }

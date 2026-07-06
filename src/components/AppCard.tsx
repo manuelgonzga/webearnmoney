@@ -3,6 +3,7 @@
 import { useState } from 'react';
 import Image from 'next/image';
 import { useTranslations } from 'next-intl';
+import { trackReferralClick } from '@/lib/analytics';
 
 type Props = {
   name: string;
@@ -21,19 +22,6 @@ type Props = {
   monthlyEarningsKey: string;
   recommended?: boolean;
 };
-
-declare global {
-  interface Window {
-    gtag?: (...args: unknown[]) => void;
-  }
-}
-
-function trackReferralClick(appName: string) {
-  if (typeof window === 'undefined' || !window.gtag) return;
-  window.gtag('event', 'click_referral', {
-    app_name: appName,
-  });
-}
 
 function GiftIcon() {
   return (

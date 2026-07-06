@@ -5,6 +5,7 @@ import { useLocale } from 'next-intl';
 import { AppLogo } from './AppLogo';
 import { quizQuestions, getRecommendations, type RecommendedApp } from '@/data/quiz';
 import { useFirstVisit } from '@/hooks/useFirstVisit';
+import { trackReferralClick } from '@/lib/analytics';
 
 type Lang = 'es' | 'en';
 type Screen = 'intro' | 'question' | 'results';
@@ -501,7 +502,10 @@ export function QuizModal() {
                 <div className="flex gap-2">
                   {recommendations[0] && (
                     <button
-                      onClick={() => window.open(recommendations[0].url, '_blank', 'noopener,noreferrer')}
+                      onClick={() => {
+                        trackReferralClick(recommendations[0].name);
+                        window.open(recommendations[0].url, '_blank', 'noopener,noreferrer');
+                      }}
                       className="flex-1 py-3 rounded-xl font-bold text-white text-[13px]
                         bg-gradient-to-r from-emerald-500 to-teal-500
                         hover:from-emerald-400 hover:to-teal-400
@@ -560,7 +564,10 @@ function ResultCard({
         hover:shadow-[0_2px_20px_rgba(16,185,129,0.07)]
         transition-all duration-250 ease-out
         animate-fade-in-up ${delay}`}
-      onClick={() => window.open(app.url, '_blank', 'noopener,noreferrer')}
+      onClick={() => {
+        trackReferralClick(app.name);
+        window.open(app.url, '_blank', 'noopener,noreferrer');
+      }}
     >
       <div className="flex-shrink-0 mt-0.5">
         <AppLogo domain={resolvedDomain} name={app.name} size={34} />
@@ -572,7 +579,10 @@ function ResultCard({
             href={app.url}
             target="_blank"
             rel="noopener noreferrer sponsored"
-            onClick={(e) => e.stopPropagation()}
+            onClick={(e) => {
+              e.stopPropagation();
+              trackReferralClick(app.name);
+            }}
             className="flex-shrink-0 inline-flex items-center gap-1 px-2.5 py-1 rounded-lg
               bg-emerald-500 hover:bg-emerald-400 active:bg-emerald-600
               text-white text-[10px] font-bold
