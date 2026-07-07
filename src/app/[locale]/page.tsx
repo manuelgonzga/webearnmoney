@@ -80,10 +80,11 @@ export default async function HomePage({
       <SchemaMarkup locale={locale} />
       <Hero />
       <main id="methods" className="max-w-5xl mx-auto px-4 pb-20">
-        {categories.map((category) => (
+        {categories.map((category, index) => (
           <CategorySection
             key={category.id}
             category={category}
+            index={index}
           />
         ))}
       </main>

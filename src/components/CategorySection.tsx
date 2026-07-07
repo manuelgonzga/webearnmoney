@@ -3,6 +3,7 @@ import { AppCard } from './AppCard';
 import { AppLogo } from './AppLogo';
 import type { Category } from '@/data/methods';
 import { getComparisonByApps } from '@/data/comparisons';
+import { SectionDoodle } from './SectionDoodle';
 
 /* ── Category SVG icons ──────────────────────────── */
 
@@ -155,17 +156,19 @@ const categoryIcons: Record<string, React.ReactNode> = {
 
 type Props = {
   category: Category;
+  index?: number;
 };
 
-export async function CategorySection({ category }: Props) {
+export async function CategorySection({ category, index = 0 }: Props) {
   const t = await getTranslations();
   const locale = await getLocale();
 
   return (
     <section
       id={category.id}
-      className="py-14 border-t border-gray-100 dark:border-gray-800/50 first:border-0"
+      className="relative py-14 border-t border-gray-100 dark:border-gray-800/50 first:border-0"
     >
+      <SectionDoodle categoryId={category.id} index={index} />
       {/* ── Category header ── */}
       <div className="flex items-start gap-4 mb-6">
         <span className="flex items-center justify-center w-11 h-11 rounded-xl bg-emerald-50 dark:bg-emerald-950/50 text-emerald-600 dark:text-emerald-400 border border-emerald-100 dark:border-emerald-900/50 shrink-0">

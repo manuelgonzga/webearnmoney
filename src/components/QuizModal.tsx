@@ -79,7 +79,7 @@ function NotificationStack({ lang }: { lang: Lang }) {
             border border-gray-200/60 dark:border-white/[0.08]
             shadow-[0_8px_24px_rgba(0,0,0,0.10)] dark:shadow-[0_8px_24px_rgba(0,0,0,0.35)]
             backdrop-blur-md"
-          style={{ animationDelay: `${350 + i * 550}ms` }}
+          style={{ animationDelay: `${150 + i * 320}ms` }}
         >
           <div className="flex-shrink-0 w-[30px] h-[30px] rounded-[8px] overflow-hidden">
             <AppLogo domain="paypal.com" name="PayPal" size={30} />
@@ -376,7 +376,7 @@ export function QuizModal() {
               <NotificationStack lang={lang} />
 
               {/* Challenge line */}
-              <div className="animate-notif-in mb-6" style={{ animationDelay: '2000ms' }}>
+              <div className="animate-notif-in mb-6" style={{ animationDelay: '1250ms' }}>
                 <h2 className="text-[1.45rem] font-black tracking-tight text-gray-900 dark:text-white leading-[1.2] max-w-[300px] mx-auto">
                   {t.headline}
                 </h2>
@@ -385,7 +385,7 @@ export function QuizModal() {
                 </p>
               </div>
 
-              <div className="animate-notif-in" style={{ animationDelay: '2300ms' }}>
+              <div className="animate-notif-in" style={{ animationDelay: '1450ms' }}>
                 <button
                   onClick={() => { setScreen('question'); setAnimKey((k) => k + 1); }}
                   className="w-full py-4 rounded-xl font-bold text-white text-[15px] tracking-[0.01em]

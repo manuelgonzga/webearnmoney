@@ -8,6 +8,7 @@ import { Navbar } from '@/components/Navbar';
 import { ReferralNudge } from '@/components/ReferralNudge';
 import { QuizModal } from '@/components/QuizModal';
 import { SparkleEffect } from '@/components/SparkleEffect';
+import { ScrollIllustrations } from '@/components/ScrollIllustrations';
 import { routing } from '@/i18n/routing';
 import '@/app/globals.css';
 
@@ -74,7 +75,7 @@ gtag('config', 'G-ZET0QTRY44');`,
         {/* CookieYes Banner Script */}
         <script id="cookieyes" type="text/javascript" src="https://cdn-cookieyes.com/client_data/24ea447f7a2493f805292af0a9787f5b/script.js" />
       </head>
-      <body className={`${inter.variable} font-sans bg-white dark:bg-gray-950 antialiased`}>
+      <body className={`${inter.variable} font-sans bg-white dark:bg-gray-950 antialiased relative`}>
         <ThemeProvider attribute="class" defaultTheme="system" enableSystem disableTransitionOnChange>
           <NextIntlClientProvider messages={messages}>
             {/* Ambient background blobs — only visible in desktop margins */}
@@ -83,6 +84,7 @@ gtag('config', 'G-ZET0QTRY44');`,
               <div className="animate-blob animation-delay-2000 absolute top-1/3 -right-40 w-[420px] h-[420px] rounded-full bg-teal-300/15 dark:bg-teal-500/8 blur-3xl" />
               <div className="animate-blob animation-delay-4000 absolute -bottom-40 left-1/4 w-[500px] h-[500px] rounded-full bg-emerald-200/20 dark:bg-emerald-600/8 blur-3xl" />
             </div>
+            <ScrollIllustrations />
             <Navbar />
             <QuizModal />
             <SparkleEffect />

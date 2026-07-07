@@ -52,11 +52,17 @@ export async function Hero() {
 
   return (
     <section className="relative min-h-[92vh] flex items-center px-4 pt-20 pb-36 overflow-hidden">
-      {/* ── Animated gradient blobs ── */}
-      <div className="absolute inset-0 -z-10 overflow-hidden" aria-hidden="true">
+      {/* ── Animated gradient blobs — masked so they dissolve before the section edge ── */}
+      <div
+        className="absolute inset-0 -z-10 overflow-hidden
+          [mask-image:linear-gradient(to_bottom,black_70%,transparent_98%)]"
+        aria-hidden="true"
+      >
         <div className="absolute top-1/4 left-1/4 w-80 h-80 bg-emerald-300 dark:bg-emerald-700 rounded-full opacity-20 dark:opacity-10 blur-3xl animate-blob" />
         <div className="absolute top-1/3 right-1/4 w-96 h-96 bg-teal-300 dark:bg-teal-700 rounded-full opacity-15 dark:opacity-10 blur-3xl animate-blob animation-delay-2000" />
         <div className="absolute bottom-1/4 left-1/3 w-72 h-72 bg-cyan-200 dark:bg-cyan-800 rounded-full opacity-20 dark:opacity-10 blur-3xl animate-blob animation-delay-4000" />
+        {/* Grain on top of the gradients so they read as designed, not generated */}
+        <div className="absolute inset-0 bg-grain opacity-[0.35] dark:opacity-25 mix-blend-overlay" />
       </div>
 
       {/* ── Two-column grid ── */}
@@ -92,13 +98,13 @@ export async function Hero() {
 
 
           {/* Stats row — mobile only (desktop uses photo bubbles) */}
-          <div className="animate-fade-in-up animation-delay-300 mt-12 grid grid-cols-3 gap-6 sm:gap-10 w-full max-w-sm lg:hidden">
+          <div className="animate-fade-in-up animation-delay-300 mt-12 grid grid-cols-3 w-full max-w-sm lg:hidden divide-x divide-gray-200 dark:divide-gray-800">
             {stats.map((stat) => (
-              <div key={stat.label} className="flex flex-col items-center gap-1">
+              <div key={stat.label} className="flex flex-col items-center gap-1 px-3">
                 <span className="text-2xl sm:text-3xl font-extrabold text-emerald-600 dark:text-emerald-400 tabular-nums">
                   {stat.value}
                 </span>
-                <span className="text-xs sm:text-sm text-gray-500 dark:text-gray-500 leading-tight">
+                <span className="text-xs sm:text-sm text-gray-500 dark:text-gray-500 leading-tight text-center">
                   {stat.label}
                 </span>
               </div>
@@ -110,8 +116,9 @@ export async function Hero() {
         {/* ── Right: photo ── */}
         <div className="hidden lg:flex justify-center items-center animate-fade-in-up animation-delay-200">
           <div className="relative w-full max-w-md">
-            {/* Main photo */}
-            <div className="relative rounded-3xl overflow-hidden shadow-2xl shadow-emerald-500/20 border border-emerald-100 dark:border-emerald-900/40">
+            {/* Main photo — layered shadow + inner highlight ring */}
+            <div className="relative rounded-3xl overflow-hidden border border-emerald-100 dark:border-emerald-900/40
+              shadow-[0_2px_8px_rgba(16,185,129,0.08),0_18px_40px_-8px_rgba(16,185,129,0.22),0_36px_80px_-16px_rgba(0,0,0,0.18)]">
               <Image
                 src="https://images.unsplash.com/photo-1755541516450-644adb257ad0?w=800&q=85&fit=crop&crop=faces,center"
                 alt={t('photoAlt')}
@@ -121,22 +128,29 @@ export async function Hero() {
                 priority
               />
               <div className="absolute inset-0 bg-gradient-to-t from-emerald-900/30 via-transparent to-transparent" />
+              <div className="absolute inset-0 rounded-3xl ring-1 ring-inset ring-white/25" />
             </div>
 
             {/* Bubble: Sin inversión inicial — top, ligeramente a la izquierda */}
-            <div className="absolute -top-4 left-[12%] bg-white dark:bg-gray-900 rounded-full px-4 py-2 shadow-lg border border-gray-100 dark:border-gray-800 flex items-center gap-2">
+            <div className="animate-float-slow absolute -top-4 left-[12%] bg-white/90 dark:bg-gray-900/85 backdrop-blur-md rounded-full px-4 py-2
+              shadow-[0_2px_6px_rgba(0,0,0,0.06),0_12px_28px_-6px_rgba(0,0,0,0.14)]
+              border border-white/60 dark:border-white/10 flex items-center gap-2">
               <CheckIcon />
               <span className="text-sm font-semibold text-gray-700 dark:text-gray-300 whitespace-nowrap">{t('badge1')}</span>
             </div>
 
             {/* Bubble: 12 métodos — lado derecho, tercio superior */}
-            <div className="absolute top-[20%] -right-10 bg-white dark:bg-gray-900 rounded-2xl px-4 py-3 shadow-lg border border-gray-100 dark:border-gray-800">
-              <p className="text-xl font-extrabold text-emerald-600 dark:text-emerald-400 leading-none">{t('stat1Value')}</p>
+            <div className="animate-float-slow [animation-delay:1.2s] absolute top-[20%] -right-10 bg-white/90 dark:bg-gray-900/85 backdrop-blur-md rounded-2xl px-4 py-3
+              shadow-[0_2px_6px_rgba(0,0,0,0.06),0_12px_28px_-6px_rgba(0,0,0,0.14)]
+              border border-white/60 dark:border-white/10">
+              <p className="text-xl font-extrabold text-emerald-600 dark:text-emerald-400 leading-none tabular-nums">{t('stat1Value')}</p>
               <p className="text-xs text-gray-500 dark:text-gray-400 mt-0.5">{t('stat1Label')}</p>
             </div>
 
             {/* Bubble: earn from home — lado izquierdo, zona inferior */}
-            <div className="absolute top-[78%] -left-10 bg-white dark:bg-gray-900 rounded-2xl px-4 py-3 shadow-lg border border-gray-100 dark:border-gray-800">
+            <div className="animate-float-slow [animation-delay:2.1s] absolute top-[78%] -left-10 bg-white/90 dark:bg-gray-900/85 backdrop-blur-md rounded-2xl px-4 py-3
+              shadow-[0_2px_6px_rgba(0,0,0,0.06),0_12px_28px_-6px_rgba(0,0,0,0.14)]
+              border border-white/60 dark:border-white/10">
               <p className="text-xs text-gray-500 dark:text-gray-400 leading-none">{t('stat2Value')}</p>
               <p className="text-xl font-extrabold text-emerald-600 dark:text-emerald-400 mt-0.5 leading-none">{t('stat2Label')}</p>
             </div>
