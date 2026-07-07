@@ -133,43 +133,7 @@ export const quizQuestions: QuizQuestion[] = [
     ],
   },
 
-  // Q4 — Crypto/Bitcoin: señal muy fuerte para fintech (Ember)
-  {
-    id: 'crypto',
-    type: 'single',
-    question: {
-      es: '¿Qué opinas de Bitcoin y las criptomonedas?',
-      en: 'What do you think about Bitcoin and cryptocurrencies?',
-    },
-    options: [
-      {
-        id: 'interested',
-        label: {
-          es: 'Me interesa y me gustaría tener algo de Bitcoin',
-          en: 'I am interested and would like to have some Bitcoin',
-        },
-        scores: { fintech: 9 },
-      },
-      {
-        id: 'curious',
-        label: {
-          es: 'Tengo curiosidad pero no sé muy bien cómo funciona',
-          en: 'I am curious but do not fully understand how it works',
-        },
-        scores: { fintech: 4, gaming: 1 },
-      },
-      {
-        id: 'no',
-        label: {
-          es: 'No me llama nada, prefiero cobrar en euros o PayPal',
-          en: 'Not for me, I prefer to be paid in euros or PayPal',
-        },
-        scores: { surveys: 2, passive: 2, cashback: 2, microtasks: 1 },
-      },
-    ],
-  },
-
-  // Q5 — Gaming: señal directa para Gemsloot
+  // Q4 — Gaming: señal directa para Gemsloot
   {
     id: 'gaming',
     type: 'single',
@@ -205,7 +169,7 @@ export const quizQuestions: QuizQuestion[] = [
     ],
   },
 
-  // Q6 — Habilidades: señal muy clara para freelance (Fiverr) y microtasks (Clickworker)
+  // Q5 — Habilidades: señal muy clara para freelance (Fiverr) y microtasks (Clickworker)
   {
     id: 'skills',
     type: 'single',
@@ -241,115 +205,7 @@ export const quizQuestions: QuizQuestion[] = [
     ],
   },
 
-  // Q7 — Tiempo disponible: separa muy bien freelance/microtasks de todo lo demás
-  {
-    id: 'time',
-    type: 'single',
-    question: {
-      es: '¿Cuánto tiempo real puedes dedicar a esto cada semana?',
-      en: 'How much real time can you put into this each week?',
-    },
-    options: [
-      {
-        id: 'none',
-        label: {
-          es: 'Prácticamente ninguno, necesito algo automático',
-          en: 'Practically none, I need something automatic',
-        },
-        scores: { passive: 6, fintech: 4, cashback: 2 },
-      },
-      {
-        id: 'little',
-        label: {
-          es: 'Entre 15 minutos y 1 hora al día',
-          en: 'Between 15 minutes and 1 hour a day',
-        },
-        scores: { surveys: 5, gaming: 4, webTesting: 4, fintech: 2 },
-      },
-      {
-        id: 'lots',
-        label: {
-          es: 'Varias horas, si merece la pena me comprometo',
-          en: 'Several hours a week, I commit if it is worth it',
-        },
-        scores: { freelance: 7, microtasks: 5 },
-      },
-    ],
-  },
-
-  // Q8 — Opinión vs tareas: separa encuestas (Attapoll) de microtareas (Clickworker/SerpClix)
-  {
-    id: 'style',
-    type: 'single',
-    question: {
-      es: 'Si tuvieras que hacer algo, ¿qué preferirías?',
-      en: 'If you had to do something, which would you prefer?',
-    },
-    options: [
-      {
-        id: 'opinion',
-        label: {
-          es: 'Responder preguntas y dar mi opinión sobre temas del día a día',
-          en: 'Answering questions and sharing my opinion on everyday topics',
-        },
-        scores: { surveys: 7, webTesting: 2 },
-      },
-      {
-        id: 'tasks',
-        label: {
-          es: 'Hacer pequeñas tareas concretas y bien definidas',
-          en: 'Completing small, concrete, well-defined tasks',
-        },
-        scores: { microtasks: 6, webTesting: 5, gaming: 2 },
-      },
-      {
-        id: 'project',
-        label: {
-          es: 'Trabajar en algo con más fondo donde pueda lucirme',
-          en: 'Working on something more substantial where I can show what I can do',
-        },
-        scores: { freelance: 7, microtasks: 2 },
-      },
-    ],
-  },
-
-  // Q9 — Conexión a internet: señal específica para Honeygain (passive)
-  {
-    id: 'connection',
-    type: 'single',
-    question: {
-      es: '¿Cómo es tu conexión a internet en casa?',
-      en: 'How is your internet connection at home?',
-    },
-    options: [
-      {
-        id: 'fast_always',
-        label: {
-          es: 'Buena y estable, el router está encendido siempre',
-          en: 'Good and stable, the router is always on',
-        },
-        scores: { passive: 6, webTesting: 2, freelance: 1 },
-      },
-      {
-        id: 'normal',
-        label: {
-          es: 'Normal, suficiente para navegar sin problemas',
-          en: 'Normal, enough to browse without issues',
-        },
-        scores: { surveys: 3, gaming: 3, fintech: 2, microtasks: 2 },
-      },
-      {
-        id: 'mobile_data',
-        label: {
-          es: 'Uso sobre todo datos del móvil',
-          en: 'I mainly use mobile data',
-        },
-        scores: { surveys: 3, gaming: 3, fintech: 3 },
-      },
-    ],
-  },
-
-  // Q10 — Objetivo económico: cierra bien la distinción entre ingresos simbólicos vs reales
+  // Q6 — Objetivo económico: cierra bien la distinción entre ingresos simbólicos vs reales
   {
     id: 'income_goal',
     type: 'single',

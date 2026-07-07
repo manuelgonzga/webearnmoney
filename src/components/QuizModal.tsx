@@ -15,11 +15,10 @@ const TOTAL = quizQuestions.length;
 
 const UI = {
   es: {
-    badge: 'Menos de 3 minutos · resultado instantáneo',
-    title: '¿Cuánto podrías estar ganando ya?',
-    subtitle: '10 preguntas sobre tu estilo de vida y te decimos exactamente qué apps instalar primero para empezar a generar ingresos esta semana.',
-    cta: 'Descubrir mis apps',
-    skip: 'Prefiero explorar por mi cuenta',
+    headline: '¿Y a ti cuándo te llega la primera?',
+    headlineSub: 'Descubre las apps que mejor están pagando y que mejor encajan contigo',
+    subtitle: '6 preguntas · 30 segundos · sin registro',
+    cta: 'Hacer el test',
     stepOf: (c: number, t: number) => `Pregunta ${c} de ${t}`,
     hint_multi: 'Selecciona todas las que apliquen',
     hint_multi2: 'Puedes elegir hasta 2 opciones',
@@ -33,11 +32,10 @@ const UI = {
     restart: 'Repetir el test',
   },
   en: {
-    badge: 'Less than 3 minutes · instant result',
-    title: 'How much could you already be earning?',
-    subtitle: '10 questions about your lifestyle and we tell you exactly which apps to install first to start making money this week.',
-    cta: 'Find my apps',
-    skip: 'I prefer to explore on my own',
+    headline: "So… when's yours coming?",
+    headlineSub: 'Discover the apps that pay best and fit you best',
+    subtitle: '6 questions · 30 seconds · no sign-up',
+    cta: 'Take the test',
     stepOf: (c: number, t: number) => `Question ${c} of ${t}`,
     hint_multi: 'Select all that apply',
     hint_multi2: 'You can choose up to 2 options',
@@ -60,6 +58,49 @@ export function isMobileDevice(): boolean {
   return typeof window !== 'undefined' && window.innerWidth < MOBILE_BREAKPOINT;
 }
 
+type NotifData = { app: string; amount: string; time: { es: string; en: string } };
+
+const NOTIFICATIONS: NotifData[] = [
+  { app: 'AttaPoll', amount: '12,50 €', time: { es: 'ahora', en: 'now' } },
+  { app: 'Honeygain', amount: '8,40 €', time: { es: 'hace 2 min', en: '2 min ago' } },
+  { app: 'TopCashback', amount: '23,10 €', time: { es: 'hace 1 h', en: '1 h ago' } },
+];
+
+// Lock-screen-style PayPal payment notifications dropping in one by one —
+// concrete social proof that reads instantly for a young audience
+function NotificationStack({ lang }: { lang: Lang }) {
+  return (
+    <div className="flex flex-col gap-2 mb-6">
+      {NOTIFICATIONS.map((n, i) => (
+        <div
+          key={n.app}
+          className="animate-notif-in flex items-center gap-2.5 px-3.5 py-2.5 rounded-2xl text-left
+            bg-white/90 dark:bg-white/[0.07]
+            border border-gray-200/60 dark:border-white/[0.08]
+            shadow-[0_8px_24px_rgba(0,0,0,0.10)] dark:shadow-[0_8px_24px_rgba(0,0,0,0.35)]
+            backdrop-blur-md"
+          style={{ animationDelay: `${350 + i * 550}ms` }}
+        >
+          <div className="flex-shrink-0 w-[30px] h-[30px] rounded-[8px] overflow-hidden">
+            <AppLogo domain="paypal.com" name="PayPal" size={30} />
+          </div>
+          <div className="flex-1 min-w-0">
+            <div className="flex items-baseline justify-between gap-2">
+              <span className="text-[11.5px] font-bold text-gray-900 dark:text-white">PayPal</span>
+              <span className="text-[10px] text-gray-400 dark:text-white/35">{n.time[lang]}</span>
+            </div>
+            <p className="text-[12px] text-gray-600 dark:text-white/60 leading-tight truncate">
+              {lang === 'es'
+                ? <>Has recibido <span className="font-bold text-emerald-600 dark:text-emerald-400">{n.amount}</span> de {n.app}</>
+                : <>You received <span className="font-bold text-emerald-600 dark:text-emerald-400">{n.amount}</span> from {n.app}</>}
+            </p>
+          </div>
+        </div>
+      ))}
+    </div>
+  );
+}
+
 export function QuizModal() {
   const { isFirstVisit, dismiss } = useFirstVisit();
   const locale = useLocale();
@@ -75,16 +116,27 @@ export function QuizModal() {
   const [visible, setVisible] = useState(false);
   const [pendingSingleId, setPendingSingleId] = useState<string | null>(null);
   const panelRef = useRef<HTMLDivElement>(null);
+  const [showClose, setShowClose] = useState(false);
 
   useEffect(() => { setLang(locale === 'es' ? 'es' : 'en'); }, [locale]);
 
   // Auto-show on first visit
   useEffect(() => {
     if (isFirstVisit) {
-      const timer = setTimeout(() => setVisible(true), 700);
+      const timer = setTimeout(() => setVisible(true), 0);
       return () => clearTimeout(timer);
     }
   }, [isFirstVisit]);
+
+  // Delay the close button so the first impression isn't undercut by an easy exit
+  useEffect(() => {
+    if (!visible) {
+      setShowClose(false);
+      return;
+    }
+    const timer = setTimeout(() => setShowClose(true), 2500);
+    return () => clearTimeout(timer);
+  }, [visible]);
 
   // Listen for external open event (from navbar button)
   useEffect(() => {
@@ -241,14 +293,14 @@ export function QuizModal() {
   return (
     <div
       className={`fixed inset-0 z-[9999] flex items-end sm:items-center justify-center sm:p-4
-        transition-[opacity] duration-400 ease-out
+        transition-[opacity] duration-200 ease-out
         ${visible ? 'opacity-100' : 'opacity-0 pointer-events-none'}`}
       aria-modal="true"
       role="dialog"
     >
       {/* Backdrop */}
       <div
-        className={`absolute inset-0 bg-gray-950/80 backdrop-blur-[6px] transition-opacity duration-400
+        className={`absolute inset-0 bg-gray-950/80 backdrop-blur-[6px] transition-opacity duration-200
           ${visible ? 'opacity-100' : 'opacity-0'}`}
         onClick={handleClose}
       />
@@ -261,10 +313,10 @@ export function QuizModal() {
           border border-gray-200/50 dark:border-white/[0.055]
           rounded-t-[24px] sm:rounded-[20px]
           overflow-hidden
-          transition-all duration-500 ease-[cubic-bezier(0.22,1,0.36,1)]
+          transition-all duration-200 ease-[cubic-bezier(0.34,1.56,0.64,1)]
           ${visible
-            ? 'translate-y-0 sm:scale-100 sm:translate-y-0'
-            : 'translate-y-8 sm:scale-[0.96] sm:translate-y-0'}`}
+            ? 'translate-y-0 scale-100'
+            : 'translate-y-8 scale-[0.9] sm:translate-y-0'}`}
         style={{ maxHeight: 'calc(100dvh - 16px)', boxShadow: PANEL_SHADOW }}
       >
         {/* Top accent gradient line */}
@@ -288,9 +340,12 @@ export function QuizModal() {
           </div>
           <button
             onClick={handleClose}
-            className="w-7 h-7 flex items-center justify-center rounded-lg text-gray-400 dark:text-white/20
+            aria-hidden={!showClose}
+            tabIndex={showClose ? 0 : -1}
+            className={`w-7 h-7 flex items-center justify-center rounded-lg text-gray-400 dark:text-white/20
               hover:text-gray-600 dark:hover:text-white/55 hover:bg-gray-100 dark:hover:bg-white/[0.06]
-              transition-all duration-200"
+              transition-all duration-200
+              ${showClose ? 'opacity-100' : 'opacity-0 pointer-events-none'}`}
             aria-label="Close"
           >
             <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.5" strokeLinecap="round">
@@ -316,60 +371,35 @@ export function QuizModal() {
 
           {/* ── INTRO ── */}
           {screen === 'intro' && (
-            <div key="intro" className="px-6 py-7 text-center animate-quiz-fade-up">
-              {/* Badge */}
-              <div className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full mb-5
-                bg-emerald-500/[0.09] dark:bg-emerald-500/[0.1]
-                border border-emerald-500/20
-                text-emerald-600 dark:text-emerald-400 text-[11px] font-semibold tracking-wide">
-                <span className="w-1.5 h-1.5 rounded-full bg-emerald-500 animate-pulse" />
-                {t.badge}
+            <div key="intro" className="px-6 pt-7 pb-7 text-center">
+              {/* Payment notifications dropping in — the hook */}
+              <NotificationStack lang={lang} />
+
+              {/* Challenge line */}
+              <div className="animate-notif-in mb-6" style={{ animationDelay: '2000ms' }}>
+                <h2 className="text-[1.45rem] font-black tracking-tight text-gray-900 dark:text-white leading-[1.2] max-w-[300px] mx-auto">
+                  {t.headline}
+                </h2>
+                <p className="mt-2 text-[13px] font-medium text-gray-500 dark:text-white/45 leading-snug max-w-[280px] mx-auto">
+                  {t.headlineSub}
+                </p>
               </div>
 
-              {/* Headline */}
-              <h2 className="text-[1.65rem] font-black tracking-tight text-gray-900 dark:text-white leading-[1.15] mb-3">
-                {t.title}
-              </h2>
-              <p className="text-[13px] text-gray-500 dark:text-white/38 leading-[1.65] mb-5 max-w-[280px] mx-auto">
-                {t.subtitle}
-              </p>
-
-              {/* Value props */}
-              <div className="flex flex-col gap-2 mb-6 text-left">
-                {(lang === 'es' ? [
-                  { svg: <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.2" strokeLinecap="round" strokeLinejoin="round"><circle cx="12" cy="12" r="10"/><circle cx="12" cy="12" r="4"/><line x1="21.17" y1="8" x2="12" y2="8"/><line x1="3.95" y1="6.06" x2="8.54" y2="14"/><line x1="10.88" y1="21.94" x2="15.46" y2="14"/></svg>, text: 'Tu lista personalizada de apps en 3 minutos' },
-                  { svg: <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.2" strokeLinecap="round" strokeLinejoin="round"><polyline points="20 6 9 17 4 12"/></svg>, text: 'Sin instalarlo todo: solo lo que encaja contigo' },
-                  { svg: <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.2" strokeLinecap="round" strokeLinejoin="round"><line x1="12" y1="20" x2="12" y2="4"/><polyline points="6 10 12 4 18 10"/></svg>, text: 'Ordenadas de mejor a peor encaje con tu perfil' },
-                ] : [
-                  { svg: <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.2" strokeLinecap="round" strokeLinejoin="round"><circle cx="12" cy="12" r="10"/><circle cx="12" cy="12" r="4"/><line x1="21.17" y1="8" x2="12" y2="8"/><line x1="3.95" y1="6.06" x2="8.54" y2="14"/><line x1="10.88" y1="21.94" x2="15.46" y2="14"/></svg>, text: 'Your personalized app list in 3 minutes' },
-                  { svg: <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.2" strokeLinecap="round" strokeLinejoin="round"><polyline points="20 6 9 17 4 12"/></svg>, text: 'No clutter: only what actually fits you' },
-                  { svg: <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.2" strokeLinecap="round" strokeLinejoin="round"><line x1="12" y1="20" x2="12" y2="4"/><polyline points="6 10 12 4 18 10"/></svg>, text: 'Sorted from best to worst fit for your profile' },
-                ]).map((item, i) => (
-                  <div key={i} className="flex items-center gap-2.5 px-3 py-2 rounded-lg bg-gray-50 dark:bg-white/[0.03] border border-gray-100 dark:border-white/[0.05]">
-                    <span className="text-emerald-500 shrink-0">{item.svg}</span>
-                    <span className="text-[12px] font-medium text-gray-700 dark:text-white/60 leading-snug">{item.text}</span>
-                  </div>
-                ))}
+              <div className="animate-notif-in" style={{ animationDelay: '2300ms' }}>
+                <button
+                  onClick={() => { setScreen('question'); setAnimKey((k) => k + 1); }}
+                  className="w-full py-4 rounded-xl font-bold text-white text-[15px] tracking-[0.01em]
+                    bg-emerald-500 hover:bg-emerald-400 active:bg-emerald-600
+                    transition-all duration-200
+                    shadow-[0_4px_28px_rgba(16,185,129,0.45)] hover:shadow-[0_4px_36px_rgba(16,185,129,0.6)]
+                    hover:-translate-y-[1px] active:translate-y-0"
+                >
+                  {t.cta}
+                </button>
+                <p className="mt-3 text-[11.5px] font-medium text-gray-400 dark:text-white/30 tracking-wide">
+                  {t.subtitle}
+                </p>
               </div>
-
-              <button
-                onClick={() => { setScreen('question'); setAnimKey((k) => k + 1); }}
-                className="w-full py-3.5 rounded-xl font-bold text-white text-[13.5px] tracking-[0.01em]
-                  bg-emerald-500 hover:bg-emerald-400 active:bg-emerald-600
-                  transition-all duration-200
-                  shadow-[0_4px_24px_rgba(16,185,129,0.38)] hover:shadow-[0_4px_32px_rgba(16,185,129,0.52)]
-                  hover:-translate-y-[1px] active:translate-y-0"
-              >
-                {t.cta}
-              </button>
-
-              <button
-                onClick={handleClose}
-                className="mt-3 w-full py-2.5 text-[11px] text-gray-400 dark:text-white/20
-                  hover:text-gray-500 dark:hover:text-white/40 transition-colors duration-200"
-              >
-                {t.skip}
-              </button>
             </div>
           )}
 
@@ -556,9 +586,11 @@ function ResultCard({
 
   return (
     <div
-      className={`group flex items-start gap-3 p-3.5 rounded-xl cursor-pointer
-        border border-gray-200/70 dark:border-white/[0.055]
-        bg-white dark:bg-white/[0.025]
+      className={`group relative flex items-start gap-3 p-3.5 rounded-xl cursor-pointer
+        border bg-white dark:bg-white/[0.025]
+        ${idx === 0
+          ? 'border-emerald-400 dark:border-emerald-600 ring-1 ring-emerald-400/40 dark:ring-emerald-600/40 mt-2'
+          : 'border-gray-200/70 dark:border-white/[0.055]'}
         hover:border-emerald-400/40 dark:hover:border-emerald-500/18
         hover:bg-emerald-50/40 dark:hover:bg-emerald-500/[0.04]
         hover:shadow-[0_2px_20px_rgba(16,185,129,0.07)]
@@ -569,6 +601,11 @@ function ResultCard({
         window.open(app.url, '_blank', 'noopener,noreferrer');
       }}
     >
+      {idx === 0 && (
+        <span className="absolute -top-2.5 left-4 px-2.5 py-0.5 rounded-full bg-emerald-500 text-white text-[10px] font-bold uppercase tracking-wide shadow-sm">
+          {lang === 'es' ? 'Recomendado' : 'Recommended'}
+        </span>
+      )}
       <div className="flex-shrink-0 mt-0.5">
         <AppLogo domain={resolvedDomain} name={app.name} size={34} />
       </div>
