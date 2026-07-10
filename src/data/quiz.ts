@@ -242,6 +242,8 @@ export const quizQuestions: QuizQuestion[] = [
   },
 ];
 
+export type Platform = 'mobile' | 'desktop';
+
 export type RecommendedApp = {
   slug: string;
   name: string;
@@ -249,6 +251,7 @@ export type RecommendedApp = {
   iconDomain?: string;
   url: string;
   reason: { es: string; en: string };
+  platforms: Platform[];
 };
 
 // One app per category — the one with the most stars
@@ -262,6 +265,7 @@ export const appPool: Record<QuizCategory, RecommendedApp> = {
       es: 'La app de encuestas mejor valorada. Pagos rápidos a PayPal, sin mínimo elevado y sin ningún requisito previo.',
       en: 'The top-rated survey app. Fast PayPal payouts, no high minimum, and no requirements whatsoever.',
     },
+    platforms: ['mobile'],
   },
   gaming: {
     slug: 'gemsloot',
@@ -272,6 +276,7 @@ export const appPool: Record<QuizCategory, RecommendedApp> = {
       es: 'Completa misiones en juegos y gana dinero real. Retiros rápidos por PayPal o criptomonedas.',
       en: 'Complete in-game missions and earn real money. Fast withdrawals via PayPal or crypto.',
     },
+    platforms: ['desktop'],
   },
   passive: {
     slug: 'honeygain',
@@ -282,6 +287,7 @@ export const appPool: Record<QuizCategory, RecommendedApp> = {
       es: 'Funciona en segundo plano mientras duermes. Tu conexión genera ingresos pasivos sin que hagas nada.',
       en: 'Runs in the background while you sleep. Your connection earns passive income with zero effort from you.',
     },
+    platforms: ['desktop'],
   },
   microtasks: {
     slug: 'clickworker',
@@ -292,6 +298,7 @@ export const appPool: Record<QuizCategory, RecommendedApp> = {
       es: 'Microtareas bien pagadas de empresas reales: transcripciones, redacción y clasificación de datos. Sin horario fijo.',
       en: 'Well-paid microtasks from real companies: transcription, writing, and data categorisation. No fixed schedule.',
     },
+    platforms: ['mobile', 'desktop'],
   },
   cashback: {
     slug: 'topcashback',
@@ -302,6 +309,7 @@ export const appPool: Record<QuizCategory, RecommendedApp> = {
       es: 'Recupera dinero en cada compra online que ya harías de todas formas. Los porcentajes de cashback más altos del mercado.',
       en: 'Get money back on every online purchase you would make anyway. The highest cashback rates on the market.',
     },
+    platforms: ['mobile', 'desktop'],
   },
   freelance: {
     slug: 'fiverr',
@@ -312,6 +320,7 @@ export const appPool: Record<QuizCategory, RecommendedApp> = {
       es: 'Vende cualquier habilidad digital desde cero. La mayor plataforma freelance del mundo con demanda constante.',
       en: "Sell any digital skill from scratch. The world's largest freelance platform with constant demand.",
     },
+    platforms: ['mobile', 'desktop'],
   },
   fintech: {
     slug: 'ember',
@@ -322,6 +331,7 @@ export const appPool: Record<QuizCategory, RecommendedApp> = {
       es: 'App móvil gratuita para acumular satoshis de Bitcoin. Un toque al día, sin hardware ni conocimientos técnicos.',
       en: 'Free mobile app to stack Bitcoin satoshis. One tap a day, no hardware or technical knowledge needed.',
     },
+    platforms: ['mobile'],
   },
   webTesting: {
     slug: 'serpclix',
@@ -332,6 +342,7 @@ export const appPool: Record<QuizCategory, RecommendedApp> = {
       es: 'Cobra por hacer búsquedas en Google y clicar en resultados. Sin habilidades técnicas, desde cualquier ordenador.',
       en: 'Get paid to search on Google and click on results. No technical skills needed, works from any computer.',
     },
+    platforms: ['desktop'],
   },
 };
 
@@ -352,10 +363,12 @@ export function getRecommendations(answers: Record<string, string[]>, isMobile: 
     });
   });
 
+  const device: Platform = isMobile ? 'mobile' : 'desktop';
   const firstCat: QuizCategory = isMobile ? 'surveys' : 'passive';
 
+  // Only recommend apps that actually work on the visitor's device
   const sortedCats = (Object.keys(scores) as QuizCategory[])
-    .filter((cat) => cat !== firstCat)
+    .filter((cat) => cat !== firstCat && appPool[cat].platforms.includes(device))
     .sort((a, b) => scores[b] - scores[a]);
 
   const results: RecommendedApp[] = [appPool[firstCat]];
