@@ -40,6 +40,13 @@ export async function Footer() {
           </a>
           <span className="text-gray-300 dark:text-gray-700">·</span>
           <a
+            href={`/${locale}/blog`}
+            className="text-xs text-gray-400 dark:text-gray-600 hover:text-emerald-600 dark:hover:text-emerald-400 transition-colors"
+          >
+            Blog
+          </a>
+          <span className="text-gray-300 dark:text-gray-700">·</span>
+          <a
             href="mailto:contactomglezg@gmail.com"
             className="text-xs text-gray-400 dark:text-gray-600 hover:text-emerald-600 dark:hover:text-emerald-400 transition-colors"
           >

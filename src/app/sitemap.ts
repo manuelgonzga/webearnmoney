@@ -2,6 +2,7 @@ import type { MetadataRoute } from 'next';
 import { categories } from '@/data/methods';
 import { guides } from '@/data/guides';
 import { comparisons } from '@/data/comparisons';
+import { articles } from '@/data/articles';
 
 const SITE_URL = process.env.NEXT_PUBLIC_SITE_URL ?? 'https://extraearnings.co';
 
@@ -57,10 +58,20 @@ export default function sitemap(): MetadataRoute.Sitemap {
     { url: `${SITE_URL}/en/comparativa/${c.slug}`, lastModified: new Date(), changeFrequency: 'monthly' as const, priority: 0.7 },
   ]);
 
+  const blogIndexPages: MetadataRoute.Sitemap = [
+    { url: `${SITE_URL}/es/blog`, lastModified: new Date(), changeFrequency: 'weekly' as const, priority: 0.9 },
+    { url: `${SITE_URL}/en/blog`, lastModified: new Date(), changeFrequency: 'weekly' as const, priority: 0.9 },
+  ];
+
+  const blogArticlePages: MetadataRoute.Sitemap = articles.flatMap((article) => [
+    { url: `${SITE_URL}/es/blog/${article.slug}`, lastModified: new Date(article.updatedAt), changeFrequency: 'weekly' as const, priority: 0.8 },
+    { url: `${SITE_URL}/en/blog/${article.slug}`, lastModified: new Date(article.updatedAt), changeFrequency: 'weekly' as const, priority: 0.8 },
+  ]);
+
   const staticPages: MetadataRoute.Sitemap = [
     { url: `${SITE_URL}/es/privacy`, lastModified: new Date(), changeFrequency: 'yearly' as const, priority: 0.3 },
     { url: `${SITE_URL}/en/privacy`, lastModified: new Date(), changeFrequency: 'yearly' as const, priority: 0.3 },
   ];
 
-  return [...homePages, ...startGuidePages, ...categoryPages, ...guidePages, ...comparisonPages, ...staticPages];
+  return [...homePages, ...startGuidePages, ...categoryPages, ...guidePages, ...comparisonPages, ...blogIndexPages, ...blogArticlePages, ...staticPages];
 }

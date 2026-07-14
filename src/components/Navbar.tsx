@@ -13,6 +13,7 @@ export async function Navbar() {
 
   const tAll = await getTranslations();
   const menuItems = [
+    { href: `/${locale}/blog`, label: 'Blog' },
     { href: '#faq', label: t('faqLink') },
     ...categories.map((cat) => ({
       href: `/${locale}/${locale === 'es' ? cat.slugs.es : cat.slugs.en}`,
@@ -49,6 +50,15 @@ export async function Navbar() {
 
         {/* Right controls */}
         <div className="flex items-center gap-2">
+          <Link
+            href={`/${locale}/blog`}
+            className="text-sm font-semibold px-3 py-1.5 rounded-lg
+              transition-all duration-200
+              text-emerald-600 dark:text-emerald-400 border border-emerald-400 dark:border-emerald-500
+              hover:bg-emerald-500 hover:text-white dark:hover:bg-emerald-500 dark:hover:text-white hover:border-transparent"
+          >
+            {locale === 'es' ? 'Artículos' : 'Articles'}
+          </Link>
           <div className="hidden sm:block">
             <QuizNavButton />
           </div>

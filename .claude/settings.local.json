@@ -34,7 +34,21 @@
       "Read(//c/Users/manue/OneDrive/Escritorio/Startup/moneyweb/**)",
       "Bash(cp \"C:\\\\Users\\\\manue\\\\OneDrive\\\\Escritorio\\\\Startup\\\\moneyweb\\\\logo1200x1200.PNG\" \"c:\\\\Proyectos\\\\webdinero\\\\public\\\\logo.png\")",
       "Bash(favicon\")",
-      "PowerShell(Get-ChildItem \"c:\\\\Proyectos\\\\webdinero\\\\src\\\\app\\\\\" | Where-Object { $_.Name -match \"icon|favicon\" })"
+      "PowerShell(Get-ChildItem \"c:\\\\Proyectos\\\\webdinero\\\\src\\\\app\\\\\" | Where-Object { $_.Name -match \"icon|favicon\" })",
+      "Bash(git commit -m ' *)",
+      "Bash(curl -s http://localhost:3000/es)",
+      "Bash(curl -s http://localhost:3000/es -o /tmp/page.html)",
+      "Read(//tmp/**)",
+      "Bash(grep -o '.\\\\{80\\\\}Attapoll.\\\\{80\\\\}' /tmp/page.html | head -3)",
+      "Bash(curl -s http://localhost:3002/es -o /tmp/page2.html)",
+      "Bash(pkill -f \"next dev\")",
+      "Bash(npx vitest *)",
+      "Bash(rm -rf .next)",
+      "Bash(pkill -9 -f \"next-server\")",
+      "Bash(pkill -9 -f \"next dev\")",
+      "Bash(kill -9 2295 1862 2968)",
+      "PowerShell(Get-NetTCPConnection -LocalPort 3000,3001,3002,3003 -State Listen -ErrorAction SilentlyContinue | Select-Object LocalPort,OwningProcess | ForEach-Object { $_.OwningProcess } | Sort-Object -Unique | ForEach-Object { Get-Process -Id $_ -ErrorAction SilentlyContinue | Select-Object Id, ProcessName, Path })",
+      "Bash(node -e \"JSON.parse\\(require\\('fs'\\).readFileSync\\('src/messages/es.json','utf8'\\)\\); JSON.parse\\(require\\('fs'\\).readFileSync\\('src/messages/en.json','utf8'\\)\\); console.log\\('OK'\\)\")"
     ],
     "additionalDirectories": [
       "c:\\Proyectos\\webdinero\\src\\app\\[locale]",
