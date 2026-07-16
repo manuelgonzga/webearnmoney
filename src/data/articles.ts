@@ -44,7 +44,7 @@ export const articles: Article[] = [
       metaDescription: 'Descubre cuánto se gana realmente con Honeygain, cómo funciona su panel de control, trucos para cobrar más rápido y si merece la pena en 2026.',
       keywords: 'honeygain, ganar dinero con internet, ancho de banda pasivo, honeygain opiniones, honeygain cuánto se gana, tutorial honeygain, ingresos pasivos',
       excerpt: 'Te explico cuánto se gana realmente con Honeygain, cómo funciona su panel paso a paso y los trucos para llegar al mínimo de retiro mucho antes.',
-      relatedArticleSlugs: ['attapoll-como-funciona-y-cuanto-paga'],
+      relatedArticleSlugs: ['attapoll-como-funciona-y-cuanto-paga', '5-errores-que-impiden-ganar-dinero-online'],
       relatedAppSlugs: ['honeygain', 'pawnsapp'],
       sections: [
         {
@@ -90,7 +90,7 @@ export const articles: Article[] = [
       metaDescription: 'Find out how much you actually earn with Honeygain, how the dashboard works, tricks to cash out faster, and whether it is worth it in 2026.',
       keywords: 'honeygain, earn money with internet, passive bandwidth, honeygain review, honeygain how much earn, honeygain tutorial, passive income',
       excerpt: 'A clear breakdown of how much Honeygain actually pays, how the dashboard works step by step, and the tricks to reach the withdrawal minimum much faster.',
-      relatedArticleSlugs: ['attapoll-como-funciona-y-cuanto-paga'],
+      relatedArticleSlugs: ['attapoll-como-funciona-y-cuanto-paga', '5-errores-que-impiden-ganar-dinero-online'],
       relatedAppSlugs: ['honeygain', 'pawnsapp'],
       sections: [
         {
@@ -144,7 +144,7 @@ export const articles: Article[] = [
       metaDescription: 'Descubre cómo funciona AttaPoll, cuánto paga de verdad por encuesta, cómo evitar las descalificaciones, el truco del 10% de referidos y cómo cobrar por PayPal.',
       keywords: 'attapoll, attapoll opiniones, attapoll paga, encuestas remuneradas, ganar dinero con encuestas, attapoll cuánto se gana, cobrar attapoll paypal, apps de encuestas',
       excerpt: 'Te cuento la verdad sobre AttaPoll: cómo funciona, cuánto paga por encuesta, cómo evitar que te descalifiquen y los trucos para cobrar por PayPal lo antes posible.',
-      relatedArticleSlugs: ['honeygain-tutorial-cuanto-se-gana'],
+      relatedArticleSlugs: ['honeygain-tutorial-cuanto-se-gana', '5-errores-que-impiden-ganar-dinero-online'],
       relatedAppSlugs: ['attapoll', 'swagbucks'],
       sections: [
         {
@@ -218,7 +218,7 @@ export const articles: Article[] = [
       metaDescription: 'Find out how AttaPoll works, how much it really pays per survey, how to avoid disqualifications, the 10% referral trick, and how to cash out via PayPal.',
       keywords: 'attapoll, attapoll review, does attapoll pay, paid surveys, earn money with surveys, attapoll how much you earn, cash out attapoll paypal, survey apps',
       excerpt: 'The truth about AttaPoll: how it works, how much it pays per survey, how to avoid getting disqualified, and the tricks to cash out via PayPal as soon as possible.',
-      relatedArticleSlugs: ['honeygain-tutorial-cuanto-se-gana'],
+      relatedArticleSlugs: ['honeygain-tutorial-cuanto-se-gana', '5-errores-que-impiden-ganar-dinero-online'],
       relatedAppSlugs: ['attapoll', 'swagbucks'],
       sections: [
         {
@@ -283,6 +283,106 @@ export const articles: Article[] = [
           id: 'conclusion',
           heading: 'Conclusion: is it worth it?',
           content: 'AttaPoll is a legitimate, real app with plenty of payment proof. It is not going to replace your job, not even close, and anyone who tells you otherwise is selling you smoke. But let us put it in perspective: it is free, you use it in those idle moments you spend with your phone in your hand anyway, and it has one of the lowest withdrawal minimums out there. You will see real money in your PayPal quickly, not in three months.\n\nIf you choose surveys with a good pay-to-time ratio, complete your profile, and take advantage of the referral system with that 10%, it is a pretty solid option for pulling in steady extra income. If you want to try it and start with your gift bonus, <a href="https://attapoll.app/join/ykerm" target="_blank" rel="noopener noreferrer" class="text-emerald-600 dark:text-emerald-400 font-semibold hover:underline">click here to create your account</a>.',
+        },
+      ],
+    },
+  },
+  {
+    slug: '5-errores-que-impiden-ganar-dinero-online',
+    category: 'guias',
+    publishedAt: '2026-07-16',
+    updatedAt: '2026-07-16',
+    readingTimeMinutes: 5,
+    youtubeId: 'DZQDmm_nxxY',
+    es: {
+      title: '5 errores que te impiden ganar dinero por internet (evítalos YA)',
+      metaTitle: 'Microtrabajos online 2026: errores de principiante y estafas a evitar',
+      metaDescription: 'Los 5 errores más comunes al buscar ingresos extra por internet: expectativas irreales, influencers, IA, no diversificar y pagar por trabajar. Aprende a evitarlos.',
+      keywords: 'ganar dinero por internet, microtrabajos online, errores ganar dinero online, ingresos extra internet, encuestas remuneradas, estafas ingresos online, ganar dinero desde casa',
+      excerpt: 'Los cinco errores que cometen casi todos los principiantes al intentar ganar dinero por internet, y que les hacen tirar la toalla antes de cobrar su primer euro.',
+      relatedArticleSlugs: ['attapoll-como-funciona-y-cuanto-paga', 'honeygain-tutorial-cuanto-se-gana'],
+      relatedAppSlugs: ['attapoll', 'honeygain'],
+      sections: [
+        {
+          id: 'introduccion',
+          heading: 'Por qué casi nadie gana dinero por internet (y no es por lo que crees)',
+          content: 'Hay una serie de patrones y errores que se repiten una y otra vez, y son exactamente los que impiden que la mayoría de la gente gane un solo céntimo por internet. La buena noticia es que casi todos son perfectamente evitables.\n\nEn esta guía analizamos cinco cosas que jamás debes hacer si de verdad quieres tener éxito con los microtrabajos online. Evitarlas te va a poner de inmediato por delante de la inmensa mayoría de personas que empiezan en este mundillo.',
+        },
+        {
+          id: 'esperar-dinero-facil',
+          heading: 'Error 1: esperar que el dinero caiga del cielo',
+          content: 'Este es, de lejos, el error más común, y es culpa de la exageración que hay en las redes. Mucha gente asume que se puede ganar muchísimo dinero sin ningún esfuerzo. En el mundo físico nadie espera que le paguen un sueldo sin trabajar; sin embargo, en internet parece que existe esa ilusión.\n\nHablemos de la realidad. Con las <a href="/es/encuestas-remuneradas" class="text-emerald-600 dark:text-emerald-400 font-semibold hover:underline">plataformas de encuestas pagadas</a> o de tareas sencillas sí puedes empezar a ganar dinero desde el primer día: eso es totalmente real. Pero entender qué plataforma se adapta mejor a tu perfil y cómo exprimir su potencial requiere tiempo y constancia.\n\nMucha gente se registra en una página, pasa 15 o 20 minutos, gana unos pocos céntimos o es descalificada, y decide que todo es una estafa. Es el equivalente a ir a una sola entrevista de trabajo, que no te contraten, y concluir que los trabajos no existen. Estos métodos gratuitos son fantásticos para sacar un dinero extra, pero no son un sueldo a tiempo completo. Ve con expectativas realistas y, sobre todo, dale tiempo.',
+        },
+        {
+          id: 'influencers',
+          heading: 'Error 2: confiar ciegamente en los influencers del sector',
+          content: 'El mundo de los creadores de contenido sobre finanzas e ingresos online está lleno de trampas. Muchos te van a recomendar aplicaciones o plataformas que jamás han probado, simplemente porque tienen un programa de afiliados que les paga una comisión por cada persona que se registra.\n\nSeguro que has visto miniaturas prometiendo cosas absurdas como "gana 100 € al día respondiendo encuestas" o "hazte rico jugando 10 minutos". Nada de eso es realista y solo genera frustración: cuando la gente lo intenta y ve que la realidad es muy distinta, acaba pensando que todo el ecosistema de ingresos online es un fraude.\n\nMi consejo es que solo sigas a creadores que sean honestos sobre los puntos negativos y las limitaciones de cada método.',
+        },
+        {
+          id: 'inteligencia-artificial',
+          heading: 'Error 3: creer que la inteligencia artificial lo hará todo por ti',
+          content: 'En todas partes nos bombardean con el "nuevo ingreso sencillo con IA" que promete dinero pasivo en piloto automático. Y ojo, soy el primero en defender que hay que aprender a usar la inteligencia artificial: es una herramienta increíblemente útil que no va a desaparecer. Pero hay una diferencia enorme entre usarla bien y ser perezoso.\n\nLos que de verdad van a ganar dinero en los próximos años son quienes usan la IA como un asistente para ahorrar tiempo y optimizar las tareas pesadas, pero manteniendo el pensamiento crítico. El error que se ve a diario es el de personas que copian y pegan lo que genera una IA sin revisarlo, sin adaptarlo y sin aportar valor humano, y luego se preguntan por qué su blog, su canal o su tienda no funciona.\n\nLa IA es potentísima, pero necesita un cerebro humano detrás que dirija el barco.',
+        },
+        {
+          id: 'diversificar',
+          heading: 'Error 4: poner todos los huevos en la misma cesta',
+          content: 'Muchos principiantes se registran en una sola aplicación de tareas, de juegos o de encuestas y esperan que esa única plataforma les resuelva el mes. Pero la realidad de internet es que los flujos de tareas suben y bajan: habrá días en los que una app esté llena de oportunidades y otros en los que no haya prácticamente nada. Si solo usas una, te vas a frustrar facilísimo.\n\nLa clave que siempre recomiendo es la diversificación. Ten siempre en mente tres, cuatro o cinco opciones fiables a la vez: por ejemplo, combinar <a href="/es/encuestas-remuneradas" class="text-emerald-600 dark:text-emerald-400 font-semibold hover:underline">encuestas remuneradas</a> con <a href="/es/microtareas-online" class="text-emerald-600 dark:text-emerald-400 font-semibold hover:underline">microtareas</a> e <a href="/es/ingresos-pasivos-internet" class="text-emerald-600 dark:text-emerald-400 font-semibold hover:underline">ingresos pasivos</a>. Así, cuando una flojee, las otras compensan tus ganancias.',
+        },
+        {
+          id: 'pagar-por-trabajar',
+          heading: 'Error 5: pagar dinero para que te dejen trabajar',
+          content: 'Este es uno de los más peligrosos. A diario aparecen anuncios sospechosos en redes sociales que prometen sueldos increíbles por rellenar datos o transcribir textos, pero te dicen que, para empezar, debes pagar una pequeña tarifa de registro, comprar un kit de inicio o pagar un curso obligatorio.\n\nGrábate esto a fuego: los métodos de ingresos extra reales nunca te van a pedir dinero por adelantado. Si te piden pagar para trabajar, huye de ahí inmediatamente. Las únicas opciones que merecen la pena son aquellas donde registrarse y empezar es 100% gratis.',
+        },
+        {
+          id: 'conclusion',
+          heading: 'Conclusión: entra con paso firme y expectativas reales',
+          content: 'Evitar estos cinco errores te pondrá de inmediato por delante del 95% de las personas que empiezan a buscar ingresos por internet. La idea no es desanimarte, todo lo contrario: se trata de que entres en este mundillo con paso firme y conociendo la realidad, para que no pierdas ni tu tiempo ni tu motivación.\n\nSi quieres empezar hoy mismo sobre seguro, échale un vistazo a nuestro <a href="/es" class="text-emerald-600 dark:text-emerald-400 font-semibold hover:underline">listado actualizado con los mejores sitios y herramientas recomendadas</a>, todas gratuitas y probadas.',
+        },
+      ],
+    },
+    en: {
+      title: '5 mistakes that stop you from earning money online (avoid them NOW)',
+      metaTitle: 'Online microtasks 2026: beginner mistakes and scams to avoid',
+      metaDescription: 'The 5 most common mistakes when looking for extra income online: unrealistic expectations, influencers, AI, not diversifying, and paying to work. Learn to avoid them.',
+      keywords: 'earn money online, online microtasks, mistakes earning money online, extra income internet, paid surveys, online income scams, make money from home',
+      excerpt: 'The five mistakes almost every beginner makes when trying to earn money online, the ones that make them quit before cashing out their first dollar.',
+      relatedArticleSlugs: ['attapoll-como-funciona-y-cuanto-paga', 'honeygain-tutorial-cuanto-se-gana'],
+      relatedAppSlugs: ['attapoll', 'honeygain'],
+      sections: [
+        {
+          id: 'introduction',
+          heading: 'Why almost nobody earns money online (and not for the reason you think)',
+          content: 'There is a set of patterns and mistakes that repeat over and over, and they are exactly what stops most people from earning a single cent online. The good news is that almost all of them are perfectly avoidable.\n\nIn this guide, we analyze five things you should never do if you genuinely want to succeed with online microtasks. Avoiding them will immediately put you ahead of the vast majority of people who start out in this field.',
+        },
+        {
+          id: 'expecting-easy-money',
+          heading: 'Mistake 1: expecting money to fall from the sky',
+          content: 'This is by far the most common mistake, and it is the fault of all the hype on social media. Many people assume you can earn a lot of money with no effort at all. In the physical world, nobody expects to be paid a salary without working; yet online, that illusion somehow persists.\n\nLet us talk about reality. With <a href="/en/paid-surveys" class="text-emerald-600 dark:text-emerald-400 font-semibold hover:underline">paid survey platforms</a> or simple task platforms, you really can start earning money from day one: that part is completely real. But understanding which platform fits your profile best and how to squeeze out its potential takes time and consistency.\n\nMany people sign up on a site, spend 15 or 20 minutes on it, earn a few cents or get disqualified, and decide the whole thing is a scam. That is the equivalent of going to a single job interview, not getting hired, and concluding that jobs do not exist. These free methods are great for pulling in extra money, but they are not a full-time salary. Go in with realistic expectations and, above all, give it time.',
+        },
+        {
+          id: 'influencers',
+          heading: 'Mistake 2: blindly trusting influencers in the niche',
+          content: 'The world of content creators around finance and online income is full of traps. Many will recommend apps or platforms they have never even tried, simply because they have an affiliate program that pays them a commission for every person who signs up.\n\nYou have surely seen thumbnails promising absurd things like "earn $100 a day answering surveys" or "get rich playing for 10 minutes". None of that is realistic and it only breeds frustration: when people try it and see that reality is very different, they end up thinking the entire online income ecosystem is a fraud.\n\nMy advice is to only follow creators who are honest about the downsides and limitations of each method.',
+        },
+        {
+          id: 'artificial-intelligence',
+          heading: 'Mistake 3: believing artificial intelligence will do everything for you',
+          content: 'Everywhere we are bombarded with the "new easy income with AI" that promises passive money on autopilot. And to be clear, I am the first to argue that you have to learn to use artificial intelligence: it is an incredibly useful tool that is not going away. But there is a huge difference between using it well and being lazy.\n\nThe people who will genuinely earn money in the coming years are those who use AI as an assistant to save time and streamline heavy tasks, while keeping their critical thinking. The mistake we see every day is people copying and pasting whatever an AI generates without reviewing it, without adapting it, and without adding any human value, and then wondering why their blog, channel, or store is not working.\n\nAI is extremely powerful, but it needs a human brain behind it steering the ship.',
+        },
+        {
+          id: 'diversify',
+          heading: 'Mistake 4: putting all your eggs in one basket',
+          content: 'Many beginners sign up for a single task, gaming, or survey app and expect that one platform to cover their whole month. But the reality of the internet is that task flows go up and down: some days an app will be full of opportunities and others there will be practically nothing. If you only use one, you will get frustrated extremely fast.\n\nThe key I always recommend is diversification. Always keep three, four, or five reliable options in mind at once: for example, combining <a href="/en/paid-surveys" class="text-emerald-600 dark:text-emerald-400 font-semibold hover:underline">paid surveys</a> with <a href="/en/online-microtasks" class="text-emerald-600 dark:text-emerald-400 font-semibold hover:underline">microtasks</a> and <a href="/en/passive-internet-income" class="text-emerald-600 dark:text-emerald-400 font-semibold hover:underline">passive income</a>. That way, when one runs dry, the others make up for your earnings.',
+        },
+        {
+          id: 'paying-to-work',
+          heading: 'Mistake 5: paying money to be allowed to work',
+          content: 'This is one of the most dangerous ones. Every day, suspicious ads pop up on social media promising incredible salaries for filling in data or transcribing texts, but they tell you that to get started you must pay a small registration fee, buy a starter kit, or pay for a mandatory course.\n\nBurn this into your memory: real extra-income methods will never ask you for money up front. If they ask you to pay in order to work, run away immediately. The only options worth your time are the ones where signing up and getting started is 100% free.',
+        },
+        {
+          id: 'conclusion',
+          heading: 'Conclusion: step in with confidence and real expectations',
+          content: 'Avoiding these five mistakes will immediately put you ahead of 95% of the people who start looking for income online. The point is not to discourage you, quite the opposite: it is about entering this field with a firm footing and knowing the reality, so you do not waste your time or your motivation.\n\nIf you want to start today on solid ground, take a look at our <a href="/en" class="text-emerald-600 dark:text-emerald-400 font-semibold hover:underline">updated list of the best recommended sites and tools</a>, all free and tested.',
         },
       ],
     },
