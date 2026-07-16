@@ -271,7 +271,7 @@ export const appPool: Record<QuizCategory, RecommendedApp> = {
     slug: 'gemsloot',
     name: 'Gemsloot',
     domain: 'gemsloot.com',
-    url: 'https://gemsloot.com/?aff=kenkaxnds',
+    url: 'https://gemsloot.com/?aff=extra',
     reason: {
       es: 'Completa misiones en juegos y gana dinero real. Retiros rápidos por PayPal o criptomonedas.',
       en: 'Complete in-game missions and earn real money. Fast withdrawals via PayPal or crypto.',

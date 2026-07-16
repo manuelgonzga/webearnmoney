@@ -75,7 +75,7 @@ export const categories: Category[] = [
         name: 'Gemsloot',
         slug: 'gemsloot',
         domain: 'gemsloot.com',
-        url: 'https://gemsloot.com/?aff=kenkaxnds',
+        url: 'https://gemsloot.com/?aff=extra',
         descriptionKey: 'apps.gemsloot.description',
         tagKeys: [],
         stars: 5,
