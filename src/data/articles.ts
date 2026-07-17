@@ -44,7 +44,7 @@ export const articles: Article[] = [
       metaDescription: 'Descubre cuánto se gana realmente con Honeygain, cómo funciona su panel de control, trucos para cobrar más rápido y si merece la pena en 2026.',
       keywords: 'honeygain, ganar dinero con internet, ancho de banda pasivo, honeygain opiniones, honeygain cuánto se gana, tutorial honeygain, ingresos pasivos',
       excerpt: 'Te explico cuánto se gana realmente con Honeygain, cómo funciona su panel paso a paso y los trucos para llegar al mínimo de retiro mucho antes.',
-      relatedArticleSlugs: ['attapoll-como-funciona-y-cuanto-paga', '5-errores-que-impiden-ganar-dinero-online'],
+      relatedArticleSlugs: ['attapoll-como-funciona-y-cuanto-paga', '5-errores-que-impiden-ganar-dinero-online', 'gemsloot-opiniones-cofres-y-pagos'],
       relatedAppSlugs: ['honeygain', 'pawnsapp'],
       sections: [
         {
@@ -90,7 +90,7 @@ export const articles: Article[] = [
       metaDescription: 'Find out how much you actually earn with Honeygain, how the dashboard works, tricks to cash out faster, and whether it is worth it in 2026.',
       keywords: 'honeygain, earn money with internet, passive bandwidth, honeygain review, honeygain how much earn, honeygain tutorial, passive income',
       excerpt: 'A clear breakdown of how much Honeygain actually pays, how the dashboard works step by step, and the tricks to reach the withdrawal minimum much faster.',
-      relatedArticleSlugs: ['attapoll-como-funciona-y-cuanto-paga', '5-errores-que-impiden-ganar-dinero-online'],
+      relatedArticleSlugs: ['attapoll-como-funciona-y-cuanto-paga', '5-errores-que-impiden-ganar-dinero-online', 'gemsloot-opiniones-cofres-y-pagos'],
       relatedAppSlugs: ['honeygain', 'pawnsapp'],
       sections: [
         {
@@ -300,7 +300,7 @@ export const articles: Article[] = [
       metaDescription: 'Los 5 errores más comunes al buscar ingresos extra por internet: expectativas irreales, influencers, IA, no diversificar y pagar por trabajar. Aprende a evitarlos.',
       keywords: 'ganar dinero por internet, microtrabajos online, errores ganar dinero online, ingresos extra internet, encuestas remuneradas, estafas ingresos online, ganar dinero desde casa',
       excerpt: 'Los cinco errores que cometen casi todos los principiantes al intentar ganar dinero por internet, y que les hacen tirar la toalla antes de cobrar su primer euro.',
-      relatedArticleSlugs: ['attapoll-como-funciona-y-cuanto-paga', 'honeygain-tutorial-cuanto-se-gana'],
+      relatedArticleSlugs: ['attapoll-como-funciona-y-cuanto-paga', 'honeygain-tutorial-cuanto-se-gana', 'gemsloot-opiniones-cofres-y-pagos'],
       relatedAppSlugs: ['attapoll', 'honeygain'],
       sections: [
         {
@@ -346,7 +346,7 @@ export const articles: Article[] = [
       metaDescription: 'The 5 most common mistakes when looking for extra income online: unrealistic expectations, influencers, AI, not diversifying, and paying to work. Learn to avoid them.',
       keywords: 'earn money online, online microtasks, mistakes earning money online, extra income internet, paid surveys, online income scams, make money from home',
       excerpt: 'The five mistakes almost every beginner makes when trying to earn money online, the ones that make them quit before cashing out their first dollar.',
-      relatedArticleSlugs: ['attapoll-como-funciona-y-cuanto-paga', 'honeygain-tutorial-cuanto-se-gana'],
+      relatedArticleSlugs: ['attapoll-como-funciona-y-cuanto-paga', 'honeygain-tutorial-cuanto-se-gana', 'gemsloot-opiniones-cofres-y-pagos'],
       relatedAppSlugs: ['attapoll', 'honeygain'],
       sections: [
         {
@@ -383,6 +383,166 @@ export const articles: Article[] = [
           id: 'conclusion',
           heading: 'Conclusion: step in with confidence and real expectations',
           content: 'Avoiding these five mistakes will immediately put you ahead of 95% of the people who start looking for income online. The point is not to discourage you, quite the opposite: it is about entering this field with a firm footing and knowing the reality, so you do not waste your time or your motivation.\n\nIf you want to start today on solid ground, take a look at our <a href="/en" class="text-emerald-600 dark:text-emerald-400 font-semibold hover:underline">updated list of the best recommended sites and tools</a>, all free and tested.',
+        },
+      ],
+    },
+  },
+  {
+    slug: 'gemsloot-opiniones-cofres-y-pagos',
+    category: 'guias',
+    publishedAt: '2026-07-17',
+    updatedAt: '2026-07-17',
+    readingTimeMinutes: 7,
+    youtubeId: 'p5WDtH6R76k',
+    es: {
+      title: 'Probé GemsLoot: lo que nadie te cuenta (cofres, pagos y truco secreto)',
+      metaTitle: 'Gemsloot: cómo funciona, cuánto paga y cómo cobrar (2026)',
+      metaDescription: 'Análisis honesto de Gemsloot: cómo funciona esta plataforma GPT, el cofre de bienvenida de hasta $250, los métodos de pago por PayPal y cripto, y un truco para ganar gratis cada 4 horas.',
+      keywords: 'gemsloot, gemsloot opiniones, gemsloot paga, plataforma gpt, ganar dinero jugando, gemsloot cofre bienvenida, cobrar gemsloot paypal, gemsloot truco',
+      excerpt: 'Analizo Gemsloot a fondo: cómo funciona, el cofre de bienvenida de hasta $250, cómo se cobra por PayPal o cripto y la función oculta para ganar dinero gratis cada 4 horas.',
+      relatedArticleSlugs: ['5-errores-que-impiden-ganar-dinero-online', 'honeygain-tutorial-cuanto-se-gana'],
+      relatedAppSlugs: ['gemsloot', 'freecash'],
+      sections: [
+        {
+          id: 'que-es-gemsloot',
+          heading: 'Qué es Gemsloot y por qué da tanto que hablar',
+          content: 'Gemsloot es una plataforma de tipo GPT (get-paid-to, o "paga por hacer") que está dando mucho que hablar, sobre todo por dos motivos: presume de tener un mínimo de retiro muy bajo y te recibe con un cofre misterioso de bienvenida con el que, en teoría, puedes ganar hasta $250 solo por registrarte.\n\nEn este análisis te cuento de forma honesta cómo funciona, cuáles son sus reglas y si de verdad es una opción rentable, viendo tanto sus ventajas como esos detalles que suelen confundir a los principiantes. Y al final te explico una función oculta para ganar dinero gratis cada 4 horas que la mayoría de la gente pasa por alto por completo.\n\nGemsloot está disponible en prácticamente todos los países, aunque el volumen de tareas y las ganancias variarán según el lugar donde vivas.',
+        },
+        {
+          id: 'cofre-de-bienvenida',
+          heading: 'El cofre de bienvenida: hasta $250 por registrarte',
+          content: 'Al unirte, recibes un cofre gratis para girar una ruleta en la que puedes ganar desde $0.05 hasta un máximo de $250. En nuestra prueba nos tocaron solo $0.05 pero, oye, menos da una piedra y sirve para estrenar la cuenta.\n\nPara que el cofre de bienvenida se te aplique automáticamente, regístrate con el código <strong>extra</strong> o directamente desde <a href="https://gemsloot.com/?aff=extra" target="_blank" rel="noopener noreferrer" class="text-emerald-600 dark:text-emerald-400 font-semibold hover:underline">este enlace de invitación</a>.',
+          subsections: [
+            {
+              heading: 'Cofres extra por mantenerte activo',
+              content: 'Lo interesante es que el sistema premia que sigas activo con una cadena de cofres adicionales:\n\nSi consigues ganar tu primer dólar en las primeras 48 horas, la plataforma te regala un segundo giro de cofre. Y si alcanzas los $10 en tus dos primeras semanas, desbloqueas otro cofre donde el premio máximo sube hasta los $500. Es un buen incentivo para no abandonar los primeros días, que suelen ser los más flojos.',
+            },
+          ],
+        },
+        {
+          id: 'como-ganar',
+          heading: 'Cómo ganar dinero: la pestaña Earn por dentro',
+          content: 'Para empezar a sumar saldo debes ir a la pestaña Earn (Ganar). Al principio, la interfaz puede resultar un poco abrumadora o caótica si eres principiante, así que aquí tienes el resumen de lo que vas a encontrar.',
+          subsections: [
+            {
+              heading: 'Ofertas destacadas',
+              content: 'Son los juegos y aplicaciones populares que suelen dar las mejores recompensas por el tiempo invertido. Es un buen punto de partida cuando aún no conoces la plataforma.',
+            },
+            {
+              heading: 'Muros de oferta',
+              content: 'Son paneles externos donde completas tareas de terceros. Un punto muy fuerte de Gemsloot es que a veces activan bonificaciones de hasta el 65% en ciertos muros, un porcentaje considerablemente más alto que el de muchas páginas competidoras.',
+            },
+            {
+              heading: 'Encuestas pagadas',
+              content: 'Cuentan con varios proveedores, y tu éxito aquí dependerá en buena parte de tu perfil demográfico. Cuanto más completo tengas el perfil, más y mejores encuestas te llegarán.',
+            },
+            {
+              heading: 'Lobby y torneos',
+              content: 'La sección de lobby es clave: la página organiza competiciones semanales y mensuales que suponen un empujón genial para ganar más si le dedicas tiempo.',
+            },
+          ],
+        },
+        {
+          id: 'como-cobrar',
+          heading: 'Cómo se cobra: métodos, mínimos y comisiones',
+          content: 'Vamos a lo que de verdad interesa: cómo se cobra. Aquí Gemsloot ofrece una variedad de métodos muy sólida, aunque los procesadores exactos pueden variar según tu país:\n\n<strong>Criptomonedas:</strong> puedes sacar tu ganancia desde tan solo $0.50, y con Litecoin no hay comisión. Es el mínimo más bajo con diferencia.\n\n<strong>Tarjetas de regalo:</strong> de Amazon, Nintendo, Steam o Roblox, entre otras.\n\n<strong>PayPal:</strong> con un mínimo de retiro de $3.',
+          subsections: [
+            {
+              heading: 'Ojo con la comisión de PayPal',
+              content: 'El punto que siempre conviene mirar con lupa es el de las comisiones. Si decides cobrar por PayPal, la plataforma aplica una tasa del 5%, algo elevada comparada con otras webs que asumen ese coste.\n\nLo bueno es que Gemsloot incluye una calculadora en la sección de retiro que te desglosa de forma totalmente transparente cuánto vas a recibir antes de confirmar el pago. Si quieres evitar comisiones, la opción de criptomonedas es la más rentable.',
+            },
+          ],
+        },
+        {
+          id: 'tabla-clasificacion',
+          heading: 'La tabla de clasificación (y un truco para inspirarte)',
+          content: 'Si entras en la tabla de clasificación, verás el potencial real que tiene este sitio para los usuarios más competitivos. Mirando las estadísticas mensuales, los usuarios del top acumulan sumas bastante llamativas, y la propia página premia a los primeros del mes con un bono extra. Alcanzar esos puestos requiere constancia, una buena ubicación geográfica y dedicarle bastante tiempo.\n\nPero aquí va uno de los mejores trucos: puedes hacer clic en los perfiles públicos de los usuarios que están en lo más alto de la tabla para ver exactamente qué ofertas o encuestas han completado. Es una auténtica mina de oro para inspirarte y saber qué tareas pagan mejor sin perder el tiempo buscando a ciegas.',
+        },
+        {
+          id: 'truco-lluvia-chat',
+          heading: 'El truco secreto: la lluvia del chat cada 4 horas',
+          content: 'Y aquí está el secreto que casi todo el mundo pasa por alto: el sistema de la lluvia del chat. Cada 4 horas se activa un evento especial. Si has generado algo de saldo dentro de ese periodo de 4 horas y dejas un mensaje en el chat, entras automáticamente en un sorteo.\n\nEl bote de ese sorteo se va llenando con un porcentaje de lo que todos los usuarios activos van generando durante esas 4 horas. Cuando el contador llega a cero, el sistema elige a cuatro usuarios de forma aleatoria y reparte el bote, otorgando premios que van desde el 1% hasta el 50% del total acumulado.\n\nEs una manera fantástica de rascar algo de dinero extra totalmente gratis, por el simple hecho de estar activo en la plataforma.',
+        },
+        {
+          id: 'conclusion',
+          heading: 'Conclusión: ¿merece la pena?',
+          content: 'Gemsloot es una plataforma GPT bastante prometedora. Sus puntos fuertes son, sin duda, sus dinámicas exclusivas como los torneos y la lluvia del chat, sumadas a un mínimo de retiro bajísimo en criptomonedas.\n\nEn el lado negativo, la interfaz puede resultar algo confusa al principio y la comisión del 5% en PayPal es un poco elevada frente a otras webs que la asumen. Mi recomendación es que te lo tomes con calma al principio, explores qué paneles te funcionan mejor y elijas bien tu método de retiro para maximizar tus ganancias.\n\nSi quieres registrarte y empezar con ventaja, recuerda usar el código <strong>extra</strong> o <a href="https://gemsloot.com/?aff=extra" target="_blank" rel="noopener noreferrer" class="text-emerald-600 dark:text-emerald-400 font-semibold hover:underline">este enlace</a> para asegurarte tu cofre de bienvenida gratis.',
+        },
+      ],
+    },
+    en: {
+      title: 'I tried GemsLoot: what nobody tells you (cases, payouts, and a secret trick)',
+      metaTitle: 'Gemsloot: how it works, how much it pays, and how to cash out (2026)',
+      metaDescription: 'An honest Gemsloot review: how this GPT platform works, the welcome case worth up to $250, the payout methods via PayPal and crypto, and a trick to earn free money every 4 hours.',
+      keywords: 'gemsloot, gemsloot review, does gemsloot pay, gpt platform, earn money playing games, gemsloot welcome case, cash out gemsloot paypal, gemsloot trick',
+      excerpt: 'An in-depth look at Gemsloot: how it works, the welcome case worth up to $250, how to cash out via PayPal or crypto, and the hidden feature to earn free money every 4 hours.',
+      relatedArticleSlugs: ['5-errores-que-impiden-ganar-dinero-online', 'honeygain-tutorial-cuanto-se-gana'],
+      relatedAppSlugs: ['gemsloot', 'freecash'],
+      sections: [
+        {
+          id: 'what-is-gemsloot',
+          heading: 'What Gemsloot is and why everyone is talking about it',
+          content: 'Gemsloot is a GPT (get-paid-to) platform that is generating a lot of buzz, mainly for two reasons: it boasts a very low withdrawal minimum and welcomes you with a mystery welcome case that, in theory, lets you win up to $250 just for signing up.\n\nIn this review, I will tell you honestly how it works, what its rules are, and whether it is genuinely a profitable option, looking at both its advantages and the details that tend to confuse beginners. And at the end, I will explain a hidden feature to earn free money every 4 hours that most people completely overlook.\n\nGemsloot is available in practically every country, although the volume of tasks and the earnings will vary depending on where you live.',
+        },
+        {
+          id: 'welcome-case',
+          heading: 'The welcome case: up to $250 for signing up',
+          content: 'When you join, you receive a free case to spin a wheel where you can win anywhere from $0.05 up to a maximum of $250. In our test, we only landed $0.05 but hey, it is better than nothing and it gets your account off the ground.\n\nSo that the welcome case applies automatically, sign up with the code <strong>extra</strong> or directly through <a href="https://gemsloot.com/?aff=extra" target="_blank" rel="noopener noreferrer" class="text-emerald-600 dark:text-emerald-400 font-semibold hover:underline">this invitation link</a>.',
+          subsections: [
+            {
+              heading: 'Extra cases for staying active',
+              content: 'What is interesting is that the system rewards you for staying active with a chain of additional cases:\n\nIf you manage to earn your first dollar within the first 48 hours, the platform gives you a second case spin. And if you reach $10 within your first two weeks, you unlock another case where the top prize rises to $500. It is a solid incentive not to quit during the early days, which are usually the slowest.',
+            },
+          ],
+        },
+        {
+          id: 'how-to-earn',
+          heading: 'How to earn money: inside the Earn tab',
+          content: 'To start building up your balance you need to go to the Earn tab. At first, the interface can feel a little overwhelming or chaotic if you are a beginner, so here is a summary of what you will find.',
+          subsections: [
+            {
+              heading: 'Featured offers',
+              content: 'These are the popular games and apps that usually give the best rewards for the time invested. It is a good starting point when you are not yet familiar with the platform.',
+            },
+            {
+              heading: 'Offerwalls',
+              content: 'These are external panels where you complete third-party tasks. A major strength of Gemsloot is that it sometimes activates bonuses of up to 65% on certain walls, a considerably higher percentage than that of many competing sites.',
+            },
+            {
+              heading: 'Paid surveys',
+              content: 'They feature several providers, and your success here will largely depend on your demographic profile. The more complete your profile is, the more and better surveys you will receive.',
+            },
+            {
+              heading: 'Lobby and tournaments',
+              content: 'The lobby section is key: the site organizes weekly and monthly competitions that provide a great boost to your earnings if you put in the time.',
+            },
+          ],
+        },
+        {
+          id: 'how-to-cash-out',
+          heading: 'How to cash out: methods, minimums, and fees',
+          content: 'Let us get to what really matters: how you get paid. Here Gemsloot offers a very solid variety of methods, although the exact processors may vary depending on your country:\n\n<strong>Cryptocurrency:</strong> you can withdraw your earnings from as little as $0.50, and with Litecoin there is no fee. It is by far the lowest minimum.\n\n<strong>Gift cards:</strong> Amazon, Nintendo, Steam, or Roblox, among others.\n\n<strong>PayPal:</strong> with a withdrawal minimum of $3.',
+          subsections: [
+            {
+              heading: 'Watch out for the PayPal fee',
+              content: 'The point you should always examine closely is fees. If you decide to cash out via PayPal, the platform applies a 5% rate, which is somewhat high compared to other sites that absorb that cost.\n\nThe good news is that Gemsloot includes a calculator in the withdrawal section that breaks down completely transparently how much you will receive before you confirm the payment. If you want to avoid fees, the cryptocurrency option is the most profitable.',
+            },
+          ],
+        },
+        {
+          id: 'leaderboard',
+          heading: 'The leaderboard (and a trick to get inspired)',
+          content: 'If you go into the leaderboard, you will see the real potential this site has for the most competitive users. Looking at the monthly statistics, the top users accumulate quite striking sums, and the site itself rewards the top monthly performers with an extra bonus. Reaching those spots requires consistency, a good geographic location, and dedicating plenty of time.\n\nBut here is one of the best tricks: you can click on the public profiles of the users at the very top of the leaderboard to see exactly which offers or surveys they have completed. It is a genuine gold mine for getting inspired and learning which tasks pay best without wasting time searching blindly.',
+        },
+        {
+          id: 'chat-rain-trick',
+          heading: 'The secret trick: the chat rain every 4 hours',
+          content: 'And here is the secret that almost everyone overlooks: the chat rain system. Every 4 hours a special event is triggered. If you have generated some balance within that 4-hour period and you leave a message in the chat, you are automatically entered into a draw.\n\nThe pot for that draw fills up with a percentage of everything active users generate during those 4 hours. When the counter hits zero, the system randomly picks four users and splits the pot, handing out prizes ranging from 1% to 50% of the accumulated total.\n\nIt is a fantastic way to scrape together some extra money completely free, simply for being active on the platform.',
+        },
+        {
+          id: 'conclusion',
+          heading: 'Conclusion: is it worth it?',
+          content: 'Gemsloot is a fairly promising GPT platform. Its strengths are, without a doubt, its exclusive mechanics like the tournaments and the chat rain, combined with an extremely low withdrawal minimum in crypto.\n\nOn the downside, the interface can feel a bit confusing at first, and the 5% PayPal fee is a little high compared to other sites that absorb it. My recommendation is to take it slow at the start, explore which panels work best for you, and choose your withdrawal method wisely to maximize your earnings.\n\nIf you want to sign up and start with an advantage, remember to use the code <strong>extra</strong> or <a href="https://gemsloot.com/?aff=extra" target="_blank" rel="noopener noreferrer" class="text-emerald-600 dark:text-emerald-400 font-semibold hover:underline">this link</a> to secure your free welcome case.',
         },
       ],
     },
