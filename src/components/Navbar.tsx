@@ -4,12 +4,16 @@ import { getLocale, getTranslations } from 'next-intl/server';
 import { ThemeToggle } from './ThemeToggle';
 import { SectionsMenu } from './SectionsMenu';
 import { QuizNavButton } from './QuizNavButton';
+import { ArticlesNavLink } from './ArticlesNavLink';
+import { LocaleSwitchLink } from './LocaleSwitchLink';
 import { categories } from '@/data/methods';
 
 export async function Navbar() {
   const locale = await getLocale();
   const t = await getTranslations('nav');
   const otherLocale = locale === 'es' ? 'en' : 'es';
+
+  const categoryPairs = categories.map((cat) => ({ es: cat.slugs.es, en: cat.slugs.en }));
 
   const tAll = await getTranslations();
   const menuItems = [
@@ -50,28 +54,16 @@ export async function Navbar() {
 
         {/* Right controls */}
         <div className="flex items-center gap-2">
-          <Link
-            href={`/${locale}/blog`}
-            className="text-sm font-semibold px-3 py-1.5 rounded-lg
-              transition-all duration-200
-              text-emerald-600 dark:text-emerald-400 border border-emerald-400 dark:border-emerald-500
-              hover:bg-emerald-500 hover:text-white dark:hover:bg-emerald-500 dark:hover:text-white hover:border-transparent"
-          >
-            {locale === 'es' ? 'Artículos' : 'Articles'}
-          </Link>
+          <ArticlesNavLink locale={locale} />
           <div className="hidden sm:block">
             <QuizNavButton />
           </div>
-          <Link
-            href={`/${otherLocale}`}
-            className="text-sm font-semibold px-3 py-1.5 rounded-lg
-              text-gray-500 dark:text-gray-400
-              hover:bg-gray-100 dark:hover:bg-gray-800
-              hover:text-gray-900 dark:hover:text-gray-100
-              transition-all duration-200"
-          >
-            {t('switchLang')}
-          </Link>
+          <LocaleSwitchLink
+            locale={locale}
+            otherLocale={otherLocale}
+            label={t('switchLang')}
+            categoryPairs={categoryPairs}
+          />
           <ThemeToggle />
           <SectionsMenu
             items={menuItems}
