@@ -30,6 +30,7 @@ const UI = {
     startFirst: 'Empezar ahora →',
     close: 'Explorar todas las opciones',
     restart: 'Repetir el test',
+    dismiss: 'Ahora no, gracias',
   },
   en: {
     headline: "So… when's yours coming?",
@@ -47,6 +48,7 @@ const UI = {
     startFirst: 'Start now →',
     close: 'Explore all options',
     restart: 'Retake the quiz',
+    dismiss: 'Not now, thanks',
   },
 } as const;
 
@@ -128,13 +130,13 @@ export function QuizModal() {
     }
   }, [isFirstVisit]);
 
-  // Delay the close button so the first impression isn't undercut by an easy exit
+  // Show the close button quickly — just after the entrance animation settles
   useEffect(() => {
     if (!visible) {
       setShowClose(false);
       return;
     }
-    const timer = setTimeout(() => setShowClose(true), 2500);
+    const timer = setTimeout(() => setShowClose(true), 400);
     return () => clearTimeout(timer);
   }, [visible]);
 
@@ -399,6 +401,14 @@ export function QuizModal() {
                 <p className="mt-3 text-[11.5px] font-medium text-gray-400 dark:text-white/30 tracking-wide">
                   {t.subtitle}
                 </p>
+                <button
+                  onClick={handleClose}
+                  className="mt-4 w-full py-1.5 text-[12px] font-medium text-gray-400 dark:text-white/30
+                    hover:text-gray-600 dark:hover:text-white/55 underline underline-offset-2 decoration-gray-300 dark:decoration-white/20
+                    transition-colors duration-200"
+                >
+                  {t.dismiss}
+                </button>
               </div>
             </div>
           )}

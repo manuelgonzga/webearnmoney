@@ -102,7 +102,7 @@ function ChevronUpIcon() {
   );
 }
 
-export function AppCard({ name, domain, iconDomain, url, descriptionKey, bonusKey, guideHref, publicRating, monthlyEarningsKey, recommended }: Props) {
+export function AppCard({ name, domain, iconDomain, url, descriptionKey, bonusKey, guideHref, publicRating, recommended }: Props) {
   const t = useTranslations();
   const [imgError, setImgError] = useState(false);
   const [imgLoaded, setImgLoaded] = useState(false);
@@ -205,28 +205,23 @@ export function AppCard({ name, domain, iconDomain, url, descriptionKey, bonusKe
         </button>
       </div>
 
-      {/* ── Footer: monthly earnings + public rating ── */}
-      <div className="flex items-center justify-between pt-1 border-t border-gray-100 dark:border-gray-800">
-        <span className="text-xs font-semibold text-gray-700 dark:text-gray-300">
-          {t(monthlyEarningsKey)}
-        </span>
-        <span className="text-xs text-gray-500 dark:text-gray-400">
-          <span className="font-bold text-gray-700 dark:text-gray-300">{publicRating.score.toFixed(1)}★</span>
-          {publicRating.count && ` (${publicRating.count})`} · {publicRating.source}
-        </span>
-      </div>
-
-      {/* ── Bottom row: visit link + guide link ── */}
-      <div className="flex items-center justify-between gap-2">
-        {guideHref ? (
-          <a
-            href={guideHref}
-            onClick={(e) => e.stopPropagation()}
-            className="text-xs font-semibold text-emerald-600 dark:text-emerald-400 hover:text-emerald-500 transition-colors"
-          >
-            {t('ui.viewFullGuide')} →
-          </a>
-        ) : <span />}
+      {/* ── Footer: rating + guide (left, stacked) · visit button (right, centered) ── */}
+      <div className="flex items-center justify-between gap-2 pt-1 border-t border-gray-100 dark:border-gray-800">
+        <div className="flex flex-col gap-1.5 min-w-0">
+          <span className="text-xs text-gray-500 dark:text-gray-400">
+            <span className="font-bold text-gray-700 dark:text-gray-300">{publicRating.score.toFixed(1)}★</span>
+            {publicRating.count && ` (${publicRating.count})`} · {publicRating.source}
+          </span>
+          {guideHref && (
+            <a
+              href={guideHref}
+              onClick={(e) => e.stopPropagation()}
+              className="text-xs font-semibold text-emerald-600 dark:text-emerald-400 hover:text-emerald-500 transition-colors"
+            >
+              {t('ui.viewFullGuide')} →
+            </a>
+          )}
+        </div>
         <a
           href={url}
           target="_blank"
@@ -235,7 +230,7 @@ export function AppCard({ name, domain, iconDomain, url, descriptionKey, bonusKe
             e.stopPropagation();
             trackReferralClick(name);
           }}
-          className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-emerald-500 hover:bg-emerald-600 active:bg-emerald-700 text-white text-xs font-bold shadow-sm shadow-emerald-500/30 hover:shadow-emerald-500/50 hover:-translate-y-px transition-all duration-150"
+          className="shrink-0 inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-emerald-500 hover:bg-emerald-600 active:bg-emerald-700 text-white text-xs font-bold shadow-sm shadow-emerald-500/30 hover:shadow-emerald-500/50 hover:-translate-y-px transition-all duration-150"
         >
           {t('ui.clickToAccess')}
           <ExternalLinkIcon />
