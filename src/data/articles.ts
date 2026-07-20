@@ -144,7 +144,7 @@ export const articles: Article[] = [
       metaDescription: 'Descubre cómo funciona AttaPoll, cuánto paga de verdad por encuesta, cómo evitar las descalificaciones, el truco del 10% de referidos y cómo cobrar por PayPal.',
       keywords: 'attapoll, attapoll opiniones, attapoll paga, encuestas remuneradas, ganar dinero con encuestas, attapoll cuánto se gana, cobrar attapoll paypal, apps de encuestas',
       excerpt: 'Te cuento la verdad sobre AttaPoll: cómo funciona, cuánto paga por encuesta, cómo evitar que te descalifiquen y los trucos para cobrar por PayPal lo antes posible.',
-      relatedArticleSlugs: ['honeygain-tutorial-cuanto-se-gana', '5-errores-que-impiden-ganar-dinero-online', 'ganar-dinero-solo-con-el-movil', 'clickworker-opiniones-vale-la-pena'],
+      relatedArticleSlugs: ['honeygain-tutorial-cuanto-se-gana', '5-errores-que-impiden-ganar-dinero-online', 'ganar-dinero-solo-con-el-movil', 'clickworker-opiniones-vale-la-pena', 'por-que-bloquean-tu-cuenta-al-retirar'],
       relatedAppSlugs: ['attapoll', 'swagbucks'],
       sections: [
         {
@@ -218,7 +218,7 @@ export const articles: Article[] = [
       metaDescription: 'Find out how AttaPoll works, how much it really pays per survey, how to avoid disqualifications, the 10% referral trick, and how to cash out via PayPal.',
       keywords: 'attapoll, attapoll review, does attapoll pay, paid surveys, earn money with surveys, attapoll how much you earn, cash out attapoll paypal, survey apps',
       excerpt: 'The truth about AttaPoll: how it works, how much it pays per survey, how to avoid getting disqualified, and the tricks to cash out via PayPal as soon as possible.',
-      relatedArticleSlugs: ['honeygain-tutorial-cuanto-se-gana', '5-errores-que-impiden-ganar-dinero-online', 'ganar-dinero-solo-con-el-movil', 'clickworker-opiniones-vale-la-pena'],
+      relatedArticleSlugs: ['honeygain-tutorial-cuanto-se-gana', '5-errores-que-impiden-ganar-dinero-online', 'ganar-dinero-solo-con-el-movil', 'clickworker-opiniones-vale-la-pena', 'por-que-bloquean-tu-cuenta-al-retirar'],
       relatedAppSlugs: ['attapoll', 'swagbucks'],
       sections: [
         {
@@ -300,7 +300,7 @@ export const articles: Article[] = [
       metaDescription: 'Los 5 errores más comunes al buscar ingresos extra por internet: expectativas irreales, influencers, IA, no diversificar y pagar por trabajar. Aprende a evitarlos.',
       keywords: 'ganar dinero por internet, microtrabajos online, errores ganar dinero online, ingresos extra internet, encuestas remuneradas, estafas ingresos online, ganar dinero desde casa',
       excerpt: 'Los cinco errores que cometen casi todos los principiantes al intentar ganar dinero por internet, y que les hacen tirar la toalla antes de cobrar su primer euro.',
-      relatedArticleSlugs: ['attapoll-como-funciona-y-cuanto-paga', 'honeygain-tutorial-cuanto-se-gana', 'gemsloot-opiniones-cofres-y-pagos', 'ganar-dinero-solo-con-el-movil', 'clickworker-opiniones-vale-la-pena'],
+      relatedArticleSlugs: ['attapoll-como-funciona-y-cuanto-paga', 'honeygain-tutorial-cuanto-se-gana', 'gemsloot-opiniones-cofres-y-pagos', 'ganar-dinero-solo-con-el-movil', 'clickworker-opiniones-vale-la-pena', 'por-que-bloquean-tu-cuenta-al-retirar'],
       relatedAppSlugs: ['attapoll', 'honeygain'],
       sections: [
         {
@@ -346,7 +346,7 @@ export const articles: Article[] = [
       metaDescription: 'The 5 most common mistakes when looking for extra income online: unrealistic expectations, influencers, AI, not diversifying, and paying to work. Learn to avoid them.',
       keywords: 'earn money online, online microtasks, mistakes earning money online, extra income internet, paid surveys, online income scams, make money from home',
       excerpt: 'The five mistakes almost every beginner makes when trying to earn money online, the ones that make them quit before cashing out their first dollar.',
-      relatedArticleSlugs: ['attapoll-como-funciona-y-cuanto-paga', 'honeygain-tutorial-cuanto-se-gana', 'gemsloot-opiniones-cofres-y-pagos', 'ganar-dinero-solo-con-el-movil', 'clickworker-opiniones-vale-la-pena'],
+      relatedArticleSlugs: ['attapoll-como-funciona-y-cuanto-paga', 'honeygain-tutorial-cuanto-se-gana', 'gemsloot-opiniones-cofres-y-pagos', 'ganar-dinero-solo-con-el-movil', 'clickworker-opiniones-vale-la-pena', 'por-que-bloquean-tu-cuenta-al-retirar'],
       relatedAppSlugs: ['attapoll', 'honeygain'],
       sections: [
         {
@@ -560,7 +560,7 @@ export const articles: Article[] = [
       metaDescription: 'Descubre 5 formas reales de ganar dinero solo con tu móvil, sin ordenador: encuestas, apps de juegos, encargos locales, redes sociales y negocios digitales. Todo desde la pantalla táctil.',
       keywords: 'ganar dinero con el móvil, ganar dinero desde el móvil, apps para ganar dinero, ganar dinero sin ordenador, encuestas desde el móvil, ganar dinero jugando en el móvil, ganar dinero android iphone',
       excerpt: 'Cinco formas reales y verificadas de ganar dinero solo con tu móvil, sin necesidad de ordenador: desde encuestas y juegos hasta encargos locales y creación de contenido.',
-      relatedArticleSlugs: ['5-errores-que-impiden-ganar-dinero-online', 'attapoll-como-funciona-y-cuanto-paga', 'gemsloot-opiniones-cofres-y-pagos', 'clickworker-opiniones-vale-la-pena'],
+      relatedArticleSlugs: ['5-errores-que-impiden-ganar-dinero-online', 'attapoll-como-funciona-y-cuanto-paga', 'gemsloot-opiniones-cofres-y-pagos', 'clickworker-opiniones-vale-la-pena', 'por-que-bloquean-tu-cuenta-al-retirar'],
       relatedAppSlugs: ['attapoll', 'freecash', 'fiverr'],
       sections: [
         {
@@ -606,7 +606,7 @@ export const articles: Article[] = [
       metaDescription: 'Discover 5 real ways to make money with only your phone, no computer needed: surveys, game apps, local gig apps, social media, and digital businesses. All from your touchscreen.',
       keywords: 'make money with your phone, earn money from your phone, apps to make money, make money without a computer, surveys on your phone, earn money playing mobile games, make money android iphone',
       excerpt: 'Five real, verified ways to make money with only your phone, no computer required: from surveys and games to local gigs and content creation.',
-      relatedArticleSlugs: ['5-errores-que-impiden-ganar-dinero-online', 'attapoll-como-funciona-y-cuanto-paga', 'gemsloot-opiniones-cofres-y-pagos', 'clickworker-opiniones-vale-la-pena'],
+      relatedArticleSlugs: ['5-errores-que-impiden-ganar-dinero-online', 'attapoll-como-funciona-y-cuanto-paga', 'gemsloot-opiniones-cofres-y-pagos', 'clickworker-opiniones-vale-la-pena', 'por-que-bloquean-tu-cuenta-al-retirar'],
       relatedAppSlugs: ['attapoll', 'freecash', 'fiverr'],
       sections: [
         {
@@ -757,6 +757,158 @@ export const articles: Article[] = [
           id: 'conclusion',
           heading: 'Conclusion: is Clickworker worth it?',
           content: 'Clickworker is a real and legitimate platform for earning money, but the amount of work available will depend heavily on your location. Overall it is quite easy to use and it has improved over the years: it remains a decent option for making something extra, but do not use it as your only source of income.\n\nIf you want to combine it with other options, I recommend taking a look at the <a href="/en/blog/ganar-dinero-solo-con-el-movil" class="text-emerald-600 dark:text-emerald-400 font-semibold hover:underline">ways to earn money from your phone</a> to diversify.\n\nAnd if you want to try it for yourself, you can <a href="https://www.clickworker.com/clickworker?customer=false&amp;utm_source=27688065&amp;utm_campaign=CW4CW&amp;utm_medium=email" target="_blank" rel="noopener noreferrer sponsored" class="text-emerald-600 dark:text-emerald-400 font-semibold hover:underline">sign up for Clickworker here</a>. Registration is completely free.',
+        },
+      ],
+    },
+  },
+  {
+    slug: 'por-que-bloquean-tu-cuenta-al-retirar',
+    category: 'guias',
+    publishedAt: '2026-07-20',
+    updatedAt: '2026-07-20',
+    readingTimeMinutes: 7,
+    youtubeId: 'SCc3peuF1_w',
+    es: {
+      title: '¿Te bloquean al retirar? La verdad de los baneos en páginas de encuestas',
+      metaTitle: 'Cuenta bloqueada en apps de encuestas: cómo evitarlo y recuperarla',
+      metaDescription: 'Por qué las plataformas de encuestas bloquean cuentas justo al retirar, qué son los falsos positivos y las 6 reglas para blindar tu perfil y no perder tus ganancias.',
+      keywords: 'baneo páginas de encuestas, cuenta bloqueada encuestas, bloqueo cuenta al retirar, falsos positivos vpn, evitar baneo plataformas, recuperar cuenta suspendida, encuestas remuneradas seguridad',
+      excerpt: 'Por qué las plataformas bloquean cuentas justo al solicitar el pago, cuándo es culpa tuya y cuándo es un falso positivo, y las 6 reglas para blindar tu perfil.',
+      relatedArticleSlugs: ['5-errores-que-impiden-ganar-dinero-online', 'attapoll-como-funciona-y-cuanto-paga', 'ganar-dinero-solo-con-el-movil'],
+      relatedAppSlugs: ['attapoll', 'clickworker'],
+      sections: [
+        {
+          id: 'el-patron-que-se-repite',
+          heading: 'El patrón que se repite en todos los foros',
+          content: 'Si buscas información en foros como Reddit sobre páginas de encuestas o plataformas que pagan por hacer tareas, te vas a encontrar rápidamente con un patrón que se repite constantemente: usuarios indignados que aseguran que, tras acumular un buen dinero y solicitar su retiro, la plataforma les bloqueó la cuenta de forma fulminante justo antes de recibir el pago.\n\nLlevo mucho tiempo analizando y probando cientos de estos sitios web, y es una queja que escucho todos los días. Así que vamos a contar con total honestidad qué pasa realmente detrás de escena, a derribar algunos mitos y a explicarte cómo blindar tu perfil para que no pierdas tus ganancias.',
+        },
+        {
+          id: 'motivos-legitimos',
+          heading: 'La realidad incómoda: la mayoría de bloqueos son legítimos',
+          content: 'Aunque en los portales de opinión parezca que todas estas páginas son estafas diseñadas para robarte el dinero, la verdad es que la mayor parte de los bloqueos ocurren por razones legítimas, es decir, por infracciones reales del usuario.\n\nEntre los motivos más comunes están:\n\n<strong>Usar una VPN</strong> para camuflar la ubicación y acceder a ofertas mejor pagadas de otros países.\n\n<strong>Crear cuentas secundarias</strong> tras haber sido limitado previamente.\n\n<strong>Repetir una misma oferta</strong> en diferentes plataformas para cobrarla varias veces.\n\nEstos sitios sufren intentos de fraude constantemente y sus sistemas de seguridad son sumamente estrictos. Si no se protegieran así, quebrarían en cuestión de días y nadie podría ganar dinero con ellos.\n\nAdemás, cuando alguien se queja en internet suele estar muy molesto y tiende a omitir la parte en la que cometió un error, ya sea por descuido o por no haber entendido las normas.',
+        },
+        {
+          id: 'falsos-positivos',
+          heading: 'Los falsos positivos: cuando el algoritmo se equivoca',
+          content: 'Por supuesto, esto no significa que el sistema sea perfecto. Existen los llamados <strong>falsos positivos</strong>: situaciones en las que los algoritmos automáticos de prevención de fraude se equivocan y castigan a usuarios completamente honestos. Es tremendamente frustrante, porque las reclamaciones suelen ser procesos lentos y opacos.\n\nHay comportamientos totalmente cotidianos que las máquinas pueden interpretar como sospechosos:\n\nQue <strong>dos personas compartan la misma red Wi-Fi</strong> en una casa.\n\nQue <strong>inicies sesión desde un dispositivo u ordenador distinto</strong> al habitual.\n\nQue esa semana hayas tenido más tiempo libre y <strong>tus ganancias hayan subido</strong> a un ritmo muy superior a la media.\n\nA mí me ha pasado varias veces a lo largo de los años: en algunas ocasiones el soporte técnico admitió el error y me devolvió el acceso, pero en otras no hubo nada que hacer y perdí todos los fondos acumulados.',
+        },
+        {
+          id: 'por-que-al-retirar',
+          heading: '¿Por qué el bloqueo llega justo al retirar el dinero?',
+          content: 'Es la pregunta más frecuente, y la explicación técnica es bastante sencilla: las plataformas ejecutan <strong>auditorías automáticas</strong>, y a veces revisiones manuales, en el instante exacto en que un usuario solicita su pago.\n\nSi cometiste alguna irregularidad semanas atrás, tu historial se revisa con lupa en ese control final y salta la alerta. Si tu perfil se ha mantenido limpio y transparente, el proceso será invisible y cobrarás sin problemas.\n\nLa rigurosidad de estos filtros también cambia según tu país de residencia, ya que las empresas vigilan mucho más los territorios que estadísticamente registran mayores tasas de trampas o uso de VPN.',
+        },
+        {
+          id: 'seis-reglas',
+          heading: 'Las 6 reglas para blindar tu cuenta',
+          content: 'Para evitar que pases por este trago amargo, hay seis reglas fundamentales que deberías aplicar desde el primer día en cualquier plataforma de <a href="/es/encuestas-remuneradas" class="text-emerald-600 dark:text-emerald-400 font-semibold hover:underline">encuestas remuneradas</a> o de tareas.',
+          subsections: [
+            {
+              heading: '1. Desactiva la VPN por completo',
+              content: 'Asegúrate de desactivar cualquier VPN antes de entrar a estas páginas, prestando especial atención a las herramientas que se ejecutan en segundo plano en el móvil y a las redes Wi-Fi públicas, que a veces enrutan tu tráfico sin que te des cuenta.',
+            },
+            {
+              heading: '2. Cobra en cuanto llegues al mínimo',
+              content: 'Retira tu dinero en cuanto alcances el límite mínimo, especialmente al principio. No acumules grandes saldos: las solicitudes pequeñas y frecuentes son más seguras y te sirven para comprobar que el sitio cumple.\n\nDesconfía por completo si una web te exige llegar a cifras desorbitadas como $100 o $300 para dejarte cobrar. Los portales legítimos suelen permitir retiros a partir de $5 o $20.',
+            },
+            {
+              heading: '3. Un solo perfil por hogar',
+              content: 'Por lo general solo se permite una cuenta por vivienda. Compartir la misma dirección IP familiar suele considerarse duplicidad de cuentas. Revisa bien las condiciones del sitio o, para ahorrar tiempo, pega el texto legal en una inteligencia artificial y pídele que busque las restricciones sobre miembros de la misma familia o el mismo domicilio.',
+            },
+            {
+              heading: '4. Mantén la consistencia al iniciar sesión',
+              content: 'Evita cambios drásticos de equipo o de ubicación. Y bajo ningún concepto abras tu cuenta si estás viajando al extranjero, a menos que avises previamente al soporte: te arriesgas a una expulsión inmediata.',
+            },
+            {
+              heading: '5. Haz capturas de pantalla',
+              content: 'Acostúmbrate a capturar las tareas o encuestas de mayor valor que completes. Serán tu mejor prueba en caso de disputa, y sin ellas tu reclamación es tu palabra contra la suya.',
+            },
+            {
+              heading: '6. Diversifica entre 5 y 7 plataformas',
+              content: 'No pongas todos los huevos en la misma cesta. Usando entre cinco y siete plataformas distintas a la vez, si sufres un problema en una de ellas tus ingresos no se congelan por completo, y además descubrirás cuáles te resultan más rentables.',
+            },
+          ],
+        },
+        {
+          id: 'que-hacer-si-te-bloquean',
+          heading: 'Qué hacer si te bloquean la cuenta por error',
+          content: 'Si a pesar de todo tu cuenta acaba suspendida, el protocolo es mantener la cabeza fría.\n\nEscribe de inmediato al soporte técnico con un mensaje <strong>calmado y educado</strong>, explicando tu caso y adjuntando las capturas que tengas. Esto es clave: si les envías un correo agresivo acusándolos de ladrones o estafadores, te ignorarán permanentemente. Si te comunicas con respeto y realmente fue un fallo del software, lo habitual es que te restauren el perfil en pocos días.\n\nSi tras varios intentos no te responden, puedes intentar llamar su atención dejando una reseña honesta en portales de opinión pública o acudiendo a mediadores de consumidores.\n\nY si la vía se agota y no logras recuperarla, no malgastes tu energía en el enfado. Asimila el fallo, si es que cometiste alguna falta, para no repetirlo en otro sitio, y deja tu advertencia en páginas de opinión externas.',
+        },
+        {
+          id: 'conclusion',
+          heading: 'Conclusión: prevenir es mucho más fácil que reclamar',
+          content: 'La mayoría de bloqueos no son una estafa de la plataforma, sino el resultado de saltarse unas normas que casi nadie se lee. Aplicando estas seis reglas desde el primer día reduces el riesgo casi a cero, y si algún día te toca un falso positivo, tendrás capturas y buenas formas para recuperar tu cuenta.\n\nSi has perdido una cuenta y quieres empezar de nuevo sobre seguro, lo inteligente es enfocarse en nuevas alternativas: aquí tienes nuestra <a href="/es" class="text-emerald-600 dark:text-emerald-400 font-semibold hover:underline">recopilación actualizada con las mejores plataformas verificadas</a> para seguir ganando online. Y si estás empezando, te vendrá bien repasar los <a href="/es/blog/5-errores-que-impiden-ganar-dinero-online" class="text-emerald-600 dark:text-emerald-400 font-semibold hover:underline">5 errores que impiden ganar dinero por internet</a>.',
+        },
+      ],
+    },
+    en: {
+      title: 'Blocked when withdrawing? The truth about bans on survey sites',
+      metaTitle: 'Account banned on survey apps: how to prevent it and get it back',
+      metaDescription: 'Why survey platforms block accounts right at withdrawal, what false positives are, and the 6 rules to protect your profile so you do not lose your earnings.',
+      keywords: 'survey site ban, account blocked surveys, account banned at withdrawal, vpn false positives, avoid platform ban, recover suspended account, paid surveys security',
+      excerpt: 'Why platforms block accounts right when you request payment, when it is your fault and when it is a false positive, and the 6 rules to protect your profile.',
+      relatedArticleSlugs: ['5-errores-que-impiden-ganar-dinero-online', 'attapoll-como-funciona-y-cuanto-paga', 'ganar-dinero-solo-con-el-movil'],
+      relatedAppSlugs: ['attapoll', 'clickworker'],
+      sections: [
+        {
+          id: 'the-recurring-pattern',
+          heading: 'The pattern that repeats across every forum',
+          content: 'If you look for information on forums like Reddit about survey sites or platforms that pay you to complete tasks, you will quickly run into a pattern that repeats constantly: outraged users claiming that, after building up a decent balance and requesting a withdrawal, the platform banned their account outright right before they got paid.\n\nI have spent a long time analyzing and testing hundreds of these websites, and it is a complaint I hear every single day. So let us be completely honest about what really happens behind the scenes, bust a few myths, and explain how to protect your profile so you do not lose your earnings.',
+        },
+        {
+          id: 'legitimate-reasons',
+          heading: 'The uncomfortable reality: most bans are legitimate',
+          content: 'Although review portals can make it seem like all these sites are scams designed to steal your money, the truth is that most bans happen for legitimate reasons, meaning actual rule violations by the user.\n\nAmong the most common causes are:\n\n<strong>Using a VPN</strong> to disguise your location and access better-paying offers from other countries.\n\n<strong>Creating secondary accounts</strong> after having been limited previously.\n\n<strong>Repeating the same offer</strong> across different platforms to get paid for it multiple times.\n\nThese sites face constant fraud attempts and their security systems are extremely strict. If they did not protect themselves this way, they would go under within days and nobody would be able to earn money on them.\n\nOn top of that, when someone complains online they are usually very upset and tend to leave out the part where they made a mistake, whether through carelessness or by not understanding the rules.',
+        },
+        {
+          id: 'false-positives',
+          heading: 'False positives: when the algorithm gets it wrong',
+          content: 'Of course, this does not mean the system is perfect. There are so-called <strong>false positives</strong>: situations where automated fraud-prevention algorithms get it wrong and punish completely honest users. It is enormously frustrating, because appeals tend to be slow and opaque processes.\n\nThere are perfectly ordinary behaviours that machines can read as suspicious:\n\n<strong>Two people sharing the same Wi-Fi network</strong> in one household.\n\n<strong>Logging in from a different device or computer</strong> than usual.\n\nHaving more free time that week and seeing <strong>your earnings rise</strong> at a much faster rate than average.\n\nIt has happened to me several times over the years: on some occasions support acknowledged the error and restored my access, but on others there was nothing to be done and I lost all the funds I had accumulated.',
+        },
+        {
+          id: 'why-at-withdrawal',
+          heading: 'Why does the ban always arrive right at withdrawal?',
+          content: 'It is the most frequently asked question, and the technical explanation is fairly simple: platforms run <strong>automated audits</strong>, and sometimes manual reviews, at the exact moment a user requests their payment.\n\nIf you committed some irregularity weeks earlier, your history gets examined closely during that final check and the alert is triggered. If your profile has stayed clean and transparent, the process is invisible and you get paid without issue.\n\nHow strict these filters are also varies by country of residence, since companies monitor much more closely those territories that statistically show higher rates of cheating or VPN use.',
+        },
+        {
+          id: 'six-rules',
+          heading: 'The 6 rules to protect your account',
+          content: 'To keep you from going through this ordeal, there are six fundamental rules you should apply from day one on any <a href="/en/paid-surveys" class="text-emerald-600 dark:text-emerald-400 font-semibold hover:underline">paid survey</a> or task platform.',
+          subsections: [
+            {
+              heading: '1. Turn your VPN completely off',
+              content: 'Make sure to disable any VPN before entering these sites, paying particular attention to tools running in the background on your phone and to public Wi-Fi networks, which sometimes route your traffic without you realizing.',
+            },
+            {
+              heading: '2. Cash out as soon as you hit the minimum',
+              content: 'Withdraw your money as soon as you reach the minimum threshold, especially at the beginning. Do not build up large balances: small, frequent requests are safer and let you confirm that the site actually pays.\n\nBe completely suspicious if a site demands you reach outrageous figures like $100 or $300 before letting you cash out. Legitimate portals usually allow withdrawals from $5 or $20.',
+            },
+            {
+              heading: '3. One profile per household',
+              content: 'Generally only one account per home is allowed. Sharing the same family IP address is usually treated as duplicate accounts. Read the site terms carefully or, to save time, paste the legal text into an AI and ask it to find the restrictions about members of the same family or the same address.',
+            },
+            {
+              heading: '4. Stay consistent when logging in',
+              content: 'Avoid drastic changes of device or location. And under no circumstances open your account while travelling abroad unless you notify support beforehand: you risk immediate removal.',
+            },
+            {
+              heading: '5. Take screenshots',
+              content: 'Get into the habit of capturing the highest-value tasks or surveys you complete. They will be your best evidence in the event of a dispute, and without them your appeal is just your word against theirs.',
+            },
+            {
+              heading: '6. Diversify across 5 to 7 platforms',
+              content: 'Do not put all your eggs in one basket. By using between five and seven different platforms at once, if you run into a problem on one of them your income does not freeze completely, and you will also discover which ones are most profitable for you.',
+            },
+          ],
+        },
+        {
+          id: 'what-to-do-if-banned',
+          heading: 'What to do if your account is banned by mistake',
+          content: 'If despite everything your account ends up suspended, the protocol is to keep a cool head.\n\nWrite to support immediately with a <strong>calm and polite</strong> message, explaining your case and attaching any screenshots you have. This is key: if you send an aggressive email accusing them of being thieves or scammers, they will ignore you permanently. If you communicate respectfully and it genuinely was a software error, they will usually restore your profile within a few days.\n\nIf after several attempts they do not reply, you can try to get their attention by leaving an honest review on public review portals or by going to consumer mediators.\n\nAnd if you exhaust every avenue and cannot recover it, do not waste your energy on anger. Take the lesson on board, if you did break a rule, so you do not repeat it elsewhere, and leave your warning on external review sites.',
+        },
+        {
+          id: 'conclusion',
+          heading: 'Conclusion: prevention is far easier than appealing',
+          content: 'Most bans are not a scam by the platform, but the result of breaking rules almost nobody bothers to read. Applying these six rules from day one reduces your risk to almost zero, and if a false positive ever does hit you, you will have screenshots and good manners on your side to get your account back.\n\nIf you have lost an account and want to start again on solid ground, the smart move is to focus on new alternatives: here is our <a href="/en" class="text-emerald-600 dark:text-emerald-400 font-semibold hover:underline">updated collection of the best verified platforms</a> to keep earning online. And if you are just starting out, it is worth reviewing the <a href="/en/blog/5-errores-que-impiden-ganar-dinero-online" class="text-emerald-600 dark:text-emerald-400 font-semibold hover:underline">5 mistakes that stop you from earning money online</a>.',
         },
       ],
     },
