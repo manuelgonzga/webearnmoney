@@ -300,7 +300,7 @@ export const articles: Article[] = [
       metaDescription: 'Los 5 errores más comunes al buscar ingresos extra por internet: expectativas irreales, influencers, IA, no diversificar y pagar por trabajar. Aprende a evitarlos.',
       keywords: 'ganar dinero por internet, microtrabajos online, errores ganar dinero online, ingresos extra internet, encuestas remuneradas, estafas ingresos online, ganar dinero desde casa',
       excerpt: 'Los cinco errores que cometen casi todos los principiantes al intentar ganar dinero por internet, y que les hacen tirar la toalla antes de cobrar su primer euro.',
-      relatedArticleSlugs: ['attapoll-como-funciona-y-cuanto-paga', 'honeygain-tutorial-cuanto-se-gana', 'gemsloot-opiniones-cofres-y-pagos', 'ganar-dinero-solo-con-el-movil', 'clickworker-opiniones-vale-la-pena', 'por-que-bloquean-tu-cuenta-al-retirar'],
+      relatedArticleSlugs: ['attapoll-como-funciona-y-cuanto-paga', 'honeygain-tutorial-cuanto-se-gana', 'gemsloot-opiniones-cofres-y-pagos', 'ganar-dinero-solo-con-el-movil', 'clickworker-opiniones-vale-la-pena', 'por-que-bloquean-tu-cuenta-al-retirar', 'sms-profit-opiniones-y-peligros'],
       relatedAppSlugs: ['attapoll', 'honeygain'],
       sections: [
         {
@@ -346,7 +346,7 @@ export const articles: Article[] = [
       metaDescription: 'The 5 most common mistakes when looking for extra income online: unrealistic expectations, influencers, AI, not diversifying, and paying to work. Learn to avoid them.',
       keywords: 'earn money online, online microtasks, mistakes earning money online, extra income internet, paid surveys, online income scams, make money from home',
       excerpt: 'The five mistakes almost every beginner makes when trying to earn money online, the ones that make them quit before cashing out their first dollar.',
-      relatedArticleSlugs: ['attapoll-como-funciona-y-cuanto-paga', 'honeygain-tutorial-cuanto-se-gana', 'gemsloot-opiniones-cofres-y-pagos', 'ganar-dinero-solo-con-el-movil', 'clickworker-opiniones-vale-la-pena', 'por-que-bloquean-tu-cuenta-al-retirar'],
+      relatedArticleSlugs: ['attapoll-como-funciona-y-cuanto-paga', 'honeygain-tutorial-cuanto-se-gana', 'gemsloot-opiniones-cofres-y-pagos', 'ganar-dinero-solo-con-el-movil', 'clickworker-opiniones-vale-la-pena', 'por-que-bloquean-tu-cuenta-al-retirar', 'sms-profit-opiniones-y-peligros'],
       relatedAppSlugs: ['attapoll', 'honeygain'],
       sections: [
         {
@@ -560,7 +560,7 @@ export const articles: Article[] = [
       metaDescription: 'Descubre 5 formas reales de ganar dinero solo con tu móvil, sin ordenador: encuestas, apps de juegos, encargos locales, redes sociales y negocios digitales. Todo desde la pantalla táctil.',
       keywords: 'ganar dinero con el móvil, ganar dinero desde el móvil, apps para ganar dinero, ganar dinero sin ordenador, encuestas desde el móvil, ganar dinero jugando en el móvil, ganar dinero android iphone',
       excerpt: 'Cinco formas reales y verificadas de ganar dinero solo con tu móvil, sin necesidad de ordenador: desde encuestas y juegos hasta encargos locales y creación de contenido.',
-      relatedArticleSlugs: ['5-errores-que-impiden-ganar-dinero-online', 'attapoll-como-funciona-y-cuanto-paga', 'gemsloot-opiniones-cofres-y-pagos', 'clickworker-opiniones-vale-la-pena', 'por-que-bloquean-tu-cuenta-al-retirar'],
+      relatedArticleSlugs: ['5-errores-que-impiden-ganar-dinero-online', 'attapoll-como-funciona-y-cuanto-paga', 'gemsloot-opiniones-cofres-y-pagos', 'clickworker-opiniones-vale-la-pena', 'por-que-bloquean-tu-cuenta-al-retirar', 'sms-profit-opiniones-y-peligros'],
       relatedAppSlugs: ['attapoll', 'freecash', 'fiverr'],
       sections: [
         {
@@ -606,7 +606,7 @@ export const articles: Article[] = [
       metaDescription: 'Discover 5 real ways to make money with only your phone, no computer needed: surveys, game apps, local gig apps, social media, and digital businesses. All from your touchscreen.',
       keywords: 'make money with your phone, earn money from your phone, apps to make money, make money without a computer, surveys on your phone, earn money playing mobile games, make money android iphone',
       excerpt: 'Five real, verified ways to make money with only your phone, no computer required: from surveys and games to local gigs and content creation.',
-      relatedArticleSlugs: ['5-errores-que-impiden-ganar-dinero-online', 'attapoll-como-funciona-y-cuanto-paga', 'gemsloot-opiniones-cofres-y-pagos', 'clickworker-opiniones-vale-la-pena', 'por-que-bloquean-tu-cuenta-al-retirar'],
+      relatedArticleSlugs: ['5-errores-que-impiden-ganar-dinero-online', 'attapoll-como-funciona-y-cuanto-paga', 'gemsloot-opiniones-cofres-y-pagos', 'clickworker-opiniones-vale-la-pena', 'por-que-bloquean-tu-cuenta-al-retirar', 'sms-profit-opiniones-y-peligros'],
       relatedAppSlugs: ['attapoll', 'freecash', 'fiverr'],
       sections: [
         {
@@ -774,7 +774,7 @@ export const articles: Article[] = [
       metaDescription: 'Por qué las plataformas de encuestas bloquean cuentas justo al retirar, qué son los falsos positivos y las 6 reglas para blindar tu perfil y no perder tus ganancias.',
       keywords: 'baneo páginas de encuestas, cuenta bloqueada encuestas, bloqueo cuenta al retirar, falsos positivos vpn, evitar baneo plataformas, recuperar cuenta suspendida, encuestas remuneradas seguridad',
       excerpt: 'Por qué las plataformas bloquean cuentas justo al solicitar el pago, cuándo es culpa tuya y cuándo es un falso positivo, y las 6 reglas para blindar tu perfil.',
-      relatedArticleSlugs: ['5-errores-que-impiden-ganar-dinero-online', 'attapoll-como-funciona-y-cuanto-paga', 'ganar-dinero-solo-con-el-movil'],
+      relatedArticleSlugs: ['5-errores-que-impiden-ganar-dinero-online', 'attapoll-como-funciona-y-cuanto-paga', 'ganar-dinero-solo-con-el-movil', 'sms-profit-opiniones-y-peligros'],
       relatedAppSlugs: ['attapoll', 'clickworker'],
       sections: [
         {
@@ -846,7 +846,7 @@ export const articles: Article[] = [
       metaDescription: 'Why survey platforms block accounts right at withdrawal, what false positives are, and the 6 rules to protect your profile so you do not lose your earnings.',
       keywords: 'survey site ban, account blocked surveys, account banned at withdrawal, vpn false positives, avoid platform ban, recover suspended account, paid surveys security',
       excerpt: 'Why platforms block accounts right when you request payment, when it is your fault and when it is a false positive, and the 6 rules to protect your profile.',
-      relatedArticleSlugs: ['5-errores-que-impiden-ganar-dinero-online', 'attapoll-como-funciona-y-cuanto-paga', 'ganar-dinero-solo-con-el-movil'],
+      relatedArticleSlugs: ['5-errores-que-impiden-ganar-dinero-online', 'attapoll-como-funciona-y-cuanto-paga', 'ganar-dinero-solo-con-el-movil', 'sms-profit-opiniones-y-peligros'],
       relatedAppSlugs: ['attapoll', 'clickworker'],
       sections: [
         {
@@ -909,6 +909,106 @@ export const articles: Article[] = [
           id: 'conclusion',
           heading: 'Conclusion: prevention is far easier than appealing',
           content: 'Most bans are not a scam by the platform, but the result of breaking rules almost nobody bothers to read. Applying these six rules from day one reduces your risk to almost zero, and if a false positive ever does hit you, you will have screenshots and good manners on your side to get your account back.\n\nIf you have lost an account and want to start again on solid ground, the smart move is to focus on new alternatives: here is our <a href="/en" class="text-emerald-600 dark:text-emerald-400 font-semibold hover:underline">updated collection of the best verified platforms</a> to keep earning online. And if you are just starting out, it is worth reviewing the <a href="/en/blog/5-errores-que-impiden-ganar-dinero-online" class="text-emerald-600 dark:text-emerald-400 font-semibold hover:underline">5 mistakes that stop you from earning money online</a>.',
+        },
+      ],
+    },
+  },
+  {
+    slug: 'sms-profit-opiniones-y-peligros',
+    category: 'guias',
+    publishedAt: '2026-07-21',
+    updatedAt: '2026-07-21',
+    readingTimeMinutes: 6,
+    youtubeId: '1N38nOezPy0',
+    es: {
+      title: 'SMS Profit: NO la instales sin ver esto (el peligro que nadie te cuenta)',
+      metaTitle: 'SMS Profit opiniones 2026: ¿paga de verdad y es segura?',
+      metaDescription: 'Análisis honesto de SMS Profit: cuánto paga realmente por SMS, por qué tardarías meses en llegar al mínimo de retiro y los riesgos del APK fuera de Google Play.',
+      keywords: 'sms profit, sms profit opiniones, sms profit paga, sms profit es segura, ganar dinero recibiendo sms, apk peligroso, apps falsas para ganar dinero, permisos sms riesgo',
+      excerpt: 'La verdad sobre SMS Profit: cuánto paga de verdad, cuánto tardarías en cobrar y por qué los permisos de SMS y el APK fuera de Google Play son un riesgo serio.',
+      relatedArticleSlugs: ['por-que-bloquean-tu-cuenta-al-retirar', '5-errores-que-impiden-ganar-dinero-online', 'ganar-dinero-solo-con-el-movil'],
+      relatedAppSlugs: ['attapoll', 'honeygain'],
+      sections: [
+        {
+          id: 'que-promete-sms-profit',
+          heading: 'Qué promete SMS Profit y cómo dice que funciona',
+          content: '¿Te imaginas ganar dinero en automático, sin mover un solo dedo, solo por recibir mensajes de texto en tu móvil? Suena al negocio perfecto: instalas una app, la dejas corriendo y a cobrar. Eso es exactamente lo que promete SMS Profit.\n\nLa teoría que te venden es sencilla: te descargas una aplicación para Android, la dejas funcionando en segundo plano y esperas a que te lleguen los mensajes. Según explican en su web, trabajan con operadores de telefonía que necesitan hacer <strong>pruebas de ruta internacional</strong>, es decir, verificar si los SMS que se mandan de un país a otro llegan correctamente.\n\nY aquí hay que ser justos: las pruebas de ruta son una práctica real y legítima en el mundo de las telecomunicaciones. Existen empresas serias que se dedican a ello.\n\nEl gran problema de SMS Profit es <strong>la falta de transparencia</strong>: no hay ni una sola prueba pública, ni auditorías independientes, ni nombres de clientes reales que demuestren que de verdad están usando tu teléfono para eso. Desde el minuto uno ya toca desconfiar.',
+        },
+        {
+          id: 'cuanto-paga',
+          heading: 'Cuánto paga realmente: hagamos las cuentas',
+          content: 'Supongamos que la transparencia te da igual y solo quieres el dinero. ¿Cuánto te van a pagar? La increíble cantidad de <strong>dos céntimos de dólar por cada mensaje recibido</strong>.\n\nPero lo peor viene ahora: la propia aplicación avisa en sus preguntas frecuentes de que lo normal es recibir, con suerte, <strong>un mensaje al día</strong>.\n\nHagamos la cuenta rápida: ganando dos céntimos al día, para llegar al mínimo de retiro, que son 15 dólares, vas a tardar <strong>meses</strong>. Meses enteros con una aplicación consumiendo la batería de tu móvil y gastando datos en segundo plano, por 15 dólares.\n\nY ojo con un detalle que casi nadie menciona: revisa muy bien las condiciones de tu operador, porque en algunos países o planes de telefonía <strong>recibir ciertos SMS internacionales tiene coste</strong>. Podrías terminar perdiendo dinero en lugar de ganarlo.',
+        },
+        {
+          id: 'riesgos-de-seguridad',
+          heading: 'Los riesgos de seguridad: aquí es donde la cosa se pone fea',
+          content: 'Si ganar una miseria después de meses de espera no te parece motivo suficiente para pasar de ella, hablemos de los peligros reales para tu seguridad. Son dos, y son gordos.',
+          subsections: [
+            {
+              heading: 'No está en Google Play',
+              content: 'Tienes que bajarte un archivo APK desde su sitio web e instalarlo manualmente. Esto significa que la aplicación <strong>no ha pasado ningún filtro de control de seguridad de Google</strong>.\n\nDicho de otra forma: estás metiendo a un desconocido en tu casa sin revisarlo. Google Play no es infalible, pero al menos analiza las apps en busca de malware y comportamientos abusivos. Un APK descargado directamente de una web se salta ese control por completo.',
+            },
+            {
+              heading: 'El peligro de los permisos de SMS',
+              content: 'Al instalarla, para que funcione, le tienes que dar permiso explícito para <strong>recibir y leer todos tus SMS</strong>. Párate a pensar en lo que eso significa.\n\nCuando entras en la app de tu banco, en tu correo o en tus redes sociales y te mandan un código de verificación en dos pasos por SMS, esta aplicación tiene <strong>el poder técnico de leerlo</strong>.\n\nEllos aseguran que solo leen sus propios mensajes de prueba. Pero al tratarse de un APK fuera de los canales oficiales, sin auditorías ni transparencia, te estás jugando el acceso a tus contraseñas y a tus cuentas bancarias confiando únicamente en su palabra. El riesgo es altísimo para el beneficio que ofrece.',
+            },
+          ],
+        },
+        {
+          id: 'alternativas-seguras',
+          heading: 'Alternativas seguras para ganar dinero con el móvil',
+          content: 'Entiendo perfectamente que estés buscando formas de generar un ingreso extra desde casa: a todos nos viene de lujo algo más de dinero al mes. Pero no merece la pena arriesgar tu seguridad por unos céntimos.\n\nLa buena noticia es que <strong>sí existen opciones legítimas</strong> que hacen algo parecido sin ponerte en riesgo. Por ejemplo, las plataformas de <a href="/es/encuestas-remuneradas" class="text-emerald-600 dark:text-emerald-400 font-semibold hover:underline">encuestas remuneradas</a> con app oficial en Google Play, o las de <a href="/es/ingresos-pasivos-internet" class="text-emerald-600 dark:text-emerald-400 font-semibold hover:underline">ingresos pasivos</a> que comparten ancho de banda sin pedirte acceso a tus mensajes.\n\nSi quieres ver el panorama completo, te vendrá bien el repaso a las <a href="/es/blog/ganar-dinero-solo-con-el-movil" class="text-emerald-600 dark:text-emerald-400 font-semibold hover:underline">formas reales de ganar dinero solo con el móvil</a>.',
+        },
+        {
+          id: 'conclusion',
+          heading: 'Conclusión: huye de aplicaciones como SMS Profit',
+          content: 'En resumen: el riesgo de privacidad es tremendo y la recompensa es ridícula. Dos céntimos al día no compensan darle a una app sin auditar acceso a los SMS donde recibes los códigos de tu banco.\n\nLa regla es simple y te sirve para cualquier app parecida que te encuentres: <strong>si no está en la tienda oficial y te pide permisos que no necesita para lo que dice hacer, no la instales</strong>. Y si además promete dinero automático sin esfuerzo, ya son dos señales de alarma.\n\nSi buscas métodos 100% legítimos y seguros, aquí tienes nuestro <a href="/es" class="text-emerald-600 dark:text-emerald-400 font-semibold hover:underline">directorio completo y gratuito de plataformas verificadas</a>, sin instalar APKs raros ni poner en riesgo tus cuentas bancarias. Y para no caer en trampas parecidas, échale un ojo a los <a href="/es/blog/5-errores-que-impiden-ganar-dinero-online" class="text-emerald-600 dark:text-emerald-400 font-semibold hover:underline">5 errores que impiden ganar dinero por internet</a>.',
+        },
+      ],
+    },
+    en: {
+      title: 'SMS Profit: do NOT install it before reading this (the danger nobody mentions)',
+      metaTitle: 'SMS Profit review 2026: does it really pay and is it safe?',
+      metaDescription: 'An honest SMS Profit review: how much it actually pays per SMS, why it would take months to reach the withdrawal minimum, and the risks of an APK outside Google Play.',
+      keywords: 'sms profit, sms profit review, does sms profit pay, is sms profit safe, earn money receiving sms, dangerous apk, fake money making apps, sms permissions risk',
+      excerpt: 'The truth about SMS Profit: how much it really pays, how long you would wait to cash out, and why the SMS permissions and the APK outside Google Play are a serious risk.',
+      relatedArticleSlugs: ['por-que-bloquean-tu-cuenta-al-retirar', '5-errores-que-impiden-ganar-dinero-online', 'ganar-dinero-solo-con-el-movil'],
+      relatedAppSlugs: ['attapoll', 'honeygain'],
+      sections: [
+        {
+          id: 'what-sms-profit-promises',
+          heading: 'What SMS Profit promises and how it claims to work',
+          content: 'Can you imagine earning money automatically, without lifting a finger, just for receiving text messages on your phone? It sounds like the perfect business: you install an app, leave it running, and get paid. That is exactly what SMS Profit promises.\n\nThe theory they sell you is simple: you download an Android application, leave it running in the background, and wait for messages to arrive. According to their website, they work with telecom operators who need to run <strong>international route tests</strong>, meaning verifying whether SMS messages sent from one country to another arrive correctly.\n\nAnd to be fair: route testing is a real and legitimate practice in the telecommunications world. There are serious companies that do exactly this.\n\nThe big problem with SMS Profit is <strong>the lack of transparency</strong>: there is not a single piece of public evidence, no independent audits, and no real client names proving they are genuinely using your phone for that. From minute one, there is reason to be suspicious.',
+        },
+        {
+          id: 'how-much-it-pays',
+          heading: 'How much it really pays: let us do the maths',
+          content: 'Let us say transparency does not bother you and you only care about the money. How much will they pay you? The incredible sum of <strong>two cents per message received</strong>.\n\nBut here comes the worst part: the app itself warns in its FAQ that the norm is to receive, if you are lucky, <strong>one message per day</strong>.\n\nLet us do the quick maths: earning two cents a day, reaching the withdrawal minimum of 15 dollars would take you <strong>months</strong>. Entire months with an app draining your phone battery and using data in the background, for 15 dollars.\n\nAnd watch out for a detail almost nobody mentions: check your carrier terms carefully, because in some countries or phone plans <strong>receiving certain international SMS messages costs money</strong>. You could end up losing money instead of earning it.',
+        },
+        {
+          id: 'security-risks',
+          heading: 'The security risks: this is where it gets ugly',
+          content: 'If earning next to nothing after months of waiting is not reason enough to skip it, let us talk about the real dangers to your security. There are two, and they are serious.',
+          subsections: [
+            {
+              heading: 'It is not on Google Play',
+              content: 'You have to download an APK file from their website and install it manually. This means the application <strong>has not passed any of Google security checks</strong>.\n\nPut another way: you are letting a stranger into your house without checking them first. Google Play is not infallible, but at least it scans apps for malware and abusive behaviour. An APK downloaded straight from a website skips that control entirely.',
+            },
+            {
+              heading: 'The danger of SMS permissions',
+              content: 'When you install it, for it to work, you have to give it explicit permission to <strong>receive and read all of your SMS messages</strong>. Stop and think about what that means.\n\nWhen you log into your banking app, your email, or your social media and they send you a two-factor verification code by SMS, this application has <strong>the technical power to read it</strong>.\n\nThey claim they only read their own test messages. But since this is an APK outside official channels, with no audits and no transparency, you are gambling access to your passwords and bank accounts purely on their word. The risk is enormous for the reward on offer.',
+            },
+          ],
+        },
+        {
+          id: 'safe-alternatives',
+          heading: 'Safe alternatives for earning money on your phone',
+          content: 'I completely understand that you are looking for ways to generate extra income from home: a bit more money each month suits all of us. But it is not worth risking your security for a few cents.\n\nThe good news is that <strong>legitimate options do exist</strong> that do something similar without putting you at risk. For example, <a href="/en/paid-surveys" class="text-emerald-600 dark:text-emerald-400 font-semibold hover:underline">paid survey</a> platforms with an official app on Google Play, or <a href="/en/passive-internet-income" class="text-emerald-600 dark:text-emerald-400 font-semibold hover:underline">passive income</a> apps that share bandwidth without asking for access to your messages.\n\nIf you want the full picture, you will find it useful to review the <a href="/en/blog/ganar-dinero-solo-con-el-movil" class="text-emerald-600 dark:text-emerald-400 font-semibold hover:underline">real ways to earn money with only your phone</a>.',
+        },
+        {
+          id: 'conclusion',
+          heading: 'Conclusion: stay away from apps like SMS Profit',
+          content: 'In summary: the privacy risk is enormous and the reward is ridiculous. Two cents a day does not justify giving an unaudited app access to the SMS messages where your bank codes arrive.\n\nThe rule is simple and works for any similar app you come across: <strong>if it is not on the official store and it asks for permissions it does not need for what it claims to do, do not install it</strong>. And if it also promises automatic money with no effort, that is two red flags already.\n\nIf you are looking for 100% legitimate and safe methods, here is our <a href="/en" class="text-emerald-600 dark:text-emerald-400 font-semibold hover:underline">complete free directory of verified platforms</a>, with no strange APKs to install and no risk to your bank accounts. And to avoid falling into similar traps, take a look at the <a href="/en/blog/5-errores-que-impiden-ganar-dinero-online" class="text-emerald-600 dark:text-emerald-400 font-semibold hover:underline">5 mistakes that stop you from earning money online</a>.',
         },
       ],
     },
