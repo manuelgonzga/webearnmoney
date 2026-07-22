@@ -126,11 +126,13 @@
         },
         "prolific": {
             "description": "La plataforma favorita de la comunidad científica para reclutar participantes. Estudios académicos reales de universidades de todo el mundo, bien explicados y con pago garantizado. La media ronda los $8 y $12 por hora de estudio activo.",
-            "bonus": "acceso directo y seguro a la plataforma."
+            "bonus": "acceso directo y seguro a la plataforma.",
+            "monthlyEarnings": "$40–$150/mes"
         },
         "respondent": {
             "description": "Entrevistas y estudios de mercado de alta calidad realizados por empresas y marcas reales. Algunas sesiones de 60 minutos pagan hasta $200. Necesitas un perfil completo y profesional para acceder a los proyectos mejor pagados.",
-            "bonus": "un bono adicional tras completar con éxito tus primeros estudios."
+            "bonus": "un bono adicional tras completar con éxito tus primeros estudios.",
+            "monthlyEarnings": "$50–$300/mes"
         },
         "outlier": {
             "description": "Evalúa y entrena modelos de IA para empresas como Google, Meta u OpenAI. Requiere habilidades concretas como redacción, programación o razonamiento lógico, pero la remuneración por hora es bastante superior a cualquier encuesta convencional.",

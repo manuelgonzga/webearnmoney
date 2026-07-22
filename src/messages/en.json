@@ -126,11 +126,13 @@
         },
         "prolific": {
             "description": "The go-to platform for academic research teams looking for participants. Studies come from real universities worldwide, are clearly explained, and payment is always guaranteed. Average pay runs between $8 and $12 per active hour.",
-            "bonus": "direct and secure access to the platform."
+            "bonus": "direct and secure access to the platform.",
+            "monthlyEarnings": "$40–$150/mo"
         },
         "respondent": {
             "description": "High-quality market research interviews and studies run by real companies and brands. Some 60-minute sessions pay up to $200. You will need a complete professional profile to land the highest-paying projects.",
-            "bonus": "a bonus after successfully completing your first studies."
+            "bonus": "a bonus after successfully completing your first studies.",
+            "monthlyEarnings": "$50–$300/mo"
         },
         "outlier": {
             "description": "Help train AI models for companies like Google, Meta, and OpenAI. You need real skills such as writing, coding, or logical reasoning, but the hourly rate is significantly higher than any standard survey platform.",

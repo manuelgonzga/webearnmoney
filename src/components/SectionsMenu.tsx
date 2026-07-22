@@ -18,7 +18,7 @@ function MenuIcon() {
   );
 }
 
-// Index 0 = Blog, Index 1 = FAQ, then categories in order: surveys, gaming, bandwidth, microtasks, cashback, freelance, fintech, webTesting
+// Index 0 = Blog, Index 1 = FAQ, then categories in order: surveys, research, gaming, bandwidth, microtasks, cashback, freelance, fintech, webTesting
 const ICONS: JSX.Element[] = [
   // Blog
   <svg key="blog" xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24"
@@ -40,6 +40,11 @@ const ICONS: JSX.Element[] = [
   <svg key="surveys" xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24"
     fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round">
     <path d="M9 11l3 3L22 4" /><path d="M21 12v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11" />
+  </svg>,
+  // Estudios de investigación
+  <svg key="research" xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24"
+    fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round">
+    <path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z" /><path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z" />
   </svg>,
   // Gaming
   <svg key="gaming" xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24"
