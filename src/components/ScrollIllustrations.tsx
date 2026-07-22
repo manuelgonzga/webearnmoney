@@ -302,17 +302,20 @@ const SPOTS: Spot[] = [
   { Art: CoinStack, top: '55vh', side: 'left', offset: '2.5%', rotate: -8 },
   { Art: Sparkle, top: '95vh', side: 'right', offset: '9%', rotate: 12, width: 22 },
   { Art: WomanBack, top: '145vh', side: 'left', offset: '3%', rotate: -4 },
-  { Art: PiggyBank, top: '245vh', side: 'right', offset: '2%', rotate: -5 },
-  { Art: GuyWallet, top: '345vh', side: 'left', offset: '2.5%', rotate: -5 },
-  { Art: Sparkle, top: '400vh', side: 'right', offset: '8%', rotate: 20, width: 24 },
-  { Art: MoneyPlant, top: '445vh', side: 'right', offset: '3%', rotate: 4 },
-  { Art: PhoneGirl, top: '545vh', side: 'left', offset: '3%', rotate: 4 },
-  { Art: Trophy, top: '645vh', side: 'right', offset: '3.5%', rotate: 5 },
-  { Art: CoinLifter, top: '745vh', side: 'left', offset: '2.5%', rotate: 4 },
-  { Art: EnvelopeCash, top: '845vh', side: 'right', offset: '2.5%', rotate: -6 },
-  { Art: ChartUp, top: '945vh', side: 'left', offset: '2.5%', rotate: 3 },
-  { Art: Wallet, top: '1045vh', side: 'right', offset: '2.5%', rotate: 4 },
-  { Art: PhoneCash, top: '1145vh', side: 'left', offset: '3%', rotate: 6 },
+  // Everything below sits after the inserted "research" section, so each spot is
+  // shifted +100vh (~one section) to stay in the gaps between the flowing
+  // SectionDoodle art instead of colliding with it.
+  { Art: PiggyBank, top: '345vh', side: 'right', offset: '2%', rotate: -5 },
+  { Art: GuyWallet, top: '445vh', side: 'left', offset: '2.5%', rotate: -5 },
+  { Art: Sparkle, top: '500vh', side: 'right', offset: '8%', rotate: 20, width: 24 },
+  { Art: MoneyPlant, top: '545vh', side: 'right', offset: '3%', rotate: 4 },
+  { Art: PhoneGirl, top: '645vh', side: 'left', offset: '3%', rotate: 4 },
+  { Art: Trophy, top: '745vh', side: 'right', offset: '3.5%', rotate: 5 },
+  { Art: CoinLifter, top: '845vh', side: 'left', offset: '2.5%', rotate: 4 },
+  { Art: EnvelopeCash, top: '945vh', side: 'right', offset: '2.5%', rotate: -6 },
+  { Art: ChartUp, top: '1045vh', side: 'left', offset: '2.5%', rotate: 3 },
+  { Art: Wallet, top: '1145vh', side: 'right', offset: '2.5%', rotate: 4 },
+  { Art: PhoneCash, top: '1245vh', side: 'left', offset: '3%', rotate: 6 },
 ];
 
 export function ScrollIllustrations() {

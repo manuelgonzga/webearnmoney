@@ -36,6 +36,29 @@ function SurveyBoard() {
   );
 }
 
+function StudyBook() {
+  return (
+    <svg width="106" viewBox="0 0 115 100" aria-hidden="true">
+      {/* open book pages */}
+      <path d="M57 26 C46 18 28 16 14 20 L14 82 C28 78 46 80 57 88 Z" fill="#ECFDF5" stroke="#A7F3D0" strokeWidth="2.5" />
+      <path d="M57 26 C68 18 86 16 100 20 L100 82 C86 78 68 80 57 88 Z" fill="#fff" stroke="#A7F3D0" strokeWidth="2.5" />
+      <path d="M57 26 L57 88" stroke="#0B8A62" strokeWidth="3" strokeLinecap="round" />
+      {/* text lines on left page */}
+      <rect x="22" y="34" width="26" height="4" rx="2" fill="#34D399" />
+      <rect x="22" y="44" width="26" height="4" rx="2" fill="#CBD5E1" />
+      <rect x="22" y="54" width="20" height="4" rx="2" fill="#CBD5E1" />
+      {/* mini bar chart on right page */}
+      <rect x="66" y="52" width="6" height="14" rx="1.5" fill="#34D399" />
+      <rect x="76" y="44" width="6" height="22" rx="1.5" fill="#10B981" />
+      <rect x="86" y="36" width="6" height="30" rx="1.5" fill="#0B8A62" />
+      {/* coin above */}
+      <circle cx="88" cy="14" r="10" fill="#E8A820" />
+      <circle cx="88" cy="14" r="8" fill="#FFC93D" />
+      <text x="88" y="18" textAnchor="middle" fontSize="9" fontWeight="800" fill="#B97E10" fontFamily="system-ui, sans-serif">€</text>
+    </svg>
+  );
+}
+
 function GamePad() {
   return (
     <svg width="110" viewBox="0 0 120 90" aria-hidden="true">
@@ -210,6 +233,28 @@ function RatingBubble() {
   );
 }
 
+function InterviewCall() {
+  return (
+    <svg width="106" viewBox="0 0 115 95" aria-hidden="true">
+      {/* video window */}
+      <rect x="10" y="10" width="86" height="60" rx="10" fill="#4F6BD8" />
+      <rect x="17" y="17" width="72" height="46" rx="6" fill="#ECFDF5" />
+      {/* person on call */}
+      <circle cx="53" cy="37" r="10" fill="#6D84E0" />
+      <path d="M37 58 C37 47 69 47 69 58 Z" fill="#6D84E0" />
+      {/* rec dot */}
+      <circle cx="81" cy="25" r="3.5" fill="#D9463E" />
+      {/* stand */}
+      <rect x="47" y="70" width="12" height="10" fill="#374151" />
+      <rect x="32" y="80" width="42" height="6" rx="3" fill="#1F2937" />
+      {/* coin */}
+      <circle cx="93" cy="66" r="9" fill="#E8A820" />
+      <circle cx="93" cy="66" r="7" fill="#FFC93D" />
+      <text x="93" y="70" textAnchor="middle" fontSize="8" fontWeight="800" fill="#B97E10" fontFamily="system-ui, sans-serif">€</text>
+    </svg>
+  );
+}
+
 function Gem() {
   return (
     <svg width="92" viewBox="0 0 100 95" aria-hidden="true">
@@ -338,6 +383,7 @@ function DartTarget() {
 
 const ART_BY_CATEGORY: Record<string, () => React.ReactNode> = {
   surveys: SurveyBoard,
+  research: StudyBook,
   gaming: GamePad,
   bandwidth: WifiRouter,
   microtasks: TaskPuzzle,
@@ -349,6 +395,7 @@ const ART_BY_CATEGORY: Record<string, () => React.ReactNode> = {
 
 const SECOND_ART_BY_CATEGORY: Record<string, () => React.ReactNode> = {
   surveys: RatingBubble,
+  research: InterviewCall,
   gaming: Gem,
   bandwidth: CloudSync,
   microtasks: ClickButton,
@@ -368,7 +415,7 @@ export function SectionDoodle({ categoryId, index = 0 }: { categoryId: string; i
   return (
     <>
       <div
-        className={`pointer-events-none absolute top-16 hidden xl:block
+        className={`pointer-events-none absolute top-24 hidden xl:block
           opacity-[0.85] dark:opacity-[0.38]
           ${side === 'right' ? '-right-32 2xl:-right-40' : '-left-32 2xl:-left-40'}`}
         style={{ transform: `rotate(${side === 'right' ? 5 : -5}deg)` }}
@@ -378,7 +425,7 @@ export function SectionDoodle({ categoryId, index = 0 }: { categoryId: string; i
       </div>
       {SecondArt && (
         <div
-          className={`pointer-events-none absolute top-[58%] hidden xl:block
+          className={`pointer-events-none absolute bottom-24 hidden xl:block
             opacity-[0.85] dark:opacity-[0.38]
             ${otherSide === 'right' ? '-right-32 2xl:-right-40' : '-left-32 2xl:-left-40'}`}
           style={{ transform: `rotate(${otherSide === 'right' ? -4 : 4}deg)` }}
