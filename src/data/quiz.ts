@@ -1,6 +1,7 @@
 export type QuizCategory =
   | 'passive'
   | 'surveys'
+  | 'research'
   | 'gaming'
   | 'microtasks'
   | 'cashback'
@@ -56,7 +57,7 @@ export const quizQuestions: QuizQuestion[] = [
           es: 'Trabajar de verdad en ello si la recompensa es buena',
           en: 'Really working at it if the reward is good enough',
         },
-        scores: { freelance: 7, microtasks: 5 },
+        scores: { freelance: 7, microtasks: 5, research: 4 },
       },
     ],
   },
@@ -112,7 +113,7 @@ export const quizQuestions: QuizQuestion[] = [
           es: 'Un ordenador o portátil que está encendido muchas horas al día',
           en: 'A computer or laptop that is on for many hours a day',
         },
-        scores: { passive: 6, microtasks: 3, webTesting: 3, freelance: 2 },
+        scores: { passive: 6, microtasks: 3, webTesting: 3, freelance: 2, research: 3 },
       },
       {
         id: 'mobile',
@@ -184,7 +185,7 @@ export const quizQuestions: QuizQuestion[] = [
           es: 'Sí: diseño, programación, redacción, marketing, vídeo u otras',
           en: 'Yes: design, coding, writing, marketing, video, or similar',
         },
-        scores: { freelance: 9, microtasks: 3 },
+        scores: { freelance: 9, microtasks: 3, research: 5 },
       },
       {
         id: 'partial',
@@ -228,7 +229,7 @@ export const quizQuestions: QuizQuestion[] = [
           es: 'Un complemento real: entre 50€ y 200€ al mes',
           en: 'A real supplement: between €50 and €200 a month',
         },
-        scores: { microtasks: 5, webTesting: 4, passive: 3, surveys: 2 },
+        scores: { microtasks: 5, webTesting: 4, passive: 3, surveys: 2, research: 4 },
       },
       {
         id: 'serious',
@@ -236,7 +237,7 @@ export const quizQuestions: QuizQuestion[] = [
           es: 'Ingresos serios: más de 200€, estoy dispuesto a trabajarlo',
           en: 'Serious income: over €200, I am willing to work for it',
         },
-        scores: { freelance: 8, microtasks: 3 },
+        scores: { freelance: 8, microtasks: 3, research: 4 },
       },
     ],
   },
@@ -266,6 +267,17 @@ export const appPool: Record<QuizCategory, RecommendedApp> = {
       en: 'The top-rated survey app. Fast PayPal payouts, no high minimum, and no requirements whatsoever.',
     },
     platforms: ['mobile'],
+  },
+  research: {
+    slug: 'respondent',
+    name: 'Respondent',
+    domain: 'respondent.io',
+    url: 'https://app.respondent.io/r/manuelgonzalezgamito-09234ed27465',
+    reason: {
+      es: 'Entrevistas y estudios de empresas reales que pagan hasta $200 por sesión. El mejor pago por hora de todo el sector.',
+      en: 'Interviews and studies from real companies paying up to $200 per session. The best hourly rate in the sector.',
+    },
+    platforms: ['mobile', 'desktop'],
   },
   gaming: {
     slug: 'gemsloot',
@@ -348,7 +360,7 @@ export const appPool: Record<QuizCategory, RecommendedApp> = {
 
 export function getRecommendations(answers: Record<string, string[]>, isMobile: boolean = true): RecommendedApp[] {
   const scores: ScoreMap = {
-    passive: 0, surveys: 0, gaming: 0, microtasks: 0,
+    passive: 0, surveys: 0, research: 0, gaming: 0, microtasks: 0,
     cashback: 0, freelance: 0, fintech: 0, webTesting: 0,
   };
 
