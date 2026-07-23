@@ -144,7 +144,7 @@ export const articles: Article[] = [
       metaDescription: 'Descubre cómo funciona AttaPoll, cuánto paga de verdad por encuesta, cómo evitar las descalificaciones, el truco del 10% de referidos y cómo cobrar por PayPal.',
       keywords: 'attapoll, attapoll opiniones, attapoll paga, encuestas remuneradas, ganar dinero con encuestas, attapoll cuánto se gana, cobrar attapoll paypal, apps de encuestas',
       excerpt: 'Te cuento la verdad sobre AttaPoll: cómo funciona, cuánto paga por encuesta, cómo evitar que te descalifiquen y los trucos para cobrar por PayPal lo antes posible.',
-      relatedArticleSlugs: ['honeygain-tutorial-cuanto-se-gana', '5-errores-que-impiden-ganar-dinero-online', 'ganar-dinero-solo-con-el-movil', 'clickworker-opiniones-vale-la-pena', 'por-que-bloquean-tu-cuenta-al-retirar'],
+      relatedArticleSlugs: ['honeygain-tutorial-cuanto-se-gana', '5-errores-que-impiden-ganar-dinero-online', 'ganar-dinero-solo-con-el-movil', 'clickworker-opiniones-vale-la-pena', 'por-que-bloquean-tu-cuenta-al-retirar', 'prolific-opiniones-y-trucos'],
       relatedAppSlugs: ['attapoll', 'swagbucks'],
       sections: [
         {
@@ -218,7 +218,7 @@ export const articles: Article[] = [
       metaDescription: 'Find out how AttaPoll works, how much it really pays per survey, how to avoid disqualifications, the 10% referral trick, and how to cash out via PayPal.',
       keywords: 'attapoll, attapoll review, does attapoll pay, paid surveys, earn money with surveys, attapoll how much you earn, cash out attapoll paypal, survey apps',
       excerpt: 'The truth about AttaPoll: how it works, how much it pays per survey, how to avoid getting disqualified, and the tricks to cash out via PayPal as soon as possible.',
-      relatedArticleSlugs: ['honeygain-tutorial-cuanto-se-gana', '5-errores-que-impiden-ganar-dinero-online', 'ganar-dinero-solo-con-el-movil', 'clickworker-opiniones-vale-la-pena', 'por-que-bloquean-tu-cuenta-al-retirar'],
+      relatedArticleSlugs: ['honeygain-tutorial-cuanto-se-gana', '5-errores-que-impiden-ganar-dinero-online', 'ganar-dinero-solo-con-el-movil', 'clickworker-opiniones-vale-la-pena', 'por-que-bloquean-tu-cuenta-al-retirar', 'prolific-opiniones-y-trucos'],
       relatedAppSlugs: ['attapoll', 'swagbucks'],
       sections: [
         {
@@ -560,7 +560,7 @@ export const articles: Article[] = [
       metaDescription: 'Descubre 5 formas reales de ganar dinero solo con tu móvil, sin ordenador: encuestas, apps de juegos, encargos locales, redes sociales y negocios digitales. Todo desde la pantalla táctil.',
       keywords: 'ganar dinero con el móvil, ganar dinero desde el móvil, apps para ganar dinero, ganar dinero sin ordenador, encuestas desde el móvil, ganar dinero jugando en el móvil, ganar dinero android iphone',
       excerpt: 'Cinco formas reales y verificadas de ganar dinero solo con tu móvil, sin necesidad de ordenador: desde encuestas y juegos hasta encargos locales y creación de contenido.',
-      relatedArticleSlugs: ['5-errores-que-impiden-ganar-dinero-online', 'attapoll-como-funciona-y-cuanto-paga', 'gemsloot-opiniones-cofres-y-pagos', 'clickworker-opiniones-vale-la-pena', 'por-que-bloquean-tu-cuenta-al-retirar', 'sms-profit-opiniones-y-peligros'],
+      relatedArticleSlugs: ['5-errores-que-impiden-ganar-dinero-online', 'attapoll-como-funciona-y-cuanto-paga', 'gemsloot-opiniones-cofres-y-pagos', 'clickworker-opiniones-vale-la-pena', 'por-que-bloquean-tu-cuenta-al-retirar', 'sms-profit-opiniones-y-peligros', 'prolific-opiniones-y-trucos'],
       relatedAppSlugs: ['attapoll', 'freecash', 'fiverr'],
       sections: [
         {
@@ -606,7 +606,7 @@ export const articles: Article[] = [
       metaDescription: 'Discover 5 real ways to make money with only your phone, no computer needed: surveys, game apps, local gig apps, social media, and digital businesses. All from your touchscreen.',
       keywords: 'make money with your phone, earn money from your phone, apps to make money, make money without a computer, surveys on your phone, earn money playing mobile games, make money android iphone',
       excerpt: 'Five real, verified ways to make money with only your phone, no computer required: from surveys and games to local gigs and content creation.',
-      relatedArticleSlugs: ['5-errores-que-impiden-ganar-dinero-online', 'attapoll-como-funciona-y-cuanto-paga', 'gemsloot-opiniones-cofres-y-pagos', 'clickworker-opiniones-vale-la-pena', 'por-que-bloquean-tu-cuenta-al-retirar', 'sms-profit-opiniones-y-peligros'],
+      relatedArticleSlugs: ['5-errores-que-impiden-ganar-dinero-online', 'attapoll-como-funciona-y-cuanto-paga', 'gemsloot-opiniones-cofres-y-pagos', 'clickworker-opiniones-vale-la-pena', 'por-que-bloquean-tu-cuenta-al-retirar', 'sms-profit-opiniones-y-peligros', 'prolific-opiniones-y-trucos'],
       relatedAppSlugs: ['attapoll', 'freecash', 'fiverr'],
       sections: [
         {
@@ -774,7 +774,7 @@ export const articles: Article[] = [
       metaDescription: 'Por qué las plataformas de encuestas bloquean cuentas justo al retirar, qué son los falsos positivos y las 6 reglas para blindar tu perfil y no perder tus ganancias.',
       keywords: 'baneo páginas de encuestas, cuenta bloqueada encuestas, bloqueo cuenta al retirar, falsos positivos vpn, evitar baneo plataformas, recuperar cuenta suspendida, encuestas remuneradas seguridad',
       excerpt: 'Por qué las plataformas bloquean cuentas justo al solicitar el pago, cuándo es culpa tuya y cuándo es un falso positivo, y las 6 reglas para blindar tu perfil.',
-      relatedArticleSlugs: ['5-errores-que-impiden-ganar-dinero-online', 'attapoll-como-funciona-y-cuanto-paga', 'ganar-dinero-solo-con-el-movil', 'sms-profit-opiniones-y-peligros'],
+      relatedArticleSlugs: ['5-errores-que-impiden-ganar-dinero-online', 'attapoll-como-funciona-y-cuanto-paga', 'ganar-dinero-solo-con-el-movil', 'sms-profit-opiniones-y-peligros', 'prolific-opiniones-y-trucos'],
       relatedAppSlugs: ['attapoll', 'clickworker'],
       sections: [
         {
@@ -846,7 +846,7 @@ export const articles: Article[] = [
       metaDescription: 'Why survey platforms block accounts right at withdrawal, what false positives are, and the 6 rules to protect your profile so you do not lose your earnings.',
       keywords: 'survey site ban, account blocked surveys, account banned at withdrawal, vpn false positives, avoid platform ban, recover suspended account, paid surveys security',
       excerpt: 'Why platforms block accounts right when you request payment, when it is your fault and when it is a false positive, and the 6 rules to protect your profile.',
-      relatedArticleSlugs: ['5-errores-que-impiden-ganar-dinero-online', 'attapoll-como-funciona-y-cuanto-paga', 'ganar-dinero-solo-con-el-movil', 'sms-profit-opiniones-y-peligros'],
+      relatedArticleSlugs: ['5-errores-que-impiden-ganar-dinero-online', 'attapoll-como-funciona-y-cuanto-paga', 'ganar-dinero-solo-con-el-movil', 'sms-profit-opiniones-y-peligros', 'prolific-opiniones-y-trucos'],
       relatedAppSlugs: ['attapoll', 'clickworker'],
       sections: [
         {
@@ -1009,6 +1009,222 @@ export const articles: Article[] = [
           id: 'conclusion',
           heading: 'Conclusion: stay away from apps like SMS Profit',
           content: 'In summary: the privacy risk is enormous and the reward is ridiculous. Two cents a day does not justify giving an unaudited app access to the SMS messages where your bank codes arrive.\n\nThe rule is simple and works for any similar app you come across: <strong>if it is not on the official store and it asks for permissions it does not need for what it claims to do, do not install it</strong>. And if it also promises automatic money with no effort, that is two red flags already.\n\nIf you are looking for 100% legitimate and safe methods, here is our <a href="/en" class="text-emerald-600 dark:text-emerald-400 font-semibold hover:underline">complete free directory of verified platforms</a>, with no strange APKs to install and no risk to your bank accounts. And to avoid falling into similar traps, take a look at the <a href="/en/blog/5-errores-que-impiden-ganar-dinero-online" class="text-emerald-600 dark:text-emerald-400 font-semibold hover:underline">5 mistakes that stop you from earning money online</a>.',
+        },
+      ],
+    },
+  },
+  {
+    slug: 'prolific-opiniones-y-trucos',
+    category: 'guias',
+    publishedAt: '2026-07-23',
+    updatedAt: '2026-07-23',
+    readingTimeMinutes: 9,
+    youtubeId: '-JvDhuJisLI',
+    es: {
+      title: 'Prolific: la página de encuestas MEJOR PAGADA (mi experiencia real)',
+      metaTitle: 'Prolific: cómo funciona, cuánto se gana y trucos (guía 2026)',
+      metaDescription: 'Tutorial completo de Prolific, la plataforma de encuestas mejor pagada: cómo funciona pestaña por pestaña, cuánto se gana de verdad, cómo cobrar por PayPal y los trucos para exprimirla.',
+      keywords: 'prolific, prolific opiniones, prolific paga, prolific encuestas, prolific tutorial español, ganar dinero con prolific, prolific cuánto se gana, estudios remunerados, prolific trucos',
+      excerpt: 'La plataforma de encuestas que mejor paga por hora, explicada pestaña por pestaña: cuánto se gana de verdad, cómo cobrar por PayPal y los trucos de veterano para exprimirla.',
+      relatedArticleSlugs: ['por-que-bloquean-tu-cuenta-al-retirar', 'attapoll-como-funciona-y-cuanto-paga', 'ganar-dinero-solo-con-el-movil'],
+      relatedAppSlugs: ['prolific', 'respondent'],
+      sections: [
+        {
+          id: 'que-es-prolific',
+          heading: 'Qué es Prolific y por qué paga más que las demás',
+          content: 'Prolific es, en mi experiencia personal, la plataforma de encuestas que mejor paga por hora de todas las que he probado. Y no hablo de oídas: en mi panel real llevo 69 estudios enviados y más de 80 libras ganadas (unos 95 euros al cambio), contestando estudios que muchas veces duran menos de 10 minutos. Aquí no hablamos de céntimos como en otras apps: hay estudios que pagan a $13, $14 e incluso $15 la hora.\n\n¿Por qué? Porque Prolific no es una página de encuestas de marketing normal. Es una plataforma donde universidades, investigadores académicos y empresas tecnológicas publican estudios científicos de verdad: pruebas de psicología, evaluaciones de productos e incluso estudios donde comparan tus decisiones con las de inteligencias artificiales, de los que ahora mismo hay muchísimos.\n\nLa clave está en que <strong>Prolific obliga a los investigadores a pagar un mínimo por hora</strong>. No pueden ponerte una encuesta de 20 minutos por 30 céntimos como pasa en otros sitios: si un estudio no paga una tarifa digna, la plataforma directamente no lo permite. Ese es el gran diferencial.',
+          subsections: [
+            {
+              heading: 'Un aviso honesto sobre el registro',
+              content: 'El registro no siempre está abierto para todos los países en todo momento. A veces hay lista de espera según la demanda de participantes que necesiten en tu zona. Si al registrarte te toca esperar, no es una estafa ni un error: es su sistema de control de calidad. Apúntate igualmente, porque las plazas se van abriendo.',
+            },
+          ],
+        },
+        {
+          id: 'pestana-studies',
+          heading: 'La pestaña Studies: donde está el dinero',
+          content: 'Studies es la pestaña donde vas a pasar más tiempo: aquí aparecen los estudios disponibles para ti en cada momento. Fíjate en la información de cada tarjeta, porque es supertransparente: te dice cuánto paga el estudio, el tiempo estimado y, lo mejor de todo, <strong>la tarifa por hora equivalente</strong>.\n\nPor ejemplo, un estudio de 4 minutos que paga $1.7 equivale a casi $15 la hora. O uno de Atlassian, una empresa tecnológica enorme: 8 minutos, $2, más de $13 la hora. Con ese dato decides en dos segundos si un estudio te compensa, sin hacer cuentas. Mi regla personal: por debajo de $8 o $9 la hora, solo si no hay nada mejor; por encima de $12, entro sin pensarlo.',
+          subsections: [
+            {
+              heading: 'Los estudios buenos vuelan: reacciona rápido',
+              content: 'El consejo que más se repite en los foros: cada estudio tiene un número de plazas limitado y, cuando se llenan, desaparece. Los buenos, los de $15 la hora, pueden agotarse en minutos.\n\nPor eso los veteranos hacen dos cosas. Primero, tener la pestaña del navegador abierta mientras hacen otras cosas, con las notificaciones activadas para que la plataforma avise cuando aparece un estudio nuevo. Y segundo, reaccionar rápido: si ves un estudio bueno, entra primero y léelo después. Puedes devolverlo sin penalización si no te convence, pero la plaza ya es tuya.',
+            },
+            {
+              heading: 'Desbloquea los estudios de audio (pagan más)',
+              content: 'Prolific tiene una categoría especial de estudios de audio, que aparece señalizada con un banner de "Unlock more audio studies". En ellos grabas tu voz leyendo frases o conversando, y suelen pagar por encima de la media. Para acceder solo hay que hacer una pequeña prueba de calidad de micrófono, una sola vez.\n\nHazla el primer día: son cinco minutos y te desbloquea una categoría entera de estudios mejor pagados. Yo he cobrado estudios de audio de 8 libras, y no abundan las plataformas donde una tarea de un rato pague eso.',
+            },
+          ],
+        },
+        {
+          id: 'about-you',
+          heading: 'About You: el paso que multiplica tus estudios',
+          content: 'Atención, porque este es el consejo más importante de todos. En la pestaña About You, Prolific te hace preguntas sobre ti: datos demográficos, educación, familia, finanzas, creencias, ubicación... En mi perfil tengo absolutamente todo completado: las 41 preguntas prioritarias y todas las categorías al cien por cien.\n\n¿Por qué es tan importante? Porque Prolific funciona al revés que otras páginas. Aquí no te descalifican a mitad de encuesta casi nunca: los investigadores filtran <strong>antes</strong> quién puede ver su estudio, usando precisamente estas respuestas. Si tu perfil está a medias, simplemente no apareces en los filtros y no te llegan estudios. Cada pregunta que respondes es una puerta más que se abre.\n\nDe hecho, cuando alguien se queja en Reddit de que "no me llegan estudios", en el 90% de los casos la respuesta de la comunidad es la misma: completa el About You entero.',
+          subsections: [
+            {
+              heading: 'Sé honesto y consistente (o pierdes la cuenta)',
+              content: 'Prolific compara lo que respondes en el perfil con lo que respondes dentro de los estudios. Si en el perfil dices que no tienes hijos y en un estudio dices que tienes tres, saltan las alarmas de calidad y te puedes comer una suspensión.\n\nNo hay ningún truco en mentir para calificar a más estudios: te pillan, y la cuenta de Prolific, una vez perdida, no se recupera. Responde la verdad una vez y olvídate.',
+            },
+          ],
+        },
+        {
+          id: 'submissions',
+          heading: 'Submissions: tu historial y el "Screened out" que sí paga',
+          content: 'En la pestaña Submissions tienes tu historial completo: cuántos estudios has enviado, cuántos te han aprobado y el total ganado. En mi caso: 69 envíos, 52 aprobados, y un total de 81 libras con 79 más 29 dólares con 66 (aquí se cobra en la moneda del investigador, y lo vemos en la parte de pagos).\n\nCada estudio pasa por un estado: al terminarlo queda pendiente, y el investigador tiene un plazo para revisarlo y aprobarlo, normalmente en horas o pocos días.\n\nY aquí viene una de las cosas que más me gustan y que casi nadie cuenta: verás estudios marcados como <strong>"Screened out"</strong> con una recompensa igualmente. Significa que te expulsaron del estudio porque no encajabas en el perfil buscado... pero te pagaron igual una compensación por el tiempo invertido. Compáralo con las apps de encuestas típicas, donde te echan a la tercera pregunta y te vas con las manos vacías. Ese detalle retrata la seriedad de la plataforma.',
+          subsections: [
+            {
+              heading: 'Devuelve los estudios que no puedas terminar',
+              content: 'Si empiezas un estudio y no puedes acabarlo, no lo dejes morir por timeout: devuélvelo manualmente con el botón de devolver. Un estudio devuelto no te penaliza; uno abandonado sin avisar queda feo en tus métricas de calidad.\n\nY si un investigador te rechaza un envío y crees que es injusto, puedes escribirle un mensaje desde aquí. Hazlo siempre con educación, explicando tu caso: en los foros hay montones de rechazos revertidos simplemente por preguntarlo bien.',
+            },
+          ],
+        },
+        {
+          id: 'como-cobrar',
+          heading: 'Cómo y cuándo cobrar: PayPal y mínimo bajo',
+          content: 'En el Balance hub ves tu saldo aprobado, y aquí hay una particularidad de Prolific: el saldo se separa por monedas. Como los investigadores son de distintos países, unos pagan en libras y otros en dólares, y tu saldo se acumula en cada moneda por separado. No te asustes: al retirar, todo va a tu PayPal y la conversión a euros la gestiona PayPal automáticamente.\n\nEl mínimo de retiro son <strong>6 libras</strong>, muy razonable: con dos o tres estudios buenos ya lo tienes. Le das a Cash out, eliges PayPal y el pago suele llegar rápido. Sin sistemas de puntos raros ni conversiones confusas: libras y dólares de verdad, directos a PayPal.\n\nÚnico matiz honesto: solo está PayPal como método principal, así que necesitas una cuenta de PayPal verificada. Y un consejo que aplica a cualquier plataforma: si tu intención es pasar el dinero de PayPal al banco, espera a acumular un poco más del mínimo, porque mover cantidades muy pequeñas a la cuenta bancaria a veces da problemas según el país.',
+        },
+        {
+          id: 'trucos-veterano',
+          heading: 'Los 7 trucos del usuario veterano de Prolific',
+          content: 'La chuleta completa para exprimir Prolific, resumiendo lo visto y añadiendo los últimos consejos:',
+          subsections: [
+            {
+              heading: '1. Completa el About You al 100% el primer día',
+              content: 'Es el multiplicador de todo lo demás. Sin el perfil completo, no apareces en los filtros de los investigadores y apenas te llegan estudios.',
+            },
+            {
+              heading: '2. Haz la prueba de audio',
+              content: 'Te desbloquea los estudios de micrófono, que pagan por encima de la media. Cinco minutos una sola vez, para toda la vida de la cuenta.',
+            },
+            {
+              heading: '3. Pestaña abierta y notificaciones activadas',
+              content: 'Los estudios buenos vuelan en minutos. Tener Prolific abierto de fondo con notificaciones es la diferencia entre pillarlos o perderlos.',
+            },
+            {
+              heading: '4. Mira la tarifa por hora, no el precio total',
+              content: 'Un estudio de $2 puede ser mejor que uno de $5 si el primero dura 4 minutos y el segundo 40. Decide siempre por el equivalente por hora.',
+            },
+            {
+              heading: '5. Nunca uses VPN ni mientas en el perfil',
+              content: 'En Prolific la cuenta vale oro y no se recupera. El uso de VPN y las inconsistencias son de los motivos más frecuentes de suspensión, un tema que explico a fondo en la guía sobre <a href="/es/blog/por-que-bloquean-tu-cuenta-al-retirar" class="text-emerald-600 dark:text-emerald-400 font-semibold hover:underline">por qué bloquean tu cuenta al retirar</a>.',
+            },
+            {
+              heading: '6. Atención a los attention checks',
+              content: 'Son las preguntas trampa tipo "marque la tercera opción" que meten los investigadores para comprobar que estás leyendo. Fallarlas es el motivo número uno de rechazos, así que lee cada pregunta con calma.',
+            },
+            {
+              heading: '7. Aprovecha las mejores franjas horarias',
+              content: 'Los estudios suelen publicarse en las horas de mañana y mediodía de Reino Unido y Estados Unidos. Si estás en España, la franja de media mañana a media tarde suele ser la más movida.',
+            },
+          ],
+        },
+        {
+          id: 'conclusion',
+          heading: 'Conclusión: ¿merece la pena Prolific?',
+          content: 'Para mí, Prolific es la plataforma de encuestas con mejor relación tiempo-dinero que existe ahora mismo: paga tarifas por hora reales y dignas, te compensa incluso cuando te descalifica, cobra por PayPal con un mínimo bajo y encima los estudios suelen ser interesantes de responder. ¿La pega? Que los estudios no son infinitos y hay que estar atento para pillar los buenos.\n\nPor eso el consejo de siempre: diversifica. Prolific es de lo mejor que hay, pero combinarla con otras plataformas es lo que te garantiza que siempre haya algo que hacer. Una pareja natural es Respondent, con la que puedes comparar en nuestra <a href="/es/comparativa/prolific-vs-respondent" class="text-emerald-600 dark:text-emerald-400 font-semibold hover:underline">comparativa Prolific vs Respondent</a>.\n\nSi quieres empezar, tienes el acceso directo a Prolific y al resto de plataformas verificadas en nuestra categoría de <a href="/es/estudios-remunerados" class="text-emerald-600 dark:text-emerald-400 font-semibold hover:underline">estudios remunerados</a>.',
+        },
+      ],
+    },
+    en: {
+      title: 'Prolific: the BEST-PAID survey site (my real experience)',
+      metaTitle: 'Prolific: how it works, how much you earn, and tips (2026 guide)',
+      metaDescription: 'A complete Prolific tutorial, the best-paid survey platform: how it works tab by tab, how much you really earn, how to cash out via PayPal, and the tricks to get the most out of it.',
+      keywords: 'prolific, prolific review, does prolific pay, prolific surveys, prolific tutorial, earn money with prolific, prolific how much you earn, paid research studies, prolific tips',
+      excerpt: 'The best-paying survey site per hour, explained tab by tab: how much you really earn, how to cash out via PayPal, and the veteran tricks to get the most out of it.',
+      relatedArticleSlugs: ['por-que-bloquean-tu-cuenta-al-retirar', 'attapoll-como-funciona-y-cuanto-paga', 'ganar-dinero-solo-con-el-movil'],
+      relatedAppSlugs: ['prolific', 'respondent'],
+      sections: [
+        {
+          id: 'what-is-prolific',
+          heading: 'What Prolific is and why it pays more than the rest',
+          content: 'Prolific is, in my personal experience, the survey platform that pays best per hour of all the ones I have tried. And I am not just repeating what I heard: on my real dashboard I have 69 studies submitted and more than 80 pounds earned (around 95 euros), answering studies that often take less than 10 minutes. We are not talking about cents here like in other apps: there are studies that pay $13, $14, and even $15 an hour.\n\nWhy? Because Prolific is not a normal marketing survey site. It is a platform where universities, academic researchers, and tech companies publish genuine scientific studies: psychology tests, product evaluations, and even studies comparing your decisions with those of artificial intelligence, of which there are a huge number right now.\n\nThe key is that <strong>Prolific forces researchers to pay a minimum per hour</strong>. They cannot give you a 20-minute survey for 30 cents like on other sites: if a study does not pay a decent rate, the platform simply does not allow it. That is the big difference.',
+          subsections: [
+            {
+              heading: 'An honest note about signing up',
+              content: 'Registration is not always open to every country at all times. Sometimes there is a waiting list depending on the demand for participants in your area. If you get put on a waitlist when you sign up, it is not a scam or an error: it is their quality-control system. Sign up anyway, because spots keep opening up.',
+            },
+          ],
+        },
+        {
+          id: 'studies-tab',
+          heading: 'The Studies tab: where the money is',
+          content: 'Studies is the tab where you will spend the most time: this is where the studies available to you appear at any given moment. Look at the information on each card, because it is extremely transparent: it tells you how much the study pays, the estimated time, and best of all, <strong>the equivalent hourly rate</strong>.\n\nFor example, a 4-minute study that pays $1.7 works out to almost $15 an hour. Or one from Atlassian, a huge tech company: 8 minutes, $2, more than $13 an hour. With that figure you decide in two seconds whether a study is worth it, without doing any maths. My personal rule: below $8 or $9 an hour, only if there is nothing better; above $12, I jump in without thinking.',
+          subsections: [
+            {
+              heading: 'The good studies vanish fast: react quickly',
+              content: 'The advice that comes up most in forums: each study has a limited number of spots and, once they fill up, it disappears. The good ones, the $15-an-hour studies, can run out in minutes.\n\nThat is why veterans do two things. First, keep the browser tab open while doing other things, with notifications turned on so the platform alerts you when a new study appears. And second, react fast: if you see a good study, get in first and read it afterwards. You can return it with no penalty if it does not convince you, but the spot is already yours.',
+            },
+            {
+              heading: 'Unlock audio studies (they pay more)',
+              content: 'Prolific has a special category of audio studies, flagged with an "Unlock more audio studies" banner. In them you record your voice reading phrases or having a conversation, and they usually pay above average. To access them you just have to do a small microphone quality test, once.\n\nDo it on the first day: it takes five minutes and unlocks an entire category of better-paid studies. I have been paid 8 pounds for audio studies, and there are not many platforms where a quick task pays that.',
+            },
+          ],
+        },
+        {
+          id: 'about-you',
+          heading: 'About You: the step that multiplies your studies',
+          content: 'Pay attention, because this is the most important tip of all. In the About You tab, Prolific asks you questions about yourself: demographics, education, family, finances, beliefs, location... On my profile I have absolutely everything completed: the 41 priority questions and every category at one hundred percent.\n\nWhy is it so important? Because Prolific works the opposite way to other sites. Here you almost never get disqualified halfway through a survey: researchers filter <strong>beforehand</strong> who can see their study, using precisely these answers. If your profile is half-done, you simply do not show up in the filters and no studies reach you. Every question you answer is another door that opens.\n\nIn fact, when someone complains on Reddit that "no studies reach me", in 90% of cases the community answer is the same: complete the entire About You.',
+          subsections: [
+            {
+              heading: 'Be honest and consistent (or lose the account)',
+              content: 'Prolific compares what you answer in your profile with what you answer inside the studies. If your profile says you have no children and in a study you say you have three, the quality alarms go off and you can get suspended.\n\nThere is no trick in lying to qualify for more studies: they catch you, and a Prolific account, once lost, cannot be recovered. Answer honestly once and forget about it.',
+            },
+          ],
+        },
+        {
+          id: 'submissions',
+          heading: 'Submissions: your history and the "Screened out" that still pays',
+          content: 'In the Submissions tab you have your complete history: how many studies you have submitted, how many have been approved, and the total earned. In my case: 69 submissions, 52 approved, and a total of 81 pounds and 79 plus 29 dollars and 66 (here you get paid in the researcher currency, which we cover in the payments section).\n\nEach study goes through a status: when you finish it, it stays pending, and the researcher has a window to review and approve it, usually within hours or a few days.\n\nAnd here comes one of the things I like most and that almost nobody mentions: you will see studies marked as <strong>"Screened out"</strong> with a reward anyway. It means you were removed from the study because you did not fit the profile they were after... but you got paid a compensation for the time invested regardless. Compare that with typical survey apps, where they kick you out on the third question and you leave empty-handed. That detail says a lot about how serious the platform is.',
+          subsections: [
+            {
+              heading: 'Return the studies you cannot finish',
+              content: 'If you start a study and cannot finish it, do not let it die by timeout: return it manually with the return button. A returned study does not penalize you; one abandoned without warning looks bad on your quality metrics.\n\nAnd if a researcher rejects a submission and you think it is unfair, you can message them from here. Always do it politely, explaining your case: forums are full of rejections reversed simply by asking the right way.',
+            },
+          ],
+        },
+        {
+          id: 'how-to-cash-out',
+          heading: 'How and when to cash out: PayPal and a low minimum',
+          content: 'In the Balance hub you see your approved balance, and here is a Prolific quirk: the balance is split by currency. Since researchers are from different countries, some pay in pounds and others in dollars, and your balance accumulates in each currency separately. Do not worry: when you withdraw, everything goes to your PayPal and PayPal handles the conversion to euros automatically.\n\nThe withdrawal minimum is <strong>6 pounds</strong>, very reasonable: two or three good studies and you are there. You hit Cash out, choose PayPal, and the payment usually arrives quickly. No strange points systems or confusing conversions: real pounds and dollars, straight to PayPal.\n\nThe only honest caveat: only PayPal is available as the main method, so you need a verified PayPal account. And a tip that applies to any platform: if you plan to move the money from PayPal to your bank, wait to accumulate a bit more than the minimum, because moving very small amounts to a bank account sometimes causes issues depending on the country.',
+        },
+        {
+          id: 'veteran-tips',
+          heading: 'The 7 veteran Prolific tips',
+          content: 'The complete cheat sheet to get the most out of Prolific, summarizing what we have seen and adding the final tips:',
+          subsections: [
+            {
+              heading: '1. Complete About You 100% on day one',
+              content: 'It is the multiplier for everything else. Without a complete profile, you do not show up in researchers filters and barely any studies reach you.',
+            },
+            {
+              heading: '2. Do the audio test',
+              content: 'It unlocks microphone studies, which pay above average. Five minutes once, for the entire life of the account.',
+            },
+            {
+              heading: '3. Keep the tab open with notifications on',
+              content: 'Good studies vanish in minutes. Keeping Prolific open in the background with notifications is the difference between catching them and missing them.',
+            },
+            {
+              heading: '4. Look at the hourly rate, not the total price',
+              content: 'A $2 study can be better than a $5 one if the first takes 4 minutes and the second 40. Always decide by the hourly equivalent.',
+            },
+            {
+              heading: '5. Never use a VPN or lie on your profile',
+              content: 'On Prolific the account is worth gold and cannot be recovered. VPN use and inconsistencies are among the most common reasons for suspension, a topic I explain in depth in the guide on <a href="/en/blog/por-que-bloquean-tu-cuenta-al-retirar" class="text-emerald-600 dark:text-emerald-400 font-semibold hover:underline">why platforms block your account at withdrawal</a>.',
+            },
+            {
+              heading: '6. Watch out for attention checks',
+              content: 'These are the trap questions like "select the third option" that researchers add to check you are reading. Failing them is the number one reason for rejections, so read every question carefully.',
+            },
+            {
+              heading: '7. Take advantage of the best time slots',
+              content: 'Studies tend to be published during morning and midday hours in the UK and the US. If you are in Europe, the mid-morning to mid-afternoon window is usually the busiest.',
+            },
+          ],
+        },
+        {
+          id: 'conclusion',
+          heading: 'Conclusion: is Prolific worth it?',
+          content: 'For me, Prolific is the survey platform with the best time-to-money ratio out there right now: it pays real, decent hourly rates, it compensates you even when it screens you out, it cashes out via PayPal with a low minimum, and on top of that the studies are often genuinely interesting to answer. The downside? Studies are not infinite and you have to stay alert to catch the good ones.\n\nThat is why the usual advice applies: diversify. Prolific is among the best there is, but combining it with other platforms is what guarantees there is always something to do. A natural pairing is Respondent, which you can weigh up in our <a href="/en/comparativa/prolific-vs-respondent" class="text-emerald-600 dark:text-emerald-400 font-semibold hover:underline">Prolific vs Respondent comparison</a>.\n\nIf you want to get started, you have direct access to Prolific and the rest of the verified platforms in our <a href="/en/paid-research-studies" class="text-emerald-600 dark:text-emerald-400 font-semibold hover:underline">paid research studies</a> category.',
         },
       ],
     },
