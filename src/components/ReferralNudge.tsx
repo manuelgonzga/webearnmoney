@@ -1,7 +1,8 @@
 'use client';
 
 import { useEffect, useState } from 'react';
-import { useTranslations } from 'next-intl';
+import { useTranslations, useLocale } from 'next-intl';
+import { usePathname } from 'next/navigation';
 
 const STORAGE_KEY = 'referral_nudge_dismissed';
 const DELAY_MS = 6_000;
@@ -22,16 +23,20 @@ function GiftIcon() {
 
 export function ReferralNudge() {
   const t = useTranslations('nudge');
+  const locale = useLocale();
+  const pathname = usePathname();
   const [visible, setVisible] = useState(false);
   const [leaving, setLeaving] = useState(false);
 
   useEffect(() => {
     if (typeof window === 'undefined') return;
+    // Only nudge on the home page.
+    if (pathname !== `/${locale}`) return;
     if (localStorage.getItem(STORAGE_KEY)) return;
 
     const timer = setTimeout(() => setVisible(true), DELAY_MS);
     return () => clearTimeout(timer);
-  }, []);
+  }, [pathname, locale]);
 
   function dismiss() {
     setLeaving(true);

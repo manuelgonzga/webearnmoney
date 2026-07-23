@@ -2,6 +2,7 @@
 
 import { useState, useEffect, useCallback, useRef } from 'react';
 import { useLocale } from 'next-intl';
+import { usePathname } from 'next/navigation';
 import { AppLogo } from './AppLogo';
 import { quizQuestions, getRecommendations, type RecommendedApp } from '@/data/quiz';
 import { useFirstVisit } from '@/hooks/useFirstVisit';
@@ -106,6 +107,7 @@ function NotificationStack({ lang }: { lang: Lang }) {
 export function QuizModal() {
   const { isFirstVisit, dismiss } = useFirstVisit();
   const locale = useLocale();
+  const pathname = usePathname();
 
   const [lang, setLang] = useState<Lang>('en');
   const [screen, setScreen] = useState<Screen>('intro');
@@ -122,13 +124,21 @@ export function QuizModal() {
 
   useEffect(() => { setLang(locale === 'es' ? 'es' : 'en'); }, [locale]);
 
-  // Auto-show on first visit
+  // Auto-show on first visit — only on the home page, and after a short delay
+  // that starts when you land on home (rather than popping instantly). The
+  // navbar button can still open it manually anywhere via the quiz:open event.
   useEffect(() => {
-    if (isFirstVisit) {
-      const timer = setTimeout(() => setVisible(true), 0);
+    const isHome = pathname === `/${locale}`;
+    if (isFirstVisit && isHome) {
+      const timer = setTimeout(() => {
+        // Bump animKey so the intro (with its PayPal notification stagger)
+        // remounts and replays its entrance animation the moment it appears.
+        setAnimKey((k) => k + 1);
+        setVisible(true);
+      }, 3000);
       return () => clearTimeout(timer);
     }
-  }, [isFirstVisit]);
+  }, [isFirstVisit, pathname, locale]);
 
   // Show the close button quickly — just after the entrance animation settles
   useEffect(() => {
@@ -373,7 +383,7 @@ export function QuizModal() {
 
           {/* ── INTRO ── */}
           {screen === 'intro' && (
-            <div key="intro" className="px-6 pt-7 pb-7 text-center">
+            <div key={`intro-${animKey}`} className="px-6 pt-7 pb-7 text-center">
               {/* Payment notifications dropping in — the hook */}
               <NotificationStack lang={lang} />
 
