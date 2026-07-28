@@ -300,7 +300,7 @@ export const articles: Article[] = [
       metaDescription: 'Los 5 errores más comunes al buscar ingresos extra por internet: expectativas irreales, influencers, IA, no diversificar y pagar por trabajar. Aprende a evitarlos.',
       keywords: 'ganar dinero por internet, microtrabajos online, errores ganar dinero online, ingresos extra internet, encuestas remuneradas, estafas ingresos online, ganar dinero desde casa',
       excerpt: 'Los cinco errores que cometen casi todos los principiantes al intentar ganar dinero por internet, y que les hacen tirar la toalla antes de cobrar su primer euro.',
-      relatedArticleSlugs: ['attapoll-como-funciona-y-cuanto-paga', 'honeygain-tutorial-cuanto-se-gana', 'gemsloot-opiniones-cofres-y-pagos', 'ganar-dinero-solo-con-el-movil', 'clickworker-opiniones-vale-la-pena', 'por-que-bloquean-tu-cuenta-al-retirar', 'sms-profit-opiniones-y-peligros'],
+      relatedArticleSlugs: ['attapoll-como-funciona-y-cuanto-paga', 'honeygain-tutorial-cuanto-se-gana', 'gemsloot-opiniones-cofres-y-pagos', 'ganar-dinero-solo-con-el-movil', 'clickworker-opiniones-vale-la-pena', 'por-que-bloquean-tu-cuenta-al-retirar', 'sms-profit-opiniones-y-peligros', 'mejores-herramientas-ia-crear-shorts'],
       relatedAppSlugs: ['attapoll', 'honeygain'],
       sections: [
         {
@@ -346,7 +346,7 @@ export const articles: Article[] = [
       metaDescription: 'The 5 most common mistakes when looking for extra income online: unrealistic expectations, influencers, AI, not diversifying, and paying to work. Learn to avoid them.',
       keywords: 'earn money online, online microtasks, mistakes earning money online, extra income internet, paid surveys, online income scams, make money from home',
       excerpt: 'The five mistakes almost every beginner makes when trying to earn money online, the ones that make them quit before cashing out their first dollar.',
-      relatedArticleSlugs: ['attapoll-como-funciona-y-cuanto-paga', 'honeygain-tutorial-cuanto-se-gana', 'gemsloot-opiniones-cofres-y-pagos', 'ganar-dinero-solo-con-el-movil', 'clickworker-opiniones-vale-la-pena', 'por-que-bloquean-tu-cuenta-al-retirar', 'sms-profit-opiniones-y-peligros'],
+      relatedArticleSlugs: ['attapoll-como-funciona-y-cuanto-paga', 'honeygain-tutorial-cuanto-se-gana', 'gemsloot-opiniones-cofres-y-pagos', 'ganar-dinero-solo-con-el-movil', 'clickworker-opiniones-vale-la-pena', 'por-que-bloquean-tu-cuenta-al-retirar', 'sms-profit-opiniones-y-peligros', 'mejores-herramientas-ia-crear-shorts'],
       relatedAppSlugs: ['attapoll', 'honeygain'],
       sections: [
         {
@@ -560,7 +560,7 @@ export const articles: Article[] = [
       metaDescription: 'Descubre 5 formas reales de ganar dinero solo con tu móvil, sin ordenador: encuestas, apps de juegos, encargos locales, redes sociales y negocios digitales. Todo desde la pantalla táctil.',
       keywords: 'ganar dinero con el móvil, ganar dinero desde el móvil, apps para ganar dinero, ganar dinero sin ordenador, encuestas desde el móvil, ganar dinero jugando en el móvil, ganar dinero android iphone',
       excerpt: 'Cinco formas reales y verificadas de ganar dinero solo con tu móvil, sin necesidad de ordenador: desde encuestas y juegos hasta encargos locales y creación de contenido.',
-      relatedArticleSlugs: ['5-errores-que-impiden-ganar-dinero-online', 'attapoll-como-funciona-y-cuanto-paga', 'gemsloot-opiniones-cofres-y-pagos', 'clickworker-opiniones-vale-la-pena', 'por-que-bloquean-tu-cuenta-al-retirar', 'sms-profit-opiniones-y-peligros', 'prolific-opiniones-y-trucos'],
+      relatedArticleSlugs: ['5-errores-que-impiden-ganar-dinero-online', 'attapoll-como-funciona-y-cuanto-paga', 'gemsloot-opiniones-cofres-y-pagos', 'clickworker-opiniones-vale-la-pena', 'por-que-bloquean-tu-cuenta-al-retirar', 'sms-profit-opiniones-y-peligros', 'prolific-opiniones-y-trucos', 'mejores-herramientas-ia-crear-shorts'],
       relatedAppSlugs: ['attapoll', 'freecash', 'fiverr'],
       sections: [
         {
@@ -606,7 +606,7 @@ export const articles: Article[] = [
       metaDescription: 'Discover 5 real ways to make money with only your phone, no computer needed: surveys, game apps, local gig apps, social media, and digital businesses. All from your touchscreen.',
       keywords: 'make money with your phone, earn money from your phone, apps to make money, make money without a computer, surveys on your phone, earn money playing mobile games, make money android iphone',
       excerpt: 'Five real, verified ways to make money with only your phone, no computer required: from surveys and games to local gigs and content creation.',
-      relatedArticleSlugs: ['5-errores-que-impiden-ganar-dinero-online', 'attapoll-como-funciona-y-cuanto-paga', 'gemsloot-opiniones-cofres-y-pagos', 'clickworker-opiniones-vale-la-pena', 'por-que-bloquean-tu-cuenta-al-retirar', 'sms-profit-opiniones-y-peligros', 'prolific-opiniones-y-trucos'],
+      relatedArticleSlugs: ['5-errores-que-impiden-ganar-dinero-online', 'attapoll-como-funciona-y-cuanto-paga', 'gemsloot-opiniones-cofres-y-pagos', 'clickworker-opiniones-vale-la-pena', 'por-que-bloquean-tu-cuenta-al-retirar', 'sms-profit-opiniones-y-peligros', 'prolific-opiniones-y-trucos', 'mejores-herramientas-ia-crear-shorts'],
       relatedAppSlugs: ['attapoll', 'freecash', 'fiverr'],
       sections: [
         {
@@ -1026,7 +1026,7 @@ export const articles: Article[] = [
       metaDescription: 'Tutorial completo de Prolific, la plataforma de encuestas mejor pagada: cómo funciona pestaña por pestaña, cuánto se gana de verdad, cómo cobrar por PayPal y los trucos para exprimirla.',
       keywords: 'prolific, prolific opiniones, prolific paga, prolific encuestas, prolific tutorial español, ganar dinero con prolific, prolific cuánto se gana, estudios remunerados, prolific trucos',
       excerpt: 'La plataforma de encuestas que mejor paga por hora, explicada pestaña por pestaña: cuánto se gana de verdad, cómo cobrar por PayPal y los trucos de veterano para exprimirla.',
-      relatedArticleSlugs: ['por-que-bloquean-tu-cuenta-al-retirar', 'attapoll-como-funciona-y-cuanto-paga', 'ganar-dinero-solo-con-el-movil'],
+      relatedArticleSlugs: ['por-que-bloquean-tu-cuenta-al-retirar', 'attapoll-como-funciona-y-cuanto-paga', 'ganar-dinero-solo-con-el-movil', 'mejores-herramientas-ia-crear-shorts'],
       relatedAppSlugs: ['prolific', 'respondent'],
       sections: [
         {
@@ -1130,7 +1130,7 @@ export const articles: Article[] = [
       metaDescription: 'A complete Prolific tutorial, the best-paid survey platform: how it works tab by tab, how much you really earn, how to cash out via PayPal, and the tricks to get the most out of it.',
       keywords: 'prolific, prolific review, does prolific pay, prolific surveys, prolific tutorial, earn money with prolific, prolific how much you earn, paid research studies, prolific tips',
       excerpt: 'The best-paying survey site per hour, explained tab by tab: how much you really earn, how to cash out via PayPal, and the veteran tricks to get the most out of it.',
-      relatedArticleSlugs: ['por-que-bloquean-tu-cuenta-al-retirar', 'attapoll-como-funciona-y-cuanto-paga', 'ganar-dinero-solo-con-el-movil'],
+      relatedArticleSlugs: ['por-que-bloquean-tu-cuenta-al-retirar', 'attapoll-como-funciona-y-cuanto-paga', 'ganar-dinero-solo-con-el-movil', 'mejores-herramientas-ia-crear-shorts'],
       relatedAppSlugs: ['prolific', 'respondent'],
       sections: [
         {
@@ -1225,6 +1225,132 @@ export const articles: Article[] = [
           id: 'conclusion',
           heading: 'Conclusion: is Prolific worth it?',
           content: 'For me, Prolific is the survey platform with the best time-to-money ratio out there right now: it pays real, decent hourly rates, it compensates you even when it screens you out, it cashes out via PayPal with a low minimum, and on top of that the studies are often genuinely interesting to answer. The downside? Studies are not infinite and you have to stay alert to catch the good ones.\n\nThat is why the usual advice applies: diversify. Prolific is among the best there is, but combining it with other platforms is what guarantees there is always something to do. A natural pairing is Respondent, which you can weigh up in our <a href="/en/comparativa/prolific-vs-respondent" class="text-emerald-600 dark:text-emerald-400 font-semibold hover:underline">Prolific vs Respondent comparison</a>.\n\nIf you want to get started, you have direct access to Prolific and the rest of the verified platforms in our <a href="/en/paid-research-studies" class="text-emerald-600 dark:text-emerald-400 font-semibold hover:underline">paid research studies</a> category.',
+        },
+      ],
+    },
+  },
+  {
+    slug: 'mejores-herramientas-ia-crear-shorts',
+    category: 'guias',
+    publishedAt: '2026-07-28',
+    updatedAt: '2026-07-28',
+    readingTimeMinutes: 8,
+    youtubeId: 'iRcLrgNpLMk',
+    es: {
+      title: 'Las 3 MEJORES herramientas para crear Shorts en 2026 (con IA)',
+      metaTitle: 'CapCut, OpusClip y Fliki: crear shorts con IA gratis (2026)',
+      metaDescription: 'Las 3 mejores herramientas de IA para crear shorts en 2026: CapCut para editar, OpusClip para reciclar vídeos largos y Fliki para crear desde cero, con la letra pequeña de cada una.',
+      keywords: 'crear shorts con ia, herramientas ia para shorts, capcut opusclip fliki, editar shorts sin saber editar, crear videos con ia, contenido faceless, shorts youtube tiktok instagram, mejores apps para shorts',
+      excerpt: 'Las tres herramientas de IA que de verdad merecen la pena para crear shorts en 2026: una para editar, otra para reciclar vídeos largos y otra para crear desde cero sin grabar nada.',
+      relatedArticleSlugs: ['ganar-dinero-solo-con-el-movil', '5-errores-que-impiden-ganar-dinero-online', 'prolific-opiniones-y-trucos'],
+      relatedAppSlugs: ['fiverr', 'upwork'],
+      sections: [
+        {
+          id: 'crear-shorts-en-2026',
+          heading: 'Crear shorts en 2026: ya no necesitas saber editar',
+          content: 'Los shorts son ahora mismo la vía más rápida para crecer en YouTube, TikTok e Instagram, y la buena noticia es que en 2026 ya no necesitas saber editar para producirlos: hay herramientas con inteligencia artificial que hacen el trabajo pesado por ti.\n\nLa mala noticia es que hay decenas, muchas prometen humo y algunas te cuelan suscripciones carísimas por cosas que otras hacen gratis. Así que, tras probarlas y rebuscar en foros y reseñas de usuarios reales, aquí tienes las tres que de verdad merecen la pena, cada una para un caso distinto: la primera para editar, la segunda para reciclar tus vídeos largos y la última para crear shorts desde cero sin grabar absolutamente nada. Y con la letra pequeña de cada una, que es lo que casi nunca se cuenta.',
+        },
+        {
+          id: 'capcut',
+          heading: '1. CapCut: el editor todoterreno',
+          content: 'Si solo te vas a quedar con una, debería ser esta. CapCut es el editor de la empresa matriz de TikTok, tiene más de 800 millones de usuarios activos y se ha convertido en el estándar de la edición de contenido vertical. Si has visto un TikTok o un short con subtítulos llamativos y transiciones limpias, hay muchas probabilidades de que estuviera hecho aquí.\n\n¿Qué la hace tan buena para shorts? Tres cosas. Primero, los <strong>subtítulos automáticos</strong>: transcribe lo que dices y genera subtítulos animados con un clic, y en shorts esto es obligatorio porque la mayoría de la gente los ve sin sonido. Segundo, la <strong>biblioteca de plantillas</strong>, que se actualiza cada semana con los formatos que están siendo virales: eliges plantilla, metes tus clips y el montaje se adapta solo. Y tercero, funciona en <strong>móvil, ordenador y navegador</strong>, con tus proyectos sincronizados.',
+          subsections: [
+            {
+              heading: 'La letra pequeña: cuidado con las trampas del "Pro"',
+              content: 'CapCut reestructuró sus precios y esto es lo que más quejas genera: funciones que antes eran gratis han ido pasando poco a poco al plan de pago. La queja típica en Trustpilot es de gente que se pasa horas montando un vídeo y, al exportar, descubre que una transición o plantilla que usó era "Pro" y le mete marca de agua o le pide pagar.\n\nEl plan gratuito sigue dando para muchísimo (editor completo y exportación en 1080p), pero antes de usar cualquier plantilla o efecto, mira si tiene la coronita de "Pro". Si la tiene, busca una alternativa gratuita, que casi siempre existe. Así no te pasará lo de currar dos horas para nada.\n\nY ojo también con los precios del plan Pro: varían una barbaridad según el país y según si compras desde la web o desde la tienda de aplicaciones. Comprar desde su web suele salir bastante más barato que desde la App Store o Google Play.',
+            },
+          ],
+        },
+        {
+          id: 'opusclip',
+          heading: '2. OpusClip: la recicladora de vídeos largos',
+          content: 'OpusClip resuelve un problema completamente distinto: ¿qué pasa si ya tienes vídeos largos (un podcast, un directo o un tutorial de 15 minutos) y quieres sacar shorts de ahí sin pasarte la tarde buscando los mejores momentos?\n\nLe subes tu vídeo largo, la inteligencia artificial lo analiza entero, detecta los momentos con más gancho y te devuelve los clips ya recortados en vertical, con subtítulos animados puestos y hasta con la cara del que habla siempre centrada en el encuadre aunque se mueva.\n\nSu función estrella: a cada clip le asigna una <strong>puntuación de viralidad</strong>, una nota que estima el potencial de ese momento según los patrones de contenido que funciona. No es una bola de cristal, pero como filtro para decidir qué publicar primero funciona sorprendentemente bien. En las comparativas sale sistemáticamente como la mejor de su categoría: en G2 tiene un 4,6 sobre 5 y puntúa por encima de sus competidoras en transcripción y animación de textos, que son justo las dos cosas que más importan para shorts.',
+          subsections: [
+            {
+              heading: 'La letra pequeña de OpusClip',
+              content: 'El plan gratuito trae 60 minutos de vídeo procesado al mes, que está genial para probarla. Sin embargo, en los planes bajos el procesamiento puede ir lento en horas punta, y para quitar la marca de agua y desbloquear todo, el plan de pago ronda los 15 dólares al mes.\n\nTambién conviene saber que brilla con <strong>contenido hablado</strong> (podcasts, entrevistas, gente contando cosas a cámara), pero flojea con material de mucha acción o sin diálogo, porque su detección de momentos se basa sobre todo en lo que se dice. Si ya creas contenido largo, convierte cada vídeo en 5 o 10 shorts con un esfuerzo casi nulo: es la definición de trabajar una vez y publicar diez.',
+            },
+          ],
+        },
+        {
+          id: 'fliki',
+          heading: '3. Fliki: shorts desde cero sin grabar nada',
+          content: 'La tercera es para quien no tiene nada: ni un vídeo largo que reciclar, ni ganas de salir en cámara, ni material grabado. Fliki genera el short completo a partir de texto: le pegas un guion, un artículo de tu blog o simplemente una idea de una línea, y la herramienta escribe el guion si no lo tienes, elige los visuales de su biblioteca de millones de clips, y le pone la voz en off, los subtítulos y la música. En un par de minutos tienes el vídeo montado y listo para retocar.\n\nLa usan más de 12 millones de creadores y es una de las referencias del contenido <strong>faceless</strong>: canales enteros de curiosidades, historia o motivación, producidos sin que el creador grabe ni un segundo.\n\nSu punto fuerte diferencial son las <strong>voces</strong>. Tiene más de 2.000 voces de IA en más de 80 idiomas, incluido un español natural de verdad, de esas que tu audiencia no distingue de una locución humana. En este tipo de vídeos la voz es el 50% del resultado, y ahí Fliki es sencillamente la mejor biblioteca del mercado. Además, le das una sola idea y te genera una serie entera de episodios con sus guiones y direcciones visuales, perfecto para mantener un calendario de publicación constante.',
+          subsections: [
+            {
+              heading: 'La letra pequeña de Fliki (y los trucos para exprimirla)',
+              content: 'El plan gratuito son solo 5 minutos de vídeo al mes y con marca de agua: es una demo para probar, no para publicar. El plan serio ronda los 21 dólares al mes con 180 créditos.\n\nDe lo que más se queja la gente es del <strong>sistema de créditos</strong>: cada regeneración de escena consume créditos, así que si vas probando y cambiando cosas sobre la marcha, se funden volando. El truco de los usuarios veteranos es cerrar el guion completo en un documento aparte <strong>antes</strong> de meterlo en Fliki, para generar una sola vez en lugar de gastar créditos en pruebas.\n\nY tercero: los visuales generados por su IA a veces salen con defectos, textos raros o elementos extraños incrustados. La solución es simple: cuando un clip generado salga mal, reemplázalo por material de su biblioteca de stock, que es enorme y no da esos problemas.\n\nEl consejo de siempre: no publiques lo que genera la IA tal cual. Dale tu toque, porque el contenido de IA sin retocar se nota y las plataformas cada vez premian menos el contenido hecho en masa.',
+            },
+          ],
+        },
+        {
+          id: 'cual-elegir',
+          heading: 'Cuál elegir según tu caso',
+          content: 'El resumen para que elijas en diez segundos:\n\n¿Grabas tu propio contenido y quieres editarlo con resultado profesional gratis? <strong>CapCut</strong>.\n\n¿Ya tienes vídeos largos, podcasts o directos? <strong>OpusClip</strong> te los convierte en shorts solo.\n\n¿No tienes nada grabado y quieres crear desde cero, incluso sin salir en cámara? <strong>Fliki</strong>.\n\nY de hecho, la jugada de quien produce mucho volumen es combinarlas: generan o recortan con las dos últimas y rematan los detalles en CapCut.',
+        },
+        {
+          id: 'conclusion',
+          heading: 'Conclusión: la barrera ya no es técnica',
+          content: 'En 2026 la barrera para crear shorts ya no es técnica, es de constancia. Con CapCut, OpusClip y Fliki cubres cualquier flujo de trabajo posible, las tres tienen opción gratuita para empezar hoy mismo, y la letra pequeña ya te la he contado para que no te pille de sorpresa.\n\nPero recuerda: las herramientas son solo la mitad de la ecuación. La otra mitad es qué hacer con esos shorts para que generen ingresos. Si te interesa el mundo de crear contenido para ganar dinero, empieza por las <a href="/es/blog/ganar-dinero-solo-con-el-movil" class="text-emerald-600 dark:text-emerald-400 font-semibold hover:underline">formas de ganar dinero solo con el móvil</a>, y para el resto de métodos y plataformas que he probado y verificado, tienes el <a href="/es" class="text-emerald-600 dark:text-emerald-400 font-semibold hover:underline">directorio completo y gratuito</a> con análisis honesto de cada opción.',
+        },
+      ],
+    },
+    en: {
+      title: 'The 3 BEST tools to create Shorts in 2026 (with AI)',
+      metaTitle: 'CapCut, OpusClip and Fliki: create shorts with AI for free (2026)',
+      metaDescription: 'The 3 best AI tools to create shorts in 2026: CapCut for editing, OpusClip for repurposing long videos, and Fliki for creating from scratch, with the fine print of each one.',
+      keywords: 'create shorts with ai, ai tools for shorts, capcut opusclip fliki, edit shorts without editing skills, create videos with ai, faceless content, shorts youtube tiktok instagram, best apps for shorts',
+      excerpt: 'The three AI tools that are genuinely worth it for creating shorts in 2026: one for editing, one for repurposing long videos, and one for creating from scratch without recording anything.',
+      relatedArticleSlugs: ['ganar-dinero-solo-con-el-movil', '5-errores-que-impiden-ganar-dinero-online', 'prolific-opiniones-y-trucos'],
+      relatedAppSlugs: ['fiverr', 'upwork'],
+      sections: [
+        {
+          id: 'creating-shorts-in-2026',
+          heading: 'Creating shorts in 2026: you no longer need editing skills',
+          content: 'Shorts are right now the fastest way to grow on YouTube, TikTok, and Instagram, and the good news is that in 2026 you no longer need to know how to edit to produce them: there are AI tools that do the heavy lifting for you.\n\nThe bad news is that there are dozens, many of them selling smoke, and some sneak in expensive subscriptions for things others do for free. So, after testing them and digging through forums and real user reviews, here are the three that are genuinely worth it, each for a different case: the first for editing, the second for repurposing your long videos, and the last for creating shorts from scratch without recording anything at all. Along with the fine print of each one, which is what almost nobody tells you.',
+        },
+        {
+          id: 'capcut',
+          heading: '1. CapCut: the all-rounder editor',
+          content: 'If you are only going to keep one, it should be this one. CapCut is the editor from TikTok parent company, has more than 800 million active users, and has become the standard for vertical content editing. If you have seen a TikTok or a short with eye-catching captions and clean transitions, there is a good chance it was made here.\n\nWhat makes it so good for shorts? Three things. First, <strong>automatic captions</strong>: it transcribes what you say and generates animated subtitles with one click, and in shorts this is mandatory because most people watch without sound. Second, the <strong>template library</strong>, updated weekly with the formats going viral at that moment: you pick a template, drop in your clips, and the edit adapts on its own. And third, it works on <strong>mobile, desktop, and browser</strong>, with your projects synced.',
+          subsections: [
+            {
+              heading: 'The fine print: watch out for the "Pro" traps',
+              content: 'CapCut restructured its pricing and this is what generates the most complaints: features that used to be free have gradually moved to the paid plan. The typical complaint on Trustpilot is from people who spend hours putting a video together and, when exporting, discover that a transition or template they used was "Pro" and it adds a watermark or asks them to pay.\n\nThe free plan still does a huge amount (full editor and 1080p export), but before using any template or effect, check whether it has the "Pro" crown. If it does, look for a free alternative, which almost always exists. That way you will not end up working two hours for nothing.\n\nAnd watch the Pro plan prices too: they vary enormously by country and depending on whether you buy from the web or the app store. Buying from their website is usually quite a bit cheaper than from the App Store or Google Play.',
+            },
+          ],
+        },
+        {
+          id: 'opusclip',
+          heading: '2. OpusClip: the long-video recycler',
+          content: 'OpusClip solves a completely different problem: what if you already have long videos (a podcast, a livestream, or a 15-minute tutorial) and want to pull shorts from them without spending the whole afternoon hunting for the best moments?\n\nYou upload your long video, the AI analyzes the whole thing, detects the moments with the most hook, and returns the clips already cropped to vertical, with animated subtitles in place and even with the speaker face always centered in the frame even as they move.\n\nIts star feature: it assigns each clip a <strong>virality score</strong>, a rating that estimates the potential of that moment based on the patterns of content that works. It is not a crystal ball, but as a filter for deciding what to publish first it works surprisingly well. In comparisons it consistently comes out as the best in its category: on G2 it has a 4.6 out of 5 and scores above its competitors on transcription and text animation, which are exactly the two things that matter most for shorts.',
+          subsections: [
+            {
+              heading: 'The fine print of OpusClip',
+              content: 'The free plan includes 60 minutes of processed video per month, which is great for trying it out. However, on the lower plans processing can be slow during peak hours, and to remove the watermark and unlock everything, the paid plan is around 15 dollars a month.\n\nIt is also worth knowing that it shines with <strong>spoken content</strong> (podcasts, interviews, people talking to camera), but struggles with high-action material or content without dialogue, because its moment detection relies mostly on what is being said. If you already create long content, it turns each video into 5 or 10 shorts with almost zero effort: it is the definition of working once and publishing ten times.',
+            },
+          ],
+        },
+        {
+          id: 'fliki',
+          heading: '3. Fliki: shorts from scratch without recording anything',
+          content: 'The third is for those who have nothing: no long video to repurpose, no desire to appear on camera, no recorded material. Fliki generates the complete short from text: you paste a script, a blog article, or simply a one-line idea, and the tool writes the script if you do not have one, picks the visuals from its library of millions of clips, and adds the voiceover, subtitles, and music. In a couple of minutes you have the video assembled and ready to tweak.\n\nMore than 12 million creators use it and it is one of the references for <strong>faceless</strong> content: entire channels of trivia, history, or motivation, produced without the creator recording a single second.\n\nIts key differentiator is the <strong>voices</strong>. It has more than 2,000 AI voices in over 80 languages, including a genuinely natural Spanish, the kind your audience cannot tell apart from a human voiceover. In this type of video the voice is 50% of the result, and there Fliki is simply the best library on the market. On top of that, you give it a single idea and it generates an entire series of episodes with their scripts and visual directions, perfect for keeping a steady publishing schedule.',
+          subsections: [
+            {
+              heading: 'The fine print of Fliki (and the tricks to get the most out of it)',
+              content: 'The free plan is only 5 minutes of video per month and with a watermark: it is a demo to try it, not to publish. The serious plan is around 21 dollars a month with 180 credits.\n\nWhat people complain about most is the <strong>credit system</strong>: every scene regeneration consumes credits, so if you keep testing and changing things on the fly, they burn up fast. The veteran trick is to finalize the complete script in a separate document <strong>before</strong> putting it into Fliki, so you generate once instead of spending credits on tests.\n\nAnd third: the visuals generated by its AI sometimes come out with defects, strange text, or odd elements embedded in the image. The solution is simple: when a generated clip comes out wrong, replace it with material from its stock library, which is huge and does not have those problems.\n\nThe usual advice: do not publish what the AI generates as-is. Give it your own touch, because unedited AI content shows, and platforms increasingly reward mass-produced content less and less.',
+            },
+          ],
+        },
+        {
+          id: 'which-to-choose',
+          heading: 'Which one to choose for your case',
+          content: 'The summary so you can choose in ten seconds:\n\nDo you record your own content and want to edit it with a professional result for free? <strong>CapCut</strong>.\n\nDo you already have long videos, podcasts, or livestreams? <strong>OpusClip</strong> turns them into shorts on its own.\n\nHave nothing recorded and want to create from scratch, even without appearing on camera? <strong>Fliki</strong>.\n\nAnd in fact, the move for anyone producing high volume is to combine them: they generate or trim with the last two and finish the details in CapCut.',
+        },
+        {
+          id: 'conclusion',
+          heading: 'Conclusion: the barrier is no longer technical',
+          content: 'In 2026 the barrier to creating shorts is no longer technical, it is consistency. With CapCut, OpusClip, and Fliki you cover any possible workflow, all three have a free option to start today, and I have already told you the fine print so it does not catch you off guard.\n\nBut remember: the tools are only half the equation. The other half is what to do with those shorts so they generate income. If you are interested in the world of creating content to earn money, start with the <a href="/en/blog/ganar-dinero-solo-con-el-movil" class="text-emerald-600 dark:text-emerald-400 font-semibold hover:underline">ways to earn money with only your phone</a>, and for the rest of the methods and platforms I have tested and verified, you have the <a href="/en" class="text-emerald-600 dark:text-emerald-400 font-semibold hover:underline">complete free directory</a> with an honest analysis of each option.',
         },
       ],
     },
