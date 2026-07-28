@@ -186,9 +186,27 @@ export async function CategorySection({ category, index = 0 }: Props) {
 
       {/* ── App cards grid ── */}
       <div className="grid grid-cols-1 sm:grid-cols-2 gap-4 mb-6">
-        {category.apps.map((app, index) => (
-          <AppCard key={app.name} {...app} guideHref={`/${locale}/guia/${app.slug}`} recommended={index === 0} />
-        ))}
+        {category.apps.map((app, index) => {
+          // Bandwidth: Honeygain (index 0) is the pick on desktop, Pawns (index 1)
+          // on mobile — swap both the "recommended" badge and the visual order by
+          // device via CSS (md breakpoint).
+          const isBandwidth = category.id === 'bandwidth';
+          const recommended: boolean | 'mobile' | 'desktop' = isBandwidth
+            ? (index === 0 ? 'desktop' : 'mobile')
+            : index === 0;
+          const orderClass = isBandwidth
+            ? (index === 0 ? 'order-2 md:order-1' : 'order-1 md:order-2')
+            : '';
+          return (
+            <AppCard
+              key={app.name}
+              {...app}
+              guideHref={`/${locale}/guia/${app.slug}`}
+              recommended={recommended}
+              className={orderClass}
+            />
+          );
+        })}
       </div>
 
       {/* ── Comparison button ── */}

@@ -20,7 +20,9 @@ type Props = {
     source: string;
   };
   monthlyEarningsKey: string;
-  recommended?: boolean;
+  /** true = always recommended · 'mobile'/'desktop' = recommended only on that device */
+  recommended?: boolean | 'mobile' | 'desktop';
+  className?: string;
 };
 
 function GiftIcon() {
@@ -102,7 +104,7 @@ function ChevronUpIcon() {
   );
 }
 
-export function AppCard({ name, domain, iconDomain, url, descriptionKey, bonusKey, guideHref, publicRating, recommended }: Props) {
+export function AppCard({ name, domain, iconDomain, url, descriptionKey, bonusKey, guideHref, publicRating, recommended, className }: Props) {
   const t = useTranslations();
   const [imgError, setImgError] = useState(false);
   const [imgLoaded, setImgLoaded] = useState(false);
@@ -118,6 +120,24 @@ export function AppCard({ name, domain, iconDomain, url, descriptionKey, bonusKe
     setImgError(true);
   };
 
+  // Recommended styling can be pinned to a device via CSS (md breakpoint = 768px,
+  // matching the app's mobile definition) so it works without client-side JS.
+  const recBorder =
+    recommended === 'desktop'
+      ? 'border-gray-200 dark:border-gray-800 md:border-emerald-400 md:dark:border-emerald-600 md:ring-1 md:ring-emerald-400/40 md:dark:ring-emerald-600/40'
+      : recommended === 'mobile'
+        ? 'border-emerald-400 dark:border-emerald-600 ring-1 ring-emerald-400/40 dark:ring-emerald-600/40 md:border-gray-200 md:dark:border-gray-800 md:ring-0'
+        : recommended
+          ? 'border-emerald-400 dark:border-emerald-600 ring-1 ring-emerald-400/40 dark:ring-emerald-600/40'
+          : 'border-gray-200 dark:border-gray-800';
+
+  const badgeVis =
+    recommended === 'desktop'
+      ? 'hidden md:inline-block'
+      : recommended === 'mobile'
+        ? 'inline-block md:hidden'
+        : 'inline-block';
+
   return (
     <div
       onClick={() => {
@@ -129,13 +149,10 @@ export function AppCard({ name, domain, iconDomain, url, descriptionKey, bonusKe
         p-5 hover:shadow-xl hover:shadow-emerald-500/10
         hover:border-emerald-400 dark:hover:border-emerald-600
         transition-all duration-300 hover:-translate-y-0.5 cursor-pointer
-        ${recommended
-          ? 'border-emerald-400 dark:border-emerald-600 ring-1 ring-emerald-400/40 dark:ring-emerald-600/40'
-          : 'border-gray-200 dark:border-gray-800'
-        }`}
+        ${recBorder} ${className ?? ''}`}
     >
       {recommended && (
-        <span className="absolute -top-2.5 left-4 px-2.5 py-0.5 rounded-full bg-emerald-500 text-white text-[10px] font-bold uppercase tracking-wide shadow-sm">
+        <span className={`absolute -top-2.5 left-4 px-2.5 py-0.5 rounded-full bg-emerald-500 text-white text-[10px] font-bold uppercase tracking-wide shadow-sm ${badgeVis}`}>
           {t('ui.recommended')}
         </span>
       )}

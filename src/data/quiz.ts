@@ -258,13 +258,13 @@ export type RecommendedApp = {
 // One app per category — the one with the most stars
 export const appPool: Record<QuizCategory, RecommendedApp> = {
   surveys: {
-    slug: 'attapoll',
-    name: 'Attapoll',
-    domain: 'attapoll.com',
-    url: 'https://attapoll.app/join/ykerm',
+    slug: 'pawns-app',
+    name: 'Pawns.app',
+    domain: 'pawns.app',
+    url: 'https://pawns.app/?r=19788865',
     reason: {
-      es: 'La app de encuestas mejor valorada. Pagos rápidos a PayPal, sin mínimo elevado y sin ningún requisito previo.',
-      en: 'The top-rated survey app. Fast PayPal payouts, no high minimum, and no requirements whatsoever.',
+      es: 'Comparte tu ancho de banda sobrante y gana dinero automáticamente cada mes, con encuestas opcionales para sumar más. Cobros por PayPal y bono de bienvenida.',
+      en: 'Share your spare bandwidth and earn money automatically every month, with optional surveys to earn more. PayPal payouts and a welcome bonus.',
     },
     platforms: ['mobile'],
   },
