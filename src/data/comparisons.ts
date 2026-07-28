@@ -194,7 +194,7 @@ export const comparisons: Comparison[] = [
     },
   },
 
-  /* ── BANDWIDTH: Honeygain (5★) vs Pawns.app (4★) → Honeygain 4-3 empates 2 ── */
+  /* ── BANDWIDTH: Honeygain (5★) vs Pawns.app (4★) → empate 3-3, empates 3 ── */
   {
     slug: 'honeygain-vs-pawns-app',
     app1Slug: 'honeygain',
@@ -203,7 +203,7 @@ export const comparisons: Comparison[] = [
       title: 'Honeygain vs Pawns.app: ¿cuál paga más por compartir tu conexión?',
       intro: 'Honeygain y Pawns.app son las dos apps de ancho de banda pasivo más populares y se pueden usar a la vez en el mismo dispositivo. Honeygain lleva más tiempo en el mercado y es más conocida; Pawns.app añade encuestas y juegos como fuentes de ingreso adicionales. Esta comparativa te ayuda a entender cuál da más y si merece la pena usar las dos.',
       criteria: [
-        { label: 'Bono de bienvenida', app1: '$5 en saldo al registrarte. Uno de los mejores del sector.', app2: '$3 en saldo al registrarte. Bueno, aunque algo inferior.', winner: 'app1' },
+        { label: 'Bono de bienvenida', app1: '$3 en saldo al registrarte. Se abona al instante.', app2: '$3 en saldo al registrarte. El mismo bono que Honeygain.', winner: 'tie' },
         { label: 'Ingresos pasivos puros', app1: 'Enfocada 100% en el ancho de banda. Sin distracciones.', app2: 'Ancho de banda es solo una de las tres fuentes de ingresos.', winner: 'app1' },
         { label: 'Ingresos adicionales', app1: 'Solo ancho de banda (más Lucky Pot diario).', app2: 'Encuestas y juegos opcionales que pueden duplicar los ingresos.', winner: 'app2' },
         { label: 'Mínimo de retiro', app1: '$20 en PayPal. Algo elevado para ingresos pequeños.', app2: '$5 mínimo. Mucho más accesible.', winner: 'app2' },
@@ -213,7 +213,7 @@ export const comparisons: Comparison[] = [
         { label: 'Métodos de pago', app1: 'PayPal, criptomonedas y gift cards de Amazon.', app2: 'PayPal, Revolut, Wise, Bitcoin y gift cards.', winner: 'tie' },
         { label: 'Potencial con varios dispositivos', app1: 'Escala bien con múltiples dispositivos. Más ganas cuantos más tienes.', app2: 'También escala bien, con el añadido de las encuestas por dispositivo.', winner: 'app2' },
       ],
-      verdict: 'Honeygain gana como app de ancho de banda pura: mejor bono de bienvenida, más reputación y experiencia más simple. Pawns.app gana en mínimo de retiro y en potencial de ingresos si usas también las encuestas y los juegos. La realidad es que la mayoría de usuarios usan las dos a la vez en los mismos dispositivos, que es exactamente lo que recomendamos.',
+      verdict: 'Honeygain destaca como app de ancho de banda pura: más reputación y una experiencia más simple. Pawns.app destaca en mínimo de retiro y en potencial de ingresos si usas también las encuestas y los juegos. Están muy igualadas —de hecho empatan en nuestra puntuación—, y la realidad es que la mayoría de usuarios usan las dos a la vez en los mismos dispositivos, que es exactamente lo que recomendamos.',
       bestFor1: 'Quien quiere la app de ancho de banda más consolidada y simple, sin nada más que configurar.',
       bestFor2: 'Quien quiere maximizar ingresos pasivos combinando ancho de banda con encuestas y juegos.',
     },
@@ -221,7 +221,7 @@ export const comparisons: Comparison[] = [
       title: 'Honeygain vs Pawns.app: which pays more for sharing your connection?',
       intro: 'Honeygain and Pawns.app are the two most popular passive bandwidth apps and can be used simultaneously on the same device. Honeygain has been on the market longer and is better known; Pawns.app adds surveys and games as additional income streams. This comparison helps you understand which pays more and whether it is worth using both.',
       criteria: [
-        { label: 'Welcome bonus', app1: '$5 in balance when you sign up. One of the best in the industry.', app2: '$3 in balance when you sign up. Good, though slightly lower.', winner: 'app1' },
+        { label: 'Welcome bonus', app1: '$3 in balance when you sign up. Credited instantly.', app2: '$3 in balance when you sign up. The same bonus as Honeygain.', winner: 'tie' },
         { label: 'Pure passive income', app1: '100% focused on bandwidth sharing. No distractions.', app2: 'Bandwidth is just one of three income sources.', winner: 'app1' },
         { label: 'Additional earnings', app1: 'Bandwidth only (plus daily Lucky Pot).', app2: 'Optional surveys and games that can double your income.', winner: 'app2' },
         { label: 'Minimum withdrawal', app1: '$20 via PayPal. Slightly high for small earnings.', app2: '$5 minimum. Much more accessible.', winner: 'app2' },
@@ -231,7 +231,7 @@ export const comparisons: Comparison[] = [
         { label: 'Payment methods', app1: 'PayPal, crypto, and Amazon gift cards.', app2: 'PayPal, Revolut, Wise, Bitcoin, and gift cards.', winner: 'tie' },
         { label: 'Multi-device potential', app1: 'Scales well with multiple devices. More devices means more earnings.', app2: 'Also scales well, with the added benefit of surveys per device.', winner: 'app2' },
       ],
-      verdict: 'Honeygain wins as a pure bandwidth app: better welcome bonus, more reputation, and simpler experience. Pawns.app wins on minimum withdrawal and earnings potential if you also use the surveys and games. The reality is that most users run both simultaneously on the same devices, which is exactly what we recommend.',
+      verdict: 'Honeygain stands out as a pure bandwidth app: more reputation and a simpler experience. Pawns.app stands out on minimum withdrawal and earnings potential if you also use the surveys and games. They are very evenly matched —they tie in our scoring— and the reality is that most users run both simultaneously on the same devices, which is exactly what we recommend.',
       bestFor1: 'Anyone who wants the most established and simple bandwidth app with nothing else to configure.',
       bestFor2: 'Anyone who wants to maximise passive income by combining bandwidth sharing with surveys and games.',
     },
