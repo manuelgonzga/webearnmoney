@@ -144,7 +144,7 @@ export const articles: Article[] = [
       metaDescription: 'Descubre cómo funciona AttaPoll, cuánto paga de verdad por encuesta, cómo evitar las descalificaciones, el truco del 10% de referidos y cómo cobrar por PayPal.',
       keywords: 'attapoll, attapoll opiniones, attapoll paga, encuestas remuneradas, ganar dinero con encuestas, attapoll cuánto se gana, cobrar attapoll paypal, apps de encuestas',
       excerpt: 'Te cuento la verdad sobre AttaPoll: cómo funciona, cuánto paga por encuesta, cómo evitar que te descalifiquen y los trucos para cobrar por PayPal lo antes posible.',
-      relatedArticleSlugs: ['honeygain-tutorial-cuanto-se-gana', '5-errores-que-impiden-ganar-dinero-online', 'ganar-dinero-solo-con-el-movil', 'clickworker-opiniones-vale-la-pena', 'por-que-bloquean-tu-cuenta-al-retirar', 'prolific-opiniones-y-trucos'],
+      relatedArticleSlugs: ['honeygain-tutorial-cuanto-se-gana', '5-errores-que-impiden-ganar-dinero-online', 'ganar-dinero-solo-con-el-movil', 'clickworker-opiniones-vale-la-pena', 'por-que-bloquean-tu-cuenta-al-retirar', 'prolific-opiniones-y-trucos', 'que-hacen-con-tus-datos-encuestas'],
       relatedAppSlugs: ['attapoll', 'swagbucks'],
       sections: [
         {
@@ -218,7 +218,7 @@ export const articles: Article[] = [
       metaDescription: 'Find out how AttaPoll works, how much it really pays per survey, how to avoid disqualifications, the 10% referral trick, and how to cash out via PayPal.',
       keywords: 'attapoll, attapoll review, does attapoll pay, paid surveys, earn money with surveys, attapoll how much you earn, cash out attapoll paypal, survey apps',
       excerpt: 'The truth about AttaPoll: how it works, how much it pays per survey, how to avoid getting disqualified, and the tricks to cash out via PayPal as soon as possible.',
-      relatedArticleSlugs: ['honeygain-tutorial-cuanto-se-gana', '5-errores-que-impiden-ganar-dinero-online', 'ganar-dinero-solo-con-el-movil', 'clickworker-opiniones-vale-la-pena', 'por-que-bloquean-tu-cuenta-al-retirar', 'prolific-opiniones-y-trucos'],
+      relatedArticleSlugs: ['honeygain-tutorial-cuanto-se-gana', '5-errores-que-impiden-ganar-dinero-online', 'ganar-dinero-solo-con-el-movil', 'clickworker-opiniones-vale-la-pena', 'por-que-bloquean-tu-cuenta-al-retirar', 'prolific-opiniones-y-trucos', 'que-hacen-con-tus-datos-encuestas'],
       relatedAppSlugs: ['attapoll', 'swagbucks'],
       sections: [
         {
@@ -774,7 +774,7 @@ export const articles: Article[] = [
       metaDescription: 'Por qué las plataformas de encuestas bloquean cuentas justo al retirar, qué son los falsos positivos y las 6 reglas para blindar tu perfil y no perder tus ganancias.',
       keywords: 'baneo páginas de encuestas, cuenta bloqueada encuestas, bloqueo cuenta al retirar, falsos positivos vpn, evitar baneo plataformas, recuperar cuenta suspendida, encuestas remuneradas seguridad',
       excerpt: 'Por qué las plataformas bloquean cuentas justo al solicitar el pago, cuándo es culpa tuya y cuándo es un falso positivo, y las 6 reglas para blindar tu perfil.',
-      relatedArticleSlugs: ['5-errores-que-impiden-ganar-dinero-online', 'attapoll-como-funciona-y-cuanto-paga', 'ganar-dinero-solo-con-el-movil', 'sms-profit-opiniones-y-peligros', 'prolific-opiniones-y-trucos'],
+      relatedArticleSlugs: ['5-errores-que-impiden-ganar-dinero-online', 'attapoll-como-funciona-y-cuanto-paga', 'ganar-dinero-solo-con-el-movil', 'sms-profit-opiniones-y-peligros', 'prolific-opiniones-y-trucos', 'que-hacen-con-tus-datos-encuestas'],
       relatedAppSlugs: ['attapoll', 'clickworker'],
       sections: [
         {
@@ -846,7 +846,7 @@ export const articles: Article[] = [
       metaDescription: 'Why survey platforms block accounts right at withdrawal, what false positives are, and the 6 rules to protect your profile so you do not lose your earnings.',
       keywords: 'survey site ban, account blocked surveys, account banned at withdrawal, vpn false positives, avoid platform ban, recover suspended account, paid surveys security',
       excerpt: 'Why platforms block accounts right when you request payment, when it is your fault and when it is a false positive, and the 6 rules to protect your profile.',
-      relatedArticleSlugs: ['5-errores-que-impiden-ganar-dinero-online', 'attapoll-como-funciona-y-cuanto-paga', 'ganar-dinero-solo-con-el-movil', 'sms-profit-opiniones-y-peligros', 'prolific-opiniones-y-trucos'],
+      relatedArticleSlugs: ['5-errores-que-impiden-ganar-dinero-online', 'attapoll-como-funciona-y-cuanto-paga', 'ganar-dinero-solo-con-el-movil', 'sms-profit-opiniones-y-peligros', 'prolific-opiniones-y-trucos', 'que-hacen-con-tus-datos-encuestas'],
       relatedAppSlugs: ['attapoll', 'clickworker'],
       sections: [
         {
@@ -1026,7 +1026,7 @@ export const articles: Article[] = [
       metaDescription: 'Tutorial completo de Prolific, la plataforma de encuestas mejor pagada: cómo funciona pestaña por pestaña, cuánto se gana de verdad, cómo cobrar por PayPal y los trucos para exprimirla.',
       keywords: 'prolific, prolific opiniones, prolific paga, prolific encuestas, prolific tutorial español, ganar dinero con prolific, prolific cuánto se gana, estudios remunerados, prolific trucos',
       excerpt: 'La plataforma de encuestas que mejor paga por hora, explicada pestaña por pestaña: cuánto se gana de verdad, cómo cobrar por PayPal y los trucos de veterano para exprimirla.',
-      relatedArticleSlugs: ['por-que-bloquean-tu-cuenta-al-retirar', 'attapoll-como-funciona-y-cuanto-paga', 'ganar-dinero-solo-con-el-movil', 'mejores-herramientas-ia-crear-shorts'],
+      relatedArticleSlugs: ['por-que-bloquean-tu-cuenta-al-retirar', 'attapoll-como-funciona-y-cuanto-paga', 'ganar-dinero-solo-con-el-movil', 'mejores-herramientas-ia-crear-shorts', 'que-hacen-con-tus-datos-encuestas'],
       relatedAppSlugs: ['prolific', 'respondent'],
       sections: [
         {
@@ -1130,7 +1130,7 @@ export const articles: Article[] = [
       metaDescription: 'A complete Prolific tutorial, the best-paid survey platform: how it works tab by tab, how much you really earn, how to cash out via PayPal, and the tricks to get the most out of it.',
       keywords: 'prolific, prolific review, does prolific pay, prolific surveys, prolific tutorial, earn money with prolific, prolific how much you earn, paid research studies, prolific tips',
       excerpt: 'The best-paying survey site per hour, explained tab by tab: how much you really earn, how to cash out via PayPal, and the veteran tricks to get the most out of it.',
-      relatedArticleSlugs: ['por-que-bloquean-tu-cuenta-al-retirar', 'attapoll-como-funciona-y-cuanto-paga', 'ganar-dinero-solo-con-el-movil', 'mejores-herramientas-ia-crear-shorts'],
+      relatedArticleSlugs: ['por-que-bloquean-tu-cuenta-al-retirar', 'attapoll-como-funciona-y-cuanto-paga', 'ganar-dinero-solo-con-el-movil', 'mejores-herramientas-ia-crear-shorts', 'que-hacen-con-tus-datos-encuestas'],
       relatedAppSlugs: ['prolific', 'respondent'],
       sections: [
         {
@@ -1351,6 +1351,176 @@ export const articles: Article[] = [
           id: 'conclusion',
           heading: 'Conclusion: the barrier is no longer technical',
           content: 'In 2026 the barrier to creating shorts is no longer technical, it is consistency. With CapCut, OpusClip, and Fliki you cover any possible workflow, all three have a free option to start today, and I have already told you the fine print so it does not catch you off guard.\n\nBut remember: the tools are only half the equation. The other half is what to do with those shorts so they generate income. If you are interested in the world of creating content to earn money, start with the <a href="/en/blog/ganar-dinero-solo-con-el-movil" class="text-emerald-600 dark:text-emerald-400 font-semibold hover:underline">ways to earn money with only your phone</a>, and for the rest of the methods and platforms I have tested and verified, you have the <a href="/en" class="text-emerald-600 dark:text-emerald-400 font-semibold hover:underline">complete free directory</a> with an honest analysis of each option.',
+        },
+      ],
+    },
+  },
+  {
+    slug: 'que-hacen-con-tus-datos-encuestas',
+    category: 'guias',
+    publishedAt: '2026-07-31',
+    updatedAt: '2026-07-31',
+    readingTimeMinutes: 8,
+    youtubeId: 'lbM8XQakHno',
+    es: {
+      title: '¿Qué hacen con tus DATOS cuando respondes encuestas? (la verdad)',
+      metaTitle: 'Encuestas remuneradas: ¿venden tus datos? Estafas y RGPD 2026',
+      metaDescription: '¿Qué pasa de verdad con tus datos al responder encuestas por dinero? Cómo se usan, por qué te descalifican, las 5 señales de estafa y el error de PayPal que hace perder pagos.',
+      keywords: 'qué hacen con tus datos encuestas, encuestas remuneradas seguras, venden mis datos encuestas, estafas encuestas online, rgpd encuestas, por qué me descalifican encuestas, paypal email encuestas',
+      excerpt: 'La verdad sobre qué hacen con tus datos al responder encuestas, por qué te descalifican, cómo detectar las estafas y el error de PayPal que hace perder pagos ya ganados.',
+      relatedArticleSlugs: ['por-que-bloquean-tu-cuenta-al-retirar', 'attapoll-como-funciona-y-cuanto-paga', 'prolific-opiniones-y-trucos'],
+      relatedAppSlugs: ['attapoll', 'prolific'],
+      sections: [
+        {
+          id: 'introduccion',
+          heading: 'Cuando cobras por una encuesta, ¿qué pasa con tus datos?',
+          content: 'Hoy respondemos una pregunta que casi nadie se atreve a contestar con honestidad: cuando respondes una encuesta por internet a cambio de dinero, ¿qué pasa realmente con tus datos? ¿Están vendiendo tu nombre? ¿Tu información personal acaba en manos raras? ¿Por qué te pagan por tu opinión?\n\nY de paso vamos a hablar de las descalificaciones injustas, de las estafas reales que circulan ahora mismo y de un error con PayPal que hace que muchísima gente pierda el dinero que ya había ganado sin ni siquiera enterarse. Si haces encuestas o estás pensando en empezar, esto te va a ahorrar disgustos.',
+        },
+        {
+          id: 'que-pasa-con-tus-datos',
+          heading: 'Qué pasa de verdad con tus respuestas',
+          content: 'Empecemos por la pregunta gorda, y la verdad es más aburrida y más tranquilizadora de lo que la gente teme. Cuando respondes una encuesta en una plataforma legítima, tus respuestas se guardan asociadas a tu cuenta de forma interna. Pero las empresas que compran esos estudios <strong>no compran tu nombre ni tus datos personales</strong> pegados a lo que respondiste. Lo que compran son los datos de miles de personas agrupados y anonimizados.\n\nUn ejemplo: una marca de refrescos no paga por saber que tú, Antonio Pérez de Córdoba, prefieres el sabor limón. Paga por saber que el 62% de los hombres de entre 25 y 34 años del sur de Europa prefieren el sabor limón. Tu respuesta individual se disuelve dentro de una estadística enorme. A la empresa le da igual quién eres tú: lo que le importa es el patrón de los miles.\n\n¿Y por qué pagan por esto? Porque para una marca es infinitamente más barato pagar unos miles de euros en encuestas antes de lanzar un producto que gastarse millones fabricando algo que a la gente no le va a gustar. Las encuestas son su bola de cristal: les aclaran qué precio parece razonable, qué producto aceptaría el público o qué campaña funciona. Tú les vendes exactamente eso, tu opinión de forma completamente anónima, y por eso el negocio existe y es legal.',
+          subsections: [
+            {
+              heading: 'El RGPD te protege (aunque no leas la letra pequeña)',
+              content: 'En Europa, las plataformas están obligadas por el Reglamento General de Protección de Datos, el famoso RGPD, a decirte exactamente qué recopilan y para qué lo usan. En Estados Unidos pasa algo parecido con leyes como la CCPA de California. Por eso todas te hacen aceptar esas políticas de privacidad al registrarte.\n\nSé que nadie las lee, pero en las plataformas serias ahí está escrito clarísimamente lo que pueden y no pueden hacer con tus datos. Una plataforma que <strong>no</strong> tenga eso claro y accesible ya es una señal de alarma, y a eso llegamos luego.',
+            },
+          ],
+        },
+        {
+          id: 'descalificaciones',
+          heading: 'Por qué te descalifican al 90% de la encuesta',
+          content: 'Vamos con la frustración número uno: llevas diez o quince minutos respondiendo, vas por el 80 o el 90% de la encuesta... y de repente, pantallazo, te sacan del estudio con un "lo sentimos, no calificas". Y te vas sin cobrar nada. Es rabioso, y hay varias razones, no todas culpa de la plataforma.\n\n<strong>Primera razón: las cuotas.</strong> Imagina que el estudio necesita 500 mujeres y 500 hombres. Si las 500 plazas de mujeres ya se llenaron y tú eres mujer, aunque encajes perfecto, te echan porque ese cupo está completo. No es un fallo: es que llegaste tarde a ese perfil.\n\n<strong>Segunda razón: las preguntas de control.</strong> A mitad de encuesta meten preguntas trampa para ver si estás leyendo o respondiendo al azar ("marca la opción número tres para continuar"). Si vas en piloto automático y fallas una, te expulsan por baja calidad. Esto en realidad es justo, porque protege los datos del estudio.\n\n<strong>Tercera razón, la fea:</strong> hay sospechas de que algunos proveedores alargan las encuestas a propósito, sacándote la información jugosa en las primeras preguntas y descalificándote justo antes de pagar, para quedarse tus datos gratis. No todas las plataformas lo hacen, ni mucho menos, pero el patrón existe y conviene saberlo.',
+          subsections: [
+            {
+              heading: 'La solución: reporta y evita a los malos proveedores',
+              content: 'Primero: cuando te descalifiquen de forma sospechosa, reporta el fallo en el panel. Muchas plataformas serias te compensan con unos céntimos por el tiempo, y las buenas lo hacen incluso automáticamente.\n\nSegundo, y este es el truco de oro: lleva un registro (mental o en una nota) de qué proveedores te descalifican una y otra vez al final. Cuando identifiques a los que siempre te hacen lo mismo, deja de aceptar sus encuestas. Tu tiempo vale muchísimo más, y aprender a evitar a los malos proveedores es lo que separa a quien gana algo de quien se frustra y lo deja. Te lo explico más a fondo en la guía sobre <a href="/es/blog/por-que-bloquean-tu-cuenta-al-retirar" class="text-emerald-600 dark:text-emerald-400 font-semibold hover:underline">por qué bloquean tu cuenta al retirar</a>.',
+            },
+          ],
+        },
+        {
+          id: 'estafas',
+          heading: 'Las 5 señales de alarma de una estafa de encuestas',
+          content: 'Una cosa son las plataformas legítimas que hemos descrito, y otra las webs falsas que se aprovechan del tirón de las encuestas para robarte. Y las hay, muchas. Grábate estas señales, y si ves aunque sea una, huye corriendo.',
+          subsections: [
+            {
+              heading: '1. Te piden información sensible',
+              content: 'El número completo de tu tarjeta, tu contraseña bancaria o una foto de tu DNI para "verificarte". Ninguna encuesta legítima necesita nada de eso.',
+            },
+            {
+              heading: '2. No hay transparencia sobre quién está detrás',
+              content: 'Si no encuentras quién es la empresa, dónde está registrada ni una política de privacidad real, es mala señal. Las plataformas serias no se esconden.',
+            },
+            {
+              heading: '3. Urgencia artificial',
+              content: 'Mensajes como "cobra en los próximos 10 minutos o pierdes tu saldo". Esa urgencia falsa es la herramienta favorita del estafador para que no te pares a pensar.',
+            },
+            {
+              heading: '4. Te exigen pagar por adelantado',
+              content: 'Para desbloquear tus ganancias o para "activar" tu cuenta. Grábatelo a fuego: ninguna plataforma legítima te pide dinero para dejarte cobrar. Nunca. Si te piden pagar para trabajar o para cobrar, es estafa cien por cien.',
+            },
+            {
+              heading: '5. Te obligan a invitar a otros para retirar',
+              content: 'Ninguna plataforma seria condiciona tu pago a que traigas a otras personas. Eso es estructura de esquema piramidal, no de encuestas.',
+            },
+          ],
+        },
+        {
+          id: 'error-paypal',
+          heading: 'El error del email y PayPal que te hace perder pagos',
+          content: 'Termino con el error más silencioso de todos, uno que hace que gente que lo hizo todo bien pierda el dinero que ya había ganado, sin ni siquiera darse cuenta.\n\nEl consejo que circula por todas partes es crearte un correo secundario solo para encuestas, así no llenas tu email principal de spam. Es un buen consejo... pero tiene una trampa mortal que nadie te cuenta.\n\nResulta que cuando pides cobrar por PayPal, la mayoría de plataformas envían el dinero automáticamente <strong>al mismo correo con el que te registraste</strong>. ¿Ves el problema? Si te registraste con tu email secundario de encuestas, pero tu cuenta de PayPal está asociada a tu email principal, el dinero se envía a un correo que PayPal no reconoce, y ese pago se queda en el limbo o se pierde.',
+          subsections: [
+            {
+              heading: 'La solución: añade el correo a PayPal (2 minutos)',
+              content: 'Es sencillísima: si usas un correo exclusivo para encuestas, entra en tu cuenta de PayPal y añade ese correo como email secundario. PayPal permite tener varios correos en la misma cuenta. Así, venga el pago al correo que venga, siempre cae en tu cuenta. Dos minutos de configuración que te pueden ahorrar perder pagos enteros.',
+            },
+          ],
+        },
+        {
+          id: 'conclusion',
+          heading: 'Conclusión: ya vas por delante de la mayoría',
+          content: 'Resumiendo: tus datos, en plataformas legítimas, se venden agregados y anónimos, no tu nombre, y en Europa están protegidos por el RGPD. Las descalificaciones tienen causas reales, unas justas y otras no, y la clave es aprender a evitar a los malos proveedores. Las estafas se reconocen por cinco señales, y la más definitiva es pedirte dinero por adelantado. Y por último, vincula bien tu email con PayPal o perderás pagos.\n\nCon eso ya vas por delante de la inmensa mayoría de la gente que empieza en esto. Y para no jugártela con webs dudosas, en nuestro <a href="/es/encuestas-remuneradas" class="text-emerald-600 dark:text-emerald-400 font-semibold hover:underline">directorio de encuestas remuneradas</a> tienes solo plataformas probadas y verificadas, con políticas de privacidad claras y pagos reales. Es la forma más rápida de empezar sobre seguro sin caer en ninguna de las trampas de las que hemos hablado.',
+        },
+      ],
+    },
+    en: {
+      title: 'What do they do with your DATA when you answer surveys? (the truth)',
+      metaTitle: 'Paid surveys: do they sell your data? Scams and GDPR 2026',
+      metaDescription: 'What really happens to your data when you answer surveys for money? How it is used, why you get disqualified, the 5 scam warning signs, and the PayPal mistake that loses payments.',
+      keywords: 'what they do with your survey data, are paid surveys safe, do surveys sell my data, online survey scams, gdpr surveys, why am i disqualified from surveys, paypal email surveys',
+      excerpt: 'The truth about what they do with your data when you answer surveys, why you get disqualified, how to spot scams, and the PayPal mistake that loses payments you already earned.',
+      relatedArticleSlugs: ['por-que-bloquean-tu-cuenta-al-retirar', 'attapoll-como-funciona-y-cuanto-paga', 'prolific-opiniones-y-trucos'],
+      relatedAppSlugs: ['attapoll', 'prolific'],
+      sections: [
+        {
+          id: 'introduction',
+          heading: 'When you get paid for a survey, what happens to your data?',
+          content: 'Today we answer a question almost nobody dares to answer honestly: when you answer a survey online in exchange for money, what really happens to your data? Are they selling your name? Does your personal information end up in strange hands? Why do they pay you for your opinion?\n\nAnd along the way we will talk about unfair disqualifications, the real scams circulating right now, and a PayPal mistake that makes a lot of people lose money they had already earned without even realizing it. If you do surveys or are thinking of starting, this will save you some grief.',
+        },
+        {
+          id: 'what-happens-to-your-data',
+          heading: 'What really happens to your answers',
+          content: 'Let us start with the big question, and the truth is more boring and more reassuring than people fear. When you answer a survey on a legitimate platform, your answers are stored internally, linked to your account. But the companies that buy those studies <strong>do not buy your name or your personal data</strong> attached to what you answered. What they buy is the data of thousands of people, grouped and anonymized.\n\nAn example: a soft-drink brand does not pay to know that you, John Smith from Ohio, prefer the lemon flavour. It pays to know that 62% of men aged 25 to 34 in the Midwest prefer the lemon flavour. Your individual answer dissolves into a huge statistic. The company does not care who you are: what matters is the pattern across thousands.\n\nAnd why do they pay for this? Because for a brand it is infinitely cheaper to pay a few thousand in surveys before launching a product than to spend millions making something people will not like. Surveys are their crystal ball: they clarify what price seems reasonable, what product the public would accept, or which campaign works. You sell them exactly that, your opinion completely anonymously, and that is why the business exists and is legal.',
+          subsections: [
+            {
+              heading: 'GDPR protects you (even if you do not read the fine print)',
+              content: 'In Europe, platforms are required by the General Data Protection Regulation, the famous GDPR, to tell you exactly what they collect and what they use it for. In the United States something similar happens with laws like California CCPA. That is why they all make you accept those privacy policies when you sign up.\n\nI know nobody reads them, but on serious platforms it is written there very clearly what they can and cannot do with your data. A platform that does <strong>not</strong> have that clear and accessible is already a warning sign, which we will get to shortly.',
+            },
+          ],
+        },
+        {
+          id: 'disqualifications',
+          heading: 'Why you get disqualified at 90% of the survey',
+          content: 'Now the number one frustration: you spend ten or fifteen minutes answering, you are at 80 or 90% of the survey... and suddenly, boom, they pull you out of the study with a "sorry, you do not qualify". And you leave without earning anything. It is infuriating, and there are several reasons, not all of them the platform fault.\n\n<strong>First reason: quotas.</strong> Imagine the study needs 500 women and 500 men. If the 500 spots for women are already filled and you are a woman, even if you fit perfectly, they drop you because that quota is full. It is not a fault: you just arrived late to that profile.\n\n<strong>Second reason: attention checks.</strong> Halfway through the survey they add trap questions to see if you are reading or answering at random ("select option number three to continue"). If you are on autopilot and fail one, they remove you for low quality. This is actually fair, because it protects the study data.\n\n<strong>Third reason, the ugly one:</strong> there are suspicions that some providers deliberately lengthen surveys, extracting the juicy information in the first questions and disqualifying you right before paying, to keep your data for free. Not all platforms do it, far from it, but the pattern exists and it is worth knowing.',
+          subsections: [
+            {
+              heading: 'The solution: report and avoid the bad providers',
+              content: 'First: when you are disqualified suspiciously, report it in the panel. Many serious platforms compensate you with a few cents for your time, and the good ones do it automatically.\n\nSecond, and this is the golden trick: keep a record (mental or in a note) of which providers disqualify you over and over at the end. Once you identify the ones that always do the same to you, stop accepting their surveys. Your time is worth far more, and learning to avoid bad providers is what separates those who earn something from those who get frustrated and quit. I explain it in more depth in the guide on <a href="/en/blog/por-que-bloquean-tu-cuenta-al-retirar" class="text-emerald-600 dark:text-emerald-400 font-semibold hover:underline">why platforms block your account at withdrawal</a>.',
+            },
+          ],
+        },
+        {
+          id: 'scams',
+          heading: 'The 5 warning signs of a survey scam',
+          content: 'The legitimate platforms we have described are one thing, and the fake sites that exploit the popularity of surveys to rob you are another. And there are many. Memorize these signs, and if you see even one, run.',
+          subsections: [
+            {
+              heading: '1. They ask for sensitive information',
+              content: 'Your full card number, your bank password, or a photo of your ID to "verify you". No legitimate survey needs any of that.',
+            },
+            {
+              heading: '2. No transparency about who is behind it',
+              content: 'If you cannot find who the company is, where it is registered, or a real privacy policy, that is a bad sign. Serious platforms do not hide.',
+            },
+            {
+              heading: '3. Artificial urgency',
+              content: 'Messages like "cash out in the next 10 minutes or lose your balance". That fake urgency is the scammer favourite tool to stop you from thinking.',
+            },
+            {
+              heading: '4. They demand upfront payment',
+              content: 'To unlock your earnings or to "activate" your account. Burn this into your memory: no legitimate platform asks you for money to let you cash out. Ever. If they ask you to pay to work or to get paid, it is a scam, one hundred percent.',
+            },
+            {
+              heading: '5. They force you to invite others to withdraw',
+              content: 'No serious platform makes your payment conditional on bringing in other people. That is pyramid-scheme structure, not surveys.',
+            },
+          ],
+        },
+        {
+          id: 'paypal-mistake',
+          heading: 'The email and PayPal mistake that loses your payments',
+          content: 'I will end with the most silent mistake of all, one that makes people who did everything right lose money they had already earned, without even noticing.\n\nThe advice that circulates everywhere is to create a secondary email just for surveys, so you do not fill your main inbox with spam. It is good advice... but it has a deadly trap nobody tells you about.\n\nIt turns out that when you request a PayPal payout, most platforms automatically send the money <strong>to the same email you registered with</strong>. See the problem? If you signed up with your secondary survey email, but your PayPal account is linked to your main email, the money is sent to an address PayPal does not recognize, and that payment ends up in limbo or lost.',
+          subsections: [
+            {
+              heading: 'The solution: add the email to PayPal (2 minutes)',
+              content: 'It is very simple: if you use a dedicated email for surveys, go into your PayPal account and add that email as a secondary address. PayPal lets you have several emails on the same account. That way, whichever email the payment comes to, it always lands in your account. Two minutes of setup that can save you from losing entire payments.',
+            },
+          ],
+        },
+        {
+          id: 'conclusion',
+          heading: 'Conclusion: you are already ahead of most people',
+          content: 'To sum up: your data, on legitimate platforms, is sold aggregated and anonymous, not your name, and in Europe it is protected by GDPR. Disqualifications have real causes, some fair and some not, and the key is learning to avoid bad providers. Scams are recognized by five signs, and the most definitive is asking you for money upfront. And finally, link your email to PayPal properly or you will lose payments.\n\nWith that you are already ahead of the vast majority of people starting out in this. And to avoid gambling with dubious sites, our <a href="/en/paid-surveys" class="text-emerald-600 dark:text-emerald-400 font-semibold hover:underline">paid surveys directory</a> has only tested and verified platforms, with clear privacy policies and real payments. It is the fastest way to start safely without falling into any of the traps we have talked about.',
         },
       ],
     },
