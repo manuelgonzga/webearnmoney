@@ -1,3 +1,7 @@
+'use client';
+
+import { usePathname } from 'next/navigation';
+
 /**
  * Flat-style money illustrations distributed down the whole page, AttaPoll-onboarding
  * style: chunky characters, flat fills, minimal faces, bold clothing colors, plus
@@ -318,14 +322,35 @@ const SPOTS: Spot[] = [
   { Art: PhoneCash, top: '1245vh', side: 'left', offset: '3%', rotate: 6 },
 ];
 
+/*
+ * The blog listing is a short page (search + a few grid rows), so it reuses the
+ * SAME drawings but with a compact set of spots kept within the first ~2 screens,
+ * alternating sides. The long home-tuned SPOTS (up to 1245vh) would fall off the
+ * short page and get clipped.
+ */
+const BLOG_SPOTS: Spot[] = [
+  { Art: FlyingNote, top: '12vh', side: 'right', offset: '3%', rotate: 4 },
+  { Art: CoinStack, top: '40vh', side: 'left', offset: '2.5%', rotate: -8 },
+  { Art: Sparkle, top: '78vh', side: 'right', offset: '8%', rotate: 12, width: 22 },
+  { Art: PiggyBank, top: '92vh', side: 'right', offset: '2.5%', rotate: -5 },
+  { Art: MoneyPlant, top: '132vh', side: 'left', offset: '3%', rotate: 4 },
+  { Art: Wallet, top: '176vh', side: 'right', offset: '2.5%', rotate: 4 },
+  { Art: PhoneGirl, top: '220vh', side: 'left', offset: '3%', rotate: 4 },
+];
+
 export function ScrollIllustrations() {
+  const pathname = usePathname() ?? '';
+  // Blog listing only (not the long article pages, which suit the home flow).
+  const isBlogIndex = /\/blog\/?$/.test(pathname);
+  const spots = isBlogIndex ? BLOG_SPOTS : SPOTS;
+
   return (
     <div
       className="pointer-events-none absolute inset-0 -z-10 overflow-hidden
         opacity-[0.85] dark:opacity-[0.38]"
       aria-hidden="true"
     >
-      {SPOTS.map(({ Art, top, side, offset, rotate, width }, i) => (
+      {spots.map(({ Art, top, side, offset, rotate, width }, i) => (
         <div
           key={i}
           className="absolute hidden lg:block"

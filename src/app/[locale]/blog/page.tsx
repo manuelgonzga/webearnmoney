@@ -1,5 +1,5 @@
 import { Footer } from '@/components/Footer';
-import { ArticleCard } from '@/components/ArticleCard';
+import { BlogSearch } from '@/components/BlogSearch';
 import { articles } from '@/data/articles';
 import type { Metadata } from 'next';
 
@@ -151,15 +151,9 @@ export default async function BlogPage({
             : 'Articles on how to earn money from home'}
         </h1>
 
-        {/* Articles grid or empty state */}
+        {/* Articles search + grid, or empty state */}
         {sortedArticles.length > 0 ? (
-          <section>
-            <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
-              {sortedArticles.map((article) => (
-                <ArticleCard key={article.slug} article={article} locale={locale} />
-              ))}
-            </div>
-          </section>
+          <BlogSearch articles={sortedArticles} locale={locale} />
         ) : (
           <section className="text-center py-20">
             <div className="inline-flex items-center justify-center w-20 h-20 rounded-3xl bg-emerald-100/60 dark:bg-emerald-900/30 mb-6">
