@@ -560,7 +560,7 @@ export const articles: Article[] = [
       metaDescription: 'Descubre 5 formas reales de ganar dinero solo con tu móvil, sin ordenador: encuestas, apps de juegos, encargos locales, redes sociales y negocios digitales. Todo desde la pantalla táctil.',
       keywords: 'ganar dinero con el móvil, ganar dinero desde el móvil, apps para ganar dinero, ganar dinero sin ordenador, encuestas desde el móvil, ganar dinero jugando en el móvil, ganar dinero android iphone',
       excerpt: 'Cinco formas reales y verificadas de ganar dinero solo con tu móvil, sin necesidad de ordenador: desde encuestas y juegos hasta encargos locales y creación de contenido.',
-      relatedArticleSlugs: ['5-errores-que-impiden-ganar-dinero-online', 'attapoll-como-funciona-y-cuanto-paga', 'gemsloot-opiniones-cofres-y-pagos', 'clickworker-opiniones-vale-la-pena', 'por-que-bloquean-tu-cuenta-al-retirar', 'sms-profit-opiniones-y-peligros', 'prolific-opiniones-y-trucos', 'mejores-herramientas-ia-crear-shorts'],
+      relatedArticleSlugs: ['5-errores-que-impiden-ganar-dinero-online', 'attapoll-como-funciona-y-cuanto-paga', 'gemsloot-opiniones-cofres-y-pagos', 'clickworker-opiniones-vale-la-pena', 'por-que-bloquean-tu-cuenta-al-retirar', 'sms-profit-opiniones-y-peligros', 'prolific-opiniones-y-trucos', 'mejores-herramientas-ia-crear-shorts', 'mejores-plataformas-entrenar-ia'],
       relatedAppSlugs: ['attapoll', 'freecash', 'fiverr'],
       sections: [
         {
@@ -606,7 +606,7 @@ export const articles: Article[] = [
       metaDescription: 'Discover 5 real ways to make money with only your phone, no computer needed: surveys, game apps, local gig apps, social media, and digital businesses. All from your touchscreen.',
       keywords: 'make money with your phone, earn money from your phone, apps to make money, make money without a computer, surveys on your phone, earn money playing mobile games, make money android iphone',
       excerpt: 'Five real, verified ways to make money with only your phone, no computer required: from surveys and games to local gigs and content creation.',
-      relatedArticleSlugs: ['5-errores-que-impiden-ganar-dinero-online', 'attapoll-como-funciona-y-cuanto-paga', 'gemsloot-opiniones-cofres-y-pagos', 'clickworker-opiniones-vale-la-pena', 'por-que-bloquean-tu-cuenta-al-retirar', 'sms-profit-opiniones-y-peligros', 'prolific-opiniones-y-trucos', 'mejores-herramientas-ia-crear-shorts'],
+      relatedArticleSlugs: ['5-errores-que-impiden-ganar-dinero-online', 'attapoll-como-funciona-y-cuanto-paga', 'gemsloot-opiniones-cofres-y-pagos', 'clickworker-opiniones-vale-la-pena', 'por-que-bloquean-tu-cuenta-al-retirar', 'sms-profit-opiniones-y-peligros', 'prolific-opiniones-y-trucos', 'mejores-herramientas-ia-crear-shorts', 'mejores-plataformas-entrenar-ia'],
       relatedAppSlugs: ['attapoll', 'freecash', 'fiverr'],
       sections: [
         {
@@ -660,7 +660,7 @@ export const articles: Article[] = [
       metaDescription: 'Análisis honesto de Clickworker: cómo funciona, qué tareas hay, cuánto se gana de verdad, cómo desbloquear UHRS y sus métodos de pago con mínimo de 10 €.',
       keywords: 'clickworker, clickworker opiniones, clickworker paga, uhrs, microtareas online, ganar dinero con microtareas, clickworker cuánto se gana, clickworker paypal',
       excerpt: 'Mi experiencia real con Clickworker: quién puede registrarse, qué tareas hay, cuánto se gana de verdad, cómo desbloquear UHRS y cómo se cobra.',
-      relatedArticleSlugs: ['ganar-dinero-solo-con-el-movil', '5-errores-que-impiden-ganar-dinero-online', 'attapoll-como-funciona-y-cuanto-paga'],
+      relatedArticleSlugs: ['ganar-dinero-solo-con-el-movil', '5-errores-que-impiden-ganar-dinero-online', 'attapoll-como-funciona-y-cuanto-paga', 'mejores-plataformas-entrenar-ia'],
       relatedAppSlugs: ['clickworker', 'sproutgigs'],
       sections: [
         {
@@ -713,7 +713,7 @@ export const articles: Article[] = [
       metaDescription: 'An honest Clickworker review: how it works, what tasks are available, how much you really earn, how to unlock UHRS, and its payment methods with a €10 minimum.',
       keywords: 'clickworker, clickworker review, does clickworker pay, uhrs, online microtasks, earn money with microtasks, clickworker how much you earn, clickworker paypal',
       excerpt: 'My real experience with Clickworker: who can sign up, what tasks are available, how much you really earn, how to unlock UHRS, and how you get paid.',
-      relatedArticleSlugs: ['ganar-dinero-solo-con-el-movil', '5-errores-que-impiden-ganar-dinero-online', 'attapoll-como-funciona-y-cuanto-paga'],
+      relatedArticleSlugs: ['ganar-dinero-solo-con-el-movil', '5-errores-que-impiden-ganar-dinero-online', 'attapoll-como-funciona-y-cuanto-paga', 'mejores-plataformas-entrenar-ia'],
       relatedAppSlugs: ['clickworker', 'sproutgigs'],
       sections: [
         {
@@ -1026,7 +1026,7 @@ export const articles: Article[] = [
       metaDescription: 'Tutorial completo de Prolific, la plataforma de encuestas mejor pagada: cómo funciona pestaña por pestaña, cuánto se gana de verdad, cómo cobrar por PayPal y los trucos para exprimirla.',
       keywords: 'prolific, prolific opiniones, prolific paga, prolific encuestas, prolific tutorial español, ganar dinero con prolific, prolific cuánto se gana, estudios remunerados, prolific trucos',
       excerpt: 'La plataforma de encuestas que mejor paga por hora, explicada pestaña por pestaña: cuánto se gana de verdad, cómo cobrar por PayPal y los trucos de veterano para exprimirla.',
-      relatedArticleSlugs: ['por-que-bloquean-tu-cuenta-al-retirar', 'attapoll-como-funciona-y-cuanto-paga', 'ganar-dinero-solo-con-el-movil', 'mejores-herramientas-ia-crear-shorts', 'que-hacen-con-tus-datos-encuestas'],
+      relatedArticleSlugs: ['por-que-bloquean-tu-cuenta-al-retirar', 'attapoll-como-funciona-y-cuanto-paga', 'ganar-dinero-solo-con-el-movil', 'mejores-herramientas-ia-crear-shorts', 'que-hacen-con-tus-datos-encuestas', 'mejores-plataformas-entrenar-ia'],
       relatedAppSlugs: ['prolific', 'respondent'],
       sections: [
         {
@@ -1130,7 +1130,7 @@ export const articles: Article[] = [
       metaDescription: 'A complete Prolific tutorial, the best-paid survey platform: how it works tab by tab, how much you really earn, how to cash out via PayPal, and the tricks to get the most out of it.',
       keywords: 'prolific, prolific review, does prolific pay, prolific surveys, prolific tutorial, earn money with prolific, prolific how much you earn, paid research studies, prolific tips',
       excerpt: 'The best-paying survey site per hour, explained tab by tab: how much you really earn, how to cash out via PayPal, and the veteran tricks to get the most out of it.',
-      relatedArticleSlugs: ['por-que-bloquean-tu-cuenta-al-retirar', 'attapoll-como-funciona-y-cuanto-paga', 'ganar-dinero-solo-con-el-movil', 'mejores-herramientas-ia-crear-shorts', 'que-hacen-con-tus-datos-encuestas'],
+      relatedArticleSlugs: ['por-que-bloquean-tu-cuenta-al-retirar', 'attapoll-como-funciona-y-cuanto-paga', 'ganar-dinero-solo-con-el-movil', 'mejores-herramientas-ia-crear-shorts', 'que-hacen-con-tus-datos-encuestas', 'mejores-plataformas-entrenar-ia'],
       relatedAppSlugs: ['prolific', 'respondent'],
       sections: [
         {
@@ -1521,6 +1521,148 @@ export const articles: Article[] = [
           id: 'conclusion',
           heading: 'Conclusion: you are already ahead of most people',
           content: 'To sum up: your data, on legitimate platforms, is sold aggregated and anonymous, not your name, and in Europe it is protected by GDPR. Disqualifications have real causes, some fair and some not, and the key is learning to avoid bad providers. Scams are recognized by five signs, and the most definitive is asking you for money upfront. And finally, link your email to PayPal properly or you will lose payments.\n\nWith that you are already ahead of the vast majority of people starting out in this. And to avoid gambling with dubious sites, our <a href="/en/paid-surveys" class="text-emerald-600 dark:text-emerald-400 font-semibold hover:underline">paid surveys directory</a> has only tested and verified platforms, with clear privacy policies and real payments. It is the fastest way to start safely without falling into any of the traps we have talked about.',
+        },
+      ],
+    },
+  },
+  {
+    slug: 'mejores-plataformas-entrenar-ia',
+    category: 'guias',
+    publishedAt: '2026-08-01',
+    updatedAt: '2026-08-01',
+    readingTimeMinutes: 11,
+    youtubeId: 'IrjyHW1lXuo',
+    es: {
+      title: 'Trabajar entrenando IA: comparo las 6 plataformas más grandes (tier list)',
+      metaTitle: 'Entrenar IA por dinero: mejores plataformas y cuánto pagan (2026)',
+      metaDescription: 'Tier list de las 6 mejores plataformas para ganar dinero entrenando IA: micro1, Alignerr, DataAnnotation, Clickworker, Outlier y Toloka. Tarifas, disponibilidad y la letra pequeña.',
+      keywords: 'entrenar ia por dinero, trabajar entrenando inteligencia artificial, ganar dinero entrenando ia, outlier opiniones, dataannotation, alignerr, micro1, plataformas etiquetar datos, mejores plataformas entrenar ia',
+      excerpt: 'Mi tier list de las 6 grandes plataformas para ganar dinero entrenando IA, medidas por lo que de verdad ingresas: tarifa, disponibilidad real de trabajo y frecuencia de pago.',
+      relatedArticleSlugs: ['clickworker-opiniones-vale-la-pena', 'prolific-opiniones-y-trucos', 'ganar-dinero-solo-con-el-movil'],
+      relatedAppSlugs: ['micro1', 'alignerr'],
+      sections: [
+        {
+          id: 'entrenar-ia-por-dinero',
+          heading: 'Entrenar IA paga entre 20 y 60 dólares la hora',
+          content: 'Entrenar inteligencias artificiales paga entre 20 y 60 dólares la hora. No es una de esas promesas de internet: es lo que están cobrando ahora mismo miles de personas desde su casa, evaluando respuestas de modelos de IA y enseñándoles a ser más precisos.\n\nEl problema es elegir plataforma, porque hay decenas, todas dicen lo mismo en su portada, y unas te tienen meses esperando sin proyectos mientras otras te pagan cada semana. Así que aquí tienes mi tier list personal con seis de las grandes: lo bueno, lo malo y lo que nadie te cuenta antes de registrarte.',
+        },
+        {
+          id: 'la-formula',
+          heading: 'La regla con la que he montado esta lista',
+          content: 'La mayoría de la gente ordena estas plataformas por lo que pagan la hora. Y eso es un error, porque una tarifa espectacular en una plataforma donde nunca hay proyectos disponibles vale exactamente cero.\n\nLo que de verdad determina lo que acabas ingresando es la multiplicación de tres cosas: <strong>cuánto pagan por hora, cuántas horas puedes trabajar de verdad al mes, y cada cuánto te ingresan el dinero</strong>.\n\nUna plataforma que paga 40 dólares la hora pero solo te da trabajo dos semanas al año está por debajo de una que paga 25 y te da faena todos los meses. Con esa lógica he montado la lista, y por eso alguna de las famosas te va a sorprender verla abajo del todo.',
+        },
+        {
+          id: 'toloka',
+          heading: 'Tier D — Toloka: la que no compensa',
+          content: 'Empezamos por abajo, y quiero ser justo: Toloka no es una estafa ni mucho menos. Es una plataforma real que lleva años funcionando y que paga lo que dice.\n\nEl problema es que suspende en las tres patas de mi fórmula a la vez: las tarifas son de las más bajas del sector, la disponibilidad de tareas es errática y depende muchísimo de tu país e idioma, y las tareas que hay suelen ser mecánicas (clasificar y etiquetar), que es justo el trabajo peor pagado de toda esta industria.\n\n¿Cuándo la usaría? Solo si nunca has hecho nada de esto y quieres tocar una tarea de anotación con tus propias manos para entender de qué va. Como escuela está bien; como fuente de ingresos, hay cinco opciones mejores en esta misma lista.',
+        },
+        {
+          id: 'outlier',
+          heading: 'Tier C — Outlier: la famosa que decepciona',
+          content: 'Primera sorpresa: Outlier, la más conocida de todas, la que sale en todos los anuncios y vídeos, se me queda en tier C. Y no es un capricho.\n\nOutlier tiene el techo de tarifas más alto de esta lista, sin discusión: hay especialistas cobrando cifras que ya quisieran muchos empleos a jornada completa. Y tiene una variedad de proyectos e idiomas enorme, lo que la hace accesible desde casi cualquier país.\n\nPero al aplicar mi fórmula se cae. Su gran problema es la <strong>volatilidad</strong>: han ido moviéndose a un sistema de asignación de proyectos sobre la marcha, y el resultado es que puedes tener una semana de trabajo y luego tres semanas de absolutamente nada, aunque tus valoraciones sean buenas. A eso súmale un soporte lento (gente reportando esperas de días o semanas para resolver problemas de pago) y cierres de cuenta sin explicación ni forma de apelar. Su reputación entre los trabajadores lleva tiempo bajando.\n\nSe puede ganar dinero en Outlier, y bastante. Pero es la definición de festín o hambruna, y si quieres un ingreso estable, te va a desesperar. La más famosa no es la mejor.',
+        },
+        {
+          id: 'clickworker',
+          heading: 'Tier B — Clickworker: la más accesible',
+          content: 'Clickworker sube a tier B por un motivo muy concreto: es la única de la lista donde entrar es prácticamente seguro. Acepta casi cualquier país, tiene aplicación móvil, hay tareas de todos los niveles (incluso presenciales tipo cliente misterioso) y no te somete a exámenes eliminatorios brutales para dejarte empezar.\n\nAdemás tiene una puerta secundaria muy interesante: desde dentro puedes desbloquear el acceso a <strong>UHRS</strong>, una plataforma externa con miles de microtareas, pasando una pequeña prueba. Eso te multiplica el volumen de trabajo de golpe. Lo explico a fondo en la guía de <a href="/es/blog/clickworker-opiniones-vale-la-pena" class="text-emerald-600 dark:text-emerald-400 font-semibold hover:underline">Clickworker y cómo desbloquear UHRS</a>.\n\nSu límite es evidente: las tarifas son las más modestas de todas las que quedan por delante. Aquí no vas a ver 40 dólares la hora ni acercarte. ¿Por qué entonces tier B y no C? Por la segunda pata de mi fórmula: aquí SIEMPRE hay algo que hacer, no hay sequías de tres semanas mirando una pantalla vacía. Paga menos, pero paga constante, y eso vale mucho más de lo que la gente cree. Es la mejor primera plataforma para quien empieza, y un buen colchón para los días flojos de las demás.',
+        },
+        {
+          id: 'dataannotation',
+          heading: 'Tier A — DataAnnotation: tarifa alta y estable',
+          content: 'Palabras mayores: tier A para DataAnnotation. Tarifas que arrancan alrededor de los 20 dólares la hora y suben notablemente en proyectos técnicos o de programación, con una cola de trabajo bastante más estable que la de Outlier: menos sequías silenciosas y más previsibilidad.\n\nY si la tarifa y la estabilidad son tan buenas, ¿por qué no está más arriba? Por la puerta de entrada, que es la más dura de toda la lista. Para entrar tienes que hacer tareas de muestra sin cobrar, y el proceso de selección es una caja negra absoluta: no te dicen por qué te aceptan, no te dicen por qué te rechazan, y la mayoría se queda esperando meses sin respuesta.\n\nEs la clásica plataforma de "si entras, enhorabuena; si no, no vas a saber nunca qué falló". Mi consejo: preséntate igualmente y tómate la prueba de entrada muy en serio, porque es literalmente la hora mejor pagada de tu vida si la apruebas.',
+        },
+        {
+          id: 'alignerr',
+          heading: 'Tier A — Alignerr: transparencia y pago semanal',
+          content: 'Comparte tier A con Alignerr, respaldada por Labelbox, una empresa consolidada de infraestructura de datos que trabaja por detrás de buena parte de esta industria. Funciona de la forma que, para mí, es la más justa de todas.\n\nEn vez de una cola genérica de tareas que te van cayendo, Alignerr tiene un <strong>tablón de proyectos</strong>, parecido a un tablón de ofertas de empleo: entras, ves los proyectos abiertos con su tarifa por hora escrita ANTES de postularte, eliges el que te interesa y te apuntas. Las tarifas reportadas por la comunidad van de unos 15 hasta 60 dólares la hora según el proyecto, y la barrera de entrada es bastante más amable que la de DataAnnotation.\n\nSu punto débil, y por eso se queda en tier A y no sube: al trabajar por proyectos, cuando uno termina tienes que volver al tablón a postularte de nuevo, y puede haber huecos entre uno y otro. Aun así, por transparencia de tarifas y por cobrar cada semana, si tuviera que recomendar UNA para empezar hoy sin ser un perfil ultraespecializado, sería <a href="/es/entrenamiento-de-ia" class="text-emerald-600 dark:text-emerald-400 font-semibold hover:underline">Alignerr</a>.',
+        },
+        {
+          id: 'micro1',
+          heading: 'Tier S — micro1: la número uno',
+          content: 'Llegamos al tier S, que en mi lista tiene un solo nombre, y no es la más famosa ni de lejos. Está aquí porque es la única que puntúa alto en las tres patas de mi fórmula a la vez: tarifa alta, acceso real al trabajo y un modelo que no te trata como mano de obra desechable. El número uno es <a href="https://refer.micro1.ai/referral/jobs?referralCode=99988a51-0054-42c1-ab1c-e0e3e126bab5&utm_source=referral&utm_medium=share&utm_campaign=job_referral" target="_blank" rel="noopener noreferrer sponsored" class="text-emerald-600 dark:text-emerald-400 font-semibold hover:underline">micro1</a>.\n\nmicro1 no es una web de microtareas donde vas picando trabajitos sueltos. Es lo que llaman un laboratorio de datos: trabajan directamente con laboratorios de inteligencia artificial punteros, construyendo entornos de entrenamiento realistas y evaluaciones para sus modelos. Y para eso necesitan expertos humanos de verdad.\n\n¿Cómo entras? En su web tienen una sección de oportunidades para expertos, donde te postulas a los proyectos abiertos según tu especialidad. Pasas su proceso de verificación, que incluye una entrevista con su sistema de inteligencia artificial, y si te seleccionan trabajas en proyectos para esos laboratorios. ¿Por qué es mi número uno? Porque te pagan por tu conocimiento, y ahí las tarifas no tienen nada que ver con las de etiquetar imágenes. Además trabajan con talento global, así que es una de las vías más directas para que alguien desde España o Latinoamérica acceda a proyectos de laboratorios internacionales que pagan en dólares.',
+          subsections: [
+            {
+              heading: 'La letra pequeña de micro1',
+              content: 'Con la honestidad de siempre: micro1 busca perfiles con especialidad. Programadores, ingenieros y expertos en materias concretas, porque los proyectos van de razonamiento legal, financiero, médico y similares. Si no tienes una especialidad clara que aportar, aquí lo vas a tener más difícil que en el resto de la lista, y te conviene más empezar por Clickworker o Alignerr y volver a micro1 cuando tengas con qué diferenciarte.\n\nTambién te van a pedir verificación de identidad con documento oficial, y pasar el proceso no garantiza proyecto inmediato: hay gente que tiene que esperar a que salga uno que encaje con su perfil. Pero si tienes un perfil especializado, no hay debate: es la mejor relación entre lo que aportas y lo que cobras de toda la lista. Tier S.',
+            },
+          ],
+        },
+        {
+          id: 'tier-list-completa',
+          heading: 'La tier list completa y cómo combinarla',
+          content: 'Resumen de la lista: en <strong>tier S, micro1</strong>. <strong>Tier A, DataAnnotation y Alignerr</strong>. <strong>Tier B, Clickworker</strong>. <strong>Tier C, Outlier</strong>. Y <strong>tier D, Toloka</strong>.\n\nLa estrategia que funciona en este sector es tener varias en marcha a la vez, porque la inconsistencia no es fallo de una plataforma concreta: es la naturaleza de toda la industria. Cuando una entra en sequía (y va a entrar), las otras te sostienen el mes.\n\nMi combinación recomendada si empiezas hoy: <strong>Alignerr</strong> como base, porque entras relativamente rápido; <strong>micro1</strong> si tienes una especialidad que aportar, porque es donde más va a valer tu conocimiento; y <strong>Clickworker</strong> de colchón para los días en que las otras estén vacías. DataAnnotation la dejas como apuesta a medio plazo mientras superas su prueba de entrada.',
+        },
+        {
+          id: 'conclusion',
+          heading: 'Conclusión: real, bien pagado, pero por proyectos',
+          content: 'La reflexión honesta de siempre: esto es de lo mejor pagado que existe hoy en trabajo remoto flexible, es completamente real, y hay gente sacándose un dinero muy serio. Pero no es un empleo fijo ni pretende serlo: es trabajo por proyectos, con sus altibajos. Quien te lo venda como un sueldo garantizado te está engañando. Aun así, con las expectativas donde tienen que estar y tres plataformas en marcha, es una de las mejores oportunidades que hay ahora mismo.\n\nTienes los accesos a estas plataformas en nuestra categoría de <a href="/es/entrenamiento-de-ia" class="text-emerald-600 dark:text-emerald-400 font-semibold hover:underline">entrenamiento de IA</a>, y el resto de métodos verificados en el <a href="/es" class="text-emerald-600 dark:text-emerald-400 font-semibold hover:underline">directorio completo</a>, cada uno con su análisis.',
+        },
+      ],
+    },
+    en: {
+      title: 'Working training AI: I compare the 6 biggest platforms (tier list)',
+      metaTitle: 'Get paid to train AI: best platforms and how much they pay (2026)',
+      metaDescription: 'A tier list of the 6 best platforms to earn money training AI: micro1, Alignerr, DataAnnotation, Clickworker, Outlier, and Toloka. Rates, availability, and the fine print.',
+      keywords: 'get paid to train ai, work training artificial intelligence, earn money training ai, outlier review, dataannotation, alignerr, micro1, data labeling platforms, best ai training platforms',
+      excerpt: 'My tier list of the 6 big platforms to earn money training AI, measured by what you actually take home: rate, real work availability, and payment frequency.',
+      relatedArticleSlugs: ['clickworker-opiniones-vale-la-pena', 'prolific-opiniones-y-trucos', 'ganar-dinero-solo-con-el-movil'],
+      relatedAppSlugs: ['micro1', 'alignerr'],
+      sections: [
+        {
+          id: 'get-paid-to-train-ai',
+          heading: 'Training AI pays between 20 and 60 dollars an hour',
+          content: 'Training artificial intelligence pays between 20 and 60 dollars an hour. It is not one of those internet promises: it is what thousands of people are earning right now from home, evaluating AI model responses and teaching them to be more accurate.\n\nThe problem is choosing a platform, because there are dozens, they all say the same thing on their homepage, and some keep you waiting months with no projects while others pay you every week. So here is my personal tier list of six of the big ones: the good, the bad, and what nobody tells you before signing up.',
+        },
+        {
+          id: 'the-formula',
+          heading: 'The rule I built this list with',
+          content: 'Most people rank these platforms by what they pay per hour. And that is a mistake, because a spectacular rate on a platform where there are never any projects available is worth exactly zero.\n\nWhat really determines what you end up earning is the multiplication of three things: <strong>how much they pay per hour, how many hours you can actually work per month, and how often they pay you</strong>.\n\nA platform that pays 40 dollars an hour but only gives you work two weeks a year is below one that pays 25 and gives you work every month. I built the list with that logic, and that is why some of the famous ones will surprise you at the very bottom.',
+        },
+        {
+          id: 'toloka',
+          heading: 'Tier D — Toloka: not worth it',
+          content: 'We start at the bottom, and I want to be fair: Toloka is not a scam, far from it. It is a real platform that has been running for years and pays what it says.\n\nThe problem is that it fails on all three legs of my formula at once: the rates are among the lowest in the industry, task availability is erratic and depends heavily on your country and language, and the tasks available tend to be mechanical (classifying and labeling), which is exactly the worst-paid work in this whole industry.\n\nWhen would I use it? Only if you have never done any of this and want to get your hands on an annotation task to understand what it is about. As a school it is fine; as a source of income, there are five better options in this same list.',
+        },
+        {
+          id: 'outlier',
+          heading: 'Tier C — Outlier: the famous one that disappoints',
+          content: 'First surprise: Outlier, the best known of them all, the one in every ad and video, lands in tier C for me. And it is not a whim.\n\nOutlier has the highest rate ceiling on this list, no argument: there are specialists earning figures many full-time jobs would envy. And it has an enormous variety of projects and languages, which makes it accessible from almost any country.\n\nBut when you apply my formula, it falls apart. Its big problem is <strong>volatility</strong>: they have moved to an on-the-fly project assignment system, and the result is that you can have a week of work and then three weeks of absolutely nothing, even with good ratings. Add slow support (people reporting waits of days or weeks to resolve payment issues) and account closures with no explanation and no way to appeal. Its reputation among workers has been declining for a while.\n\nYou can make money on Outlier, and a fair amount. But it is the definition of feast or famine, and if you want stable income, it will drive you crazy. The most famous is not the best.',
+        },
+        {
+          id: 'clickworker',
+          heading: 'Tier B — Clickworker: the most accessible',
+          content: 'Clickworker rises to tier B for a very specific reason: it is the only one on the list where getting in is practically guaranteed. It accepts almost any country, has a mobile app, has tasks of all levels (even in-person mystery-shopper types), and does not put you through brutal elimination exams to let you start.\n\nIt also has a very interesting secondary door: from inside you can unlock access to <strong>UHRS</strong>, an external platform with thousands of microtasks, by passing a small test. That multiplies your work volume at once. I explain it in depth in the <a href="/en/blog/clickworker-opiniones-vale-la-pena" class="text-emerald-600 dark:text-emerald-400 font-semibold hover:underline">Clickworker guide and how to unlock UHRS</a>.\n\nIts limit is obvious: the rates are the most modest of all those ahead of it. You will not see 40 dollars an hour here, or anywhere close. So why tier B and not C? Because of the second leg of my formula: here there is ALWAYS something to do, no three-week droughts staring at an empty screen. It pays less, but it pays consistently, and that is worth far more than people think. It is the best first platform for a beginner, and a good cushion for the slow days of the others.',
+        },
+        {
+          id: 'dataannotation',
+          heading: 'Tier A — DataAnnotation: high and stable rates',
+          content: 'Serious stuff now: tier A for DataAnnotation. Rates that start around 20 dollars an hour and rise notably on technical or programming projects, with a work queue considerably more stable than Outlier: fewer silent droughts and more predictability.\n\nAnd if the rate and stability are so good, why is it not higher? Because of the entry door, which is the toughest on the whole list. To get in you have to do unpaid sample tasks, and the selection process is an absolute black box: they do not tell you why they accept you, they do not tell you why they reject you, and most people end up waiting months with no answer.\n\nIt is the classic "if you get in, congratulations; if not, you will never know what went wrong" platform. My advice: apply anyway and take the entry test very seriously, because it is literally the best-paid hour of your life if you pass it.',
+        },
+        {
+          id: 'alignerr',
+          heading: 'Tier A — Alignerr: transparency and weekly pay',
+          content: 'It shares tier A with Alignerr, backed by Labelbox, an established data-infrastructure company that works behind much of this industry. It works in the way that, for me, is the fairest of all.\n\nInstead of a generic queue of tasks dropping on you, Alignerr has a <strong>project board</strong>, similar to a job board: you go in, see the open projects with their hourly rate written BEFORE you apply, pick the one you want, and sign up. Community-reported rates range from about 15 to 60 dollars an hour depending on the project, and the entry barrier is considerably friendlier than DataAnnotation.\n\nIts weak point, and why it stays in tier A and does not go higher: since you work by project, when one ends you have to go back to the board and apply again, and there can be gaps between one and the next. Even so, for rate transparency and weekly pay, if I had to recommend ONE to start today without being an ultra-specialized profile, it would be <a href="/en/ai-training-jobs" class="text-emerald-600 dark:text-emerald-400 font-semibold hover:underline">Alignerr</a>.',
+        },
+        {
+          id: 'micro1',
+          heading: 'Tier S — micro1: number one',
+          content: 'We reach tier S, which in my list has a single name, and it is not the most famous by a long way. It is here because it is the only one that scores high on all three legs of my formula at once: high rate, real access to work, and a model that does not treat you as disposable labour. Number one is <a href="https://refer.micro1.ai/referral/jobs?referralCode=99988a51-0054-42c1-ab1c-e0e3e126bab5&utm_source=referral&utm_medium=share&utm_campaign=job_referral" target="_blank" rel="noopener noreferrer sponsored" class="text-emerald-600 dark:text-emerald-400 font-semibold hover:underline">micro1</a>.\n\nmicro1 is not a microtask site where you peck at odd little jobs. It is what they call a data lab: they work directly with cutting-edge AI labs, building realistic training environments and evaluations for their models. And for that they need genuine human experts.\n\nHow do you get in? On their site they have an expert opportunities section, where you apply to open projects according to your specialty. You pass their verification process, which includes an interview with their AI system, and if selected you work on projects for those labs. Why is it my number one? Because they pay you for your knowledge, and there the rates have nothing to do with labeling images. They also work with global talent, so it is one of the most direct routes for someone in Spain or Latin America to access international lab projects that pay in dollars.',
+          subsections: [
+            {
+              heading: 'The fine print of micro1',
+              content: 'With the usual honesty: micro1 looks for specialized profiles. Programmers, engineers, and experts in specific fields, because the projects involve legal, financial, medical, and similar reasoning. If you do not have a clear specialty to offer, you will have a harder time here than on the rest of the list, and you are better off starting with Clickworker or Alignerr and coming back to micro1 when you have something to stand out with.\n\nThey will also ask for identity verification with an official document, and passing the process does not guarantee an immediate project: some people have to wait for one that fits their profile to come up. But if you have a specialized profile, there is no debate: it is the best ratio between what you bring and what you earn on the whole list. Tier S.',
+            },
+          ],
+        },
+        {
+          id: 'full-tier-list',
+          heading: 'The full tier list and how to combine it',
+          content: 'A recap of the list: in <strong>tier S, micro1</strong>. <strong>Tier A, DataAnnotation and Alignerr</strong>. <strong>Tier B, Clickworker</strong>. <strong>Tier C, Outlier</strong>. And <strong>tier D, Toloka</strong>.\n\nThe strategy that works in this sector is having several running at once, because the inconsistency is not the fault of any one platform: it is the nature of the whole industry. When one goes into a drought (and it will), the others carry your month.\n\nMy recommended combination if you start today: <strong>Alignerr</strong> as the base, because you get in relatively fast; <strong>micro1</strong> if you have a specialty to offer, because that is where your knowledge is worth most; and <strong>Clickworker</strong> as a cushion for the days the others are empty. Keep DataAnnotation as a medium-term bet while you get through its entry test.',
+        },
+        {
+          id: 'conclusion',
+          heading: 'Conclusion: real, well paid, but project-based',
+          content: 'The usual honest reflection: this is among the best-paid flexible remote work that exists today, it is completely real, and there are people making very serious money. But it is not a fixed job and does not pretend to be: it is project work, with its ups and downs. Anyone selling it to you as a guaranteed salary is deceiving you. Even so, with expectations where they should be and three platforms running, it is one of the best opportunities out there right now.\n\nYou have access to these platforms in our <a href="/en/ai-training-jobs" class="text-emerald-600 dark:text-emerald-400 font-semibold hover:underline">AI training</a> category, and the rest of the verified methods in the <a href="/en" class="text-emerald-600 dark:text-emerald-400 font-semibold hover:underline">complete directory</a>, each with its own analysis.',
         },
       ],
     },
