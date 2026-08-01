@@ -25,7 +25,7 @@ export async function generateMetadata({
 
   const isEs = locale === 'es';
   const t = await getTranslations({ locale, namespace: 'categories' });
-  const categoryId = cat.id as 'surveys' | 'research' | 'aiRemote' | 'gaming' | 'photography';
+  const categoryId = cat.id as 'surveys' | 'research' | 'aiTraining' | 'gaming' | 'photography';
   const title = t(`${categoryId}.title`);
   const description = t(`${categoryId}.description`);
   const pageUrl = `${SITE_URL}/${locale}/${slug}`;
@@ -139,7 +139,7 @@ export default async function CategoryPage({
                   {/* We use a simple text translation approach */}
                   {other.id === 'surveys' && (isEs ? 'Encuestas' : 'Surveys')}
                   {other.id === 'research' && (isEs ? 'Investigación' : 'Research')}
-                  {other.id === 'aiRemote' && (isEs ? 'IA y Remoto' : 'AI & Remote')}
+                  {other.id === 'aiTraining' && (isEs ? 'Entrenar IA' : 'AI Training')}
                   {other.id === 'gaming' && (isEs ? 'Gaming' : 'Gaming')}
                   {other.id === 'photography' && (isEs ? 'Fotografía' : 'Photography')}
                   {other.id === 'bandwidth' && (isEs ? 'Alquila tu conexión' : 'Rent your connection')}

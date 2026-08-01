@@ -16,8 +16,12 @@ export type App = {
     count: string;
     source: string;
   };
-  /** Clave de traducción del rango de ganancias mensuales estimadas */
-  monthlyEarningsKey: string;
+  /**
+   * Clave de traducción del rango de ganancias mensuales estimadas.
+   * Opcional: ya no se muestra en la tarjeta, así que las categorías nuevas
+   * no declaran rango en vez de estimar uno que nadie llega a leer.
+   */
+  monthlyEarningsKey?: string;
 };
 
 export type Category = {
@@ -61,6 +65,38 @@ export const categories: Category[] = [
         bonusKey: 'apps.pawnsapp.bonus',
         publicRating: { score: 4.4, count: '8.4K', source: 'Trustpilot' },
         monthlyEarningsKey: 'apps.pawnsapp.monthlyEarnings',
+      },
+    ],
+  },
+  {
+    id: 'aiTraining',
+    titleKey: 'categories.aiTraining.title',
+    descriptionKey: 'categories.aiTraining.description',
+    tipKey: 'categories.aiTraining.tip',
+    slugs: { es: 'entrenamiento-de-ia', en: 'ai-training-jobs' },
+    apps: [
+      {
+        name: 'micro1',
+        slug: 'micro1',
+        domain: 'micro1.ai',
+        url: 'https://refer.micro1.ai/referral/jobs?referralCode=99988a51-0054-42c1-ab1c-e0e3e126bab5&utm_source=referral&utm_medium=share&utm_campaign=job_referral',
+        descriptionKey: 'apps.micro1.description',
+        tagKeys: [],
+        stars: 5,
+        bonusKey: 'apps.micro1.bonus',
+        publicRating: { score: 4.7, count: '9K+', source: 'Trustpilot' },
+      },
+      {
+        name: 'Alignerr',
+        slug: 'alignerr',
+        domain: 'alignerr.com',
+        // TODO: sustituir por el enlace de referido propio.
+        url: 'https://alignerr.com/',
+        descriptionKey: 'apps.alignerr.description',
+        tagKeys: [],
+        stars: 4,
+        bonusKey: 'apps.alignerr.bonus',
+        publicRating: { score: 4.0, count: '2.2K', source: 'Trustpilot' },
       },
     ],
   },

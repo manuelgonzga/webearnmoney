@@ -19,7 +19,7 @@ type Props = {
     count: string;
     source: string;
   };
-  monthlyEarningsKey: string;
+  monthlyEarningsKey?: string;
   /** true = always recommended · 'mobile'/'desktop' = recommended only on that device */
   recommended?: boolean | 'mobile' | 'desktop';
   className?: string;

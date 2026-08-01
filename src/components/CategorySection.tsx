@@ -31,10 +31,12 @@ function AIIcon() {
   return (
     <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24"
       fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round">
-      <rect x="2" y="2" width="20" height="8" rx="2" ry="2" />
-      <rect x="2" y="14" width="20" height="8" rx="2" ry="2" />
-      <line x1="6" y1="6" x2="6.01" y2="6" />
-      <line x1="6" y1="18" x2="6.01" y2="18" />
+      <rect x="4" y="8" width="16" height="12" rx="3" />
+      <circle cx="12" cy="3.5" r="1.5" />
+      <line x1="12" y1="5" x2="12" y2="8" />
+      <line x1="9" y1="13" x2="9.01" y2="13" strokeWidth="2.6" />
+      <line x1="15" y1="13" x2="15.01" y2="13" strokeWidth="2.6" />
+      <line x1="9.5" y1="16.5" x2="14.5" y2="16.5" />
     </svg>
   );
 }
@@ -142,7 +144,7 @@ function WebTestingIcon() {
 const categoryIcons: Record<string, React.ReactNode> = {
   surveys: <SurveysIcon />,
   research: <ResearchIcon />,
-  aiRemote: <AIIcon />,
+  aiTraining: <AIIcon />,
   gaming: <GamingIcon />,
   microtasks: <MicrotasksIcon />,
   languages: <LanguagesIcon />,

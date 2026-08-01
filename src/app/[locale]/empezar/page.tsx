@@ -391,7 +391,7 @@ export default async function StartGuidePage() {
               effort="Requiere perfil técnico"
               desc="La mejor paga de todo el listado, pero no es para todos. Lee la guía antes de inscribirte. Si tu perfil encaja, puede convertirse en algo mucho más serio que un ingreso extra."
               cta="Ver guías"
-              href={`/${locale}/entrenamiento-ia-trabajo-remoto`}
+              href={`/${locale}/entrenamiento-de-ia`}
             />
             <CategoryCard
               icon={LANGUAGES_ICON}
@@ -820,7 +820,7 @@ export default async function StartGuidePage() {
             effort="Requires a technical profile"
             desc="The best pay on the entire list, but not for everyone. Read the guide before signing up. If your profile fits, this can become far more than side income."
             cta="View guides"
-            href={`/${locale}/ai-training-remote-work`}
+            href={`/${locale}/ai-training-jobs`}
           />
           <CategoryCard
             icon={LANGUAGES_ICON}

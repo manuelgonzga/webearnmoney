@@ -2,6 +2,7 @@ export type QuizCategory =
   | 'passive'
   | 'surveys'
   | 'research'
+  | 'aiTraining'
   | 'gaming'
   | 'microtasks'
   | 'cashback'
@@ -57,7 +58,7 @@ export const quizQuestions: QuizQuestion[] = [
           es: 'Trabajar de verdad en ello si la recompensa es buena',
           en: 'Really working at it if the reward is good enough',
         },
-        scores: { freelance: 7, microtasks: 5, research: 4 },
+        scores: { freelance: 7, microtasks: 5, aiTraining: 5, research: 4 },
       },
     ],
   },
@@ -113,7 +114,7 @@ export const quizQuestions: QuizQuestion[] = [
           es: 'Un ordenador o portátil que está encendido muchas horas al día',
           en: 'A computer or laptop that is on for many hours a day',
         },
-        scores: { passive: 6, microtasks: 3, webTesting: 3, freelance: 2, research: 3 },
+        scores: { passive: 6, microtasks: 3, webTesting: 3, aiTraining: 3, freelance: 2, research: 3 },
       },
       {
         id: 'mobile',
@@ -129,7 +130,7 @@ export const quizQuestions: QuizQuestion[] = [
           es: 'Los dos, móvil y ordenador todo el día',
           en: 'Both, phone and computer all day long',
         },
-        scores: { passive: 4, surveys: 3, fintech: 3, webTesting: 2 },
+        scores: { passive: 4, surveys: 3, fintech: 3, webTesting: 2, aiTraining: 2 },
       },
     ],
   },
@@ -185,7 +186,7 @@ export const quizQuestions: QuizQuestion[] = [
           es: 'Sí: diseño, programación, redacción, marketing, vídeo u otras',
           en: 'Yes: design, coding, writing, marketing, video, or similar',
         },
-        scores: { freelance: 9, microtasks: 3, research: 5 },
+        scores: { freelance: 9, aiTraining: 7, research: 5, microtasks: 3 },
       },
       {
         id: 'partial',
@@ -193,7 +194,7 @@ export const quizQuestions: QuizQuestion[] = [
           es: 'Algo de experiencia con tareas digitales básicas',
           en: 'Some experience with basic digital tasks',
         },
-        scores: { microtasks: 5, webTesting: 3, freelance: 2 },
+        scores: { microtasks: 5, webTesting: 3, freelance: 2, aiTraining: 2 },
       },
       {
         id: 'no',
@@ -229,7 +230,7 @@ export const quizQuestions: QuizQuestion[] = [
           es: 'Un complemento real: entre 50€ y 200€ al mes',
           en: 'A real supplement: between €50 and €200 a month',
         },
-        scores: { microtasks: 5, webTesting: 4, passive: 3, surveys: 2, research: 4 },
+        scores: { microtasks: 5, webTesting: 4, passive: 3, surveys: 2, research: 4, aiTraining: 2 },
       },
       {
         id: 'serious',
@@ -237,7 +238,7 @@ export const quizQuestions: QuizQuestion[] = [
           es: 'Ingresos serios: más de 200€, estoy dispuesto a trabajarlo',
           en: 'Serious income: over €200, I am willing to work for it',
         },
-        scores: { freelance: 8, microtasks: 3, research: 4 },
+        scores: { freelance: 8, aiTraining: 7, research: 4, microtasks: 3 },
       },
     ],
   },
@@ -267,6 +268,17 @@ export const appPool: Record<QuizCategory, RecommendedApp> = {
       en: 'Share your spare bandwidth and earn money automatically every month, with optional surveys to earn more. PayPal payouts and a welcome bonus.',
     },
     platforms: ['mobile'],
+  },
+  aiTraining: {
+    slug: 'micro1',
+    name: 'micro1',
+    domain: 'micro1.ai',
+    url: 'https://refer.micro1.ai/referral/jobs?referralCode=99988a51-0054-42c1-ab1c-e0e3e126bab5&utm_source=referral&utm_medium=share&utm_campaign=job_referral',
+    reason: {
+      es: 'Entrena y evalúa modelos de IA para los grandes laboratorios. Se cobra por hora trabajada y la criba inicial es una entrevista con su propia IA.',
+      en: 'Train and evaluate AI models for the major labs. You are paid by the hour and the initial screening is an interview with their own AI.',
+    },
+    platforms: ['desktop'],
   },
   research: {
     slug: 'respondent',
@@ -360,7 +372,7 @@ export const appPool: Record<QuizCategory, RecommendedApp> = {
 
 export function getRecommendations(answers: Record<string, string[]>, isMobile: boolean = true): RecommendedApp[] {
   const scores: ScoreMap = {
-    passive: 0, surveys: 0, research: 0, gaming: 0, microtasks: 0,
+    passive: 0, surveys: 0, research: 0, gaming: 0, microtasks: 0, aiTraining: 0,
     cashback: 0, freelance: 0, fintech: 0, webTesting: 0,
   };
 

@@ -1,5 +1,6 @@
 'use client';
 
+import { useEffect, useRef, useState } from 'react';
 import { usePathname } from 'next/navigation';
 
 /**
@@ -289,72 +290,179 @@ function Sparkle({ width = 26 }: { width?: number }) {
 
 type Spot = {
   Art: (props: { width?: number }) => React.ReactNode;
-  top: string;
+  /** Rendered height in px, derived from the art's viewBox at its render width. */
+  height: number;
   side: 'left' | 'right';
   offset: string;
   rotate: number;
   width?: number;
 };
 
-/*
- * Spaced ~100vh apart: the themed SectionDoodle art (one per category section)
- * carries the mid-page personality, so this generic layer stays sparse to
- * avoid stacking two drawings at the same height.
- */
-const SPOTS: Spot[] = [
-  { Art: FlyingNote, top: '15vh', side: 'right', offset: '4%', rotate: 4 },
-  { Art: CoinStack, top: '55vh', side: 'left', offset: '2.5%', rotate: -8 },
-  { Art: Sparkle, top: '95vh', side: 'right', offset: '9%', rotate: 12, width: 22 },
-  { Art: WomanBack, top: '145vh', side: 'left', offset: '3%', rotate: -4 },
-  // Everything below sits after the inserted "research" section, so each spot is
-  // shifted +100vh (~one section) to stay in the gaps between the flowing
-  // SectionDoodle art instead of colliding with it.
-  { Art: PiggyBank, top: '345vh', side: 'right', offset: '2%', rotate: -5 },
-  { Art: GuyWallet, top: '445vh', side: 'left', offset: '2.5%', rotate: -5 },
-  { Art: Sparkle, top: '500vh', side: 'right', offset: '8%', rotate: 20, width: 24 },
-  { Art: MoneyPlant, top: '545vh', side: 'right', offset: '3%', rotate: 4 },
-  { Art: PhoneGirl, top: '645vh', side: 'left', offset: '3%', rotate: 4 },
-  { Art: Trophy, top: '745vh', side: 'right', offset: '3.5%', rotate: 5 },
-  { Art: CoinLifter, top: '845vh', side: 'left', offset: '2.5%', rotate: 4 },
-  { Art: EnvelopeCash, top: '945vh', side: 'right', offset: '2.5%', rotate: -6 },
-  { Art: ChartUp, top: '1045vh', side: 'left', offset: '2.5%', rotate: 3 },
-  { Art: Wallet, top: '1145vh', side: 'right', offset: '2.5%', rotate: 4 },
-  { Art: PhoneCash, top: '1245vh', side: 'left', offset: '3%', rotate: 6 },
-];
+type Placed = Spot & { top: number };
 
 /*
- * The blog listing is a short page (search + a few grid rows), so it reuses the
- * SAME drawings but with a compact set of spots kept within the first ~2 screens,
- * alternating sides. The long home-tuned SPOTS (up to 1245vh) would fall off the
- * short page and get clipped.
+ * The order drawings appear in as you scroll. Their vertical positions are NOT
+ * listed here on purpose: they are measured at runtime (see `placeArt`).
+ *
+ * Hardcoded positions were tried twice and cannot work. `vh` values are only
+ * correct at one window height — the same page measures ~1285vh on a 720px-tall
+ * viewport and ~873vh on a 1080px one, so elsewhere the drawings drifted out of
+ * their gaps or fell past the end of the page and were silently clipped (11 of
+ * 15 were invisible on most routes). Percentages fix the clipping but still
+ * drift, because section heights change as text rewraps at different widths.
+ * Both variants also had to be hand-retuned every time a category was added or
+ * reordered, which is exactly when they got out of sync and drawings ended up
+ * stacked on top of each other.
  */
-const BLOG_SPOTS: Spot[] = [
-  { Art: FlyingNote, top: '12vh', side: 'right', offset: '3%', rotate: 4 },
-  { Art: CoinStack, top: '40vh', side: 'left', offset: '2.5%', rotate: -8 },
-  { Art: Sparkle, top: '78vh', side: 'right', offset: '8%', rotate: 12, width: 22 },
-  { Art: PiggyBank, top: '92vh', side: 'right', offset: '2.5%', rotate: -5 },
-  { Art: MoneyPlant, top: '132vh', side: 'left', offset: '3%', rotate: 4 },
-  { Art: Wallet, top: '176vh', side: 'right', offset: '2.5%', rotate: 4 },
-  { Art: PhoneGirl, top: '220vh', side: 'left', offset: '3%', rotate: 4 },
+const ART_SEQUENCE: Spot[] = [
+  { Art: FlyingNote, height: 85, side: 'right', offset: '4%', rotate: 4 },
+  { Art: CoinStack, height: 101, side: 'left', offset: '2.5%', rotate: -8 },
+  { Art: Sparkle, height: 26, side: 'right', offset: '9%', rotate: 12, width: 22 },
+  { Art: WomanBack, height: 127, side: 'left', offset: '3%', rotate: -4 },
+  { Art: PiggyBank, height: 95, side: 'right', offset: '2%', rotate: -5 },
+  { Art: GuyWallet, height: 138, side: 'left', offset: '2.5%', rotate: -5 },
+  { Art: Sparkle, height: 28, side: 'right', offset: '8%', rotate: 20, width: 24 },
+  { Art: MoneyPlant, height: 118, side: 'left', offset: '3%', rotate: 4 },
+  { Art: PhoneGirl, height: 135, side: 'right', offset: '3%', rotate: 4 },
+  { Art: Trophy, height: 97, side: 'left', offset: '3.5%', rotate: 5 },
+  { Art: CoinLifter, height: 135, side: 'right', offset: '2.5%', rotate: 4 },
+  { Art: EnvelopeCash, height: 89, side: 'left', offset: '2.5%', rotate: -6 },
+  { Art: ChartUp, height: 92, side: 'right', offset: '2.5%', rotate: 3 },
+  { Art: Wallet, height: 93, side: 'left', offset: '2.5%', rotate: 4 },
+  { Art: PhoneCash, height: 130, side: 'right', offset: '3%', rotate: 6 },
 ];
+
+/** Clearance kept around every drawing, in px. */
+const CLEARANCE = 40;
+/** Closest two drawings may ever get, measured along the free space. */
+const SLOT = 230;
+/** A gap shorter than this cannot hold a drawing, so it is not a candidate. */
+const MIN_BAND = 170;
+/** Below this the side margins are too narrow to hold a second drawing. */
+const MIN_WIDTH = 1024;
+
+/**
+ * Places the drawings in the vertical bands the themed SectionDoodle art leaves
+ * free. Working from the live layout instead of hardcoded offsets is what makes
+ * the two layers impossible to stack: a band is only a candidate if no doodle
+ * occupies it, so the drawings re-flow on their own when the window resizes or a
+ * category is added, removed or reordered.
+ */
+function placeArt(layer: HTMLElement): Placed[] {
+  if (window.innerWidth < MIN_WIDTH) return [];
+
+  const layerTop = layer.getBoundingClientRect().top + window.scrollY;
+  const layerHeight = layer.offsetHeight;
+  if (layerHeight <= 0) return [];
+
+  const blocked = Array.from(document.querySelectorAll<HTMLElement>('[data-doodle]'))
+    .filter((el) => el.offsetParent !== null)
+    .map((el) => {
+      const r = el.getBoundingClientRect();
+      return {
+        top: r.top + window.scrollY - layerTop - CLEARANCE,
+        bottom: r.bottom + window.scrollY - layerTop + CLEARANCE,
+      };
+    })
+    .sort((a, b) => a.top - b.top);
+
+  // Merge overlapping blocked ranges, then invert them into free bands.
+  const merged: { top: number; bottom: number }[] = [];
+  for (const b of blocked) {
+    const last = merged[merged.length - 1];
+    if (last && b.top <= last.bottom) last.bottom = Math.max(last.bottom, b.bottom);
+    else merged.push({ ...b });
+  }
+
+  const bands: { top: number; bottom: number }[] = [];
+  let cursor = 0;
+  for (const m of merged) {
+    if (m.top > cursor) bands.push({ top: cursor, bottom: Math.min(m.top, layerHeight) });
+    cursor = Math.max(cursor, m.bottom);
+  }
+  if (cursor < layerHeight) bands.push({ top: cursor, bottom: layerHeight });
+
+  // Treat every usable gap as one continuous "free axis" and spread the drawings
+  // evenly along it. Filling gaps in order instead would exhaust the art on the
+  // first screens and leave the rest of a long page — an article, typically —
+  // completely bare, which is the failure mode this replaced.
+  const usable = bands.filter((b) => b.bottom - b.top >= MIN_BAND);
+  const freeHeight = usable.reduce((sum, b) => sum + (b.bottom - b.top), 0);
+  const count = Math.min(ART_SEQUENCE.length, Math.floor(freeHeight / SLOT));
+  if (count < 1) return [];
+
+  const step = freeHeight / count;
+  const placed: Placed[] = [];
+
+  for (let i = 0; i < count; i++) {
+    const target = step * (i + 0.5);
+
+    // Walk the bands to turn that free-axis offset back into a page position.
+    let band = usable[usable.length - 1];
+    let local = band.bottom - band.top;
+    let seen = 0;
+    for (const b of usable) {
+      const h = b.bottom - b.top;
+      if (target <= seen + h) {
+        band = b;
+        local = target - seen;
+        break;
+      }
+      seen += h;
+    }
+
+    const art = ART_SEQUENCE[i];
+    const centred = band.top + local - art.height / 2;
+    placed.push({
+      ...art,
+      // MIN_BAND is taller than the tallest drawing, so this always fits.
+      top: Math.min(Math.max(centred, band.top), band.bottom - art.height),
+    });
+  }
+  return placed;
+}
 
 export function ScrollIllustrations() {
   const pathname = usePathname() ?? '';
-  // Blog listing only (not the long article pages, which suit the home flow).
-  const isBlogIndex = /\/blog\/?$/.test(pathname);
-  const spots = isBlogIndex ? BLOG_SPOTS : SPOTS;
+  const layerRef = useRef<HTMLDivElement>(null);
+  const [placed, setPlaced] = useState<Placed[]>([]);
+
+  useEffect(() => {
+    let frame = 0;
+    const measure = () => {
+      cancelAnimationFrame(frame);
+      frame = requestAnimationFrame(() => {
+        if (layerRef.current) setPlaced(placeArt(layerRef.current));
+      });
+    };
+
+    measure();
+    window.addEventListener('resize', measure);
+    // Late-loading images and fonts change section heights after first paint.
+    window.addEventListener('load', measure);
+    const observer = new ResizeObserver(measure);
+    observer.observe(document.body);
+
+    return () => {
+      cancelAnimationFrame(frame);
+      window.removeEventListener('resize', measure);
+      window.removeEventListener('load', measure);
+      observer.disconnect();
+    };
+  }, [pathname]);
 
   return (
     <div
+      ref={layerRef}
       className="pointer-events-none absolute inset-0 -z-10 overflow-hidden
         opacity-[0.85] dark:opacity-[0.38]"
       aria-hidden="true"
     >
-      {spots.map(({ Art, top, side, offset, rotate, width }, i) => (
+      {placed.map(({ Art, top, side, offset, rotate, width }, i) => (
         <div
           key={i}
           className="absolute hidden lg:block"
-          style={{ top, [side]: offset, transform: `rotate(${rotate}deg)` }}
+          style={{ top: `${top}px`, [side]: offset, transform: `rotate(${rotate}deg)` }}
         >
           <Art width={width} />
         </div>

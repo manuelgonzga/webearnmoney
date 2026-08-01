@@ -1577,6 +1577,138 @@ export const guides: AppGuides = {
       ctaText: 'Get started on SerpClix',
     },
   },
+
+  micro1: {
+    es: {
+      tagline: 'Entrevista con su IA, contrato y las tarifas por hora más altas del sector',
+      intro:
+        'micro1 es una empresa con sede en Palo Alto que selecciona expertos y convierte su conocimiento en datos de entrenamiento para los principales laboratorios de inteligencia artificial. Lo que la distingue de cualquier plataforma de microtareas es el proceso de entrada: la primera criba es una entrevista en vídeo con Zara, su reclutadora de IA, y solo si la superas pasa tu candidatura a revisión humana. No entras y empiezas a producir: aplicas a proyectos concretos, firmas un contrato y trabajas con un equipo en Slack. Eso alarga bastante la espera inicial, pero también explica por qué el trabajo está mucho mejor pagado y mejor organizado.',
+      steps: [
+        { title: 'Crea el perfil y afina las habilidades que declaras', text: 'Sube un CV actualizado y marca solo las habilidades que puedas defender en una entrevista. micro1.ai asigna los proyectos por dominio (programación, matemáticas, derecho, medicina, contabilidad, redacción, locución, oficios especializados), así que un perfil enfocado rinde más que uno genérico. Es lo que determina qué ofertas llegas a ver, de modo que merece la pena dedicarle tiempo antes de aplicar a nada.' },
+        { title: 'Aplica solo a los puestos que encajan de verdad', text: 'Es el consejo que más repiten los expertos veteranos: no hagas decenas de entrevistas fuera de tu campo. Cada oferta admite una sola entrevista y queda registrada, así que quemar intentos en roles que no dominas no suma nada. Fíjate además en el modelo de pago que indica el anuncio, porque viene predefinido por rol y no se puede elegir.' },
+        { title: 'Prepara la entrevista con Zara antes de lanzarla', text: 'Zara es una entrevistadora de IA en vídeo. Háblale como hablarías a una persona, pero estructura las respuestas: concretas, orientadas a resultados y apoyadas en tu propio CV. Usa la terminología real de tu sector, porque el sistema la reconoce. En lugar de responder largo, responde con ejemplos: qué hiciste, cómo lo hiciste y qué resultado tuvo. Y no la abras hasta estar preparado, porque para esa misma oferta no hay segundo intento.' },
+        { title: 'Espera la revisión humana sin bloquearte', text: 'Si superas la entrevista, tu candidatura pasa al estado "Hiring Manager Reviewing" y la revisa una persona. La respuesta tarda unos 30 días de media, aunque hay quien ha firmado en dos semanas. Un "Did not qualify" no significa necesariamente que lo hicieras mal: influyen la tarifa que pediste, tu país o requisitos concretos del cliente. Puedes pedir un desglose de dónde te quedaste corto, y conviene hacerlo.' },
+        { title: 'Comprueba si el proyecto es por hora o por tarea antes de firmar', text: 'Aquí es donde más gente se lleva un disgusto. Hay proyectos por hora y proyectos pagados por tarea completada, y la diferencia aparece en el contrato. Varios expertos cuentan haber aceptado anuncios de 20 dólares la hora que en realidad pagaban por tarea: con tareas que les llevaban de 45 a 60 minutos, la tarifa real se les quedó en torno a 3 dólares la hora. Antes de aceptar, calcula cuánto tardas de verdad en una tarea y haz la división.' },
+        { title: 'Trabaja con el equipo y cobra dos veces al mes', text: 'Al entrar te añaden a un canal de Slack con tu HDM y el responsable del proyecto: pregunta ahí todo lo que necesites, es la vía normal. La nómina es quincenal y con fechas fijas: lo trabajado del 1 al 15 se paga alrededor del día 20, y del 16 a fin de mes alrededor del día 5 del mes siguiente. Puedes compaginar varios proyectos a la vez si tus responsables lo aprueban.' },
+      ],
+      pros: [
+        'Tarifa por hora muy por encima de cualquier plataforma de encuestas o microtareas',
+        'Proceso serio: contrato firmado, canal de Slack y un responsable asignado',
+        'Nómina quincenal con fechas fijas y previsibles',
+        'Contrata en más de 150 países; India, Nigeria y Kenia están entre los más representados',
+        'Ruta de crecimiento real: de Experto a Revisor y de ahí a puestos de gestión',
+        'Una vez dentro del ecosistema es bastante más fácil encadenar proyectos nuevos',
+      ],
+      cons: [
+        'La espera hasta el primer proyecto puede ser de semanas o de meses',
+        'Cada oferta admite una única entrevista: si no la superas, ese puesto se cierra definitivamente',
+        'Hay proyectos pagados por tarea donde la tarifa real por hora cae muy por debajo de lo anunciado',
+        'El tiempo de aprendizaje y las tareas rehechas por cambios del cliente no siempre se pagan',
+        'Los proyectos pueden pausarse sin aviso, y algunos usuarios reportan haber perdido trabajo ya entregado y pendiente de revisión',
+        'Recibir un "Did not qualify" sin explicación detallada es habitual',
+      ],
+      tips: 'La estrategia que funciona es tratarlo como una candidatura de trabajo, no como una app de ingresos: pocas solicitudes, muy bien elegidas y con la entrevista preparada. Si te quedas fuera de un puesto, aplica a otro anuncio distinto en lugar de insistir en el mismo, porque ese ya está cerrado para ti. Mientras esperas, mantén el perfil y tu disponibilidad al día. Y no dependas solo de esta plataforma: los proyectos van por rachas, así que lo sensato es tener también Alignerr u otra activa para cubrir los huecos. Si acabas cogiendo ritmo, su programa de referidos reparte recompensas de hasta 3.000 dólares, de las más altas del sector.',
+      ctaText: 'Empezar en micro1',
+    },
+    en: {
+      tagline: 'An AI interview, a real contract, and the highest hourly rates in the field',
+      intro:
+        'micro1 is a Palo Alto company that recruits experts and turns their knowledge into training data for the leading AI labs. What sets it apart from any microtask site is the way you get in: the first filter is a video interview with Zara, their AI recruiter, and only if you pass does a human review your application. You do not simply sign up and start producing. You apply to specific projects, sign a contract, and work with a team on Slack. That makes the initial wait considerably longer, but it also explains why the work is far better paid and better organised.',
+      steps: [
+        { title: 'Build your profile and be selective about the skills you claim', text: 'Upload an up-to-date CV and tick only the skills you could defend in an interview. micro1.ai assigns projects by domain (coding, maths, law, medicine, accounting, writing, voice work, specialised trades), so a focused profile does better than a broad one. It decides which listings you even get to see, so it is worth the time before you apply to anything.' },
+        { title: 'Only apply to roles that genuinely fit', text: 'This is the advice experienced contributors repeat most: do not run dozens of interviews outside your field. Each listing allows a single interview and it is recorded, so burning attempts on roles you do not know well gains you nothing. Check the payment model stated in the listing too, because it is fixed per role and you cannot choose it.' },
+        { title: 'Prepare for the Zara interview before you open it', text: 'Zara is an AI video interviewer. Talk to it the way you would talk to a person, but structure your answers: specific, outcome-oriented, and grounded in your own CV. Use the real terminology of your field, because the system picks up on it. Rather than answering at length, answer with examples: what you did, how you did it, and what came of it. And do not open it until you are ready, because there is no second attempt for that same listing.' },
+        { title: 'Sit out the human review without spiralling', text: 'If you pass the interview your application moves to "Hiring Manager Reviewing" and a person looks at it. A decision takes around 30 days on average, though some people have signed within two weeks. A "Did not qualify" does not necessarily mean you did badly: your rate expectations, your location, or specific client requirements all play a part. You can request a breakdown of where you fell short, and you should.' },
+        { title: 'Check whether the project pays hourly or per task before signing', text: 'This is where most people get caught out. Some projects pay hourly and some pay per completed task, and the difference shows up in the contract. Several contributors describe accepting listings advertised at 20 dollars an hour that actually paid per task: with tasks taking them 45 to 60 minutes, their real rate landed around 3 dollars an hour. Before accepting, work out how long a task genuinely takes you and do the division.' },
+        { title: 'Work with the team and get paid twice a month', text: 'Once you are on, you are added to a Slack channel with your HDM and the project lead. Ask them whatever you need; that is the normal route. Payroll is semi-monthly on fixed dates: work done from the 1st to the 15th is paid around the 20th, and from the 16th to month end around the 5th of the following month. You can run several projects at once if your leads approve it.' },
+      ],
+      pros: [
+        'Hourly rate far above any survey or microtask platform',
+        'A proper process: signed contract, Slack channel, and an assigned lead',
+        'Semi-monthly payroll on fixed, predictable dates',
+        'Hires across more than 150 countries; India, Nigeria, and Kenya are among the best represented',
+        'A real ladder: Expert to Reviewer, and from there into management roles',
+        'Once you are inside the ecosystem, lining up new projects gets noticeably easier',
+      ],
+      cons: [
+        'The wait for a first project can run to weeks or months',
+        'Each listing allows one interview only: fail it and that role is closed to you for good',
+        'Some projects pay per task, where the real hourly rate lands far below the advertised one',
+        'Ramp-up time and rework caused by client changes are not always paid',
+        'Projects can pause without warning, and some users report losing submitted work that was still in review',
+        'Getting a "Did not qualify" with no detailed explanation is common',
+      ],
+      tips: 'The approach that works is to treat this like a job application, not an earnings app: few applications, carefully chosen, with the interview prepared. If you miss out on a role, apply to a different listing rather than pushing at the same one, because that one is closed to you. While you wait, keep your profile and availability current. And do not lean on this platform alone: projects come in waves, so it is sensible to keep Alignerr or another one running to cover the gaps. If you do build momentum, their referral programme pays out up to 3,000 dollars, among the highest in the industry.',
+      ctaText: 'Get started on micro1',
+    },
+  },
+
+  alignerr: {
+    es: {
+      tagline: 'La plataforma de entrenamiento de IA del equipo de Labelbox',
+      intro:
+        'Alignerr es la marca con la que Labelbox recluta colaboradores para evaluar y alinear las respuestas de modelos de inteligencia artificial. Funciona como un tablón de ofertas: te registras, aplicas a los proyectos que encajan contigo y, según el rol, completas una evaluación técnica o subes una muestra de voz. Admite perfiles muy distintos, desde redacción y traducción hasta especialidades científicas y técnicas, y las tarifas por hora son altas cuando hay trabajo. El matiz importante, y conviene saberlo antes de entrar, está justo en ese "cuando hay trabajo": la disponibilidad va por rachas y los proyectos se pausan con frecuencia.',
+      steps: [
+        { title: 'Regístrate y completa el perfil con tu experiencia real', text: 'Crea la cuenta en alignerr.com y rellena el perfil con tu formación y trayectoria. Verás dos marcas conviviendo: Alignerr es la cara de reclutamiento y Labelbox la plataforma donde después se trabaja, así que el panel de proyectos vive en el dashboard de Labelbox. Ten a mano la documentación de identidad, porque la verificación incluye una grabación facial.' },
+        { title: 'Completa las evaluaciones de lo que domines', text: 'Ya no existe una pestaña general de evaluaciones: ahora solo se piden cuando el rol concreto lo exige. Aun así, el propio equipo de Alignerr recomienda completar todas las que aparezcan en tu panel y para las que tengas experiencia previa, porque son las que te hacen elegible para proyectos futuros.' },
+        { title: 'Apunta a proyectos especializados, no a los generalistas', text: 'Los proyectos generalistas acumulan muchísimos candidatos y por eso la espera se eterniza. Los que exigen dominio específico (derecho, medicina, finanzas, ingeniería, idiomas concretos) piden más requisitos pero se cubren con equipos pequeños, así que tienes bastantes más opciones reales si tu perfil encaja. Deja varias solicitudes abiertas a la vez, porque la mayoría no llegan a resolverse.' },
+        { title: 'Prepárate para una entrevista que va al fondo', text: 'La evaluación no se queda en la superficie: preguntan el porqué de tus decisiones. Espera que te pidan recorrer el flujo de datos de un proyecto de tu CV justificando cada elección técnica, o explicar un concepto como si se lo enseñaras a alguien que acaba de entrar. Importa más el razonamiento que acertar: si no sabes algo, decirlo y explicar cómo lo averiguarías puntúa mejor que improvisar.' },
+        { title: 'Verifica cómo se factura antes de ponerte a trabajar', text: 'Mira si el proyecto paga por hora trabajada o por "hora terminada" (per finished hour), un modelo en el que solo cuenta el tiempo que el sistema considera productivo. Es en los proyectos de voz donde más distancia se ha reportado entre la tarifa anunciada y la que se acaba cobrando. Comprueba también si la fase de formación o evaluación inicial está pagada, porque no siempre lo está.' },
+        { title: 'Trátalo como complemento y vigila el panel', text: 'La recomendación unánime de quienes llevan tiempo es no depender de Alignerr como ingreso principal. Hay usuarios que encadenaron un año de trabajo continuo y después pasaron meses en seco. Las plazas se anuncian por el panel y por correo, así que revísalos a menudo, y ten alguna plataforma más activa en paralelo.' },
+      ],
+      pros: [
+        'Tarifas por hora altas, muy por encima de encuestas y microtareas',
+        'Respaldo de Labelbox, una empresa consolidada en etiquetado de datos',
+        'Acepta perfiles muy variados, no solo técnicos: también redacción, traducción y voz',
+        'Puedes tener varias solicitudes abiertas a la vez',
+        'Los proyectos especializados tienen mucha menos competencia',
+        'Trabajo totalmente remoto y sin horario fijo',
+      ],
+      cons: [
+        'La disponibilidad es muy irregular: pausas frecuentes y rachas secas de meses',
+        'Desde el registro hasta el primer proyecto suelen pasar semanas',
+        'Los proyectos generalistas están saturados de candidatos',
+        'Con el modelo de "hora terminada" la tarifa real puede quedar muy por debajo de la anunciada',
+        'Las fases de evaluación inicial no siempre están pagadas',
+        'Hay usuarios que reportan cierres de cuenta sin aviso, en algún caso por el estado o país desde el que trabajaban',
+        'La verificación de identidad exige una grabación facial',
+      ],
+      tips: 'La diferencia entre esperar meses y trabajar con cierta regularidad está casi siempre en el grado de especialización. Si tienes una titulación o una experiencia concreta, completa las evaluaciones de ese dominio y aplica solo a esos proyectos, porque los generalistas están desbordados. Y asume el modelo antes de entrar, que es lo que evita frustraciones: esto es trabajo por encargo, no un empleo. Compaginarlo con micro1 es lo más razonable, porque cuando una de las dos entra en pausa la otra suele tener algo abierto.',
+      ctaText: 'Empezar en Alignerr',
+    },
+    en: {
+      tagline: 'The AI training platform from the Labelbox team',
+      intro:
+        'Alignerr is the brand Labelbox uses to recruit contributors who evaluate and align the responses of AI models. It works like a job board: you sign up, apply to the projects that suit you, and depending on the role you either complete a technical assessment or upload a voice sample. It takes a wide range of profiles, from writing and translation through to scientific and technical specialities, and the hourly rates are high when there is work. The important caveat, worth knowing before you join, sits in exactly that "when there is work": availability comes in waves and projects are paused often.',
+      steps: [
+        { title: 'Sign up and fill in your profile with real experience', text: 'Create your account at alignerr.com and complete your profile with your background and track record. You will see two brands side by side: Alignerr is the recruiting front and Labelbox is where the work actually happens, so the project dashboard lives in the Labelbox app. Have your ID ready, because verification includes a face recording.' },
+        { title: 'Complete the assessments for what you actually know', text: 'There is no longer a general assessments tab: they are now only requested when a specific role requires one. Even so, the Alignerr team itself recommends completing every assessment that shows up on your dashboard in areas where you have prior experience, because those are what make you eligible for future projects.' },
+        { title: 'Aim at specialist projects, not generalist ones', text: 'Generalist projects pile up enormous numbers of candidates, which is why the wait drags on. The ones demanding specific expertise (law, medicine, finance, engineering, particular languages) ask for more but are staffed by small teams, so your real odds are far better if your profile fits. Keep several applications open at once, because most never get resolved.' },
+        { title: 'Expect an interview that digs into the why', text: 'The assessment does not stay on the surface: they ask why you made the decisions you made. Expect to walk through the data flow of a project on your CV justifying each technical choice, or to explain a concept as though teaching someone who just joined. Your reasoning matters more than being right: saying you do not know something and explaining how you would find out scores better than bluffing.' },
+        { title: 'Check how the project bills before you start working', text: 'Look at whether the project pays per hour worked or per "finished hour", a model where only the time the system counts as productive is paid. Voice projects are where the widest gap between the advertised rate and the one actually received has been reported. Check too whether the initial training or evaluation phase is paid, because it is not always.' },
+        { title: 'Treat it as a supplement and watch the dashboard', text: 'The unanimous advice from long-timers is not to rely on Alignerr as your main income. Some users strung together a year of steady work and then went months with nothing. Openings are announced through the dashboard and by email, so check both often, and keep another platform running alongside.' },
+      ],
+      pros: [
+        'High hourly rates, far above surveys and microtasks',
+        'Backed by Labelbox, an established data-labelling company',
+        'Accepts a wide range of profiles, not only technical ones: writing, translation, and voice too',
+        'You can keep several applications open at once',
+        'Specialist projects face far less competition',
+        'Fully remote with no fixed schedule',
+      ],
+      cons: [
+        'Availability is very uneven: frequent pauses and dry spells lasting months',
+        'It usually takes weeks from signing up to a first project',
+        'Generalist projects are swamped with candidates',
+        'Under the "finished hour" model the real rate can land far below the advertised one',
+        'Initial evaluation phases are not always paid',
+        'Some users report accounts being closed without warning, in at least one case over the state or country they worked from',
+        'Identity verification requires a face recording',
+      ],
+      tips: 'The difference between waiting months and working with some regularity is almost always how specialised you are. If you hold a degree or specific experience, complete the assessments in that domain and apply only to those projects, because the generalist ones are overwhelmed. And accept the model before you join, which is what saves the frustration: this is contract work, not a job. Running it alongside micro1 is the sensible play, since when one of the two goes quiet the other usually has something open.',
+      ctaText: 'Get started on Alignerr',
+    },
+  },
 };
 
 export function getGuide(slug: string, locale: string): AppGuide | undefined {

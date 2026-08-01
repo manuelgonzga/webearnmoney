@@ -536,6 +536,49 @@ export const comparisons: Comparison[] = [
     },
   },
 
+  /* ── ENTRENAMIENTO DE IA: micro1 (5★) vs Alignerr (4★) → micro1 5-2 empates 2 ── */
+  {
+    slug: 'micro1-vs-alignerr',
+    app1Slug: 'micro1',
+    app2Slug: 'alignerr',
+    es: {
+      title: 'micro1 vs Alignerr: ¿qué plataforma de entrenamiento de IA compensa más?',
+      intro: 'micro1 y Alignerr son las dos vías más accesibles para cobrar por entrenar y evaluar modelos de inteligencia artificial, pero funcionan de forma muy distinta. micro1 se parece a un proceso de selección de verdad: entrevista con su IA, revisión humana, contrato y un equipo asignado. Alignerr es un tablón de ofertas del equipo de Labelbox donde te registras y vas aplicando. La entrada es más fácil en Alignerr; lo que viene después está bastante mejor resuelto en micro1.',
+      criteria: [
+        { label: 'Facilidad para entrar', app1: 'Entrevista en vídeo con Zara, su reclutadora de IA, y una sola oportunidad por oferta. Después la revisa un humano.', app2: 'Registro abierto y solicitudes libres. La evaluación técnica solo se pide en algunos roles y la muestra de voz en otros.', winner: 'app2' },
+        { label: 'Tiempo hasta el primer proyecto', app1: 'Unos 30 días de media desde la entrevista, aunque hay quien ha firmado en dos semanas.', app2: 'Semanas o meses. Un mes de espera antes del primer proyecto es lo habitual.', winner: 'tie' },
+        { label: 'Transparencia del pago', app1: 'El modelo viene definido en cada anuncio, pero hay que leer bien si es por hora o por tarea: varios usuarios acabaron cobrando muy por debajo de lo anunciado.', app2: 'Además del pago por hora existe la "hora terminada", donde solo cuenta el tiempo que el sistema considera productivo. Es donde más distancia se reporta con la tarifa anunciada.', winner: 'app1' },
+        { label: 'Regularidad de los cobros', app1: 'Nómina quincenal con fechas fijas: el trabajo del 1 al 15 se paga hacia el día 20, y el del 16 a fin de mes hacia el día 5.', app2: 'Los pagos van ligados a la validación de cada proyecto, sin un calendario tan claro ni tan previsible.', winner: 'app1' },
+        { label: 'Acompañamiento durante el proyecto', app1: 'Canal de Slack con un HDM y un responsable de proyecto asignados, más una comunidad muy atendida.', app2: 'Soporte por panel y correo. Bastante más impersonal y con menos respuesta.', winner: 'app1' },
+        { label: 'Estabilidad del trabajo', app1: 'Los proyectos se pausan y algunos se cierran sin aviso previo.', app2: 'Pausas muy frecuentes y rachas secas que pueden durar meses.', winner: 'tie' },
+        { label: 'Perfiles no técnicos', app1: 'Admite redacción, locución y oficios, pero todo pasa por superar la entrevista con Zara.', app2: 'Entra bien con redacción, traducción o voz completando la evaluación correspondiente, sin entrevista eliminatoria.', winner: 'app2' },
+        { label: 'Crecimiento dentro de la plataforma', app1: 'Ruta clara de Experto a Revisor y de ahí a puestos de gestión. Estando dentro, encadenar proyectos es más fácil.', app2: 'No hay una progresión definida: cada proyecto se solicita desde cero.', winner: 'app1' },
+        { label: 'Riesgo de perder el acceso', app1: 'No hay reportes de cierres de cuenta arbitrarios; lo habitual es quedarse sin proyecto asignado.', app2: 'Varios usuarios describen cierres sin aviso, en algún caso por el estado o país desde el que trabajaban.', winner: 'app1' },
+      ],
+      verdict: 'micro1 gana con claridad, y sobre todo en lo que se nota cuando ya estás trabajando: sabes qué días cobras, tienes a quién preguntar y hay una progresión por delante. Alignerr tiene la puerta de entrada más ancha, lo cual no es poco si estás empezando o si tu perfil no es técnico, pero su irregularidad la convierte en mala apuesta como fuente principal. Lo más sensato no es elegir: regístrate en las dos, prioriza micro1 y usa Alignerr para cubrir los huecos, porque en este sector los proyectos van por rachas en ambas.',
+      bestFor1: 'Quien quiera tratar esto como un trabajo de verdad, con contrato, equipo y cobros en fechas fijas.',
+      bestFor2: 'Quien empieza sin experiencia previa, o llega desde redacción, traducción o voz, y quiere una segunda plataforma que cubra las pausas.',
+    },
+    en: {
+      title: 'micro1 vs Alignerr: which AI training platform is worth more?',
+      intro: 'micro1 and Alignerr are the two most accessible ways to get paid for training and evaluating AI models, but they work very differently. micro1 feels like a genuine hiring process: an interview with their AI, a human review, a contract, and an assigned team. Alignerr is a job board run by the Labelbox team where you sign up and keep applying. Getting in is easier at Alignerr; what happens afterwards is handled considerably better at micro1.',
+      criteria: [
+        { label: 'Ease of getting in', app1: 'A video interview with Zara, their AI recruiter, with one attempt per listing. A human reviews it afterwards.', app2: 'Open sign-up and free applications. A technical assessment is only requested for some roles, and a voice sample for others.', winner: 'app2' },
+        { label: 'Time to a first project', app1: 'Around 30 days on average after the interview, though some people have signed within two weeks.', app2: 'Weeks or months. A month of waiting before a first project is the norm.', winner: 'tie' },
+        { label: 'Payment transparency', app1: 'The model is stated in each listing, but you must read carefully whether it is hourly or per task: several users ended up earning far below the advertised rate.', app2: 'Alongside hourly pay there is the "finished hour" model, where only the time the system counts as productive is paid. This is where the widest gap with the advertised rate is reported.', winner: 'app1' },
+        { label: 'Payment reliability', app1: 'Semi-monthly payroll on fixed dates: work from the 1st to the 15th is paid around the 20th, and from the 16th to month end around the 5th.', app2: 'Payments are tied to each project being validated, with no calendar that is anywhere near as clear or predictable.', winner: 'app1' },
+        { label: 'Support during the project', app1: 'A Slack channel with an assigned HDM and project lead, plus a very actively managed community.', app2: 'Support through the dashboard and email. Considerably more impersonal and less responsive.', winner: 'app1' },
+        { label: 'Stability of the work', app1: 'Projects get paused and some close without prior notice.', app2: 'Very frequent pauses and dry spells that can last months.', winner: 'tie' },
+        { label: 'Non-technical profiles', app1: 'Takes writing, voice work, and skilled trades, but everything goes through passing the Zara interview.', app2: 'Writing, translation, or voice get in well by completing the relevant assessment, with no knockout interview.', winner: 'app2' },
+        { label: 'Growth within the platform', app1: 'A clear ladder from Expert to Reviewer and on into management roles. Once inside, lining up projects is easier.', app2: 'No defined progression: every project is applied for from scratch.', winner: 'app1' },
+        { label: 'Risk of losing access', app1: 'No reports of arbitrary account closures; the usual outcome is simply having no project assigned.', app2: 'Several users describe closures without warning, in at least one case over the state or country they worked from.', winner: 'app1' },
+      ],
+      verdict: 'micro1 wins clearly, and mostly on the things you feel once you are actually working: you know which days you get paid, you have someone to ask, and there is a path ahead of you. Alignerr has the wider front door, which counts for a lot if you are starting out or your profile is not technical, but its unevenness makes it a poor bet as a main source. The sensible move is not to choose: sign up for both, put micro1 first, and use Alignerr to cover the gaps, because in this field the work comes in waves on both.',
+      bestFor1: 'Anyone who wants to treat this as a real job, with a contract, a team, and payment on fixed dates.',
+      bestFor2: 'Anyone starting with no prior experience, or coming from writing, translation, or voice work, who wants a second platform to cover the quiet spells.',
+    },
+  },
+
 ];
 
 export function getComparison(slug: string): Comparison | undefined {

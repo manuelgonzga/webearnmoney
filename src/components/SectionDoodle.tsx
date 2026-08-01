@@ -381,7 +381,55 @@ function DartTarget() {
   );
 }
 
+function AiRobot() {
+  return (
+    <svg width="98" viewBox="0 0 100 120" aria-hidden="true">
+      {/* antenna */}
+      <circle cx="50" cy="10" r="7" fill="#FFC93D" />
+      <rect x="47" y="15" width="6" height="13" rx="3" fill="#3B54B8" />
+      {/* head */}
+      <rect x="14" y="26" width="72" height="60" rx="18" fill="#4F6BD8" />
+      <rect x="4" y="46" width="10" height="22" rx="5" fill="#3B54B8" />
+      <rect x="86" y="46" width="10" height="22" rx="5" fill="#3B54B8" />
+      {/* screen face */}
+      <rect x="24" y="36" width="52" height="40" rx="12" fill="#ECFDF5" />
+      <circle cx="39" cy="52" r="6" fill="#10B981" />
+      <circle cx="61" cy="52" r="6" fill="#10B981" />
+      <path d="M39 65 Q50 72 61 65" stroke="#0B8A62" strokeWidth="3.5" fill="none" strokeLinecap="round" />
+      {/* neck + shoulders */}
+      <rect x="42" y="86" width="16" height="9" fill="#3B54B8" />
+      <path d="M22 120 C22 103 34 95 50 95 C66 95 78 103 78 120 Z" fill="#10B981" />
+      {/* sparkle */}
+      <path d="M90 20 C91 24 93 26 97 27 C93 28 91 30 90 34 C89 30 87 28 83 27 C87 26 89 24 90 20" fill="#FFD966" />
+    </svg>
+  );
+}
+
+function AiRanking() {
+  return (
+    <svg width="100" viewBox="0 0 112 100" aria-hidden="true">
+      {/* rejected answer */}
+      <g transform="rotate(-5 55 32)">
+        <rect x="14" y="8" width="82" height="34" rx="9" fill="#E2E8F0" />
+        <rect x="24" y="18" width="42" height="5" rx="2.5" fill="#94A3B8" />
+        <rect x="24" y="28" width="30" height="5" rx="2.5" fill="#CBD5E1" />
+      </g>
+      {/* chosen answer */}
+      <g transform="rotate(4 55 72)">
+        <rect x="14" y="52" width="82" height="34" rx="9" fill="#10B981" />
+        <rect x="24" y="62" width="40" height="5" rx="2.5" fill="#ECFDF5" />
+        <rect x="24" y="72" width="28" height="5" rx="2.5" fill="#A7F3D0" />
+        <circle cx="80" cy="69" r="9" fill="#ECFDF5" />
+        <path d="M76 69 L79 72 L84.5 65.5" stroke="#0B8A62" strokeWidth="3" fill="none" strokeLinecap="round" strokeLinejoin="round" />
+      </g>
+      {/* sparkle */}
+      <path d="M103 30 C104 34 105.5 36 109 37 C105.5 38 104 40 103 44 C102 40 100.5 38 97 37 C100.5 36 102 34 103 30" fill="#FFD966" />
+    </svg>
+  );
+}
+
 const ART_BY_CATEGORY: Record<string, () => React.ReactNode> = {
+  aiTraining: AiRobot,
   surveys: SurveyBoard,
   research: StudyBook,
   gaming: GamePad,
@@ -394,6 +442,7 @@ const ART_BY_CATEGORY: Record<string, () => React.ReactNode> = {
 };
 
 const SECOND_ART_BY_CATEGORY: Record<string, () => React.ReactNode> = {
+  aiTraining: AiRanking,
   surveys: RatingBubble,
   research: InterviewCall,
   gaming: Gem,
@@ -415,6 +464,7 @@ export function SectionDoodle({ categoryId, index = 0 }: { categoryId: string; i
   return (
     <>
       <div
+        data-doodle
         className={`pointer-events-none absolute top-24 hidden xl:block
           opacity-[0.85] dark:opacity-[0.38]
           ${side === 'right' ? '-right-32 2xl:-right-40' : '-left-32 2xl:-left-40'}`}
@@ -425,6 +475,7 @@ export function SectionDoodle({ categoryId, index = 0 }: { categoryId: string; i
       </div>
       {SecondArt && (
         <div
+          data-doodle
           className={`pointer-events-none absolute bottom-24 hidden xl:block
             opacity-[0.85] dark:opacity-[0.38]
             ${otherSide === 'right' ? '-right-32 2xl:-right-40' : '-left-32 2xl:-left-40'}`}
