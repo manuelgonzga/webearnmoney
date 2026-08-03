@@ -144,7 +144,7 @@ export const articles: Article[] = [
       metaDescription: 'Descubre cómo funciona AttaPoll, cuánto paga de verdad por encuesta, cómo evitar las descalificaciones, el truco del 10% de referidos y cómo cobrar por PayPal.',
       keywords: 'attapoll, attapoll opiniones, attapoll paga, encuestas remuneradas, ganar dinero con encuestas, attapoll cuánto se gana, cobrar attapoll paypal, apps de encuestas',
       excerpt: 'Te cuento la verdad sobre AttaPoll: cómo funciona, cuánto paga por encuesta, cómo evitar que te descalifiquen y los trucos para cobrar por PayPal lo antes posible.',
-      relatedArticleSlugs: ['honeygain-tutorial-cuanto-se-gana', '5-errores-que-impiden-ganar-dinero-online', 'ganar-dinero-solo-con-el-movil', 'clickworker-opiniones-vale-la-pena', 'por-que-bloquean-tu-cuenta-al-retirar', 'prolific-opiniones-y-trucos', 'que-hacen-con-tus-datos-encuestas'],
+      relatedArticleSlugs: ['honeygain-tutorial-cuanto-se-gana', '5-errores-que-impiden-ganar-dinero-online', 'ganar-dinero-solo-con-el-movil', 'clickworker-opiniones-vale-la-pena', 'por-que-bloquean-tu-cuenta-al-retirar', 'prolific-opiniones-y-trucos', 'que-hacen-con-tus-datos-encuestas', 'top-5-plataformas-de-encuestas'],
       relatedAppSlugs: ['attapoll', 'swagbucks'],
       sections: [
         {
@@ -218,7 +218,7 @@ export const articles: Article[] = [
       metaDescription: 'Find out how AttaPoll works, how much it really pays per survey, how to avoid disqualifications, the 10% referral trick, and how to cash out via PayPal.',
       keywords: 'attapoll, attapoll review, does attapoll pay, paid surveys, earn money with surveys, attapoll how much you earn, cash out attapoll paypal, survey apps',
       excerpt: 'The truth about AttaPoll: how it works, how much it pays per survey, how to avoid getting disqualified, and the tricks to cash out via PayPal as soon as possible.',
-      relatedArticleSlugs: ['honeygain-tutorial-cuanto-se-gana', '5-errores-que-impiden-ganar-dinero-online', 'ganar-dinero-solo-con-el-movil', 'clickworker-opiniones-vale-la-pena', 'por-que-bloquean-tu-cuenta-al-retirar', 'prolific-opiniones-y-trucos', 'que-hacen-con-tus-datos-encuestas'],
+      relatedArticleSlugs: ['honeygain-tutorial-cuanto-se-gana', '5-errores-que-impiden-ganar-dinero-online', 'ganar-dinero-solo-con-el-movil', 'clickworker-opiniones-vale-la-pena', 'por-que-bloquean-tu-cuenta-al-retirar', 'prolific-opiniones-y-trucos', 'que-hacen-con-tus-datos-encuestas', 'top-5-plataformas-de-encuestas'],
       relatedAppSlugs: ['attapoll', 'swagbucks'],
       sections: [
         {
@@ -1026,7 +1026,7 @@ export const articles: Article[] = [
       metaDescription: 'Tutorial completo de Prolific, la plataforma de encuestas mejor pagada: cómo funciona pestaña por pestaña, cuánto se gana de verdad, cómo cobrar por PayPal y los trucos para exprimirla.',
       keywords: 'prolific, prolific opiniones, prolific paga, prolific encuestas, prolific tutorial español, ganar dinero con prolific, prolific cuánto se gana, estudios remunerados, prolific trucos',
       excerpt: 'La plataforma de encuestas que mejor paga por hora, explicada pestaña por pestaña: cuánto se gana de verdad, cómo cobrar por PayPal y los trucos de veterano para exprimirla.',
-      relatedArticleSlugs: ['por-que-bloquean-tu-cuenta-al-retirar', 'attapoll-como-funciona-y-cuanto-paga', 'ganar-dinero-solo-con-el-movil', 'mejores-herramientas-ia-crear-shorts', 'que-hacen-con-tus-datos-encuestas', 'mejores-plataformas-entrenar-ia'],
+      relatedArticleSlugs: ['por-que-bloquean-tu-cuenta-al-retirar', 'attapoll-como-funciona-y-cuanto-paga', 'ganar-dinero-solo-con-el-movil', 'mejores-herramientas-ia-crear-shorts', 'que-hacen-con-tus-datos-encuestas', 'mejores-plataformas-entrenar-ia', 'top-5-plataformas-de-encuestas'],
       relatedAppSlugs: ['prolific', 'respondent'],
       sections: [
         {
@@ -1130,7 +1130,7 @@ export const articles: Article[] = [
       metaDescription: 'A complete Prolific tutorial, the best-paid survey platform: how it works tab by tab, how much you really earn, how to cash out via PayPal, and the tricks to get the most out of it.',
       keywords: 'prolific, prolific review, does prolific pay, prolific surveys, prolific tutorial, earn money with prolific, prolific how much you earn, paid research studies, prolific tips',
       excerpt: 'The best-paying survey site per hour, explained tab by tab: how much you really earn, how to cash out via PayPal, and the veteran tricks to get the most out of it.',
-      relatedArticleSlugs: ['por-que-bloquean-tu-cuenta-al-retirar', 'attapoll-como-funciona-y-cuanto-paga', 'ganar-dinero-solo-con-el-movil', 'mejores-herramientas-ia-crear-shorts', 'que-hacen-con-tus-datos-encuestas', 'mejores-plataformas-entrenar-ia'],
+      relatedArticleSlugs: ['por-que-bloquean-tu-cuenta-al-retirar', 'attapoll-como-funciona-y-cuanto-paga', 'ganar-dinero-solo-con-el-movil', 'mejores-herramientas-ia-crear-shorts', 'que-hacen-con-tus-datos-encuestas', 'mejores-plataformas-entrenar-ia', 'top-5-plataformas-de-encuestas'],
       relatedAppSlugs: ['prolific', 'respondent'],
       sections: [
         {
@@ -1368,7 +1368,7 @@ export const articles: Article[] = [
       metaDescription: '¿Qué pasa de verdad con tus datos al responder encuestas por dinero? Cómo se usan, por qué te descalifican, las 5 señales de estafa y el error de PayPal que hace perder pagos.',
       keywords: 'qué hacen con tus datos encuestas, encuestas remuneradas seguras, venden mis datos encuestas, estafas encuestas online, rgpd encuestas, por qué me descalifican encuestas, paypal email encuestas',
       excerpt: 'La verdad sobre qué hacen con tus datos al responder encuestas, por qué te descalifican, cómo detectar las estafas y el error de PayPal que hace perder pagos ya ganados.',
-      relatedArticleSlugs: ['por-que-bloquean-tu-cuenta-al-retirar', 'attapoll-como-funciona-y-cuanto-paga', 'prolific-opiniones-y-trucos'],
+      relatedArticleSlugs: ['por-que-bloquean-tu-cuenta-al-retirar', 'attapoll-como-funciona-y-cuanto-paga', 'prolific-opiniones-y-trucos', 'top-5-plataformas-de-encuestas'],
       relatedAppSlugs: ['attapoll', 'prolific'],
       sections: [
         {
@@ -1449,7 +1449,7 @@ export const articles: Article[] = [
       metaDescription: 'What really happens to your data when you answer surveys for money? How it is used, why you get disqualified, the 5 scam warning signs, and the PayPal mistake that loses payments.',
       keywords: 'what they do with your survey data, are paid surveys safe, do surveys sell my data, online survey scams, gdpr surveys, why am i disqualified from surveys, paypal email surveys',
       excerpt: 'The truth about what they do with your data when you answer surveys, why you get disqualified, how to spot scams, and the PayPal mistake that loses payments you already earned.',
-      relatedArticleSlugs: ['por-que-bloquean-tu-cuenta-al-retirar', 'attapoll-como-funciona-y-cuanto-paga', 'prolific-opiniones-y-trucos'],
+      relatedArticleSlugs: ['por-que-bloquean-tu-cuenta-al-retirar', 'attapoll-como-funciona-y-cuanto-paga', 'prolific-opiniones-y-trucos', 'top-5-plataformas-de-encuestas'],
       relatedAppSlugs: ['attapoll', 'prolific'],
       sections: [
         {
@@ -1663,6 +1663,166 @@ export const articles: Article[] = [
           id: 'conclusion',
           heading: 'Conclusion: real, well paid, but project-based',
           content: 'The usual honest reflection: this is among the best-paid flexible remote work that exists today, it is completely real, and there are people making very serious money. But it is not a fixed job and does not pretend to be: it is project work, with its ups and downs. Anyone selling it to you as a guaranteed salary is deceiving you. Even so, with expectations where they should be and three platforms running, it is one of the best opportunities out there right now.\n\nYou have access to these platforms in our <a href="/en/ai-training-jobs" class="text-emerald-600 dark:text-emerald-400 font-semibold hover:underline">AI training</a> category, and the rest of the verified methods in the <a href="/en" class="text-emerald-600 dark:text-emerald-400 font-semibold hover:underline">complete directory</a>, each with its own analysis.',
+        },
+      ],
+    },
+  },
+  {
+    slug: 'top-5-plataformas-de-encuestas',
+    category: 'guias',
+    publishedAt: '2026-08-03',
+    updatedAt: '2026-08-03',
+    readingTimeMinutes: 9,
+    youtubeId: 'xhPCOiwjzQs',
+    es: {
+      title: 'TOP 5 mejores páginas de encuestas pagadas en 2026 (que sí pagan)',
+      metaTitle: 'Mejores encuestas pagadas 2026: cuál paga más por tu tiempo',
+      metaDescription: 'Top 5 de las mejores plataformas de encuestas pagadas en 2026, ordenadas por lo que vale tu tiempo: Prolific, AttaPoll, Swagbucks, Pawns e Ipsos i-Say. Con la letra pequeña de cada una.',
+      keywords: 'mejores páginas de encuestas pagadas, encuestas que pagan de verdad, mejores apps de encuestas 2026, prolific attapoll swagbucks pawns ipsos, cuánto pagan las encuestas, encuestas remuneradas paypal',
+      excerpt: 'Mi top 5 de plataformas de encuestas ordenado por una sola cosa: cuánto vale tu tiempo en cada una. De la más fiable a la que mejor paga por hora.',
+      relatedArticleSlugs: ['prolific-opiniones-y-trucos', 'attapoll-como-funciona-y-cuanto-paga', 'que-hacen-con-tus-datos-encuestas'],
+      relatedAppSlugs: ['prolific', 'attapoll'],
+      sections: [
+        {
+          id: 'ordenadas-por-tu-tiempo',
+          heading: 'Un top 5 ordenado por cuánto vale tu tiempo',
+          content: 'Este no es el típico top de encuestas donde te sueltan una lista de webs con sus mínimos de retiro y a otra cosa. Voy a ordenarlas por una única cosa: <strong>cuánto vale tu tiempo en cada una</strong>. Porque una plataforma que te paga 50 céntimos por veinte minutos y otra que te paga cinco euros por diez minutos no están en la misma categoría.\n\nVamos del puesto cinco al uno, y te adelanto que la número uno paga mucho más que las demás y casi nadie habla de ella.',
+        },
+        {
+          id: 'aviso-honesto',
+          heading: 'Un aviso honesto antes de empezar',
+          content: 'Algo que muy poca gente dice al principio de estos vídeos: <strong>ninguna de estas cinco te va a dar un sueldo</strong>. Ninguna. Esto es dinero extra para ratos muertos, y quien te venda las encuestas como si fueran un empleo te está mintiendo.\n\nDicho eso, todas las que salen hoy pagan de verdad, están verificadas y las cinco son muy buenas opciones. Puedes usar la que quieras, o incluso varias a la vez sin ningún problema. Este top es simplemente mi opinión personal.',
+        },
+        {
+          id: 'puesto-5-ipsos',
+          heading: 'Puesto 5 — Ipsos i-Say: la más fiable',
+          content: 'En el puesto cinco está Ipsos i-Say, y la meto porque para mí es la más fiable de todas. Detrás está Ipsos, una consultora de investigación de mercados fundada en 1975, con presencia en más de noventa países y quince mil empleados. No es una web montada en un fin de semana: es una de las empresas más grandes del sector a nivel mundial, cumple el RGPD europeo y lleva pagando desde siempre.\n\nFunciona con puntos: cada encuesta te da entre 10 y 90 puntos, que canjeas en su catálogo de recompensas. Puedes retirar una tarjeta de Amazon desde solo 5 €, así que con unas pocas encuestas ya compruebas con tus propios ojos que paga, sin estar dos meses acumulando a ciegas. Para dinero real en PayPal el mínimo sube a unos 15 €.\n\n¿Por qué la quinta y no más arriba? Por dos motivos: las ganancias son modestas y lentas (va sumando poco a poco), y es de las plataformas donde más te vas a encontrar el clásico "esta encuesta no es para tu perfil" después de haber empezado a responderla. Aun así entra en el top 5 por ser la más seria y la mejor para verificar que esto de las encuestas es real.',
+        },
+        {
+          id: 'puesto-4-pawns',
+          heading: 'Puesto 4 — Pawns: mucho más que encuestas',
+          content: 'Aquí una aclaración importante: si juzgas a <a href="https://pawns.app/?r=19788865" target="_blank" rel="noopener noreferrer sponsored" class="text-emerald-600 dark:text-emerald-400 font-semibold hover:underline">Pawns</a> solo como plataforma de encuestas, te pierdes la mitad de la película.\n\nPawns no nació como web de encuestas. Nació como app de ingresos pasivos pagándote por compartir el ancho de banda de internet que no usas, al estilo de Honeygain. Las encuestas son una función que añadieron después. La estoy puntuando por su sección de encuestas (que es de lo que va este top), pero si la valoráramos por todo lo que ofrece estaría bastante más arriba, porque combina tres vías de ingreso en una sola app.\n\nComo plataforma de encuestas cumple: rondan el dólar de media, tiene juegos y misiones, y su gran punto fuerte es el mínimo de retiro, solo 5 dólares por PayPal, con pagos bastante rápidos (en Trustpilot hay usuarios de años confirmando que cobran en minutos). Con honestidad: el volumen de encuestas depende muchísimo de tu país (en algunos países de Latinoamérica reportan muy pocas), y lo de compartir internet conviene comprobar en la propia app si está activo en tu zona, porque ha habido periodos de mantenimiento.',
+        },
+        {
+          id: 'puesto-3-swagbucks',
+          heading: 'Puesto 3 — Swagbucks: la más completa y versátil',
+          content: '<a href="https://www.swagbucks.com/p/register?rb=234753090" target="_blank" rel="noopener noreferrer sponsored" class="text-emerald-600 dark:text-emerald-400 font-semibold hover:underline">Swagbucks</a> es la más famosa del sector y una de las más antiguas: más de veinte millones de usuarios y más de novecientos millones de dólares pagados en recompensas.\n\nPero lo que la sube al puesto tres no es su fama, es su variedad. No es solo encuestas: son encuestas, vídeos, juegos, ofertas y, sobre todo, cashback por compras online. Ahí está su verdadero truco, el que casi nadie aprovecha: si vas a comprar algo por internet de todas formas, pasar por su sección de compras te devuelve un porcentaje. Eso, sumado a las encuestas, hace que aquí llegues al mínimo mucho más rápido que en otras.\n\nEl mínimo por PayPal son 500 puntos (unos 5 €), y la primera retirada puede tardar hasta diez días por la verificación inicial, pero las siguientes llegan en dos o tres días.',
+          subsections: [
+            {
+              heading: 'Ojo con el bono de bienvenida',
+              content: 'Un aviso que te ahorra un disgusto, porque es de lo peor explicado de esta plataforma: el bono de bienvenida de 1.000 puntos que verás anunciado <strong>no es dinero por registrarte</strong>. Está condicionado a que hagas una compra mínima en su tienda dentro de los primeros 30 días. Es un cashback sobre una compra real, no un regalo. Que nadie se registre esperando diez euros gratis, porque no funciona así.',
+            },
+          ],
+        },
+        {
+          id: 'puesto-2-attapoll',
+          heading: 'Puesto 2 — AttaPoll: la mejor experiencia móvil',
+          content: 'Con AttaPoll entramos en las que de verdad respetan tu tiempo. Es una app pensada exclusivamente para el móvil, y esa especialización se nota: interfaz limpia, sin publicidad agresiva, directa al grano.\n\nSu gran virtud es doble. Por un lado, la transparencia: cada encuesta te dice antes de entrar cuánto te va a pagar, cuánto tiempo estimado te llevará y qué empresa hace el estudio. Por otro, el mínimo de retiro, de los más bajos que existen, en torno a los 3 €, con pago por PayPal. Eso significa ver dinero real en tu cuenta en días, no en meses.\n\n¿Lo malo? Las descalificaciones, que aquí también las hay. El truco para reducirlas es completar el perfil a fondo al principio y fijarte en la valoración por estrellas de cada encuesta, que indica la probabilidad de que llegues al final. Tienes el análisis completo, paso a paso y con todos sus trucos, en la guía de <a href="/es/blog/attapoll-como-funciona-y-cuanto-paga" class="text-emerald-600 dark:text-emerald-400 font-semibold hover:underline">cómo funciona AttaPoll y cuánto paga</a>.',
+        },
+        {
+          id: 'puesto-1-prolific',
+          heading: 'Puesto 1 — Prolific: la que mejor paga por hora',
+          content: 'Y llegamos al número uno: Prolific. Y no está aquí por poco, está aquí por goleada, porque juega a otra cosa.\n\nProlific no es una plataforma de encuestas de marketing. Es una plataforma de <strong>investigación académica</strong>: quienes publican los estudios son universidades, investigadores y laboratorios científicos, no marcas queriendo saber qué refresco te gusta. Y eso cambia las reglas por completo, gracias a una regla suya que no tiene ninguna otra de esta lista: <strong>Prolific obliga a los investigadores a garantizar un pago mínimo por hora</strong>. No pueden publicar un estudio de diez minutos por veinte céntimos, sencillamente no se lo permiten. Por eso aquí ves estudios con tarifas de 9, 12 y más de 15 dólares la hora.\n\nY un detalle que la define: aquí, cuando te descalifican de un estudio, muchas veces te compensan igualmente por el tiempo invertido. Es de las pocas que reconoce que tu tiempo vale algo aunque no encajes en el perfil.\n\nLa parte honesta: entrar es más exigente. El registro es más riguroso, a veces hay lista de espera según el país, y te piden rellenar un cuestionario de perfil largo. Pero ese esfuerzo inicial es justo lo que hace que después no te descalifiquen constantemente, porque los investigadores filtran ANTES quién puede ver su estudio. Ten en cuenta también que los estudios buenos se llenan rápido, así que conviene estar atento a las notificaciones. Tienes mi panel real por dentro, cuánto llevo ganado y todos los trucos en la guía de <a href="/es/blog/prolific-opiniones-y-trucos" class="text-emerald-600 dark:text-emerald-400 font-semibold hover:underline">Prolific y sus trucos</a>.',
+        },
+        {
+          id: 'tres-consejos',
+          heading: 'Los 3 consejos que multiplican lo que ganas',
+          content: 'Tres consejos que valen para las cinco y marcan una diferencia enorme.',
+          subsections: [
+            {
+              heading: '1. Completa el perfil al máximo en todas',
+              content: 'Es la queja número uno de quien dice que no le llegan encuestas, y en la mayoría de casos es simplemente que tienen el perfil a medias. Cada dato que rellenas es una encuesta más a la que puedes optar.',
+            },
+            {
+              heading: '2. Cuidado con el correo y PayPal',
+              content: 'Si te creas un email secundario solo para encuestas (buena idea para no llenar el principal de spam), asegúrate de añadir ese correo también a tu cuenta de PayPal como email secundario. Muchas plataformas mandan el pago al mismo correo con el que te registraste, y si PayPal no lo reconoce, el dinero se queda en el limbo. Lo explico a fondo en <a href="/es/blog/que-hacen-con-tus-datos-encuestas" class="text-emerald-600 dark:text-emerald-400 font-semibold hover:underline">qué hacen con tus datos en las encuestas</a>.',
+            },
+            {
+              heading: '3. Nada de VPN, jamás',
+              content: 'Todas estas plataformas las detectan, y el bloqueo suele ser permanente y sin apelación. No merece la pena solo por acceder a encuestas de otro país. Es uno de los motivos que explico en <a href="/es/blog/por-que-bloquean-tu-cuenta-al-retirar" class="text-emerald-600 dark:text-emerald-400 font-semibold hover:underline">por qué bloquean tu cuenta al retirar</a>.',
+            },
+          ],
+        },
+        {
+          id: 'conclusion',
+          heading: 'Conclusión: no elijas solo una',
+          content: 'Mi recomendación final: no elijas solo una. Si empiezas hoy, apúntate a Prolific la primera aunque tarde más en aceptarte, porque es donde tu tiempo vale más. Pon AttaPoll en el móvil para los ratos muertos del día. Usa Swagbucks si además compras por internet, porque el cashback te llena el saldo solo. Y Pawns para compartir tu ancho de banda y llevarte algo adicional. Con eso cubres todo el espectro.\n\nTienes los accesos a todas estas plataformas, con su análisis, en nuestra categoría de <a href="/es/encuestas-remuneradas" class="text-emerald-600 dark:text-emerald-400 font-semibold hover:underline">encuestas remuneradas</a> y en el <a href="/es" class="text-emerald-600 dark:text-emerald-400 font-semibold hover:underline">directorio completo</a>.',
+        },
+      ],
+    },
+    en: {
+      title: 'TOP 5 best paid survey sites in 2026 (that actually pay)',
+      metaTitle: 'Best paid surveys 2026: which pays the most for your time',
+      metaDescription: 'The top 5 best paid survey platforms in 2026, ranked by what your time is worth: Prolific, AttaPoll, Swagbucks, Pawns, and Ipsos i-Say. With the fine print of each one.',
+      keywords: 'best paid survey sites, surveys that actually pay, best survey apps 2026, prolific attapoll swagbucks pawns ipsos, how much surveys pay, paid surveys paypal',
+      excerpt: 'My top 5 survey platforms ranked by one thing only: how much your time is worth on each. From the most reliable to the best-paying per hour.',
+      relatedArticleSlugs: ['prolific-opiniones-y-trucos', 'attapoll-como-funciona-y-cuanto-paga', 'que-hacen-con-tus-datos-encuestas'],
+      relatedAppSlugs: ['prolific', 'attapoll'],
+      sections: [
+        {
+          id: 'ranked-by-your-time',
+          heading: 'A top 5 ranked by how much your time is worth',
+          content: 'This is not the typical survey ranking where they throw a list of sites with their withdrawal minimums at you and move on. I am going to rank them by one single thing: <strong>how much your time is worth on each</strong>. Because a platform that pays 50 cents for twenty minutes and one that pays five euros for ten minutes are not in the same category.\n\nWe go from number five to number one, and I will tell you upfront that number one pays much more than the rest and almost nobody talks about it.',
+        },
+        {
+          id: 'honest-warning',
+          heading: 'An honest warning before we start',
+          content: 'Something very few people say at the start of these videos: <strong>none of these five will give you a salary</strong>. None. This is extra money for spare moments, and anyone selling you surveys as if they were a job is lying to you.\n\nThat said, all the ones featured today genuinely pay, they are verified, and all five are very good options. You can use whichever you want, or even several at once with no problem. This ranking is simply my personal opinion.',
+        },
+        {
+          id: 'number-5-ipsos',
+          heading: 'Number 5 — Ipsos i-Say: the most reliable',
+          content: 'In fifth place is Ipsos i-Say, and I include it because to me it is the most reliable of all. Behind it is Ipsos, a market research consultancy founded in 1975, present in more than ninety countries with fifteen thousand employees. It is not a site thrown together over a weekend: it is one of the biggest companies in the sector worldwide, it complies with European GDPR, and it has always paid.\n\nIt works with points: each survey gives you between 10 and 90 points, which you redeem in its rewards catalogue. You can withdraw an Amazon gift card from just 5 euros, so with a few surveys you can confirm with your own eyes that it pays, without spending two months accumulating blindly. For real money via PayPal the minimum rises to about 15 euros.\n\nWhy fifth and not higher? For two reasons: the earnings are modest and slow (it adds up little by little), and it is one of the platforms where you will most often hit the classic "this survey is not for your profile" after you have already started answering. Even so, it makes the top 5 for being the most serious and the best for verifying that surveys are real.',
+        },
+        {
+          id: 'number-4-pawns',
+          heading: 'Number 4 — Pawns: much more than surveys',
+          content: 'An important clarification here: if you judge <a href="https://pawns.app/?r=19788865" target="_blank" rel="noopener noreferrer sponsored" class="text-emerald-600 dark:text-emerald-400 font-semibold hover:underline">Pawns</a> only as a survey platform, you miss half the picture.\n\nPawns was not born as a survey site. It was born as a passive income app paying you for sharing the internet bandwidth you do not use, in the style of Honeygain. Surveys are a feature they added later. I am scoring it by its survey section (which is what this ranking is about), but if we rated it by everything it offers it would be quite a bit higher, because it combines three income streams in a single app.\n\nAs a survey platform it delivers: they average around a dollar, it has games and missions, and its big strength is the withdrawal minimum, just 5 dollars via PayPal, with fairly fast payments (on Trustpilot there are users of many years confirming they get paid in minutes). Honestly: the survey volume depends heavily on your country (some Latin American countries report very few), and for the internet-sharing part it is worth checking in the app whether it is active in your area, because there have been maintenance periods.',
+        },
+        {
+          id: 'number-3-swagbucks',
+          heading: 'Number 3 — Swagbucks: the most complete and versatile',
+          content: '<a href="https://www.swagbucks.com/p/register?rb=234753090" target="_blank" rel="noopener noreferrer sponsored" class="text-emerald-600 dark:text-emerald-400 font-semibold hover:underline">Swagbucks</a> is the most famous in the sector and one of the oldest: more than twenty million users and over nine hundred million dollars paid out in rewards.\n\nBut what pushes it to third place is not its fame, it is its variety. It is not just surveys: it is surveys, videos, games, offers, and above all cashback on online purchases. That is its real trick, the one almost nobody uses: if you are going to buy something online anyway, going through its shopping section gives you a percentage back. That, on top of the surveys, is what makes you reach the minimum much faster than on others.\n\nThe PayPal minimum is 500 points (about 5 euros), and the first withdrawal can take up to ten days due to the initial verification, but the following ones arrive in two or three days.',
+          subsections: [
+            {
+              heading: 'Watch out for the welcome bonus',
+              content: 'A warning that saves you some grief, because it is one of the worst-explained things on this platform: the 1,000-point welcome bonus you will see advertised is <strong>not money for signing up</strong>. It is conditional on making a minimum purchase in its store within the first 30 days. It is cashback on a real purchase, not a gift. Do not sign up expecting ten euros for free, because it does not work that way.',
+            },
+          ],
+        },
+        {
+          id: 'number-2-attapoll',
+          heading: 'Number 2 — AttaPoll: the best mobile experience',
+          content: 'With AttaPoll we get into the ones that truly respect your time. It is an app designed exclusively for mobile, and that specialization shows: clean interface, no aggressive ads, straight to the point.\n\nIts great virtue is twofold. First, transparency: each survey tells you before you start how much it will pay, the estimated time, and which company runs the study. Second, the withdrawal minimum, among the lowest that exist, around 3 euros, paid via PayPal. That means seeing real money in your account in days, not months.\n\nThe downside? Disqualifications, which happen here too. The trick to reduce them is to complete your profile thoroughly at the start and pay attention to the star rating on each survey, which indicates the probability of reaching the end. You have the complete step-by-step breakdown with all its tricks in the guide on <a href="/en/blog/attapoll-como-funciona-y-cuanto-paga" class="text-emerald-600 dark:text-emerald-400 font-semibold hover:underline">how AttaPoll works and how much it pays</a>.',
+        },
+        {
+          id: 'number-1-prolific',
+          heading: 'Number 1 — Prolific: the best hourly pay',
+          content: 'And we reach number one: Prolific. And it is not here by a little, it is here by a landslide, because it plays a different game.\n\nProlific is not a marketing survey platform. It is an <strong>academic research</strong> platform: the ones publishing the studies are universities, researchers, and scientific labs, not brands wanting to know which soft drink you like. And that changes the rules completely, thanks to a rule it has that none of the others on this list do: <strong>Prolific forces researchers to guarantee a minimum hourly rate</strong>. They cannot publish a ten-minute study for twenty cents, they simply are not allowed. That is why here you see studies with rates of 9, 12, and more than 15 dollars an hour.\n\nAnd a detail that defines it: here, when you get screened out of a study, they often compensate you anyway for the time invested. It is one of the few that recognizes that your time is worth something even if you do not fit the profile.\n\nThe honest part: getting in is more demanding. Registration is stricter, sometimes there is a waiting list depending on the country, and they ask you to fill out a long profile questionnaire. But that initial effort is exactly what stops you from being disqualified constantly afterwards, because researchers filter BEFORE who can see their study. Keep in mind too that the good studies fill up fast, so it is worth watching your notifications. You have my real dashboard from the inside, how much I have earned, and all the tricks in the guide on <a href="/en/blog/prolific-opiniones-y-trucos" class="text-emerald-600 dark:text-emerald-400 font-semibold hover:underline">Prolific and its tricks</a>.',
+        },
+        {
+          id: 'three-tips',
+          heading: 'The 3 tips that multiply what you earn',
+          content: 'Three tips that apply to all five and make a huge difference.',
+          subsections: [
+            {
+              heading: '1. Complete your profile fully on all of them',
+              content: 'It is the number one complaint from people who say no surveys reach them, and in most cases it is simply that their profile is half-done. Every piece of data you fill in is one more survey you can qualify for.',
+            },
+            {
+              heading: '2. Be careful with your email and PayPal',
+              content: 'If you create a secondary email just for surveys (a good idea to keep your main inbox spam-free), make sure to add that email to your PayPal account as a secondary address too. Many platforms send the payment to the same email you registered with, and if PayPal does not recognize it, the money ends up in limbo. I explain it in depth in <a href="/en/blog/que-hacen-con-tus-datos-encuestas" class="text-emerald-600 dark:text-emerald-400 font-semibold hover:underline">what they do with your survey data</a>.',
+            },
+            {
+              heading: '3. No VPN, ever',
+              content: 'All these platforms detect it, and the ban is usually permanent with no appeal. It is not worth it just to access surveys from another country. It is one of the reasons I explain in <a href="/en/blog/por-que-bloquean-tu-cuenta-al-retirar" class="text-emerald-600 dark:text-emerald-400 font-semibold hover:underline">why platforms block your account at withdrawal</a>.',
+            },
+          ],
+        },
+        {
+          id: 'conclusion',
+          heading: 'Conclusion: do not pick just one',
+          content: 'My final recommendation: do not pick just one. If you start today, sign up for Prolific first even though it takes longer to accept you, because that is where your time is worth most. Put AttaPoll on your phone for the spare moments of the day. Use Swagbucks if you also shop online, because the cashback fills your balance on its own. And Pawns to share your bandwidth and take home something extra. With that you cover the whole spectrum.\n\nYou have access to all these platforms, with their analysis, in our <a href="/en/paid-surveys" class="text-emerald-600 dark:text-emerald-400 font-semibold hover:underline">paid surveys</a> category and in the <a href="/en" class="text-emerald-600 dark:text-emerald-400 font-semibold hover:underline">complete directory</a>.',
         },
       ],
     },
