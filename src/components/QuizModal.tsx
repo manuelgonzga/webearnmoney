@@ -64,8 +64,8 @@ export function isMobileDevice(): boolean {
 type NotifData = { app: string; amount: string; time: { es: string; en: string } };
 
 const NOTIFICATIONS: NotifData[] = [
-  { app: 'AttaPoll', amount: '12,50 €', time: { es: 'ahora', en: 'now' } },
-  { app: 'Honeygain', amount: '8,40 €', time: { es: 'hace 2 min', en: '2 min ago' } },
+  { app: 'Swagbucks', amount: '12,50 €', time: { es: 'ahora', en: 'now' } },
+  { app: 'Pawns.app', amount: '8,40 €', time: { es: 'hace 2 min', en: '2 min ago' } },
   { app: 'TopCashback', amount: '23,10 €', time: { es: 'hace 1 h', en: '1 h ago' } },
 ];
 

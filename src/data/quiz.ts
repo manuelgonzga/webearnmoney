@@ -259,15 +259,15 @@ export type RecommendedApp = {
 // One app per category — the one with the most stars
 export const appPool: Record<QuizCategory, RecommendedApp> = {
   surveys: {
-    slug: 'pawns-app',
-    name: 'Pawns.app',
-    domain: 'pawns.app',
-    url: 'https://pawns.app/?r=19788865',
+    slug: 'swagbucks',
+    name: 'Swagbucks',
+    domain: 'swagbucks.com',
+    url: 'https://www.swagbucks.com/p/register?rb=234753090',
     reason: {
-      es: 'Comparte tu ancho de banda sobrante y gana dinero automáticamente cada mes, con encuestas opcionales para sumar más. Cobros por PayPal y bono de bienvenida.',
-      en: 'Share your spare bandwidth and earn money automatically every month, with optional surveys to earn more. PayPal payouts and a welcome bonus.',
+      es: 'Encuestas, vídeos, compras online y ofertas: muchas formas de sumar a la vez. Bono de bienvenida y pagos por PayPal o gift cards de más de 50 tiendas.',
+      en: 'Surveys, videos, online shopping, and offers: plenty of ways to add up at once. Welcome bonus and payouts via PayPal or gift cards from 50+ stores.',
     },
-    platforms: ['mobile'],
+    platforms: ['mobile', 'desktop'],
   },
   aiTraining: {
     slug: 'micro1',
@@ -303,15 +303,15 @@ export const appPool: Record<QuizCategory, RecommendedApp> = {
     platforms: ['desktop'],
   },
   passive: {
-    slug: 'honeygain',
-    name: 'Honeygain',
-    domain: 'honeygain.com',
-    url: 'https://join.honeygain.com/MANUEAD602',
+    slug: 'pawns-app',
+    name: 'Pawns.app',
+    domain: 'pawns.app',
+    url: 'https://pawns.app/?r=19788865',
     reason: {
-      es: 'Funciona en segundo plano mientras duermes. Tu conexión genera ingresos pasivos sin que hagas nada.',
-      en: 'Runs in the background while you sleep. Your connection earns passive income with zero effort from you.',
+      es: 'Comparte tu ancho de banda sobrante y gana dinero automáticamente cada mes, con encuestas opcionales para sumar más. Cobros por PayPal y bono de bienvenida.',
+      en: 'Share your spare bandwidth and earn money automatically every month, with optional surveys to earn more. PayPal payouts and a welcome bonus.',
     },
-    platforms: ['desktop'],
+    platforms: ['mobile', 'desktop'],
   },
   microtasks: {
     slug: 'clickworker',
@@ -388,7 +388,8 @@ export function getRecommendations(answers: Record<string, string[]>, isMobile: 
   });
 
   const device: Platform = isMobile ? 'mobile' : 'desktop';
-  const firstCat: QuizCategory = isMobile ? 'surveys' : 'passive';
+  // Pawns.app (passive/bandwidth) is always the top recommendation, on any device.
+  const firstCat: QuizCategory = 'passive';
 
   // Only recommend apps that actually work on the visitor's device
   const sortedCats = (Object.keys(scores) as QuizCategory[])

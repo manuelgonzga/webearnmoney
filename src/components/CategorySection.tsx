@@ -189,15 +189,15 @@ export async function CategorySection({ category, index = 0 }: Props) {
       {/* ── App cards grid ── */}
       <div className="grid grid-cols-1 sm:grid-cols-2 gap-4 mb-6">
         {category.apps.map((app, index) => {
-          // Bandwidth: Honeygain (index 0) is the pick on desktop, Pawns (index 1)
-          // on mobile — swap both the "recommended" badge and the visual order by
-          // device via CSS (md breakpoint).
-          const isBandwidth = category.id === 'bandwidth';
-          const recommended: boolean | 'mobile' | 'desktop' = isBandwidth
-            ? (index === 0 ? 'desktop' : 'mobile')
+          // Categories where the second-listed app (index 1) is the pick, shown
+          // first and badged "recommended" on any device:
+          //   bandwidth → Pawns, surveys → Swagbucks.
+          const pickSecond = category.id === 'bandwidth' || category.id === 'surveys';
+          const recommended: boolean | 'mobile' | 'desktop' = pickSecond
+            ? index === 1
             : index === 0;
-          const orderClass = isBandwidth
-            ? (index === 0 ? 'order-2 md:order-1' : 'order-1 md:order-2')
+          const orderClass = pickSecond
+            ? (index === 1 ? 'order-1' : 'order-2')
             : '';
           return (
             <AppCard

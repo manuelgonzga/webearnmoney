@@ -24,7 +24,7 @@ export type Comparison = {
 
 export const comparisons: Comparison[] = [
 
-  /* ── SURVEYS: Attapoll (5★) vs Swagbucks (4★) → Attapoll 4-3 empates 2 ── */
+  /* ── SURVEYS: Attapoll (5★) vs Swagbucks (4★) → Swagbucks 4-3 empates 2 ── */
   {
     slug: 'attapoll-vs-swagbucks',
     app1Slug: 'attapoll',
@@ -40,10 +40,10 @@ export const comparisons: Comparison[] = [
         { label: 'Métodos de pago', app1: 'PayPal y gift cards.', app2: 'PayPal, gift cards de Amazon, Netflix y más de 50 tiendas.', winner: 'app2' },
         { label: 'Experiencia móvil', app1: 'App nativa para iOS y Android, muy bien valorada y fluida.', app2: 'App disponible pero la experiencia principal está optimizada para web.', winner: 'app1' },
         { label: 'Ingresos adicionales', app1: 'Solo encuestas.', app2: 'Encuestas, vídeos, compras online, tareas diarias y ofertas de apps.', winner: 'app2' },
-        { label: 'Bono de bienvenida', app1: '$0.50 acreditados al instante al registrarte, sin condiciones.', app2: '300 SB ($3) pero solo tras ganar tus primeros 300 SB: hay que ganárselo primero.', winner: 'app1' },
-        { label: 'Tasa de descarte', app1: 'Al estar centrada en encuestas, el perfil suele encajar algo mejor con los estudios disponibles.', app2: 'Similar tasa de descarte, aunque la variedad de tareas alivia la frustración cuando ocurre.', winner: 'tie' },
+        { label: 'Bono de bienvenida', app1: '$0.50 acreditados al instante al registrarte, sin condiciones.', app2: '300 SB ($3) tras ganar tus primeros 300 SB: mayor cantidad, pero hay que ganárselo primero.', winner: 'tie' },
+        { label: 'Tasa de descarte', app1: 'Al estar centrada en encuestas, el perfil suele encajar algo mejor con los estudios disponibles.', app2: 'Tasa parecida, pero cuando te descartan de una encuesta puedes seguir ganando al instante con vídeos y ofertas, así que pierdes mucho menos tiempo.', winner: 'app2' },
       ],
-      verdict: 'Attapoll gana por un margen ajustado. Es la opción más limpia, más directa y mejor optimizada para el móvil si lo que quieres es hacer encuestas de la forma más sencilla posible. Swagbucks gana en variedad y en métodos de pago, y es una buena opción complementaria para quien quiere más formas de acumular ingresos. La combinación de las dos es lo más habitual.',
+      verdict: 'Swagbucks gana por su versatilidad: más formas de ganar (vídeos, compras, ofertas y tareas diarias además de encuestas), más métodos de pago y un bono de bienvenida algo mayor. Attapoll sigue siendo imbatible si solo quieres encuestas puras, rápidas y en el móvil, con pago directo sin puntos. Para la mayoría, Swagbucks rinde más a final de mes, y combinar las dos es lo más habitual.',
       bestFor1: 'Quien quiere la app de encuestas más simple y directa para usar en el móvil.',
       bestFor2: 'Quien quiere variedad de formas de ganar y no le importa trabajar con un sistema de puntos.',
     },
@@ -58,10 +58,10 @@ export const comparisons: Comparison[] = [
         { label: 'Payment methods', app1: 'PayPal and gift cards.', app2: 'PayPal, gift cards from Amazon, Netflix, and 50+ stores.', winner: 'app2' },
         { label: 'Mobile experience', app1: 'Native app for iOS and Android, highly rated and smooth.', app2: 'App available but the main experience is optimised for web.', winner: 'app1' },
         { label: 'Additional earnings', app1: 'Surveys only.', app2: 'Surveys, videos, online shopping, daily tasks, and app offers.', winner: 'app2' },
-        { label: 'Welcome bonus', app1: '$0.50 credited instantly when you sign up, no conditions attached.', app2: '300 SB ($3) but only after you earn your first 300 SB — you have to work for it first.', winner: 'app1' },
-        { label: 'Disqualification rate', app1: 'Being survey-focused means profile matching tends to be slightly better.', app2: 'Similar disqualification rate, though the variety of tasks softens the frustration when it happens.', winner: 'tie' },
+        { label: 'Welcome bonus', app1: '$0.50 credited instantly when you sign up, no conditions attached.', app2: '300 SB ($3) after you earn your first 300 SB: a larger amount, but you have to work for it first.', winner: 'tie' },
+        { label: 'Disqualification rate', app1: 'Being survey-focused means profile matching tends to be slightly better.', app2: 'Similar rate, but when you get screened out of a survey you can keep earning instantly with videos and offers, so you waste far less time.', winner: 'app2' },
       ],
-      verdict: 'Attapoll wins by a narrow margin. It is the cleanest, most direct option and the best optimised for mobile if what you want is to do surveys in the simplest way possible. Swagbucks wins on variety and payment methods, and is a good complementary option for those who want more ways to accumulate income. Using both together is the most common approach.',
+      verdict: 'Swagbucks wins on versatility: more ways to earn (videos, shopping, offers, and daily tasks on top of surveys), more payment methods, and a slightly larger welcome bonus. Attapoll is still unbeatable if you only want pure, fast surveys on mobile, with direct cash payments and no points. For most people, Swagbucks earns more over the month, and using both together is the most common approach.',
       bestFor1: 'Anyone who wants the simplest and most direct survey app for mobile use.',
       bestFor2: 'Anyone who wants variety in how they earn and does not mind working with a points system.',
     },
@@ -194,7 +194,7 @@ export const comparisons: Comparison[] = [
     },
   },
 
-  /* ── BANDWIDTH: Honeygain (5★) vs Pawns.app (4★) → empate 3-3, empates 3 ── */
+  /* ── BANDWIDTH: Honeygain (5★) vs Pawns.app (4★) → Pawns.app 4-2 empates 3 ── */
   {
     slug: 'honeygain-vs-pawns-app',
     app1Slug: 'honeygain',
@@ -209,11 +209,11 @@ export const comparisons: Comparison[] = [
         { label: 'Mínimo de retiro', app1: '$20 en PayPal. Algo elevado para ingresos pequeños.', app2: '$5 mínimo. Mucho más accesible.', winner: 'app2' },
         { label: 'Compatibilidad', app1: 'Windows, macOS, Linux, Android e iOS.', app2: 'Windows, macOS, Linux, Android e iOS. Igual de completo.', winner: 'tie' },
         { label: 'Reputación y antigüedad', app1: 'Más de 6 años en el mercado. Marca de referencia del sector.', app2: 'Plataforma más reciente pero bien consolidada y con buenas reseñas.', winner: 'app1' },
-        { label: 'Facilidad de uso', app1: 'Instala y olvida. No hay nada que configurar.', app2: 'Similar en la parte de ancho de banda, más compleja si usas encuestas.', winner: 'app1' },
-        { label: 'Métodos de pago', app1: 'PayPal, criptomonedas y gift cards de Amazon.', app2: 'PayPal, Revolut, Wise, Bitcoin y gift cards.', winner: 'tie' },
+        { label: 'Facilidad de uso', app1: 'Instala y olvida. No hay nada que configurar.', app2: 'Igual de simple para el ancho de banda; las encuestas y juegos son opcionales.', winner: 'tie' },
+        { label: 'Métodos de pago', app1: 'PayPal, criptomonedas y gift cards de Amazon.', app2: 'PayPal, Revolut, Wise, Bitcoin y gift cards. Más opciones de cobro.', winner: 'app2' },
         { label: 'Potencial con varios dispositivos', app1: 'Escala bien con múltiples dispositivos. Más ganas cuantos más tienes.', app2: 'También escala bien, con el añadido de las encuestas por dispositivo.', winner: 'app2' },
       ],
-      verdict: 'Honeygain destaca como app de ancho de banda pura: más reputación y una experiencia más simple. Pawns.app destaca en mínimo de retiro y en potencial de ingresos si usas también las encuestas y los juegos. Están muy igualadas —de hecho empatan en nuestra puntuación—, y la realidad es que la mayoría de usuarios usan las dos a la vez en los mismos dispositivos, que es exactamente lo que recomendamos.',
+      verdict: 'Pawns.app gana en el cómputo global: el mismo bono de bienvenida que Honeygain pero con un mínimo de retiro mucho más bajo, más métodos de pago y la posibilidad de sumar ingresos con encuestas y juegos además del ancho de banda. Honeygain mantiene su ventaja en reputación y en simplicidad pura. Aun así, se pueden (y se suelen) usar las dos a la vez en los mismos dispositivos, que es justo lo que recomendamos.',
       bestFor1: 'Quien quiere la app de ancho de banda más consolidada y simple, sin nada más que configurar.',
       bestFor2: 'Quien quiere maximizar ingresos pasivos combinando ancho de banda con encuestas y juegos.',
     },
@@ -227,11 +227,11 @@ export const comparisons: Comparison[] = [
         { label: 'Minimum withdrawal', app1: '$20 via PayPal. Slightly high for small earnings.', app2: '$5 minimum. Much more accessible.', winner: 'app2' },
         { label: 'Compatibility', app1: 'Windows, macOS, Linux, Android, and iOS.', app2: 'Windows, macOS, Linux, Android, and iOS. Equally complete.', winner: 'tie' },
         { label: 'Reputation and track record', app1: 'Over 6 years on the market. The reference brand in the sector.', app2: 'More recent platform but well established with good reviews.', winner: 'app1' },
-        { label: 'Ease of use', app1: 'Install and forget. Nothing to configure.', app2: 'Similar for bandwidth sharing, more complex if you use surveys.', winner: 'app1' },
-        { label: 'Payment methods', app1: 'PayPal, crypto, and Amazon gift cards.', app2: 'PayPal, Revolut, Wise, Bitcoin, and gift cards.', winner: 'tie' },
+        { label: 'Ease of use', app1: 'Install and forget. Nothing to configure.', app2: 'Just as simple for bandwidth sharing; the surveys and games are optional.', winner: 'tie' },
+        { label: 'Payment methods', app1: 'PayPal, crypto, and Amazon gift cards.', app2: 'PayPal, Revolut, Wise, Bitcoin, and gift cards. More cash-out options.', winner: 'app2' },
         { label: 'Multi-device potential', app1: 'Scales well with multiple devices. More devices means more earnings.', app2: 'Also scales well, with the added benefit of surveys per device.', winner: 'app2' },
       ],
-      verdict: 'Honeygain stands out as a pure bandwidth app: more reputation and a simpler experience. Pawns.app stands out on minimum withdrawal and earnings potential if you also use the surveys and games. They are very evenly matched —they tie in our scoring— and the reality is that most users run both simultaneously on the same devices, which is exactly what we recommend.',
+      verdict: 'Pawns.app wins overall: the same welcome bonus as Honeygain but with a much lower withdrawal minimum, more payment methods, and the option to add income from surveys and games on top of bandwidth. Honeygain keeps its edge on reputation and pure simplicity. Even so, you can (and most people do) run both at once on the same devices, which is exactly what we recommend.',
       bestFor1: 'Anyone who wants the most established and simple bandwidth app with nothing else to configure.',
       bestFor2: 'Anyone who wants to maximise passive income by combining bandwidth sharing with surveys and games.',
     },
