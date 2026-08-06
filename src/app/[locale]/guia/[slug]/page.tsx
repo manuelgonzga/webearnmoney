@@ -2,6 +2,7 @@ import { notFound } from 'next/navigation';
 import { Footer } from '@/components/Footer';
 import { AppLogo } from '@/components/AppLogo';
 import { TrackedAffiliateLink } from '@/components/TrackedAffiliateLink';
+import { RatingStars } from '@/components/RatingStars';
 import { categories, getAppBySlug, type App } from '@/data/methods';
 import { getGuide } from '@/data/guides';
 import type { Metadata } from 'next';
@@ -127,13 +128,9 @@ export default async function GuidePage({
           </div>
         </div>
 
-        {/* Stars */}
-        <div className="flex items-center gap-1 mb-8">
-          {[1,2,3,4,5].map((i) => (
-            <svg key={i} width="16" height="16" viewBox="0 0 24 24" fill={i <= app.stars ? 'currentColor' : 'none'} stroke="currentColor" strokeWidth="1.5" className={i <= app.stars ? 'text-amber-400' : 'text-gray-300 dark:text-gray-600'}>
-              <polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2" />
-            </svg>
-          ))}
+        {/* Stars — misma valoración pública que la tarjeta de la home */}
+        <div className="mb-8">
+          <RatingStars rating={app.publicRating} locale={locale} />
         </div>
 
         {/* Intro */}
