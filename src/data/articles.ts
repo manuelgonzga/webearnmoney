@@ -44,7 +44,7 @@ export const articles: Article[] = [
       metaDescription: 'Descubre cuánto se gana realmente con Honeygain, cómo funciona su panel de control, trucos para cobrar más rápido y si merece la pena en 2026.',
       keywords: 'honeygain, ganar dinero con internet, ancho de banda pasivo, honeygain opiniones, honeygain cuánto se gana, tutorial honeygain, ingresos pasivos',
       excerpt: 'Te explico cuánto se gana realmente con Honeygain, cómo funciona su panel paso a paso y los trucos para llegar al mínimo de retiro mucho antes.',
-      relatedArticleSlugs: ['attapoll-como-funciona-y-cuanto-paga', '5-errores-que-impiden-ganar-dinero-online', 'gemsloot-opiniones-cofres-y-pagos'],
+      relatedArticleSlugs: ['attapoll-como-funciona-y-cuanto-paga', '5-errores-que-impiden-ganar-dinero-online', 'gemsloot-opiniones-cofres-y-pagos', 'pawns-app-opiniones-y-cuanto-se-gana'],
       relatedAppSlugs: ['honeygain', 'pawnsapp'],
       sections: [
         {
@@ -90,7 +90,7 @@ export const articles: Article[] = [
       metaDescription: 'Find out how much you actually earn with Honeygain, how the dashboard works, tricks to cash out faster, and whether it is worth it in 2026.',
       keywords: 'honeygain, earn money with internet, passive bandwidth, honeygain review, honeygain how much earn, honeygain tutorial, passive income',
       excerpt: 'A clear breakdown of how much Honeygain actually pays, how the dashboard works step by step, and the tricks to reach the withdrawal minimum much faster.',
-      relatedArticleSlugs: ['attapoll-como-funciona-y-cuanto-paga', '5-errores-que-impiden-ganar-dinero-online', 'gemsloot-opiniones-cofres-y-pagos'],
+      relatedArticleSlugs: ['attapoll-como-funciona-y-cuanto-paga', '5-errores-que-impiden-ganar-dinero-online', 'gemsloot-opiniones-cofres-y-pagos', 'pawns-app-opiniones-y-cuanto-se-gana'],
       relatedAppSlugs: ['honeygain', 'pawnsapp'],
       sections: [
         {
@@ -560,7 +560,7 @@ export const articles: Article[] = [
       metaDescription: 'Descubre 5 formas reales de ganar dinero solo con tu móvil, sin ordenador: encuestas, apps de juegos, encargos locales, redes sociales y negocios digitales. Todo desde la pantalla táctil.',
       keywords: 'ganar dinero con el móvil, ganar dinero desde el móvil, apps para ganar dinero, ganar dinero sin ordenador, encuestas desde el móvil, ganar dinero jugando en el móvil, ganar dinero android iphone',
       excerpt: 'Cinco formas reales y verificadas de ganar dinero solo con tu móvil, sin necesidad de ordenador: desde encuestas y juegos hasta encargos locales y creación de contenido.',
-      relatedArticleSlugs: ['5-errores-que-impiden-ganar-dinero-online', 'attapoll-como-funciona-y-cuanto-paga', 'gemsloot-opiniones-cofres-y-pagos', 'clickworker-opiniones-vale-la-pena', 'por-que-bloquean-tu-cuenta-al-retirar', 'sms-profit-opiniones-y-peligros', 'prolific-opiniones-y-trucos', 'mejores-herramientas-ia-crear-shorts', 'mejores-plataformas-entrenar-ia'],
+      relatedArticleSlugs: ['5-errores-que-impiden-ganar-dinero-online', 'attapoll-como-funciona-y-cuanto-paga', 'gemsloot-opiniones-cofres-y-pagos', 'clickworker-opiniones-vale-la-pena', 'por-que-bloquean-tu-cuenta-al-retirar', 'sms-profit-opiniones-y-peligros', 'prolific-opiniones-y-trucos', 'mejores-herramientas-ia-crear-shorts', 'mejores-plataformas-entrenar-ia', 'pawns-app-opiniones-y-cuanto-se-gana'],
       relatedAppSlugs: ['attapoll', 'freecash', 'fiverr'],
       sections: [
         {
@@ -606,7 +606,7 @@ export const articles: Article[] = [
       metaDescription: 'Discover 5 real ways to make money with only your phone, no computer needed: surveys, game apps, local gig apps, social media, and digital businesses. All from your touchscreen.',
       keywords: 'make money with your phone, earn money from your phone, apps to make money, make money without a computer, surveys on your phone, earn money playing mobile games, make money android iphone',
       excerpt: 'Five real, verified ways to make money with only your phone, no computer required: from surveys and games to local gigs and content creation.',
-      relatedArticleSlugs: ['5-errores-que-impiden-ganar-dinero-online', 'attapoll-como-funciona-y-cuanto-paga', 'gemsloot-opiniones-cofres-y-pagos', 'clickworker-opiniones-vale-la-pena', 'por-que-bloquean-tu-cuenta-al-retirar', 'sms-profit-opiniones-y-peligros', 'prolific-opiniones-y-trucos', 'mejores-herramientas-ia-crear-shorts', 'mejores-plataformas-entrenar-ia'],
+      relatedArticleSlugs: ['5-errores-que-impiden-ganar-dinero-online', 'attapoll-como-funciona-y-cuanto-paga', 'gemsloot-opiniones-cofres-y-pagos', 'clickworker-opiniones-vale-la-pena', 'por-que-bloquean-tu-cuenta-al-retirar', 'sms-profit-opiniones-y-peligros', 'prolific-opiniones-y-trucos', 'mejores-herramientas-ia-crear-shorts', 'mejores-plataformas-entrenar-ia', 'pawns-app-opiniones-y-cuanto-se-gana'],
       relatedAppSlugs: ['attapoll', 'freecash', 'fiverr'],
       sections: [
         {
@@ -1680,7 +1680,7 @@ export const articles: Article[] = [
       metaDescription: 'Top 5 de las mejores plataformas de encuestas pagadas en 2026, ordenadas por lo que vale tu tiempo: Prolific, AttaPoll, Swagbucks, Pawns e Ipsos i-Say. Con la letra pequeña de cada una.',
       keywords: 'mejores páginas de encuestas pagadas, encuestas que pagan de verdad, mejores apps de encuestas 2026, prolific attapoll swagbucks pawns ipsos, cuánto pagan las encuestas, encuestas remuneradas paypal',
       excerpt: 'Mi top 5 de plataformas de encuestas ordenado por una sola cosa: cuánto vale tu tiempo en cada una. De la más fiable a la que mejor paga por hora.',
-      relatedArticleSlugs: ['prolific-opiniones-y-trucos', 'attapoll-como-funciona-y-cuanto-paga', 'que-hacen-con-tus-datos-encuestas'],
+      relatedArticleSlugs: ['prolific-opiniones-y-trucos', 'attapoll-como-funciona-y-cuanto-paga', 'que-hacen-con-tus-datos-encuestas', 'pawns-app-opiniones-y-cuanto-se-gana'],
       relatedAppSlugs: ['prolific', 'attapoll'],
       sections: [
         {
@@ -1756,7 +1756,7 @@ export const articles: Article[] = [
       metaDescription: 'The top 5 best paid survey platforms in 2026, ranked by what your time is worth: Prolific, AttaPoll, Swagbucks, Pawns, and Ipsos i-Say. With the fine print of each one.',
       keywords: 'best paid survey sites, surveys that actually pay, best survey apps 2026, prolific attapoll swagbucks pawns ipsos, how much surveys pay, paid surveys paypal',
       excerpt: 'My top 5 survey platforms ranked by one thing only: how much your time is worth on each. From the most reliable to the best-paying per hour.',
-      relatedArticleSlugs: ['prolific-opiniones-y-trucos', 'attapoll-como-funciona-y-cuanto-paga', 'que-hacen-con-tus-datos-encuestas'],
+      relatedArticleSlugs: ['prolific-opiniones-y-trucos', 'attapoll-como-funciona-y-cuanto-paga', 'que-hacen-con-tus-datos-encuestas', 'pawns-app-opiniones-y-cuanto-se-gana'],
       relatedAppSlugs: ['prolific', 'attapoll'],
       sections: [
         {
@@ -1823,6 +1823,140 @@ export const articles: Article[] = [
           id: 'conclusion',
           heading: 'Conclusion: do not pick just one',
           content: 'My final recommendation: do not pick just one. If you start today, sign up for Prolific first even though it takes longer to accept you, because that is where your time is worth most. Put AttaPoll on your phone for the spare moments of the day. Use Swagbucks if you also shop online, because the cashback fills your balance on its own. And Pawns to share your bandwidth and take home something extra. With that you cover the whole spectrum.\n\nYou have access to all these platforms, with their analysis, in our <a href="/en/paid-surveys" class="text-emerald-600 dark:text-emerald-400 font-semibold hover:underline">paid surveys</a> category and in the <a href="/en" class="text-emerald-600 dark:text-emerald-400 font-semibold hover:underline">complete directory</a>.',
+        },
+      ],
+    },
+  },
+  {
+    slug: 'pawns-app-opiniones-y-cuanto-se-gana',
+    category: 'guias',
+    publishedAt: '2026-08-06',
+    updatedAt: '2026-08-06',
+    readingTimeMinutes: 9,
+    youtubeId: 'UlsRsy8ZVT8',
+    es: {
+      title: 'Pawns.app: ¿paga de verdad? Análisis completo y cuánto se gana (2026)',
+      metaTitle: 'Pawns.app opiniones 2026: cuánto se gana y cómo cobrar',
+      metaDescription: 'Análisis honesto de Pawns.app: cómo funciona, cuánto se gana compartiendo tu ancho de banda, encuestas, juegos, el sistema de referidos y la comisión que nadie menciona al retirar.',
+      keywords: 'pawns.app, pawns app opiniones, pawns app paga, cuánto se gana con pawns, compartir ancho de banda, iproyal pawns, pawns app cobrar paypal, ingresos pasivos internet',
+      excerpt: 'Analizo Pawns.app a fondo: sus tres formas de ganar, cuánto se gana de verdad, el bono de bienvenida, el sistema de referidos y la comisión que conviene conocer antes de cobrar.',
+      relatedArticleSlugs: ['honeygain-tutorial-cuanto-se-gana', 'top-5-plataformas-de-encuestas', 'ganar-dinero-solo-con-el-movil'],
+      relatedAppSlugs: ['pawns-app', 'honeygain'],
+      sections: [
+        {
+          id: 'que-es-pawns',
+          heading: 'Qué es Pawns.app y por qué es diferente',
+          content: 'Pawns.app tiene una particularidad que casi ninguna otra app tiene: te deja ganar de <strong>tres formas diferentes a la vez</strong> en la misma cuenta. Puedes tenerla en segundo plano generando dinero sola, responder encuestas cuando te apetezca, y hacer tareas y juegos. Todo en la misma app y sumando al mismo saldo.\n\nY una de sus mayores virtudes: el mínimo para cobrar son solo <strong>5 dólares</strong>. Comparado con otras que te piden veinte, aquí ves dinero real en tu PayPal en cuestión de días, no de meses. En esta reseña te la enseño entera por dentro, te digo cuánto se gana de verdad, y te cuento las quejas reales de usuarios en foros, incluida una comisión que conviene conocer antes de retirar.',
+        },
+        {
+          id: 'quien-esta-detras',
+          heading: 'Quién está detrás de Pawns.app',
+          content: 'En este sector, quién hay detrás lo es todo. Pawns pertenece a <strong>IPRoyal</strong>, con sede en Emiratos Árabes Unidos. De hecho, la aplicación antes se llamaba IPRoyal Pawns y hace un tiempo se renombró a Pawns.app.\n\nEso significa que no es una app improvisada, sino el brazo de captación de usuarios de una empresa de proxies ya establecida. En Trustpilot tiene una valoración de 4 estrellas sobre más de 8.500 opiniones, con usuarios de años confirmando que cobran sin problema. Que quede claro desde el principio: <strong>Pawns paga</strong>.\n\nAdemás, es de las pocas disponibles prácticamente en todo el mundo (más de 190 países) y en Android, iOS, Windows, Mac y Linux. Eso la hace accesible desde cualquier sitio, aunque ahora verás que accesibilidad no significa que ganes lo mismo en todas partes.',
+        },
+        {
+          id: 'via-1-ancho-de-banda',
+          heading: 'Vía 1: compartir ancho de banda (el ingreso pasivo)',
+          content: 'La primera forma de ganar es la original y la más cómoda: compartir el ancho de banda de internet que no usas.\n\nEl concepto es sencillo: tu conexión casi nunca va al máximo, y hay empresas que necesitan acceder a internet desde IP residenciales de distintos países para verificar anuncios, comparar precios o hacer estudios de mercado. Pawns te alquila ese excedente y te paga por él. Activas el interruptor y la app empieza a trabajar sola en segundo plano.\n\nLos números reales, sin adornos: la tarifa ronda los <strong>20 céntimos de dólar por cada gigabyte</strong> compartido. Es decir, unos 5 GB equivalen aproximadamente a 1 dólar. La propia empresa estima en torno a 5 dólares al mes teniendo la app activa muchas horas al día con una sola dirección IP.',
+          subsections: [
+            {
+              heading: 'El truco: lo que multiplica es el número de IPs',
+              content: 'El consejo más importante, que se repite en todos los foros: lo que multiplica tus ganancias no son las horas, son las <strong>direcciones IP distintas</strong>. Puedes instalarla en un número ilimitado de dispositivos, así que si la pones en el ordenador, en un móvil viejo con otra conexión o en casa de familiares, cada IP suma por separado. Con un solo dispositivo esto va lento, no te voy a engañar.\n\nUn aviso honesto que se lee mucho en comentarios: no tiene sentido encender un ordenador solo para esto, porque en España la electricidad te costará más que lo que genera. Solo compensa aprovechando dispositivos que ya ibas a tener encendidos de todas formas. Y comprueba en la app que la función esté generando en tu zona: si no genera nada, no es un fallo tuyo, es que ahora mismo no hay demanda para tu región.',
+            },
+          ],
+        },
+        {
+          id: 'via-2-encuestas',
+          heading: 'Vía 2: las encuestas (el ingreso activo)',
+          content: 'Aquí Pawns tiene algo que se agradece mucho y que la diferencia de la mayoría: <strong>no usa sistema de puntos</strong>. Nada de convertir cinco mil puntos en no sabes cuántos euros. Terminas una encuesta y el dinero se suma directamente a tu saldo, en dólares. Transparencia total.\n\nLas encuestas son cortas, de unos minutos, y pagan alrededor de un dólar de media, aunque también hay más largas y mejor pagadas. Los temas son variados: deportes, coches, mascotas, tecnología.\n\nLa parte honesta, porque en las reseñas hay quejas concretas: la disponibilidad de encuestas varía muchísimo según el país. Hay usuarios de Latinoamérica que reportan que, de cada cinco encuestas que abren, solo pueden completar una, porque el resto los descalifica o directamente no carga. La empresa responde que la disponibilidad depende de la demanda de sus socios en cada región (una explicación razonable), pero el resultado para el usuario es el mismo: en un país con poca demanda, esta sección te va a frustrar un poco. Mi consejo: prueba las encuestas la primera semana y mira qué volumen te aparece a ti. Si salen pocas, céntrate en las otras dos vías.',
+        },
+        {
+          id: 'via-3-juegos-tareas',
+          heading: 'Vía 3: juegos, tareas y misiones',
+          content: 'La tercera vía es la sección de tareas, ofertas y juegos: te pagan por instalar aplicaciones y probarlas, o por alcanzar ciertos niveles en juegos móviles.\n\nDe las tres, es la que más potencial tiene de pagar cantidades grandes de golpe, porque las ofertas de juegos que piden llegar a niveles altos pagan bastante bien. Pero es también la que más tiempo exige, y aquí sí hay que leer la letra pequeña: te van a pedir dedicarle un buen rato para validar la recompensa. Hay quejas en Trustpilot de usuarios diciendo que los juegos pagan céntimos y piden demasiados niveles.\n\nMi recomendación: mira siempre la recompensa frente al nivel que te piden antes de empezar. Si te piden llegar al nivel 50 de un juego por 2 dólares, no compensa. Si te piden instalar una app y usarla tres días por algunos dólares, eso sí es rentable.',
+        },
+        {
+          id: 'referidos',
+          heading: 'El sistema de referidos (la cuarta forma de sumar)',
+          content: 'Hay una cuarta forma que mucha gente ignora: el programa de referidos, que en Pawns está bastante bien montado y funciona en dos capas.\n\nPrimero, ganas 1 dólar cada vez que tu invitado solicita un pago, hasta un total de 3 dólares por persona. Y segundo, lo importante: te llevas el <strong>10% de sus ganancias</strong> cada vez que hace un retiro, de forma continua. Y quiero dejar clarísimo algo que siempre pregunta alguien: ese 10% no se lo quitan a tu amigo. Él cobra el 100% de lo que gana; ese porcentaje sale de la empresa.\n\nAdemás, si te registras con un enlace de invitación hay un <strong>bono de bienvenida de 3 dólares</strong>, que con un mínimo de retiro de 5 dólares es una parte considerable del camino ya recorrido. Puedes <a href="https://pawns.app/?r=19788865" target="_blank" rel="noopener noreferrer sponsored" class="text-emerald-600 dark:text-emerald-400 font-semibold hover:underline">registrarte en Pawns.app desde aquí</a> y empezar con esos 3 dólares en lugar de arrancar desde cero.',
+        },
+        {
+          id: 'como-cobrar',
+          heading: 'Cómo se cobra y la comisión que nadie menciona',
+          content: 'Llegamos al momento de la verdad: cobrar, y aquí está el punto más fuerte de Pawns. El mínimo de retiro son <strong>5 dólares</strong>, uno de los más bajos de todo el sector.\n\nSobre la velocidad, las reseñas son muy buenas: hay usuarios contando que su primer retiro de 5 dólares les llegó en cinco minutos, y gente que lleva más de dos años cobrando puntualmente cada vez. En este apartado la app cumple de sobra.',
+          subsections: [
+            {
+              heading: 'Ojo con la comisión del procesador de pago',
+              content: 'Algo que aparece en varias quejas y conviene saber antes: al retirar se aplican comisiones del procesador de pago. La empresa aclara que esas comisiones las cobra el proveedor de pago, no ellos, pero el efecto en tu bolsillo es el mismo. Y cuando hablamos de retiros de 5 dólares, una comisión fija se nota muchísimo en porcentaje.\n\nEl mismo consejo que doy siempre: haz el primer retiro pronto, al mínimo, para comprobar con tus propios ojos que la app paga. Pero a partir de ahí, deja acumular un poco más antes de cada retiro, porque cuanto mayor sea la cantidad, menos te pesa la comisión en proporción.',
+            },
+          ],
+        },
+        {
+          id: 'conclusion',
+          heading: 'Conclusión: ¿para quién sí y para quién no?',
+          content: 'Pawns es para ti si tienes varios dispositivos y quieres rentabilizarlos sin hacer nada, y si te gusta la idea de tener varias formas de ganar en una sola app sin andar registrándote en cinco sitios distintos.\n\nLa conclusión de siempre, que es la que importa: esto no es un sueldo ni se le parece. Es dinero de bolsillo generado con recursos que ya tienes. Si vas con esa expectativa, te va a gustar; si vas esperando otra cosa, te vas a decepcionar.\n\nSi quieres compararla con su gran alternativa de ancho de banda, tienes el análisis de <a href="/es/blog/honeygain-tutorial-cuanto-se-gana" class="text-emerald-600 dark:text-emerald-400 font-semibold hover:underline">Honeygain y cuánto se gana</a>, y el resto de opciones verificadas en el <a href="/es" class="text-emerald-600 dark:text-emerald-400 font-semibold hover:underline">directorio completo</a>.',
+        },
+      ],
+    },
+    en: {
+      title: 'Pawns.app: does it really pay? Full review and how much you earn (2026)',
+      metaTitle: 'Pawns.app review 2026: how much you earn and how to cash out',
+      metaDescription: 'An honest Pawns.app review: how it works, how much you earn sharing your bandwidth, surveys, games, the referral system, and the fee nobody mentions before withdrawing.',
+      keywords: 'pawns.app, pawns app review, does pawns app pay, how much you earn with pawns, share bandwidth, iproyal pawns, pawns app cash out paypal, passive internet income',
+      excerpt: 'An in-depth Pawns.app review: its three ways to earn, how much you really make, the welcome bonus, the referral system, and the fee worth knowing before you cash out.',
+      relatedArticleSlugs: ['honeygain-tutorial-cuanto-se-gana', 'top-5-plataformas-de-encuestas', 'ganar-dinero-solo-con-el-movil'],
+      relatedAppSlugs: ['pawns-app', 'honeygain'],
+      sections: [
+        {
+          id: 'what-is-pawns',
+          heading: 'What Pawns.app is and why it is different',
+          content: 'Pawns.app has a peculiarity almost no other app has: it lets you earn in <strong>three different ways at once</strong> in the same account. You can run it in the background generating money on its own, answer surveys whenever you feel like it, and do tasks and games. All in the same app, adding to the same balance.\n\nAnd one of its biggest virtues: the payout minimum is just <strong>5 dollars</strong>. Compared to others that ask for twenty, here you see real money in your PayPal within days, not months. In this review I show you the whole thing from the inside, tell you how much you really earn, and go over the real user complaints from forums, including a fee worth knowing before withdrawing.',
+        },
+        {
+          id: 'who-is-behind',
+          heading: 'Who is behind Pawns.app',
+          content: 'In this sector, who is behind an app is everything. Pawns belongs to <strong>IPRoyal</strong>, based in the United Arab Emirates. In fact, the app used to be called IPRoyal Pawns and was renamed to Pawns.app a while ago.\n\nThat means it is not an improvised app, but the user-acquisition arm of an already established proxy company. On Trustpilot it has a 4-star rating across more than 8,500 reviews, with users of many years confirming they get paid without issue. Let it be clear from the start: <strong>Pawns pays</strong>.\n\nIt is also one of the few available almost everywhere (more than 190 countries) and on Android, iOS, Windows, Mac, and Linux. That makes it accessible from anywhere, though as you will see, accessibility does not mean you earn the same everywhere.',
+        },
+        {
+          id: 'way-1-bandwidth',
+          heading: 'Way 1: sharing bandwidth (the passive income)',
+          content: 'The first way to earn is the original and most convenient: sharing the internet bandwidth you do not use.\n\nThe concept is simple: your connection almost never runs at full capacity, and there are companies that need to access the internet from residential IPs in different countries to verify ads, compare prices, or run market research. Pawns rents them that surplus and pays you for it. You flip the switch and the app starts working on its own in the background.\n\nThe real numbers, no frills: the rate is around <strong>20 cents per gigabyte</strong> shared. That is, about 5 GB equals roughly 1 dollar. The company itself estimates around 5 dollars a month with the app active many hours a day on a single IP address.',
+          subsections: [
+            {
+              heading: 'The trick: what multiplies is the number of IPs',
+              content: 'The most important tip, repeated on every forum: what multiplies your earnings is not the hours, it is the number of <strong>different IP addresses</strong>. You can install it on an unlimited number of devices, so if you put it on your computer, on an old phone with a different connection, or at relatives houses, each IP adds up separately. With a single device this goes slowly, I will not lie to you.\n\nAn honest warning often seen in comments: it makes no sense to turn on a computer just for this, because in many countries the electricity will cost you more than it generates. It only pays off by taking advantage of devices you were going to have on anyway. And check in the app that the feature is actually generating in your area: if it generates nothing, it is not your fault, it is just that there is no demand for your region right now.',
+            },
+          ],
+        },
+        {
+          id: 'way-2-surveys',
+          heading: 'Way 2: surveys (the active income)',
+          content: 'Here Pawns has something very welcome that sets it apart from most: it <strong>does not use a points system</strong>. No converting five thousand points into who-knows-how-many euros. You finish a survey and the money is added directly to your balance, in dollars. Total transparency.\n\nThe surveys are short, a few minutes, and pay around a dollar on average, though there are also longer, better-paid ones. The topics are varied: sports, cars, pets, technology.\n\nThe honest part, because reviews have specific complaints: survey availability varies enormously by country. Some Latin American users report that out of every five surveys they open, they can only complete one, because the rest disqualify them or simply do not load. The company responds that availability depends on the demand from its partners in each region (a reasonable explanation), but the result for the user is the same: in a country with little demand, this section will frustrate you a bit. My advice: try the surveys the first week and see what volume shows up for you. If few appear, focus on the other two ways.',
+        },
+        {
+          id: 'way-3-games-tasks',
+          heading: 'Way 3: games, tasks, and missions',
+          content: 'The third way is the tasks, offers, and games section: you get paid for installing apps and trying them, or for reaching certain levels in mobile games.\n\nOf the three, it has the most potential to pay large amounts at once, because the game offers that require reaching high levels pay quite well. But it is also the one that demands the most time, and here you do have to read the fine print: they will ask you to spend a good while to validate the reward. There are complaints on Trustpilot from users saying the games pay cents and ask for too many levels.\n\nMy recommendation: always look at the reward against the level they ask for before starting. If they ask you to reach level 50 of a game for 2 dollars, it is not worth it. If they ask you to install an app and use it for three days for a few dollars, that is profitable.',
+        },
+        {
+          id: 'referrals',
+          heading: 'The referral system (the fourth way to earn)',
+          content: 'There is a fourth way many people ignore: the referral program, which in Pawns is quite well designed and works in two layers.\n\nFirst, you earn 1 dollar each time your referral requests a payout, up to a total of 3 dollars per person. And second, the important one: you get <strong>10% of their earnings</strong> every time they make a withdrawal, on an ongoing basis. And I want to make one thing crystal clear, because someone always asks: that 10% is not taken from your friend. They receive 100% of what they earn; that percentage comes from the company.\n\nAlso, if you sign up with an invitation link there is a <strong>3-dollar welcome bonus</strong>, which with a 5-dollar withdrawal minimum is a considerable part of the path already covered. You can <a href="https://pawns.app/?r=19788865" target="_blank" rel="noopener noreferrer sponsored" class="text-emerald-600 dark:text-emerald-400 font-semibold hover:underline">sign up for Pawns.app here</a> and start with those 3 dollars instead of from zero.',
+        },
+        {
+          id: 'how-to-cash-out',
+          heading: 'How to cash out and the fee nobody mentions',
+          content: 'We reach the moment of truth: cashing out, and here is Pawns strongest point. The withdrawal minimum is <strong>5 dollars</strong>, one of the lowest in the entire sector.\n\nOn speed, the reviews are very good: there are users saying their first 5-dollar withdrawal arrived in five minutes, and people who have been getting paid punctually every time for over two years. On this front the app more than delivers.',
+          subsections: [
+            {
+              heading: 'Watch out for the payment processor fee',
+              content: 'Something that appears in several complaints and is worth knowing beforehand: when you withdraw, payment processor fees apply. The company clarifies that those fees are charged by the payment provider, not them, but the effect on your pocket is the same. And when we are talking about 5-dollar withdrawals, a fixed fee is very noticeable as a percentage.\n\nThe same advice I always give: make your first withdrawal early, at the minimum, to confirm with your own eyes that the app pays. But from there, let a bit more accumulate before each withdrawal, because the larger the amount, the less the fee weighs in proportion.',
+            },
+          ],
+        },
+        {
+          id: 'conclusion',
+          heading: 'Conclusion: who is it for and who is it not for?',
+          content: 'Pawns is for you if you have several devices and want to make them pay off without doing anything, and if you like the idea of having several ways to earn in a single app without signing up on five different sites.\n\nThe usual conclusion, which is the one that matters: this is not a salary and nothing like it. It is pocket money generated with resources you already have. If you go in with that expectation, you will like it; if you go in expecting something else, you will be disappointed.\n\nIf you want to compare it with its big bandwidth alternative, you have the review of <a href="/en/blog/honeygain-tutorial-cuanto-se-gana" class="text-emerald-600 dark:text-emerald-400 font-semibold hover:underline">Honeygain and how much you earn</a>, and the rest of the verified options in the <a href="/en" class="text-emerald-600 dark:text-emerald-400 font-semibold hover:underline">complete directory</a>.',
         },
       ],
     },
