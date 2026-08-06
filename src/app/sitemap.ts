@@ -77,6 +77,11 @@ export default function sitemap(): MetadataRoute.Sitemap {
     { url: `${SITE_URL}/en/blog/${article.slug}`, lastModified: new Date(article.updatedAt), changeFrequency: 'weekly' as const, priority: 0.8 },
   ]);
 
+  const toolsPages: MetadataRoute.Sitemap = [
+    { url: `${SITE_URL}/es/herramientas`, lastModified: new Date(), changeFrequency: 'weekly' as const, priority: 0.8 },
+    { url: `${SITE_URL}/en/herramientas`, lastModified: new Date(), changeFrequency: 'weekly' as const, priority: 0.8 },
+  ];
+
   const staticPages: MetadataRoute.Sitemap = [
     { url: `${SITE_URL}/es/about`, lastModified: new Date(), changeFrequency: 'yearly' as const, priority: 0.4 },
     { url: `${SITE_URL}/en/about`, lastModified: new Date(), changeFrequency: 'yearly' as const, priority: 0.4 },
@@ -84,5 +89,5 @@ export default function sitemap(): MetadataRoute.Sitemap {
     { url: `${SITE_URL}/en/privacy`, lastModified: new Date(), changeFrequency: 'yearly' as const, priority: 0.3 },
   ];
 
-  return [...homePages, ...startGuidePages, ...categoryPages, ...guidePages, ...comparisonPages, ...blogIndexPages, ...blogArticlePages, ...staticPages];
+  return [...homePages, ...startGuidePages, ...categoryPages, ...guidePages, ...comparisonPages, ...blogIndexPages, ...blogArticlePages, ...toolsPages, ...staticPages];
 }

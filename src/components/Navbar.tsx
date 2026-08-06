@@ -19,7 +19,7 @@ export async function Navbar() {
   // `id` pairs each entry with its icon in SectionsMenu, so reordering the
   // catalog can't leave labels and icons out of sync.
   const menuItems = [
-    { id: 'blog', href: `/${locale}/blog`, label: 'Blog' },
+    { id: 'blog', href: `/${locale}/blog`, label: 'Blog', pinned: true },
     { id: 'faq', href: '#faq', label: t('faqLink') },
     ...categories.map((cat) => ({
       id: cat.id,
@@ -58,6 +58,17 @@ export async function Navbar() {
         {/* Right controls */}
         <div className="flex items-center gap-2">
           <ArticlesNavLink locale={locale} />
+          {/* Below `sm` this lives in the drawer instead, next to the quiz —
+              same breakpoint as QuizNavButton so it is never missing at any width. */}
+          <Link
+            href={`/${locale}/herramientas`}
+            className="hidden sm:inline-flex text-sm font-semibold px-3 py-1.5 rounded-lg
+              transition-all duration-200
+              text-emerald-600 dark:text-emerald-400 border border-emerald-400 dark:border-emerald-500
+              hover:bg-emerald-500 hover:text-white dark:hover:bg-emerald-500 dark:hover:text-white hover:border-transparent"
+          >
+            {locale === 'es' ? 'Herramientas' : 'Tools'}
+          </Link>
           <div className="hidden sm:block">
             <QuizNavButton />
           </div>
@@ -75,6 +86,11 @@ export async function Navbar() {
             quizLabels={locale === 'es'
               ? { quiz: 'Test rápido', profile: 'Tu perfil' }
               : { quiz: 'Quick quiz', profile: 'Your profile' }}
+            mobileLinks={[{
+              id: 'tools',
+              href: `/${locale}/herramientas`,
+              label: locale === 'es' ? 'Herramientas' : 'Tools',
+            }]}
           />
         </div>
       </div>

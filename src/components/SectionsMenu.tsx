@@ -5,7 +5,9 @@ import { createPortal } from 'react-dom';
 
 const ANSWERS_KEY = 'quiz_answers';
 
-type Item = { href: string; label: string; id: string };
+// `pinned` items (site sections like Blog and Tools) render together at the
+// bottom of the drawer, separated from the home categories above.
+type Item = { href: string; label: string; id: string; pinned?: boolean };
 
 function MenuIcon() {
   return (
@@ -31,6 +33,12 @@ const ICONS: Record<string, JSX.Element> = {
       <line x1="16" y1="13" x2="8" y2="13" />
       <line x1="16" y1="17" x2="8" y2="17" />
       <polyline points="10 9 9 9 8 9" />
+    </svg>
+  ),
+  tools: (
+    <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24"
+      fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round">
+      <path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z" />
     </svg>
   ),
   faq: (
@@ -135,11 +143,14 @@ const QUIZ_ICON = (
   </svg>
 );
 
-export function SectionsMenu({ items, menuTitle, sectionsLabel, quizLabels }: {
+export function SectionsMenu({ items, menuTitle, sectionsLabel, quizLabels, mobileLinks = [] }: {
   items: Item[];
   menuTitle: string;
   sectionsLabel: string;
   quizLabels?: { quiz: string; profile: string };
+  /** Top-bar entries that are hidden below `sm`; they reappear here as
+      first-class actions alongside the quiz. */
+  mobileLinks?: { href: string; label: string; id: string }[];
 }) {
   const [open, setOpen] = useState(false);
   const [mounted, setMounted] = useState(false);
@@ -175,9 +186,8 @@ export function SectionsMenu({ items, menuTitle, sectionsLabel, quizLabels }: {
     };
   }, [open]);
 
-  // items[0] is the Blog link, pinned to the bottom of the drawer.
-  const blogItem = items[0];
-  const sectionItems = items.slice(1);
+  const pinnedItems = items.filter((i) => i.pinned);
+  const sectionItems = items.filter((i) => !i.pinned);
 
   const drawer = open && mounted ? createPortal(
     <>
@@ -216,7 +226,7 @@ export function SectionsMenu({ items, menuTitle, sectionsLabel, quizLabels }: {
 
         <nav className="flex-1 overflow-y-auto flex flex-col">
           {/* Mobile-only quick actions */}
-          {quizLabels && (
+          {(quizLabels || mobileLinks.length > 0) && (
             <div className="sm:hidden px-3 pt-3 pb-3 border-b border-gray-100 dark:border-gray-800 flex flex-col gap-1.5">
               {quizLabels && (
                 <button
@@ -232,6 +242,22 @@ export function SectionsMenu({ items, menuTitle, sectionsLabel, quizLabels }: {
                   {hasQuizResults ? quizLabels.profile : quizLabels.quiz}
                 </button>
               )}
+              {mobileLinks.map((link) => (
+                <a
+                  key={link.href}
+                  href={link.href}
+                  onClick={() => setOpen(false)}
+                  className="flex items-center gap-3 px-3 py-2.5 rounded-xl text-sm font-semibold
+                    text-emerald-600 dark:text-emerald-400
+                    bg-emerald-50 dark:bg-emerald-950/50
+                    hover:bg-emerald-100 dark:hover:bg-emerald-900/50 transition-colors"
+                >
+                  <span className="flex items-center justify-center w-8 h-8 rounded-lg bg-emerald-100 dark:bg-emerald-900/60 text-emerald-600 dark:text-emerald-400 shrink-0">
+                    {ICONS[link.id]}
+                  </span>
+                  {link.label}
+                </a>
+              ))}
             </div>
           )}
 
@@ -259,18 +285,21 @@ export function SectionsMenu({ items, menuTitle, sectionsLabel, quizLabels }: {
             ))}
           </div>
 
-          {/* FAQ at the bottom */}
+          {/* Site sections (Blog, Tools…) at the bottom */}
           <div className="mt-auto px-3 py-4 border-t border-gray-100 dark:border-gray-800 flex flex-col gap-0.5">
-            <a
-              href={blogItem.href}
-              onClick={() => setOpen(false)}
-              className="group flex items-center gap-3 px-3 py-2.5 rounded-xl text-sm font-medium text-gray-600 dark:text-gray-400 hover:bg-emerald-50 dark:hover:bg-emerald-950/40 hover:text-emerald-600 dark:hover:text-emerald-400 transition-colors"
-            >
-              <span className="flex items-center justify-center w-8 h-8 rounded-lg bg-gray-100 dark:bg-gray-800 text-gray-500 dark:text-gray-400 group-hover:bg-emerald-100 dark:group-hover:bg-emerald-900/50 group-hover:text-emerald-600 dark:group-hover:text-emerald-400 transition-colors shrink-0">
-                {ICONS[blogItem.id]}
-              </span>
-              {blogItem.label}
-            </a>
+            {pinnedItems.map((item) => (
+              <a
+                key={item.href}
+                href={item.href}
+                onClick={() => setOpen(false)}
+                className="group flex items-center gap-3 px-3 py-2.5 rounded-xl text-sm font-medium text-gray-600 dark:text-gray-400 hover:bg-emerald-50 dark:hover:bg-emerald-950/40 hover:text-emerald-600 dark:hover:text-emerald-400 transition-colors"
+              >
+                <span className="flex items-center justify-center w-8 h-8 rounded-lg bg-gray-100 dark:bg-gray-800 text-gray-500 dark:text-gray-400 group-hover:bg-emerald-100 dark:group-hover:bg-emerald-900/50 group-hover:text-emerald-600 dark:group-hover:text-emerald-400 transition-colors shrink-0">
+                  {ICONS[item.id]}
+                </span>
+                {item.label}
+              </a>
+            ))}
           </div>
         </nav>
       </div>
