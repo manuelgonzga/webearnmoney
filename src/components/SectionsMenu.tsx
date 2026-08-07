@@ -24,7 +24,8 @@ function MenuIcon() {
 // It used to be a positional array, which silently desynced every label from its
 // icon as soon as the catalog was reordered — keying it removes that whole class
 // of bug.
-const ICONS: Record<string, JSX.Element> = {
+// React 19 dejó de declarar el namespace JSX global; el equivalente es React.JSX.
+const ICONS: Record<string, React.JSX.Element> = {
   blog: (
     <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24"
       fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round">
