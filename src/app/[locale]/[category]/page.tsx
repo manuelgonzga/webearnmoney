@@ -4,6 +4,7 @@ import { CategorySection } from '@/components/CategorySection';
 import { Footer } from '@/components/Footer';
 import { categories, getCategoryBySlug } from '@/data/methods';
 import type { Metadata } from 'next';
+import { jsonLd } from '@/lib/jsonLd';
 
 const SITE_URL = process.env.NEXT_PUBLIC_SITE_URL ?? 'https://extraearnings.co';
 
@@ -104,7 +105,7 @@ export default async function CategoryPage({
     <>
       <script
         type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbSchema) }}
+        dangerouslySetInnerHTML={{ __html: jsonLd(breadcrumbSchema) }}
       />
 
       <div className="max-w-5xl mx-auto px-4 pt-8 pb-4">

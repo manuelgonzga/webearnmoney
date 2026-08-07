@@ -2,6 +2,7 @@ import { Footer } from '@/components/Footer';
 import { BlogSearch } from '@/components/BlogSearch';
 import { articles } from '@/data/articles';
 import type { Metadata } from 'next';
+import { jsonLd } from '@/lib/jsonLd';
 
 const SITE_URL = process.env.NEXT_PUBLIC_SITE_URL ?? 'https://extraearnings.co';
 
@@ -122,8 +123,8 @@ export default async function BlogPage({
 
   return (
     <>
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbSchema) }} />
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(collectionSchema) }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: jsonLd(breadcrumbSchema) }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: jsonLd(collectionSchema) }} />
 
       <main className="max-w-6xl mx-auto px-4 pt-8 pb-20">
         {/* Breadcrumbs */}

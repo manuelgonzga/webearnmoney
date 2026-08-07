@@ -2,8 +2,64 @@ import createNextIntlPlugin from 'next-intl/plugin';
 
 const withNextIntl = createNextIntlPlugin('./src/i18n/request.ts');
 
+/*
+ * Content-Security-Policy.
+ *
+ * 'unsafe-inline' en script-src es deliberado: el sitio es estático y varias
+ * cosas emiten <script> en línea que no podemos firmar sin renderizado dinámico
+ * (los defaults de Consent Mode, la config de gtag, el anti-flash de next-themes
+ * y los payloads de hidratación de Next). La alternativa, nonces por petición,
+ * obliga a renderizar cada página en cada visita y tirar el prerenderizado.
+ * Aun con 'unsafe-inline', la lista de hosts sigue bloqueando lo que de verdad
+ * importa aquí: que un tercero cargue JS desde un dominio que no sea el suyo.
+ *
+ * Si algún día se añade un script de terceros, hay que sumarlo a script-src Y a
+ * connect-src, o fallará en silencio en la consola del navegador.
+ */
+/*
+ * `next dev` compila con eval() para el hot-reload y los source maps, y abre un
+ * websocket para refrescar. Sin estos dos permisos el bundle lanza EvalError,
+ * React no llega a hidratar y la página queda muerta: nada de estado, nada de
+ * clics. Solo en desarrollo — el build de producción no usa eval.
+ */
+const isDev = process.env.NODE_ENV !== 'production';
+const devScript = isDev ? " 'unsafe-eval'" : '';
+const devConnect = isDev ? ' ws: http://localhost:*' : '';
+
+const csp = [
+  "default-src 'self'",
+  `script-src 'self' 'unsafe-inline'${devScript} https://www.googletagmanager.com https://cdn-cookieyes.com`,
+  "style-src 'self' 'unsafe-inline' https://cdn-cookieyes.com",
+  "img-src 'self' data: blob: https:",
+  "font-src 'self' data:",
+  `connect-src 'self'${devConnect} https://www.googletagmanager.com https://www.google-analytics.com https://*.google-analytics.com https://*.analytics.google.com https://cdn-cookieyes.com https://log.cookieyes.com https://directives.cookieyes.com`,
+  "frame-src 'self'",
+  // Anti-clickjacking moderno; X-Frame-Options queda como respaldo.
+  "frame-ancestors 'self'",
+  "base-uri 'self'",
+  "form-action 'self'",
+  "object-src 'none'",
+  'upgrade-insecure-requests',
+].join('; ');
+
+const securityHeaders = [
+  { key: 'Content-Security-Policy', value: csp },
+  { key: 'X-Frame-Options', value: 'SAMEORIGIN' },
+  { key: 'X-Content-Type-Options', value: 'nosniff' },
+  { key: 'Referrer-Policy', value: 'strict-origin-when-cross-origin' },
+  { key: 'Permissions-Policy', value: 'geolocation=(), microphone=(), camera=(), payment=(), usb=(), interest-cohort=()' },
+  { key: 'Cross-Origin-Opener-Policy', value: 'same-origin' },
+  { key: 'Strict-Transport-Security', value: 'max-age=63072000; includeSubDomains; preload' },
+];
+
 /** @type {import('next').NextConfig} */
 const nextConfig = {
+  // El header `X-Powered-By: Next.js` solo sirve para decirle a un escáner qué
+  // exploits probar.
+  poweredByHeader: false,
+  async headers() {
+    return [{ source: '/:path*', headers: securityHeaders }];
+  },
   async redirects() {
     return [
       {
@@ -16,11 +72,16 @@ const nextConfig = {
   },
   images: {
     remotePatterns: [
-      { protocol: 'https', hostname: 'logo.clearbit.com' },
+      // logo.clearbit.com se retiró: Clearbit cerró su Logo API y el host dejó
+      // de resolver en DNS. Los iconos salen ahora de los favicons de Google.
       { protocol: 'https', hostname: 'www.google.com', pathname: '/s2/favicons**' },
       { protocol: 'https', hostname: 'images.unsplash.com' },
       { protocol: 'https', hostname: 'img.youtube.com' },
     ],
+    // El optimizador sirve lo que le pidan desde estos hosts; sin esto, un SVG
+    // remoto manipulado se ejecutaría como contenido activo en nuestro origen.
+    dangerouslyAllowSVG: false,
+    contentDispositionType: 'attachment',
   },
 };
 

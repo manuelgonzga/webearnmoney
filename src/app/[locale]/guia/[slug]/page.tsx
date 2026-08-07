@@ -6,6 +6,7 @@ import { RatingStars } from '@/components/RatingStars';
 import { categories, getAppBySlug, type App } from '@/data/methods';
 import { getGuide } from '@/data/guides';
 import type { Metadata } from 'next';
+import { jsonLd } from '@/lib/jsonLd';
 
 function renderText(text: string, app: App): React.ReactNode {
   const escaped = app.domain.replace(/\./g, '\\.');
@@ -103,7 +104,7 @@ export default async function GuidePage({
 
   return (
     <>
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbSchema) }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: jsonLd(breadcrumbSchema) }} />
 
       <main className="max-w-3xl mx-auto px-4 pt-8 pb-20">
         {/* Back link */}
