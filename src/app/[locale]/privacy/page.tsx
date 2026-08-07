@@ -57,8 +57,8 @@ function PrivacyEs() {
       <Section title="2. Datos que recopilamos">
         <p>No recopilamos datos personales de forma directa. Sin embargo, los terceros mencionados a continuación pueden recopilar datos automáticamente cuando visitas el sitio:</p>
         <ul>
-          <li><strong>Google AdSense:</strong> muestra anuncios personalizados y puede utilizar cookies para mostrar publicidad relevante basada en tus visitas anteriores.</li>
-          <li><strong>Google Analytics (si aplica):</strong> recopila datos de uso anónimos como páginas visitadas, tiempo de sesión y dispositivo.</li>
+          <li><strong>Google Analytics:</strong> recopila datos de uso anónimos como páginas visitadas, tiempo de sesión y dispositivo.</li>
+          <li><strong>CookieYes:</strong> gestiona el aviso de consentimiento y guarda tu elección sobre las cookies.</li>
         </ul>
       </Section>
 
@@ -66,15 +66,14 @@ function PrivacyEs() {
         <p>Utilizamos cookies propias y de terceros para:</p>
         <ul>
           <li>Recordar tus preferencias (idioma, tema claro/oscuro).</li>
-          <li>Mostrar anuncios personalizados a través de Google AdSense.</li>
           <li>Analizar el tráfico de manera anónima.</li>
         </ul>
         <p>Puedes gestionar o rechazar las cookies desde la configuración de tu navegador. Los usuarios del Espacio Económico Europeo verán un aviso de consentimiento al entrar al sitio.</p>
       </Section>
 
-      <Section title="4. Google AdSense y publicidad">
-        <p>Este sitio utiliza Google AdSense para mostrar anuncios. Google puede usar cookies para personalizar los anuncios que ves según tu historial de navegación. Puedes optar por no recibir publicidad personalizada en <a href="https://www.google.com/settings/ads" target="_blank" rel="noopener noreferrer" className="text-emerald-600 dark:text-emerald-400">google.com/settings/ads</a>.</p>
-        <p>Para más información sobre cómo Google usa los datos, consulta la <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer" className="text-emerald-600 dark:text-emerald-400">Política de Privacidad de Google</a>.</p>
+      <Section title="4. Publicidad">
+        <p>Este sitio <strong>no muestra publicidad</strong> ni utiliza redes de anuncios, y no ejecuta scripts de terceros con fines publicitarios. Se sostiene únicamente con los enlaces de afiliado descritos en el apartado siguiente.</p>
+        <p>Para más información sobre cómo Google usa los datos de analítica, consulta la <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer" className="text-emerald-600 dark:text-emerald-400">Política de Privacidad de Google</a>.</p>
       </Section>
 
       <Section title="5. Links de afiliados">
@@ -105,8 +104,8 @@ function PrivacyEn() {
       <Section title="2. Data we collect">
         <p>We do not directly collect personal data. However, the third parties listed below may automatically collect data when you visit the site:</p>
         <ul>
-          <li><strong>Google AdSense:</strong> displays personalized ads and may use cookies to show relevant advertising based on your prior visits.</li>
-          <li><strong>Google Analytics (if applicable):</strong> collects anonymous usage data such as pages visited, session duration, and device type.</li>
+          <li><strong>Google Analytics:</strong> collects anonymous usage data such as pages visited, session duration, and device type.</li>
+          <li><strong>CookieYes:</strong> powers the consent notice and stores your cookie choice.</li>
         </ul>
       </Section>
 
@@ -114,15 +113,14 @@ function PrivacyEn() {
         <p>We use first-party and third-party cookies to:</p>
         <ul>
           <li>Remember your preferences (language, light/dark theme).</li>
-          <li>Display personalized ads via Google AdSense.</li>
           <li>Analyze traffic anonymously.</li>
         </ul>
         <p>You can manage or reject cookies through your browser settings. Users in the European Economic Area will see a consent notice upon entering the site.</p>
       </Section>
 
-      <Section title="4. Google AdSense and advertising">
-        <p>This site uses Google AdSense to display ads. Google may use cookies to personalize the ads you see based on your browsing history. You can opt out of personalized advertising at <a href="https://www.google.com/settings/ads" target="_blank" rel="noopener noreferrer" className="text-emerald-600 dark:text-emerald-400">google.com/settings/ads</a>.</p>
-        <p>For more information on how Google uses data, see the <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer" className="text-emerald-600 dark:text-emerald-400">Google Privacy Policy</a>.</p>
+      <Section title="4. Advertising">
+        <p>This site <strong>does not display advertising</strong>, does not use ad networks, and runs no third-party scripts for advertising purposes. It is supported solely by the affiliate links described in the next section.</p>
+        <p>For more information on how Google uses analytics data, see the <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer" className="text-emerald-600 dark:text-emerald-400">Google Privacy Policy</a>.</p>
       </Section>
 
       <Section title="5. Affiliate links">

@@ -3,7 +3,6 @@ import { getMessages } from 'next-intl/server';
 import { notFound } from 'next/navigation';
 import { ThemeProvider } from 'next-themes';
 import { Inter } from 'next/font/google';
-import Script from 'next/script';
 import { Navbar } from '@/components/Navbar';
 import { ReferralNudge } from '@/components/ReferralNudge';
 import { QuizModal } from '@/components/QuizModal';
@@ -36,7 +35,9 @@ export default async function LocaleLayout({
   return (
     <html lang={locale} suppressHydrationWarning>
       <head>
-        {/* CookieYes – Consent Mode defaults (must run BEFORE the CMP script) */}
+        {/* CookieYes – Consent Mode defaults (must run BEFORE the CMP script).
+            El sitio ya no sirve publicidad; las claves ad_* se dejan declaradas
+            y en 'denied' porque el CMP las espera y así no puede concederlas. */}
         <script
           dangerouslySetInnerHTML={{
             __html: `
@@ -92,12 +93,6 @@ gtag('config', 'G-ZET0QTRY44');`,
             <ReferralNudge />
           </NextIntlClientProvider>
         </ThemeProvider>
-        <Script
-          async
-          src={`https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=${process.env.NEXT_PUBLIC_ADSENSE_ID}`}
-          crossOrigin="anonymous"
-          strategy="afterInteractive"
-        />
       </body>
     </html>
   );
