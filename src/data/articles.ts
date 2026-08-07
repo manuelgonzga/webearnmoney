@@ -300,7 +300,7 @@ export const articles: Article[] = [
       metaDescription: 'Los 5 errores más comunes al buscar ingresos extra por internet: expectativas irreales, influencers, IA, no diversificar y pagar por trabajar. Aprende a evitarlos.',
       keywords: 'ganar dinero por internet, microtrabajos online, errores ganar dinero online, ingresos extra internet, encuestas remuneradas, estafas ingresos online, ganar dinero desde casa',
       excerpt: 'Los cinco errores que cometen casi todos los principiantes al intentar ganar dinero por internet, y que les hacen tirar la toalla antes de cobrar su primer euro.',
-      relatedArticleSlugs: ['attapoll-como-funciona-y-cuanto-paga', 'honeygain-tutorial-cuanto-se-gana', 'gemsloot-opiniones-cofres-y-pagos', 'ganar-dinero-solo-con-el-movil', 'clickworker-opiniones-vale-la-pena', 'por-que-bloquean-tu-cuenta-al-retirar', 'sms-profit-opiniones-y-peligros', 'mejores-herramientas-ia-crear-shorts'],
+      relatedArticleSlugs: ['attapoll-como-funciona-y-cuanto-paga', 'honeygain-tutorial-cuanto-se-gana', 'gemsloot-opiniones-cofres-y-pagos', 'ganar-dinero-solo-con-el-movil', 'clickworker-opiniones-vale-la-pena', 'por-que-bloquean-tu-cuenta-al-retirar', 'sms-profit-opiniones-y-peligros', 'mejores-herramientas-ia-crear-shorts', 'ganar-dinero-con-elevenlabs'],
       relatedAppSlugs: ['attapoll', 'honeygain'],
       sections: [
         {
@@ -346,7 +346,7 @@ export const articles: Article[] = [
       metaDescription: 'The 5 most common mistakes when looking for extra income online: unrealistic expectations, influencers, AI, not diversifying, and paying to work. Learn to avoid them.',
       keywords: 'earn money online, online microtasks, mistakes earning money online, extra income internet, paid surveys, online income scams, make money from home',
       excerpt: 'The five mistakes almost every beginner makes when trying to earn money online, the ones that make them quit before cashing out their first dollar.',
-      relatedArticleSlugs: ['attapoll-como-funciona-y-cuanto-paga', 'honeygain-tutorial-cuanto-se-gana', 'gemsloot-opiniones-cofres-y-pagos', 'ganar-dinero-solo-con-el-movil', 'clickworker-opiniones-vale-la-pena', 'por-que-bloquean-tu-cuenta-al-retirar', 'sms-profit-opiniones-y-peligros', 'mejores-herramientas-ia-crear-shorts'],
+      relatedArticleSlugs: ['attapoll-como-funciona-y-cuanto-paga', 'honeygain-tutorial-cuanto-se-gana', 'gemsloot-opiniones-cofres-y-pagos', 'ganar-dinero-solo-con-el-movil', 'clickworker-opiniones-vale-la-pena', 'por-que-bloquean-tu-cuenta-al-retirar', 'sms-profit-opiniones-y-peligros', 'mejores-herramientas-ia-crear-shorts', 'ganar-dinero-con-elevenlabs'],
       relatedAppSlugs: ['attapoll', 'honeygain'],
       sections: [
         {
@@ -560,7 +560,7 @@ export const articles: Article[] = [
       metaDescription: 'Descubre 5 formas reales de ganar dinero solo con tu móvil, sin ordenador: encuestas, apps de juegos, encargos locales, redes sociales y negocios digitales. Todo desde la pantalla táctil.',
       keywords: 'ganar dinero con el móvil, ganar dinero desde el móvil, apps para ganar dinero, ganar dinero sin ordenador, encuestas desde el móvil, ganar dinero jugando en el móvil, ganar dinero android iphone',
       excerpt: 'Cinco formas reales y verificadas de ganar dinero solo con tu móvil, sin necesidad de ordenador: desde encuestas y juegos hasta encargos locales y creación de contenido.',
-      relatedArticleSlugs: ['5-errores-que-impiden-ganar-dinero-online', 'attapoll-como-funciona-y-cuanto-paga', 'gemsloot-opiniones-cofres-y-pagos', 'clickworker-opiniones-vale-la-pena', 'por-que-bloquean-tu-cuenta-al-retirar', 'sms-profit-opiniones-y-peligros', 'prolific-opiniones-y-trucos', 'mejores-herramientas-ia-crear-shorts', 'mejores-plataformas-entrenar-ia', 'pawns-app-opiniones-y-cuanto-se-gana'],
+      relatedArticleSlugs: ['5-errores-que-impiden-ganar-dinero-online', 'attapoll-como-funciona-y-cuanto-paga', 'gemsloot-opiniones-cofres-y-pagos', 'clickworker-opiniones-vale-la-pena', 'por-que-bloquean-tu-cuenta-al-retirar', 'sms-profit-opiniones-y-peligros', 'prolific-opiniones-y-trucos', 'mejores-herramientas-ia-crear-shorts', 'mejores-plataformas-entrenar-ia', 'pawns-app-opiniones-y-cuanto-se-gana', 'ganar-dinero-con-elevenlabs'],
       relatedAppSlugs: ['attapoll', 'freecash', 'fiverr'],
       sections: [
         {
@@ -606,7 +606,7 @@ export const articles: Article[] = [
       metaDescription: 'Discover 5 real ways to make money with only your phone, no computer needed: surveys, game apps, local gig apps, social media, and digital businesses. All from your touchscreen.',
       keywords: 'make money with your phone, earn money from your phone, apps to make money, make money without a computer, surveys on your phone, earn money playing mobile games, make money android iphone',
       excerpt: 'Five real, verified ways to make money with only your phone, no computer required: from surveys and games to local gigs and content creation.',
-      relatedArticleSlugs: ['5-errores-que-impiden-ganar-dinero-online', 'attapoll-como-funciona-y-cuanto-paga', 'gemsloot-opiniones-cofres-y-pagos', 'clickworker-opiniones-vale-la-pena', 'por-que-bloquean-tu-cuenta-al-retirar', 'sms-profit-opiniones-y-peligros', 'prolific-opiniones-y-trucos', 'mejores-herramientas-ia-crear-shorts', 'mejores-plataformas-entrenar-ia', 'pawns-app-opiniones-y-cuanto-se-gana'],
+      relatedArticleSlugs: ['5-errores-que-impiden-ganar-dinero-online', 'attapoll-como-funciona-y-cuanto-paga', 'gemsloot-opiniones-cofres-y-pagos', 'clickworker-opiniones-vale-la-pena', 'por-que-bloquean-tu-cuenta-al-retirar', 'sms-profit-opiniones-y-peligros', 'prolific-opiniones-y-trucos', 'mejores-herramientas-ia-crear-shorts', 'mejores-plataformas-entrenar-ia', 'pawns-app-opiniones-y-cuanto-se-gana', 'ganar-dinero-con-elevenlabs'],
       relatedAppSlugs: ['attapoll', 'freecash', 'fiverr'],
       sections: [
         {
@@ -1026,7 +1026,7 @@ export const articles: Article[] = [
       metaDescription: 'Tutorial completo de Prolific, la plataforma de encuestas mejor pagada: cómo funciona pestaña por pestaña, cuánto se gana de verdad, cómo cobrar por PayPal y los trucos para exprimirla.',
       keywords: 'prolific, prolific opiniones, prolific paga, prolific encuestas, prolific tutorial español, ganar dinero con prolific, prolific cuánto se gana, estudios remunerados, prolific trucos',
       excerpt: 'La plataforma de encuestas que mejor paga por hora, explicada pestaña por pestaña: cuánto se gana de verdad, cómo cobrar por PayPal y los trucos de veterano para exprimirla.',
-      relatedArticleSlugs: ['por-que-bloquean-tu-cuenta-al-retirar', 'attapoll-como-funciona-y-cuanto-paga', 'ganar-dinero-solo-con-el-movil', 'mejores-herramientas-ia-crear-shorts', 'que-hacen-con-tus-datos-encuestas', 'mejores-plataformas-entrenar-ia', 'top-5-plataformas-de-encuestas'],
+      relatedArticleSlugs: ['por-que-bloquean-tu-cuenta-al-retirar', 'attapoll-como-funciona-y-cuanto-paga', 'ganar-dinero-solo-con-el-movil', 'mejores-herramientas-ia-crear-shorts', 'que-hacen-con-tus-datos-encuestas', 'mejores-plataformas-entrenar-ia', 'top-5-plataformas-de-encuestas', 'ganar-dinero-con-elevenlabs'],
       relatedAppSlugs: ['prolific', 'respondent'],
       sections: [
         {
@@ -1130,7 +1130,7 @@ export const articles: Article[] = [
       metaDescription: 'A complete Prolific tutorial, the best-paid survey platform: how it works tab by tab, how much you really earn, how to cash out via PayPal, and the tricks to get the most out of it.',
       keywords: 'prolific, prolific review, does prolific pay, prolific surveys, prolific tutorial, earn money with prolific, prolific how much you earn, paid research studies, prolific tips',
       excerpt: 'The best-paying survey site per hour, explained tab by tab: how much you really earn, how to cash out via PayPal, and the veteran tricks to get the most out of it.',
-      relatedArticleSlugs: ['por-que-bloquean-tu-cuenta-al-retirar', 'attapoll-como-funciona-y-cuanto-paga', 'ganar-dinero-solo-con-el-movil', 'mejores-herramientas-ia-crear-shorts', 'que-hacen-con-tus-datos-encuestas', 'mejores-plataformas-entrenar-ia', 'top-5-plataformas-de-encuestas'],
+      relatedArticleSlugs: ['por-que-bloquean-tu-cuenta-al-retirar', 'attapoll-como-funciona-y-cuanto-paga', 'ganar-dinero-solo-con-el-movil', 'mejores-herramientas-ia-crear-shorts', 'que-hacen-con-tus-datos-encuestas', 'mejores-plataformas-entrenar-ia', 'top-5-plataformas-de-encuestas', 'ganar-dinero-con-elevenlabs'],
       relatedAppSlugs: ['prolific', 'respondent'],
       sections: [
         {
@@ -1957,6 +1957,160 @@ export const articles: Article[] = [
           id: 'conclusion',
           heading: 'Conclusion: who is it for and who is it not for?',
           content: 'Pawns is for you if you have several devices and want to make them pay off without doing anything, and if you like the idea of having several ways to earn in a single app without signing up on five different sites.\n\nThe usual conclusion, which is the one that matters: this is not a salary and nothing like it. It is pocket money generated with resources you already have. If you go in with that expectation, you will like it; if you go in expecting something else, you will be disappointed.\n\nIf you want to compare it with its big bandwidth alternative, you have the review of <a href="/en/blog/honeygain-tutorial-cuanto-se-gana" class="text-emerald-600 dark:text-emerald-400 font-semibold hover:underline">Honeygain and how much you earn</a>, and the rest of the verified options in the <a href="/en" class="text-emerald-600 dark:text-emerald-400 font-semibold hover:underline">complete directory</a>.',
+        },
+      ],
+    },
+  },
+  {
+    slug: 'ganar-dinero-con-elevenlabs',
+    category: 'guias',
+    publishedAt: '2026-08-08',
+    updatedAt: '2026-08-08',
+    readingTimeMinutes: 10,
+    youtubeId: 'R--q0dWlXk0',
+    es: {
+      title: 'ElevenLabs: 4 formas REALES de ganar dinero con voces IA (2026)',
+      metaTitle: 'Cómo ganar dinero con ElevenLabs: vender tu voz, doblaje y más',
+      metaDescription: 'Las 4 formas reales de ganar dinero con ElevenLabs en 2026: locuciones para clientes, doblaje, canales faceless y audiolibros, y alquilar tu voz en su marketplace.',
+      keywords: 'ganar dinero con elevenlabs, elevenlabs español, vender tu voz con ia, voice marketplace elevenlabs, doblaje con inteligencia artificial, canales faceless monetización, audiolibros con ia, locuciones con ia',
+      excerpt: 'Las cuatro formas reales de ganar dinero con ElevenLabs, con su letra pequeña: locuciones para clientes, doblaje, canales sin rostro y audiolibros, y alquilar tu propia voz.',
+      relatedArticleSlugs: ['mejores-herramientas-ia-crear-shorts', 'ganar-dinero-solo-con-el-movil', '5-errores-que-impiden-ganar-dinero-online'],
+      relatedAppSlugs: ['fiverr', 'upwork'],
+      sections: [
+        {
+          id: 'que-es-elevenlabs',
+          heading: 'Qué es ElevenLabs y por qué importa',
+          content: 'ElevenLabs es la herramienta de voces con inteligencia artificial que probablemente ya has escuchado sin saberlo: está detrás de la mitad de las narraciones de vídeos que ves, de audiolibros, de anuncios y hasta de asistentes telefónicos.\n\nConvierte texto en voz con una calidad que hoy es la mejor del mercado, también en español (castellano y latino). Pero hace tres cosas más, y son justo las que abren las puertas al dinero: puede <strong>clonar tu propia voz</strong> a partir de una muestra, puede <strong>doblar un vídeo a otro idioma</strong> manteniendo tu timbre, y tiene un estudio para producir <strong>audios largos</strong> como audiolibros o podcasts.\n\nEste artículo no es una reseña más de sus funciones: son las cuatro formas reales de ganar dinero con ella, ordenadas de la más rápida a la más sorprendente.',
+          subsections: [
+            {
+              heading: 'La letra pequeña que nadie te cuenta: la licencia comercial',
+              content: 'Importantísimo si vas a monetizar: <strong>el plan gratuito NO incluye derechos de uso comercial</strong>. Puedes jugar y probar, pero si vas a poner esa voz en un vídeo monetizado, en un audiolibro que vendes o en un trabajo para un cliente, necesitas como mínimo el plan de pago más básico (en torno a 5-6 $ al mes), que sí incluye la licencia comercial.\n\nAnótalo, porque hay gente montando canales enteros con el plan gratuito y técnicamente están fuera de licencia.',
+            },
+          ],
+        },
+        {
+          id: 'via-1-locuciones',
+          heading: 'Vía 1: servicios de locución para clientes',
+          content: 'La pongo primera porque es la que antes te pone dinero en el bolsillo.\n\nLa lógica es sencilla: hay muchísimas empresas pequeñas, agencias y creadores que necesitan una voz para un anuncio, un vídeo corporativo, un curso online o un mensaje de contestador, y no tienen ni presupuesto ni tiempo para contratar a un locutor profesional. Tú, con ElevenLabs, puedes entregarles ese audio en veinte minutos con una calidad que hace tres años costaba cientos de euros.\n\nTe montas un perfil en una plataforma de <a href="/es/trabajo-freelance" class="text-emerald-600 dark:text-emerald-400 font-semibold hover:underline">servicios freelance</a> como Fiverr, publicas tu paquete con muestras de distintas voces y estilos, y vendes. El precio de entrada suele ser bajo al principio, pero según acumulas valoraciones puedes subir tarifas.',
+          subsections: [
+            {
+              heading: 'El consejo que marca la diferencia',
+              content: 'Si solo ofreces "te convierto texto en audio" estás compitiendo con miles. Vende el <strong>paquete completo</strong>: no entregues un archivo de audio pelado, entrégalo ya limpio, con los silencios ajustados, la entonación revisada y en el formato que necesita el cliente.\n\nAhí está tu margen, porque el cliente no te paga por darle a un botón: te paga por no tener que aprender la herramienta ni pelearse con el resultado.\n\nEsta vía es la más rápida de todas porque no necesitas audiencia, solo entregar bien. Pero es la que más te ata al tiempo: si no trabajas, no cobras.',
+            },
+          ],
+        },
+        {
+          id: 'via-2-doblaje',
+          heading: 'Vía 2: el doblaje, el nicho que casi nadie está atacando',
+          content: 'Es una variante de la anterior pero con muchísima menos competencia, y sorprende que casi nadie hable de ella.\n\nElevenLabs tiene una función que coge un vídeo en un idioma y lo <strong>dobla a otro conservando el timbre de voz original</strong>. Piénsalo un momento: hay miles de creadores hispanohablantes que quieren llegar al mercado en inglés, y miles de creadores en inglés que quieren entrar al mercado hispano, que es enorme. Y la mayoría no sabe que esto se puede hacer en minutos.\n\nAhí tienes un servicio que ofrecer: doblar el catálogo de vídeos de un creador o de una empresa a otro idioma. Y como es un trabajo por volumen, no vendes un audio de treinta segundos, vendes <strong>packs de vídeos</strong>, que es donde están los encargos de verdad.\n\nMi aviso honesto: revisa siempre el resultado antes de entregarlo, porque la herramienta comete tropiezos con el español, sobre todo con nombres propios, cifras y palabras técnicas. Y precisamente por eso este trabajo tiene valor: porque hay que revisarlo, y el cliente te pagará por esa revisión.',
+        },
+        {
+          id: 'via-3-faceless-audiolibros',
+          heading: 'Vía 3: canales sin rostro y audiolibros',
+          content: 'Aquí tengo que ser especialmente honesto, porque es la vía que más gente busca y la que más ha cambiado este año.\n\nLa idea es la que todos conocemos: montar un canal de YouTube sin dar la cara, donde escribes el guion, ElevenLabs pone la voz y monetizas con anuncios. Sobre el papel suena perfecto. Y funciona… pero ya no como funcionaba hace dos años, y quien no te avise de esto te está haciendo un flaco favor.',
+          subsections: [
+            {
+              heading: 'Lo que cambió: la política de contenido inauténtico de YouTube',
+              content: 'YouTube actualizó su política y ahora el llamado <strong>contenido inauténtico</strong> (producido en masa con herramientas automáticas y sin aporte humano real) no es elegible para monetización. Y no es una amenaza teórica: a mediados de 2026 YouTube eliminó dieciséis canales que sumaban 4.700 millones de reproducciones y unos 10 millones de dólares anuales en publicidad. El propio director de YouTube lo llamó "basura generada por IA".\n\nPero ojo, esto es lo importante: <strong>usar inteligencia artificial NO está prohibido</strong>. Lo que está penalizado es la ausencia de aporte humano. Un canal donde la IA escribe, la IA narra, la IA edita y todo sale de una plantilla repetida, ese muere. Un canal donde tú escribes el guion, aportas tu criterio, tu investigación y tu estructura, y usas ElevenLabs simplemente porque prefieres no grabar tu voz, ese es perfectamente legítimo. Los canales sin rostro llevan existiendo más de una década.\n\nLa proporción que recomiendan quienes viven de esto es aproximadamente <strong>70% humano y 30% IA</strong>. Escribe tú, investiga tú, decide tú: que la IA sea la herramienta, no el sustituto.',
+            },
+            {
+              heading: 'Por qué aquí la calidad de la voz es supervivencia',
+              content: 'Un dato que juega a favor de ElevenLabs: la calidad de la voz impacta directamente en la retención. Una voz robótica hace que la gente se vaya en los primeros treinta segundos, y la retención baja es exactamente una de las señales por las que YouTube desmonetiza. Una voz que suena humana mantiene al espectador escuchando.\n\nAsí que invertir en la buena herramienta no es un capricho: es supervivencia del canal. Si estás montando uno, te vendrá bien el repaso a las <a href="/es/blog/mejores-herramientas-ia-crear-shorts" class="text-emerald-600 dark:text-emerald-400 font-semibold hover:underline">mejores herramientas de IA para crear shorts</a>.',
+            },
+            {
+              heading: 'La hermana de esta vía: los audiolibros',
+              content: 'Si escribes, o si tienes derechos sobre algún texto, puedes narrar libros completos con ElevenLabs y publicarlos en las tiendas de audiolibros. Producir un audiolibro costaba tradicionalmente miles de euros en estudio y locutor; ahora el coste es tu suscripción mensual.\n\nAdemás, la propia ElevenLabs ha lanzado su plataforma de lectura, donde pagan a los autores en función de lo que la gente escuche sus libros. De momento arrancaron pagando en Estados Unidos y en inglés, con planes de ampliar a los demás idiomas que soportan, así que mantente atento: cuando abran el español habrá una oportunidad clara para los que lleguen primero.',
+            },
+          ],
+        },
+        {
+          id: 'via-4-vender-tu-voz',
+          heading: 'Vía 4: alquilar tu voz y cobrar de forma indefinida',
+          content: 'La cuarta vía y, para mí, la más interesante de todas.\n\nElevenLabs tiene un <strong>mercado de voces</strong> donde puedes subir un clon profesional de tu voz y ponerlo a disposición de todos los usuarios de la plataforma. Y cada vez que alguien en cualquier parte del mundo genera un audio usando tu voz, tú cobras una parte.\n\nPara que entiendas la magnitud, no es un experimento: la plataforma ya ha pagado <strong>más de 22 millones de dólares</strong> a creadores de voz, y esa cifra se ha duplicado en solo seis meses. Hay más de 10.400 personas cobrando por su voz ahí ahora mismo. Y no son todos actores de doblaje profesionales: hay narradores de audiolibros, locutores de radio, profesores de idiomas y gente normal que descubrió que su voz tenía valor.\n\n¿Cómo funciona el cobro? Se paga en función de los caracteres que la gente genere con tu voz. La tarifa por defecto ronda los <strong>3 centavos de dólar por cada 1.000 caracteres</strong>, y algunas voces pueden fijar una tarifa personalizada más alta. Cuanto más popular se hace tu voz, más genera, y sigue generando meses después de que la subieras.',
+          subsections: [
+            {
+              heading: 'Requisitos y expectativas realistas',
+              content: 'Para ir con la información completa: necesitas el <strong>plan de creador</strong> (en torno a 22 $ al mes) para poder crear ese clon profesional de tu voz, y para recibir los pagos tienes que mantener como mínimo el plan básico de pago. También necesitas grabar una muestra limpia, con un micrófono decente y una habitación sin eco, porque la calidad de esa grabación determina la calidad de tu clon, y la calidad determina si la gente lo elige.\n\nExpectativas realistas: la mayoría empieza cobrando cantidades pequeñas y va creciendo según su voz gana visibilidad. Nadie sube su voz un martes y se jubila el viernes. Pero es de las pocas cosas que responden de verdad a la definición de ingreso pasivo: grabas una vez y cobras indefinidamente.\n\nY un apunte legal que te debo: <strong>clonar la voz de otra persona sin su consentimiento está prohibido</strong> por la plataforma y es un problema legal serio. Sube solo tu propia voz.',
+            },
+          ],
+        },
+        {
+          id: 'conclusion',
+          heading: 'Conclusión: la herramienta no genera el dinero, tú sí',
+          content: 'ElevenLabs no es una máquina de hacer dinero: es una herramienta que elimina una barrera que antes costaba miles de euros, la de producir audio profesional. El dinero no lo genera la herramienta, lo generas tú con lo que hagas con ella.\n\nQuien monte una fábrica de contenido vacío se va a estrellar contra las políticas de las plataformas, como ya le ha pasado a mucha gente este año. Quien la use para hacer algo que aporte valor tiene delante una oportunidad enorme, porque el mercado de audio no para de crecer.\n\nPuedes <a href="https://try.elevenlabs.io/pt2xla34uooy" target="_blank" rel="noopener noreferrer sponsored" class="text-emerald-600 dark:text-emerald-400 font-semibold hover:underline">probar ElevenLabs desde aquí</a> con el plan gratuito para ver la calidad de las voces antes de decidir nada. Y tienes el resto de opciones verificadas en el <a href="/es" class="text-emerald-600 dark:text-emerald-400 font-semibold hover:underline">directorio completo</a> y en la sección de <a href="/es/herramientas" class="text-emerald-600 dark:text-emerald-400 font-semibold hover:underline">herramientas</a>.',
+        },
+      ],
+    },
+    en: {
+      title: 'ElevenLabs: 4 REAL ways to make money with AI voices (2026)',
+      metaTitle: 'How to make money with ElevenLabs: rent your voice, dubbing and more',
+      metaDescription: 'The 4 real ways to make money with ElevenLabs in 2026: client voiceovers, dubbing, faceless channels and audiobooks, and renting out your voice on its marketplace.',
+      keywords: 'make money with elevenlabs, elevenlabs review, sell your voice ai, elevenlabs voice marketplace, ai dubbing, faceless channel monetization, ai audiobooks, ai voiceovers',
+      excerpt: 'The four real ways to make money with ElevenLabs, with the fine print: client voiceovers, dubbing, faceless channels and audiobooks, and renting out your own voice.',
+      relatedArticleSlugs: ['mejores-herramientas-ia-crear-shorts', 'ganar-dinero-solo-con-el-movil', '5-errores-que-impiden-ganar-dinero-online'],
+      relatedAppSlugs: ['fiverr', 'upwork'],
+      sections: [
+        {
+          id: 'what-is-elevenlabs',
+          heading: 'What ElevenLabs is and why it matters',
+          content: 'ElevenLabs is the AI voice tool you have probably already heard without realizing it: it is behind half the video narrations you watch, plus audiobooks, ads, and even phone assistants.\n\nIt turns text into speech with a quality that is currently the best on the market, in English and in Spanish too. But it does three more things, and those are exactly what open the doors to money: it can <strong>clone your own voice</strong> from a sample, it can <strong>dub a video into another language</strong> keeping your timbre, and it has a studio for producing <strong>long-form audio</strong> such as audiobooks or podcasts.\n\nThis article is not another review of its features: these are the four real ways to make money with it, ordered from the fastest to the most surprising.',
+          subsections: [
+            {
+              heading: 'The fine print nobody tells you: the commercial licence',
+              content: 'Extremely important if you plan to monetize: <strong>the free plan does NOT include commercial usage rights</strong>. You can play around and test, but if you are putting that voice in a monetized video, in an audiobook you sell, or in work for a client, you need at least the most basic paid plan (around 5-6 dollars a month), which does include the commercial licence.\n\nWrite that down, because there are people running entire channels on the free plan and technically they are out of licence.',
+            },
+          ],
+        },
+        {
+          id: 'way-1-voiceovers',
+          heading: 'Way 1: voiceover services for clients',
+          content: 'I put this one first because it is the one that puts money in your pocket soonest.\n\nThe logic is simple: there are countless small businesses, agencies, and creators who need a voice for an ad, a corporate video, an online course, or a voicemail message, and they have neither the budget nor the time to hire a professional voice actor. With ElevenLabs, you can deliver that audio in twenty minutes at a quality that cost hundreds of euros three years ago.\n\nYou set up a profile on a <a href="/en/freelance-work" class="text-emerald-600 dark:text-emerald-400 font-semibold hover:underline">freelance services</a> platform like Fiverr, publish your package with samples of different voices and styles, and sell. The entry price tends to be low at first, but as you build up reviews you can raise your rates.',
+          subsections: [
+            {
+              heading: 'The tip that makes the difference',
+              content: 'If all you offer is "I turn your text into audio", you are competing with thousands. Sell the <strong>complete package</strong>: do not hand over a bare audio file, deliver it already cleaned up, with the silences adjusted, the intonation reviewed, and in the format the client needs.\n\nThat is where your margin is, because the client is not paying you to press a button: they are paying you so they do not have to learn the tool or wrestle with the result.\n\nThis way is the fastest of all because you need no audience, just good delivery. But it is the one that ties you most to your time: if you do not work, you do not get paid.',
+            },
+          ],
+        },
+        {
+          id: 'way-2-dubbing',
+          heading: 'Way 2: dubbing, the niche almost nobody is attacking',
+          content: 'This is a variant of the previous one but with far less competition, and it is surprising that almost nobody talks about it.\n\nElevenLabs has a feature that takes a video in one language and <strong>dubs it into another while keeping the original voice timbre</strong>. Think about it for a moment: there are thousands of Spanish-speaking creators who want to reach the English market, and thousands of English-speaking creators who want to enter the Spanish market, which is enormous. And most of them have no idea this can be done in minutes.\n\nThere you have a service to offer: dubbing a creator or a company entire video catalogue into another language. And since it is volume work, you are not selling a thirty-second audio clip, you are selling <strong>packs of videos</strong>, which is where the real jobs are.\n\nMy honest warning: always review the result before delivering it, because the tool stumbles with Spanish, especially with proper nouns, figures, and technical words. And that is exactly why this work has value: because it needs reviewing, and the client will pay you for that review.',
+        },
+        {
+          id: 'way-3-faceless-audiobooks',
+          heading: 'Way 3: faceless channels and audiobooks',
+          content: 'Here I have to be especially honest, because this is the way most people are looking for and the one that has changed the most this year.\n\nThe idea is the one everyone knows: build a YouTube channel without showing your face, where you write the script, ElevenLabs provides the voice, and you monetize with ads. On paper it sounds perfect. And it works… but not the way it worked two years ago, and anyone who does not warn you about this is doing you a disservice.',
+          subsections: [
+            {
+              heading: 'What changed: YouTube inauthentic content policy',
+              content: 'YouTube updated its policy and now so-called <strong>inauthentic content</strong> (mass-produced with automated tools and without real human input) is not eligible for monetization. And this is not a theoretical threat: in mid-2026 YouTube removed sixteen channels totalling 4.7 billion views and around 10 million dollars a year in advertising. YouTube own director called it "AI-generated garbage".\n\nBut here is the important part: <strong>using AI is NOT forbidden</strong>. What is penalized is the absence of human input. A channel where the AI writes, the AI narrates, the AI edits, and everything comes out of a repeated template, that one dies. A channel where you write the script, add your judgement, your research, and your structure, and use ElevenLabs simply because you prefer not to record your own voice, that one is perfectly legitimate. Faceless channels have existed for over a decade.\n\nThe ratio recommended by those who make a living from this is roughly <strong>70% human and 30% AI</strong>. You write, you research, you decide: let the AI be the tool, not the substitute.',
+            },
+            {
+              heading: 'Why voice quality is survival here',
+              content: 'A fact that works in ElevenLabs favour: voice quality directly affects retention. A robotic voice makes people leave in the first thirty seconds, and low retention is exactly one of the signals YouTube uses to demonetize. A voice that sounds human keeps the viewer listening.\n\nSo investing in the right tool is not a luxury: it is channel survival. If you are building one, you will find the rundown of the <a href="/en/blog/mejores-herramientas-ia-crear-shorts" class="text-emerald-600 dark:text-emerald-400 font-semibold hover:underline">best AI tools to create shorts</a> useful.',
+            },
+            {
+              heading: 'The sibling of this way: audiobooks',
+              content: 'If you write, or if you hold rights to any text, you can narrate entire books with ElevenLabs and publish them on audiobook stores. Producing an audiobook traditionally cost thousands of euros in studio time and a voice actor; now the cost is your monthly subscription.\n\nOn top of that, ElevenLabs has launched its own reading platform, where they pay authors based on how much people listen to their books. For now they started paying in the United States and in English, with plans to expand to the other languages they support, so keep an eye out: when they open up Spanish there will be a clear opportunity for whoever gets there first.',
+            },
+          ],
+        },
+        {
+          id: 'way-4-rent-your-voice',
+          heading: 'Way 4: rent out your voice and get paid indefinitely',
+          content: 'The fourth way and, for me, the most interesting of all.\n\nElevenLabs has a <strong>voice marketplace</strong> where you can upload a professional clone of your voice and make it available to every user on the platform. And every time someone anywhere in the world generates audio using your voice, you get a share.\n\nTo grasp the scale, this is not an experiment: the platform has already paid <strong>more than 22 million dollars</strong> to voice creators, and that figure has doubled in just six months. There are more than 10,400 people getting paid for their voice there right now. And they are not all professional voice actors: there are audiobook narrators, radio presenters, language teachers, and ordinary people who discovered their voice had value.\n\nHow does payment work? You are paid based on the characters people generate with your voice. The default rate is around <strong>3 cents per 1,000 characters</strong>, and some voices can set a higher custom rate. The more popular your voice becomes, the more it generates, and it keeps generating months after you uploaded it.',
+          subsections: [
+            {
+              heading: 'Requirements and realistic expectations',
+              content: 'So you have the full picture: you need the <strong>creator plan</strong> (around 22 dollars a month) to create that professional clone of your voice, and to receive payments you have to keep at least the basic paid plan. You also need to record a clean sample, with a decent microphone and a room without echo, because the quality of that recording determines the quality of your clone, and the quality determines whether people choose it.\n\nRealistic expectations: most people start earning small amounts and grow as their voice gains visibility. Nobody uploads their voice on a Tuesday and retires on Friday. But it is one of the few things that genuinely fits the definition of passive income: you record once and get paid indefinitely.\n\nAnd a legal note I owe you: <strong>cloning someone else voice without their consent is forbidden</strong> by the platform and is a serious legal problem. Upload only your own voice.',
+            },
+          ],
+        },
+        {
+          id: 'conclusion',
+          heading: 'Conclusion: the tool does not generate the money, you do',
+          content: 'ElevenLabs is not a money-making machine: it is a tool that removes a barrier that used to cost thousands of euros, the barrier of producing professional audio. The money is not generated by the tool, you generate it with what you do with it.\n\nAnyone who builds a factory of empty content is going to crash into the platforms policies, as many people have already found out this year. Anyone who uses it to make something of value has an enormous opportunity ahead, because the audio market keeps growing.\n\nYou can <a href="https://try.elevenlabs.io/pt2xla34uooy" target="_blank" rel="noopener noreferrer sponsored" class="text-emerald-600 dark:text-emerald-400 font-semibold hover:underline">try ElevenLabs here</a> on the free plan to check the voice quality before deciding anything. And you have the rest of the verified options in the <a href="/en" class="text-emerald-600 dark:text-emerald-400 font-semibold hover:underline">complete directory</a> and in the <a href="/en/herramientas" class="text-emerald-600 dark:text-emerald-400 font-semibold hover:underline">tools</a> section.',
         },
       ],
     },

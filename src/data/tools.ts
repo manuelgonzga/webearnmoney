@@ -12,6 +12,9 @@ export type Tool = {
   name: string;
   domain: string;
   url: string;
+  /** Blog article teaching how to earn with it. Without one the card shows an
+      inert "coming soon" button instead of a link. */
+  guideSlug?: string;
   es: ToolContent;
   en: ToolContent;
 };
@@ -22,6 +25,7 @@ export const tools: Tool[] = [
     name: 'ElevenLabs',
     domain: 'elevenlabs.io',
     url: 'https://try.elevenlabs.io/pt2xla34uooy',
+    guideSlug: 'ganar-dinero-con-elevenlabs',
     es: {
       tagline: 'Voces con inteligencia artificial',
       description:

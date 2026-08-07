@@ -33,7 +33,9 @@ const csp = [
   "img-src 'self' data: blob: https:",
   "font-src 'self' data:",
   `connect-src 'self'${devConnect} https://www.googletagmanager.com https://www.google-analytics.com https://*.google-analytics.com https://*.analytics.google.com https://cdn-cookieyes.com https://log.cookieyes.com https://directives.cookieyes.com`,
-  "frame-src 'self'",
+  // Los artículos incrustan el vídeo de YouTube en un iframe; sin este origen
+  // el navegador lo bloquea con "Este contenido está bloqueado".
+  "frame-src 'self' https://www.youtube.com https://www.youtube-nocookie.com",
   // Anti-clickjacking moderno; X-Frame-Options queda como respaldo.
   "frame-ancestors 'self'",
   "base-uri 'self'",

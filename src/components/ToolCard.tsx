@@ -1,3 +1,4 @@
+import Link from 'next/link';
 import { AppLogo } from './AppLogo';
 import type { Tool } from '@/data/tools';
 
@@ -71,17 +72,30 @@ export function ToolCard({ tool, locale }: Props) {
             </svg>
           </a>
 
-          {/* Guide — intentionally inert until the guide pages exist */}
-          <span
-            aria-disabled="true"
-            title={isEs ? 'Guía próximamente' : 'Guide coming soon'}
-            className="inline-flex items-center justify-center gap-2 px-5 py-2.5 rounded-xl
-              border border-dashed border-gray-300 dark:border-gray-700
-              text-gray-400 dark:text-gray-500 font-bold text-sm
-              cursor-not-allowed select-none text-center"
-          >
-            {isEs ? `Aprende a ganar con ${tool.name}` : `Learn to earn with ${tool.name}`}
-          </span>
+          {/* Guide — a real link once the tool has an article, inert otherwise */}
+          {tool.guideSlug ? (
+            <Link
+              href={`/${locale}/blog/${tool.guideSlug}`}
+              className="inline-flex items-center justify-center gap-2 px-5 py-2.5 rounded-xl
+                border border-emerald-400 dark:border-emerald-500
+                text-emerald-600 dark:text-emerald-400 font-bold text-sm text-center
+                hover:bg-emerald-500 hover:text-white dark:hover:bg-emerald-500 dark:hover:text-white
+                hover:border-transparent transition-all duration-200"
+            >
+              {isEs ? `Aprende a ganar con ${tool.name}` : `Learn to earn with ${tool.name}`}
+            </Link>
+          ) : (
+            <span
+              aria-disabled="true"
+              title={isEs ? 'Guía próximamente' : 'Guide coming soon'}
+              className="inline-flex items-center justify-center gap-2 px-5 py-2.5 rounded-xl
+                border border-dashed border-gray-300 dark:border-gray-700
+                text-gray-400 dark:text-gray-500 font-bold text-sm
+                cursor-not-allowed select-none text-center"
+            >
+              {isEs ? `Aprende a ganar con ${tool.name}` : `Learn to earn with ${tool.name}`}
+            </span>
+          )}
         </div>
       </div>
     </article>
