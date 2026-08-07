@@ -332,8 +332,13 @@ const ART_SEQUENCE: Spot[] = [
   { Art: PhoneCash, height: 130, side: 'right', offset: '3%', rotate: 6 },
 ];
 
-/** Clearance kept around every drawing, in px. */
-const CLEARANCE = 40;
+/**
+ * Clearance kept around every themed SectionDoodle, in px. This is the gap
+ * BETWEEN the two art layers — raising it only pushes these drawings further
+ * away from the section art, it does not change how far apart they sit from
+ * each other (that is SLOT).
+ */
+const CLEARANCE = 140;
 /** Closest two drawings may ever get, measured along the free space. */
 const SLOT = 230;
 /** A gap shorter than this cannot hold a drawing, so it is not a candidate. */
