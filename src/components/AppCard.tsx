@@ -2,6 +2,8 @@
 
 import { useState } from 'react';
 import Image from 'next/image';
+import { appIconUrl } from '@/lib/appIcon';
+import { useImageReady } from '@/hooks/useImageReady';
 import { useTranslations } from 'next-intl';
 import { trackReferralClick } from '@/lib/analytics';
 
@@ -106,19 +108,10 @@ function ChevronUpIcon() {
 
 export function AppCard({ name, domain, iconDomain, url, descriptionKey, bonusKey, guideHref, publicRating, recommended, className }: Props) {
   const t = useTranslations();
-  const [imgError, setImgError] = useState(false);
-  const [imgLoaded, setImgLoaded] = useState(false);
+  const { loaded: imgLoaded, failed: imgError, imgProps } = useImageReady();
   const [expanded, setExpanded] = useState(false);
 
   const resolvedIconDomain = iconDomain ?? domain;
-  const iconSrc = imgError
-    ? `https://www.google.com/s2/favicons?domain=${resolvedIconDomain}&sz=128`
-    : `https://logo.clearbit.com/${resolvedIconDomain}`;
-
-  const handleError = () => {
-    setImgLoaded(false);
-    setImgError(true);
-  };
 
   // Recommended styling can be pinned to a device via CSS (md breakpoint = 768px,
   // matching the app's mobile definition) so it works without client-side JS.
@@ -161,19 +154,27 @@ export function AppCard({ name, domain, iconDomain, url, descriptionKey, bonusKe
       <div className="flex items-center justify-between gap-2">
         <div className="flex items-center gap-3 min-w-0">
           <div className="relative w-10 h-10 rounded-xl bg-gray-100 dark:bg-gray-800 border border-gray-100 dark:border-gray-700 flex items-center justify-center overflow-hidden shrink-0">
-            {!imgLoaded && (
-              <div className="absolute inset-0 rounded-xl bg-gray-200 dark:bg-gray-700 animate-pulse" />
+            {/* Si el icono no llega, la inicial es preferible a dejar el hueco
+                gris latiendo indefinidamente, que es lo que se veía al fallar. */}
+            {imgError ? (
+              <span className="text-sm font-bold text-emerald-700 dark:text-emerald-300">
+                {name.charAt(0).toUpperCase()}
+              </span>
+            ) : (
+              <>
+                {!imgLoaded && (
+                  <div className="absolute inset-0 rounded-xl bg-gray-200 dark:bg-gray-700 animate-pulse" />
+                )}
+                <Image
+                  src={appIconUrl(resolvedIconDomain)}
+                  alt={name}
+                  width={32}
+                  height={32}
+                  className={`rounded-lg object-contain transition-opacity duration-300 ${imgLoaded ? 'opacity-100' : 'opacity-0'}`}
+                  {...imgProps}
+                />
+              </>
             )}
-            <Image
-              src={iconSrc}
-              alt={name}
-              width={32}
-              height={32}
-              className={`rounded-lg object-contain transition-opacity duration-300 ${imgLoaded ? 'opacity-100' : 'opacity-0'}`}
-              onLoad={() => setImgLoaded(true)}
-              onError={handleError}
-              unoptimized={imgError}
-            />
           </div>
           <span className="font-bold text-base text-gray-900 dark:text-gray-100 leading-tight truncate">
             {name}

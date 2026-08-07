@@ -1,7 +1,8 @@
 'use client';
 
-import { useState } from 'react';
 import Image from 'next/image';
+import { appIconUrl } from '@/lib/appIcon';
+import { useImageReady } from '@/hooks/useImageReady';
 
 type Props = {
   domain: string;
@@ -11,28 +12,35 @@ type Props = {
 };
 
 export function AppLogo({ domain, name, size = 48, className = '' }: Props) {
-  const [imgError, setImgError] = useState(false);
-  const [imgLoaded, setImgLoaded] = useState(false);
-
-  const src = imgError
-    ? `https://www.google.com/s2/favicons?domain=${domain}&sz=128`
-    : `https://logo.clearbit.com/${domain}`;
+  const { loaded, failed, imgProps } = useImageReady();
 
   return (
     <div className={`relative ${className}`} style={{ width: size, height: size }}>
-      {!imgLoaded && (
-        <div className="absolute inset-0 rounded-2xl bg-gray-200 dark:bg-gray-700 animate-pulse" />
+      {/* Si el icono no llega, la inicial es preferible a dejar el hueco gris
+          latiendo indefinidamente. */}
+      {failed ? (
+        <div
+          className="absolute inset-0 rounded-2xl bg-emerald-100 dark:bg-emerald-900/40
+            text-emerald-700 dark:text-emerald-300 font-bold flex items-center justify-center"
+          style={{ fontSize: size * 0.45 }}
+        >
+          {name.charAt(0).toUpperCase()}
+        </div>
+      ) : (
+        <>
+          {!loaded && (
+            <div className="absolute inset-0 rounded-2xl bg-gray-200 dark:bg-gray-700 animate-pulse" />
+          )}
+          <Image
+            src={appIconUrl(domain)}
+            alt={name}
+            width={size}
+            height={size}
+            className={`rounded-2xl object-contain transition-opacity duration-300 ${loaded ? 'opacity-100' : 'opacity-0'}`}
+            {...imgProps}
+          />
+        </>
       )}
-      <Image
-        src={src}
-        alt={name}
-        width={size}
-        height={size}
-        className={`rounded-2xl object-contain transition-opacity duration-300 ${imgLoaded ? 'opacity-100' : 'opacity-0'}`}
-        onLoad={() => setImgLoaded(true)}
-        onError={() => { setImgLoaded(false); setImgError(true); }}
-        unoptimized={imgError}
-      />
     </div>
   );
 }
