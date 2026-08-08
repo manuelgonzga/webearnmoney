@@ -660,7 +660,7 @@ export const articles: Article[] = [
       metaDescription: 'Análisis honesto de Clickworker: cómo funciona, qué tareas hay, cuánto se gana de verdad, cómo desbloquear UHRS y sus métodos de pago con mínimo de 10 €.',
       keywords: 'clickworker, clickworker opiniones, clickworker paga, uhrs, microtareas online, ganar dinero con microtareas, clickworker cuánto se gana, clickworker paypal',
       excerpt: 'Mi experiencia real con Clickworker: quién puede registrarse, qué tareas hay, cuánto se gana de verdad, cómo desbloquear UHRS y cómo se cobra.',
-      relatedArticleSlugs: ['ganar-dinero-solo-con-el-movil', '5-errores-que-impiden-ganar-dinero-online', 'attapoll-como-funciona-y-cuanto-paga', 'mejores-plataformas-entrenar-ia'],
+      relatedArticleSlugs: ['ganar-dinero-solo-con-el-movil', '5-errores-que-impiden-ganar-dinero-online', 'attapoll-como-funciona-y-cuanto-paga', 'mejores-plataformas-entrenar-ia', 'usertesting-como-aprobar-el-examen'],
       relatedAppSlugs: ['clickworker', 'sproutgigs'],
       sections: [
         {
@@ -713,7 +713,7 @@ export const articles: Article[] = [
       metaDescription: 'An honest Clickworker review: how it works, what tasks are available, how much you really earn, how to unlock UHRS, and its payment methods with a €10 minimum.',
       keywords: 'clickworker, clickworker review, does clickworker pay, uhrs, online microtasks, earn money with microtasks, clickworker how much you earn, clickworker paypal',
       excerpt: 'My real experience with Clickworker: who can sign up, what tasks are available, how much you really earn, how to unlock UHRS, and how you get paid.',
-      relatedArticleSlugs: ['ganar-dinero-solo-con-el-movil', '5-errores-que-impiden-ganar-dinero-online', 'attapoll-como-funciona-y-cuanto-paga', 'mejores-plataformas-entrenar-ia'],
+      relatedArticleSlugs: ['ganar-dinero-solo-con-el-movil', '5-errores-que-impiden-ganar-dinero-online', 'attapoll-como-funciona-y-cuanto-paga', 'mejores-plataformas-entrenar-ia', 'usertesting-como-aprobar-el-examen'],
       relatedAppSlugs: ['clickworker', 'sproutgigs'],
       sections: [
         {
@@ -1026,7 +1026,7 @@ export const articles: Article[] = [
       metaDescription: 'Tutorial completo de Prolific, la plataforma de encuestas mejor pagada: cómo funciona pestaña por pestaña, cuánto se gana de verdad, cómo cobrar por PayPal y los trucos para exprimirla.',
       keywords: 'prolific, prolific opiniones, prolific paga, prolific encuestas, prolific tutorial español, ganar dinero con prolific, prolific cuánto se gana, estudios remunerados, prolific trucos',
       excerpt: 'La plataforma de encuestas que mejor paga por hora, explicada pestaña por pestaña: cuánto se gana de verdad, cómo cobrar por PayPal y los trucos de veterano para exprimirla.',
-      relatedArticleSlugs: ['por-que-bloquean-tu-cuenta-al-retirar', 'attapoll-como-funciona-y-cuanto-paga', 'ganar-dinero-solo-con-el-movil', 'mejores-herramientas-ia-crear-shorts', 'que-hacen-con-tus-datos-encuestas', 'mejores-plataformas-entrenar-ia', 'top-5-plataformas-de-encuestas', 'ganar-dinero-con-elevenlabs'],
+      relatedArticleSlugs: ['por-que-bloquean-tu-cuenta-al-retirar', 'attapoll-como-funciona-y-cuanto-paga', 'ganar-dinero-solo-con-el-movil', 'mejores-herramientas-ia-crear-shorts', 'que-hacen-con-tus-datos-encuestas', 'mejores-plataformas-entrenar-ia', 'top-5-plataformas-de-encuestas', 'ganar-dinero-con-elevenlabs', 'usertesting-como-aprobar-el-examen'],
       relatedAppSlugs: ['prolific', 'respondent'],
       sections: [
         {
@@ -1130,7 +1130,7 @@ export const articles: Article[] = [
       metaDescription: 'A complete Prolific tutorial, the best-paid survey platform: how it works tab by tab, how much you really earn, how to cash out via PayPal, and the tricks to get the most out of it.',
       keywords: 'prolific, prolific review, does prolific pay, prolific surveys, prolific tutorial, earn money with prolific, prolific how much you earn, paid research studies, prolific tips',
       excerpt: 'The best-paying survey site per hour, explained tab by tab: how much you really earn, how to cash out via PayPal, and the veteran tricks to get the most out of it.',
-      relatedArticleSlugs: ['por-que-bloquean-tu-cuenta-al-retirar', 'attapoll-como-funciona-y-cuanto-paga', 'ganar-dinero-solo-con-el-movil', 'mejores-herramientas-ia-crear-shorts', 'que-hacen-con-tus-datos-encuestas', 'mejores-plataformas-entrenar-ia', 'top-5-plataformas-de-encuestas', 'ganar-dinero-con-elevenlabs'],
+      relatedArticleSlugs: ['por-que-bloquean-tu-cuenta-al-retirar', 'attapoll-como-funciona-y-cuanto-paga', 'ganar-dinero-solo-con-el-movil', 'mejores-herramientas-ia-crear-shorts', 'que-hacen-con-tus-datos-encuestas', 'mejores-plataformas-entrenar-ia', 'top-5-plataformas-de-encuestas', 'ganar-dinero-con-elevenlabs', 'usertesting-como-aprobar-el-examen'],
       relatedAppSlugs: ['prolific', 'respondent'],
       sections: [
         {
@@ -1538,7 +1538,7 @@ export const articles: Article[] = [
       metaDescription: 'Tier list de las 6 mejores plataformas para ganar dinero entrenando IA: micro1, Alignerr, DataAnnotation, Clickworker, Outlier y Toloka. Tarifas, disponibilidad y la letra pequeña.',
       keywords: 'entrenar ia por dinero, trabajar entrenando inteligencia artificial, ganar dinero entrenando ia, outlier opiniones, dataannotation, alignerr, micro1, plataformas etiquetar datos, mejores plataformas entrenar ia',
       excerpt: 'Mi tier list de las 6 grandes plataformas para ganar dinero entrenando IA, medidas por lo que de verdad ingresas: tarifa, disponibilidad real de trabajo y frecuencia de pago.',
-      relatedArticleSlugs: ['clickworker-opiniones-vale-la-pena', 'prolific-opiniones-y-trucos', 'ganar-dinero-solo-con-el-movil'],
+      relatedArticleSlugs: ['clickworker-opiniones-vale-la-pena', 'prolific-opiniones-y-trucos', 'ganar-dinero-solo-con-el-movil', 'usertesting-como-aprobar-el-examen'],
       relatedAppSlugs: ['micro1', 'alignerr'],
       sections: [
         {
@@ -1605,7 +1605,7 @@ export const articles: Article[] = [
       metaDescription: 'A tier list of the 6 best platforms to earn money training AI: micro1, Alignerr, DataAnnotation, Clickworker, Outlier, and Toloka. Rates, availability, and the fine print.',
       keywords: 'get paid to train ai, work training artificial intelligence, earn money training ai, outlier review, dataannotation, alignerr, micro1, data labeling platforms, best ai training platforms',
       excerpt: 'My tier list of the 6 big platforms to earn money training AI, measured by what you actually take home: rate, real work availability, and payment frequency.',
-      relatedArticleSlugs: ['clickworker-opiniones-vale-la-pena', 'prolific-opiniones-y-trucos', 'ganar-dinero-solo-con-el-movil'],
+      relatedArticleSlugs: ['clickworker-opiniones-vale-la-pena', 'prolific-opiniones-y-trucos', 'ganar-dinero-solo-con-el-movil', 'usertesting-como-aprobar-el-examen'],
       relatedAppSlugs: ['micro1', 'alignerr'],
       sections: [
         {
@@ -1964,8 +1964,8 @@ export const articles: Article[] = [
   {
     slug: 'ganar-dinero-con-elevenlabs',
     category: 'guias',
-    publishedAt: '2026-08-08',
-    updatedAt: '2026-08-08',
+    publishedAt: '2026-08-07',
+    updatedAt: '2026-08-07',
     readingTimeMinutes: 10,
     youtubeId: 'R--q0dWlXk0',
     es: {
@@ -2111,6 +2111,184 @@ export const articles: Article[] = [
           id: 'conclusion',
           heading: 'Conclusion: the tool does not generate the money, you do',
           content: 'ElevenLabs is not a money-making machine: it is a tool that removes a barrier that used to cost thousands of euros, the barrier of producing professional audio. The money is not generated by the tool, you generate it with what you do with it.\n\nAnyone who builds a factory of empty content is going to crash into the platforms policies, as many people have already found out this year. Anyone who uses it to make something of value has an enormous opportunity ahead, because the audio market keeps growing.\n\nYou can <a href="https://try.elevenlabs.io/pt2xla34uooy" target="_blank" rel="noopener noreferrer sponsored" class="text-emerald-600 dark:text-emerald-400 font-semibold hover:underline">try ElevenLabs here</a> on the free plan to check the voice quality before deciding anything. And you have the rest of the verified options in the <a href="/en" class="text-emerald-600 dark:text-emerald-400 font-semibold hover:underline">complete directory</a> and in the <a href="/en/herramientas" class="text-emerald-600 dark:text-emerald-400 font-semibold hover:underline">tools</a> section.',
+        },
+      ],
+    },
+  },
+  {
+    slug: 'usertesting-como-aprobar-el-examen',
+    category: 'guias',
+    publishedAt: '2026-08-08',
+    updatedAt: '2026-08-08',
+    readingTimeMinutes: 10,
+    youtubeId: 'zqXmi5i3BWo',
+    es: {
+      title: 'UserTesting: cómo APROBAR el examen y ganar 10$ por test (2026)',
+      metaTitle: 'UserTesting opiniones 2026: cuánto se gana probando webs y apps',
+      metaDescription: 'Guía completa de UserTesting: cómo aprobar el examen de entrada, el sistema de estrellas, las sesiones en directo de 30-60$ y cuánto se gana realmente al mes.',
+      keywords: 'usertesting, usertesting opiniones, usertesting español, usertesting examen, cómo aprobar usertesting, ganar dinero probando apps, pruebas de usabilidad remuneradas, usertesting cuánto se gana, usertesting paypal',
+      excerpt: 'Cómo aprobar el examen de entrada de UserTesting, cómo funciona el sistema de estrellas y cuánto se gana de verdad probando webs y aplicaciones.',
+      relatedArticleSlugs: ['clickworker-opiniones-vale-la-pena', 'prolific-opiniones-y-trucos', 'por-que-bloquean-tu-cuenta-al-retirar'],
+      relatedAppSlugs: ['usertesting', 'serpclix'],
+      sections: [
+        {
+          id: 'que-es-usertesting',
+          heading: 'Qué es UserTesting y por qué te pagan',
+          content: 'Diez dólares por veinte minutos. Y si te toca una sesión en directo, entre 30 y 60 dólares por una hora. Esas son las tarifas reales de UserTesting, la plataforma más grande del mundo para que empresas como Samsung, Adobe o cualquier otra te paguen por probar sus webs y aplicaciones y decirles qué te parecen.\n\nEntender el negocio es lo que te permite hacerlo bien. Cuando una empresa lanza una web o una aplicación nueva, necesita saber si la gente normal la entiende. Y sus ingenieros no sirven para eso, porque ellos ya saben cómo funciona: necesitan a alguien que la vea por primera vez.\n\nAhí entras tú. Te graban la pantalla mientras navegas y te graban la voz mientras vas diciendo en alto lo que piensas. Ese vídeo, con tus dudas y tus tropiezos, vale oro para ellos, porque les enseña exactamente dónde falla su producto.',
+          subsections: [
+            {
+              heading: 'La frase que resume toda la plataforma',
+              content: 'Grábate esto porque es la clave de todo: <strong>a ti no te pagan por usar la web, te pagan por pensar en voz alta</strong>.\n\nQuien entiende esto aprueba el examen y le llegan tests. Quien no lo entiende, no. Todo lo que viene a continuación (el examen, las estrellas, el volumen de tests) se deriva de esa única idea.',
+            },
+          ],
+        },
+        {
+          id: 'examen-inicial',
+          heading: 'El examen inicial: donde se cae la mayoría',
+          content: 'Para entrar hay que hacer un test de práctica que revisa una persona. Es gratis, dura unos quince minutos, y de él depende que entres o no. Estas son las cinco cosas que marcan la diferencia entre aprobar y suspender.',
+          subsections: [
+            {
+              heading: '1. No te calles nunca, ni un segundo',
+              content: 'El error número uno de quienes suspenden es quedarse en silencio mientras navegan. Aunque estés buscando un botón, dilo: "estoy buscando el carrito, no lo encuentro, esperaba que estuviera arriba a la derecha". El silencio es lo que hace que tu vídeo no sirva para nada.',
+            },
+            {
+              heading: '2. Valora, no narres',
+              content: 'No sirve decir "ahora hago clic en el menú y se abre una lista". Eso ya lo ven en el vídeo. Lo que quieren es: "hago clic en el menú y me sorprende que la opción de contacto esté tan abajo, esperaba encontrarla antes".\n\nLa diferencia entre narrar y valorar es literalmente la diferencia entre aprobar y suspender.',
+            },
+            {
+              heading: '3. Sé crítico (educadamente)',
+              content: 'Mucha gente suspende por ser demasiado amable, diciendo que todo está muy bonito y funciona genial. Nadie paga diez dólares por un cumplido: pagan por encontrar problemas. Si algo te confunde, dilo. Si un texto no se lee bien, dilo. Ser críticamente honesto es exactamente lo que buscan.',
+            },
+            {
+              heading: '4. Cuida el audio',
+              content: 'Micrófono decente, habitación en silencio, sin televisión de fondo, sin gente hablando, sin perro ladrando. Si no se te entiende, no importa lo bien que analices: el vídeo no valdrá. Unos auriculares con micro sencillos ya bastan, no hace falta un estudio.',
+            },
+            {
+              heading: '5. Completa todo y respeta el tiempo',
+              content: 'Si te piden hacer cinco cosas, haz las cinco. Y no termines en tres minutos un test estimado en quince, porque eso indica que has ido corriendo. El tiempo estimado es una referencia de cuánta profundidad esperan.',
+            },
+          ],
+        },
+        {
+          id: 'available-tests',
+          heading: 'Available Tests: donde está el dinero',
+          content: 'Esta es la pestaña donde vas a vivir. Aquí aparecen los tests disponibles en cada momento, cada uno indicando lo que paga y cuánto se estima que dura.\n\nPero fíjate en cómo funciona el acceso, porque aquí está la primera trampa: no entras directamente al test. Primero tienes que responder un pequeño cuestionario, lo que llaman el <strong>screener</strong>, que dura un minuto y sirve para que la empresa compruebe si encajas en el perfil que busca. Si encajas, te dan la plaza. Si no, se acabó y a por el siguiente.\n\nResponde los screeners rápido pero con la verdad. Y subrayo lo de la verdad, porque mentir para calificar es la vía directa a que te expulsen: si dices que tienes cuenta en un banco que no tienes, se nota en el vídeo en treinta segundos, y ahí pierdes el pago y la reputación. Es el mismo patrón que explico en la guía sobre <a href="/es/blog/por-que-bloquean-tu-cuenta-al-retirar" class="text-emerald-600 dark:text-emerald-400 font-semibold hover:underline">por qué bloquean tu cuenta al retirar</a>.',
+          subsections: [
+            {
+              heading: 'Las sesiones en directo: 30-60$ la hora',
+              content: 'También hay sesiones en directo, que son las que de verdad pagan bien: una conversación moderada por videollamada puede pagar entre 30 y 60 dólares.\n\nSi te llega la oportunidad de una sesión en directo, cógela sin pensarlo. Es donde mejor se paga la hora de toda la plataforma, tiene mucha menos competencia porque a mucha gente le da pereza o vergüenza hablar por videollamada, y encima suelen ser más agradecidas de hacer. La pega es que hay que reservar hueco en la agenda y ser puntual, pero merece la pena.',
+            },
+          ],
+        },
+        {
+          id: 'surveys-and-more',
+          heading: 'Surveys and more: la pestaña que todos ignoran',
+          content: 'En esta pestaña hay oportunidades que no son el test clásico de grabar pantalla, sino encuestas más sencillas y tareas cortas.\n\nRevísala a diario, no solo la principal. Mucha gente solo mira los tests normales y se está dejando atrás un buen dinero por pura desatención.',
+        },
+        {
+          id: 'test-history',
+          heading: 'Test History: pagos por PayPal y el fallo que te deja sin cobrar',
+          content: 'En tu historial ves todos los tests completados, en qué estado están y los pagos correspondientes. Hay dos cosas prácticas que tienes que saber.\n\n<strong>Los pagos llegan por PayPal</strong> aproximadamente una semana después de completar el test, y necesitas obligatoriamente una cuenta de PayPal verificada. Sin eso no cobras, así que déjalo listo desde el primer día.\n\n<strong>Si un test falla al subirse, puedes quedarte sin cobrar.</strong> Hay usuarios reportando problemas técnicos, congelaciones y subidas fallidas. Por eso: haz los tests con buena conexión, preferiblemente por cable o wifi estable y no con datos móviles, y no cierres la aplicación hasta que confirme que la subida se ha completado. Y si algo falla, escribe a soporte explicando lo ocurrido.',
+        },
+        {
+          id: 'sistema-de-estrellas',
+          heading: 'El sistema de estrellas: la verdad',
+          content: 'Es de lo que más se pregunta y de lo que menos se explica bien. Después de cada test, el cliente que te contrató puede valorar tu trabajo con una puntuación de una a cinco estrellas, y tú acumulas una media. Esa media importa, porque una buena reputación te abre acceso a más oportunidades.\n\n¿Cómo se sube? Con exactamente lo mismo que te hace aprobar el examen inicial: hablar constantemente, dar opiniones útiles en lugar de describir, ser crítico con criterio, completar todas las tareas y entregar un audio limpio.\n\nNo hay ningún truco secreto. La calidad <em>es</em> el sistema entero.',
+        },
+        {
+          id: 'cuanto-se-gana',
+          heading: 'Cuánto se gana de verdad en UserTesting',
+          content: 'La pregunta del millón, con datos reales y sin humo:\n\n<strong>Uso tranquilo</strong> (revisando la plataforma un par de veces al día): lo realista son unos 50 a 150 dólares al mes.\n\n<strong>Testers muy activos</strong> (pendientes de las notificaciones y presentándose a todo): reportan entre 200 y 500 dólares al mes.\n\nY sí, existen casos de más de 500 dólares al mes, pero eso implica calificar para bastantes tests diarios, lo que requiere estar muy encima de la plataforma. No es dinero pasivo: es trabajo, bien pagado por hora, pero trabajo.',
+        },
+        {
+          id: 'conclusion',
+          heading: 'Conclusión: ¿merece la pena UserTesting?',
+          content: 'UserTesting es la plataforma que mejor paga por hora de todo el sector de probar aplicaciones, es completamente legítima, lleva casi veinte años funcionando y trabaja con las empresas más grandes del mundo.\n\nPero no es un grifo abierto: hay que pasar un examen, hay que estar atento a las notificaciones y hay que aceptar que a veces las valoraciones no serán justas. Con las expectativas donde tienen que estar y aplicando lo de hoy, vas a estar por delante de la mayoría de la gente que se registra.\n\nTienes el acceso a UserTesting y al resto de plataformas de <a href="/es/pruebas-de-usabilidad" class="text-emerald-600 dark:text-emerald-400 font-semibold hover:underline">pruebas de usabilidad</a> verificadas, cada una con su análisis, y el resto de métodos en el <a href="/es" class="text-emerald-600 dark:text-emerald-400 font-semibold hover:underline">directorio completo</a>. Si buscas algo parecido pero con más volumen de tareas, compáralo con <a href="/es/blog/clickworker-opiniones-vale-la-pena" class="text-emerald-600 dark:text-emerald-400 font-semibold hover:underline">Clickworker</a>.',
+        },
+      ],
+    },
+    en: {
+      title: 'UserTesting: how to PASS the exam and earn $10 per test (2026)',
+      metaTitle: 'UserTesting review 2026: how much you earn testing websites and apps',
+      metaDescription: 'A complete UserTesting guide: how to pass the entry exam, how the star system works, the $30-60 live sessions, and how much you really earn per month.',
+      keywords: 'usertesting, usertesting review, usertesting practice test, how to pass usertesting, get paid to test apps, paid usability testing, usertesting how much you earn, usertesting paypal',
+      excerpt: 'How to pass the UserTesting entry exam, how the star rating system works, and how much you really earn testing websites and apps.',
+      relatedArticleSlugs: ['clickworker-opiniones-vale-la-pena', 'prolific-opiniones-y-trucos', 'por-que-bloquean-tu-cuenta-al-retirar'],
+      relatedAppSlugs: ['usertesting', 'serpclix'],
+      sections: [
+        {
+          id: 'what-is-usertesting',
+          heading: 'What UserTesting is and why they pay you',
+          content: 'Ten dollars for twenty minutes. And if you land a live session, between 30 and 60 dollars for an hour. Those are the real rates on UserTesting, the largest platform in the world for companies like Samsung, Adobe, or anyone else to pay you for testing their websites and apps and telling them what you think.\n\nUnderstanding the business is what lets you do it well. When a company launches a new website or app, it needs to know whether ordinary people understand it. And its engineers are no use for that, because they already know how it works: they need someone seeing it for the first time.\n\nThat is where you come in. They record your screen while you navigate and record your voice while you say out loud what you are thinking. That video, with your doubts and your stumbles, is worth gold to them, because it shows exactly where their product fails.',
+          subsections: [
+            {
+              heading: 'The sentence that sums up the whole platform',
+              content: 'Burn this into your memory because it is the key to everything: <strong>they are not paying you to use the website, they are paying you to think out loud</strong>.\n\nWhoever understands this passes the exam and gets tests. Whoever does not, does not. Everything that follows (the exam, the stars, the volume of tests) comes from that single idea.',
+            },
+          ],
+        },
+        {
+          id: 'entry-exam',
+          heading: 'The entry exam: where most people fail',
+          content: 'To get in you have to complete a practice test reviewed by a human. It is free, takes about fifteen minutes, and whether you get in depends on it. These are the five things that make the difference between passing and failing.',
+          subsections: [
+            {
+              heading: '1. Never go quiet, not for a second',
+              content: 'The number one mistake among those who fail is going silent while navigating. Even if you are looking for a button, say it: "I am looking for the cart, I cannot find it, I expected it to be in the top right". Silence is what makes your video worthless.',
+            },
+            {
+              heading: '2. Evaluate, do not narrate',
+              content: 'Saying "now I click the menu and a list opens" is useless. They can already see that in the video. What they want is: "I click the menu and I am surprised the contact option is so far down, I expected to find it sooner".\n\nThe difference between narrating and evaluating is literally the difference between passing and failing.',
+            },
+            {
+              heading: '3. Be critical (politely)',
+              content: 'A lot of people fail for being too nice, saying everything looks lovely and works great. Nobody pays ten dollars for a compliment: they pay to find problems. If something confuses you, say so. If some text is hard to read, say so. Being critically honest is exactly what they are looking for.',
+            },
+            {
+              heading: '4. Take care of your audio',
+              content: 'Decent microphone, quiet room, no TV in the background, no people talking, no dog barking. If you cannot be understood, it does not matter how well you analyze: the video will be useless. Simple headphones with a mic are enough, you do not need a studio.',
+            },
+            {
+              heading: '5. Complete everything and respect the time',
+              content: 'If they ask you to do five things, do all five. And do not finish in three minutes a test estimated at fifteen, because that signals you rushed. The estimated time is a reference for how much depth they expect.',
+            },
+          ],
+        },
+        {
+          id: 'available-tests',
+          heading: 'Available Tests: where the money is',
+          content: 'This is the tab where you will live. Here the tests available at any given moment appear, each one showing what it pays and how long it is estimated to take.\n\nBut pay attention to how access works, because here is the first catch: you do not go straight into the test. First you have to answer a short questionnaire, what they call the <strong>screener</strong>, which takes a minute and lets the company check whether you fit the profile they are after. If you fit, you get the slot. If not, that is it and on to the next one.\n\nAnswer the screeners fast but truthfully. And I stress the truth, because lying to qualify is the direct route to being removed: if you say you have an account at a bank you do not have, it shows in the video within thirty seconds, and there you lose both the payment and your reputation. It is the same pattern I explain in the guide on <a href="/en/blog/por-que-bloquean-tu-cuenta-al-retirar" class="text-emerald-600 dark:text-emerald-400 font-semibold hover:underline">why platforms block your account at withdrawal</a>.',
+          subsections: [
+            {
+              heading: 'Live sessions: $30-60 an hour',
+              content: 'There are also live sessions, which are the ones that really pay well: a moderated video call conversation can pay between 30 and 60 dollars.\n\nIf you get the chance at a live session, take it without thinking. It is the best hourly pay on the whole platform, it has far less competition because many people find video calls tedious or intimidating, and they tend to be more satisfying to do. The catch is that you have to book a slot in the calendar and be punctual, but it is worth it.',
+            },
+          ],
+        },
+        {
+          id: 'surveys-and-more',
+          heading: 'Surveys and more: the tab everyone ignores',
+          content: 'This tab has opportunities that are not the classic screen-recording test, but simpler surveys and short tasks.\n\nCheck it daily, not just the main one. Many people only look at the regular tests and are leaving decent money behind out of pure inattention.',
+        },
+        {
+          id: 'test-history',
+          heading: 'Test History: PayPal payments and the glitch that costs you money',
+          content: 'In your history you see every completed test, its status, and the corresponding payments. There are two practical things you need to know.\n\n<strong>Payments arrive via PayPal</strong> roughly a week after completing the test, and you absolutely need a verified PayPal account. Without one you do not get paid, so set it up on day one.\n\n<strong>If a test fails to upload, you can end up unpaid.</strong> There are users reporting technical problems, freezes, and failed uploads. So: do your tests on a good connection, preferably wired or on stable wifi rather than mobile data, and do not close the app until it confirms the upload has completed. And if something fails, write to support explaining what happened.',
+        },
+        {
+          id: 'star-system',
+          heading: 'The star rating system: the truth',
+          content: 'It is one of the most asked about and least well explained parts. After each test, the client who hired you can rate your work from one to five stars, and you build up an average. That average matters, because a good reputation opens access to more opportunities.\n\nHow do you raise it? With exactly the same things that get you through the entry exam: talking constantly, giving useful opinions instead of describing, being critical with judgement, completing every task, and delivering clean audio.\n\nThere is no secret trick. Quality <em>is</em> the entire system.',
+        },
+        {
+          id: 'how-much-you-earn',
+          heading: 'How much you really earn on UserTesting',
+          content: 'The million-dollar question, with real figures and no hype:\n\n<strong>Casual use</strong> (checking the platform a couple of times a day): realistically around 50 to 150 dollars a month.\n\n<strong>Very active testers</strong> (watching notifications and applying to everything): report between 200 and 500 dollars a month.\n\nAnd yes, there are cases of more than 500 dollars a month, but that means qualifying for quite a few tests daily, which requires staying right on top of the platform. This is not passive income: it is work, well paid per hour, but work.',
+        },
+        {
+          id: 'conclusion',
+          heading: 'Conclusion: is UserTesting worth it?',
+          content: 'UserTesting is the best-paying platform per hour in the whole app-testing sector, it is completely legitimate, it has been running for almost twenty years, and it works with the biggest companies in the world.\n\nBut it is not an open tap: you have to pass an exam, you have to watch your notifications, and you have to accept that sometimes the ratings will not be fair. With expectations where they should be and applying what we covered here, you will be ahead of most people who sign up.\n\nYou have access to UserTesting and the rest of the verified <a href="/en/usability-testing" class="text-emerald-600 dark:text-emerald-400 font-semibold hover:underline">usability testing</a> platforms, each with its own analysis, plus the other methods in the <a href="/en" class="text-emerald-600 dark:text-emerald-400 font-semibold hover:underline">complete directory</a>. If you want something similar but with more task volume, compare it with <a href="/en/blog/clickworker-opiniones-vale-la-pena" class="text-emerald-600 dark:text-emerald-400 font-semibold hover:underline">Clickworker</a>.',
         },
       ],
     },

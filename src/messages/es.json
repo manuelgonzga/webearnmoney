@@ -110,7 +110,7 @@
         "webTesting": {
             "title": "Tester web",
             "description": "Cobra por navegar webs y apps como un usuario real y dar tu opinión. Las empresas necesitan saber si sus productos son fáciles de usar antes de lanzarlos, y pagan bien por ese feedback. Sin conocimientos técnicos: solo necesitas un ordenador, auriculares y ser capaz de expresar lo que piensas mientras navegas.",
-            "tip": "SerpClix es el mejor punto de entrada: te pagan por hacer clics en resultados de búsqueda de Google, sin conocimientos técnicos. Test IO requiere más metodología pero paga más por bugs encontrados. Con las dos activas maximizas tus oportunidades."
+            "tip": "SerpClix es el mejor punto de entrada: te pagan por hacer clics en resultados de búsqueda de Google, sin conocimientos técnicos. UserTesting paga bastante más por test, pero antes hay que superar el test de práctica y esperar a que tu perfil encaje. Con las dos activas maximizas tus oportunidades."
         },
         "aiTraining": {
             "title": "Entrenamiento de IA",
@@ -228,10 +228,10 @@
             "bonus": "acceso directo al panel de clickers para empezar a recibir misiones desde el primer día.",
             "monthlyEarnings": "$20–$60/mes"
         },
-        "testio": {
-            "description": "Plataforma profesional de testing donde empresas de software pagan a testers freelance por encontrar bugs y evaluar la calidad de sus productos antes del lanzamiento. Puedes especializarte en testing exploratorio, funcional o de regresión. Cuanto más metódico seas y más bugs válidos reportes, mayores serán tus ingresos.",
-            "bonus": "acceso inmediato al panel de testers para empezar a recibir misiones de testing.",
-            "monthlyEarnings": "$50–$300/mes"
+        "usertesting": {
+            "description": "La plataforma líder mundial de pruebas de usabilidad. Las empresas más grandes del planeta pagan por ver cómo usuarios reales navegan sus webs, apps y prototipos antes de lanzarlos. Tu trabajo es completar tareas concretas y narrar en voz alta lo que piensas. Sin conocimientos técnicos: solo necesitas expresarte con claridad. Cada test dura entre 15 y 20 minutos y paga $10 de media.",
+            "bonus": "acceso directo al registro como tester y al test de práctica que da acceso a los tests reales.",
+            "monthlyEarnings": "$40–$200/mes"
         },
         "micro1": {
             "description": "Plataforma con sede en Palo Alto que selecciona expertos para convertir su conocimiento en datos de entrenamiento para los principales laboratorios de IA. La criba inicial es una entrevista con su propia IA y, una vez dentro, eliges tú a qué proyectos aplicas desde el portal de oportunidades. Es la de las dos con más proyectos abiertos y mejor pago por hora.",

@@ -227,7 +227,7 @@ export default async function StartGuidePage() {
                 <LayerBadge label="Capa 2 · Activo ligero" color="blue" />
               </div>
               <p className="text-sm text-gray-600 dark:text-gray-400 leading-relaxed">
-                Métodos que requieren pequeñas acciones con un mínimo de atención, sin compromisos de tiempo fijos. <strong className="text-gray-700 dark:text-gray-300">Microtareas</strong> (Clickworker, SproutGigs), <strong className="text-gray-700 dark:text-gray-300">juegos</strong> (Gemsloot, Freecash), <strong className="text-gray-700 dark:text-gray-300">estudios de investigación</strong> (Prolific, Respondent) y <strong className="text-gray-700 dark:text-gray-300">tester web</strong> (UserTesting, Test IO). Los haces cuando tienes un rato y los dejas cuando no.
+                Métodos que requieren pequeñas acciones con un mínimo de atención, sin compromisos de tiempo fijos. <strong className="text-gray-700 dark:text-gray-300">Microtareas</strong> (Clickworker, SproutGigs), <strong className="text-gray-700 dark:text-gray-300">juegos</strong> (Gemsloot, Freecash), <strong className="text-gray-700 dark:text-gray-300">estudios de investigación</strong> (Prolific, Respondent) y <strong className="text-gray-700 dark:text-gray-300">tester web</strong> (UserTesting, SerpClix). Los haces cuando tienes un rato y los dejas cuando no.
               </p>
             </div>
             <div className="rounded-xl border border-gray-200 dark:border-gray-800 bg-white dark:bg-gray-900 p-5">
@@ -287,7 +287,7 @@ export default async function StartGuidePage() {
               'Si tienes perfil técnico (programación, matemáticas, redacción avanzada), lee la guía de Outlier o Mercor. La paga por hora es notablemente superior a cualquier otra categoría.',
               'Si tienes habilidades digitales (diseño, código, marketing, redacción), considera abrir un perfil en Fiverr o Upwork. Los primeros clientes tardan en llegar pero la curva de ingresos no tiene techo.',
               'Si te interesa la investigación, activa una cuenta en Prolific y Respondent. Un vistazo diario de 2 minutos es suficiente para no perder las oportunidades cuando aparecen.',
-              'Si eres observador y te gusta dar opiniones detalladas, prueba UserTesting: supera el test de práctica y empieza a recibir tests de webs reales a $10 cada uno. Si quieres ir más lejos, Test IO paga más por encontrar bugs de forma sistemática.',
+              'Si eres observador y te gusta dar opiniones detalladas, prueba UserTesting: supera el test de práctica y empieza a recibir tests de webs reales a $10 cada uno. Mientras esperas a que te lleguen, SerpClix te da misiones constantes sin depender de que te seleccionen.',
             ].map((item, i) => (
               <li key={i} className="flex gap-2 text-sm text-gray-600 dark:text-gray-400">
                 <span className="flex items-center justify-center w-5 h-5 rounded-full bg-emerald-100 dark:bg-emerald-900/40 text-emerald-600 dark:text-emerald-400 text-xs font-bold shrink-0 mt-0.5">{i + 1}</span>
@@ -377,7 +377,7 @@ export default async function StartGuidePage() {
               icon={WEBTESTING_ICON}
               title="Tester web"
               effort="Por sesión · sin horario fijo"
-              desc="Navega webs y apps como usuario real y narra lo que piensas en voz alta. UserTesting paga $10 por test de 20 minutos. Test IO paga por bugs encontrados y tiene más potencial para quien se implica."
+              desc="Navega webs y apps como usuario real y narra lo que piensas en voz alta. UserTesting paga $10 por test de 20 minutos. SerpClix paga menos por misión pero siempre hay misiones disponibles."
               cta="Ver guías"
               href={`/${locale}/pruebas-de-usabilidad`}
             />
@@ -511,7 +511,7 @@ export default async function StartGuidePage() {
               tags={['Tester web', 'Encuestas', 'WiFi pasivo']}
               lines={[
                 'UserTesting como punto de entrada: supera el test de práctica y ya empiezas a recibir tests',
-                'Test IO para cuando quieras más ingresos: busca bugs de forma sistemática y cobra por los válidos',
+                'SerpClix mientras esperas: misiones de clics siempre disponibles, sin selección previa',
                 'Attapoll en el móvil para complementar con encuestas en ratos muertos',
                 'WiFi pasivo y cashback de fondo como base sin esfuerzo',
               ]}
@@ -575,10 +575,6 @@ export default async function StartGuidePage() {
           <CommunityQuote
             text="UserTesting me sorprendió. El test de práctica es fácil si hablas con naturalidad mientras navegas. Desde entonces hago 3 o 4 tests a la semana cuando me avisan. Son 20 minutos y $10 cada vez."
             source="Usuario de r/beermoney"
-          />
-          <CommunityQuote
-            text="Test IO requiere más paciencia que UserTesting pero los meses buenos triplico lo que gano con encuestas. La clave es aprender a documentar bien los bugs desde el principio."
-            source="Usuario de r/WorkOnline"
           />
 
           <div className="mt-12 text-center">
@@ -658,7 +654,7 @@ export default async function StartGuidePage() {
               <LayerBadge label="Layer 2 · Light active" color="blue" />
             </div>
             <p className="text-sm text-gray-600 dark:text-gray-400 leading-relaxed">
-              Methods that require small actions with a minimum of attention, and no fixed time commitment. <strong className="text-gray-700 dark:text-gray-300">Microtasks</strong> (Clickworker, SproutGigs), <strong className="text-gray-700 dark:text-gray-300">gaming</strong> (Gemsloot, Freecash), <strong className="text-gray-700 dark:text-gray-300">research studies</strong> (Prolific, Respondent), and <strong className="text-gray-700 dark:text-gray-300">web testing</strong> (UserTesting, Test IO). You do them when you have a moment and skip them when you do not.
+              Methods that require small actions with a minimum of attention, and no fixed time commitment. <strong className="text-gray-700 dark:text-gray-300">Microtasks</strong> (Clickworker, SproutGigs), <strong className="text-gray-700 dark:text-gray-300">gaming</strong> (Gemsloot, Freecash), <strong className="text-gray-700 dark:text-gray-300">research studies</strong> (Prolific, Respondent), and <strong className="text-gray-700 dark:text-gray-300">web testing</strong> (UserTesting, SerpClix). You do them when you have a moment and skip them when you do not.
             </p>
           </div>
           <div className="rounded-xl border border-gray-200 dark:border-gray-800 bg-white dark:bg-gray-900 p-5">
@@ -717,7 +713,7 @@ export default async function StartGuidePage() {
             'If you have a technical background (coding, maths, advanced writing), read the Outlier or Mercor guide. The hourly rate is noticeably above any other category.',
             'If you have digital skills (design, code, marketing, writing), consider opening a profile on Fiverr or Upwork. The first clients take a while to come, but the income curve has no ceiling.',
             'If research interests you, activate an account on Prolific and Respondent. A 2-minute daily check is enough to catch opportunities when they come up.',
-            'If you are observant and like giving detailed feedback, try UserTesting: pass the practice test and start receiving real website tests at $10 each. If you want to go further, Test IO pays more for finding bugs systematically.',
+            'If you are observant and like giving detailed feedback, try UserTesting: pass the practice test and start receiving real website tests at $10 each. While you wait for those to arrive, SerpClix gives you steady missions without depending on being selected.',
           ].map((item, i) => (
             <li key={i} className="flex gap-2 text-sm text-gray-600 dark:text-gray-400">
               <span className="flex items-center justify-center w-5 h-5 rounded-full bg-emerald-100 dark:bg-emerald-900/40 text-emerald-600 dark:text-emerald-400 text-xs font-bold shrink-0 mt-0.5">{i + 1}</span>
@@ -806,7 +802,7 @@ export default async function StartGuidePage() {
             icon={WEBTESTING_ICON}
             title="Web testing"
             effort="Per session · no fixed schedule"
-            desc="Browse websites and apps as a real user and narrate your thoughts out loud. UserTesting pays $10 per 20-minute test. Test IO pays per bug found and has higher potential for those who go deep."
+            desc="Browse websites and apps as a real user and narrate your thoughts out loud. UserTesting pays $10 per 20-minute test. SerpClix pays less per mission but there are always missions available."
             cta="View guides"
             href={`/${locale}/usability-testing`}
           />
@@ -939,7 +935,7 @@ export default async function StartGuidePage() {
             tags={['Web testing', 'Surveys', 'Passive WiFi']}
             lines={[
               'UserTesting as the entry point: pass the practice test and start receiving tests straight away',
-              'Test IO for higher earnings: find bugs systematically and get paid per valid report',
+              'SerpClix while you wait: click missions always available, with no selection process',
               'Attapoll on your phone to complement with surveys during idle moments',
               'Passive WiFi and cashback running in the background as the effortless base',
             ]}
@@ -998,10 +994,6 @@ export default async function StartGuidePage() {
         <CommunityQuote
           text="UserTesting surprised me. The practice test is easy if you talk naturally while browsing. I now do 3 or 4 tests a week whenever I get a notification. Twenty minutes and $10 each time."
           source="r/beermoney user"
-        />
-        <CommunityQuote
-          text="Test IO takes more patience than UserTesting but in good months I triple what I make from surveys. The key is learning to document bugs properly from the start."
-          source="r/WorkOnline user"
         />
 
         <div className="mt-12 text-center">

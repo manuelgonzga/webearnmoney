@@ -70,6 +70,26 @@ const nextConfig = {
         destination: 'https://extraearnings.co/:path*',
         permanent: true,
       },
+      // Test IO se retiró del catálogo y lo sustituye UserTesting. Sus URLs ya
+      // estaban indexadas, así que se redirigen en vez de dejarlas en 404: el
+      // 301 traslada al destino lo que hubieran acumulado en los buscadores.
+      //
+      // Van escritas idioma por idioma a propósito. Con un `source` del tipo
+      // '/:locale(es|en)/guia/testio', el parámetro choca con el segmento
+      // dinámico [locale] de las rutas y Next deja de poder prerenderizar las
+      // páginas de categoría: todas pasan a fallar con DYNAMIC_SERVER_USAGE.
+      { source: '/es/guia/testio', destination: '/es/guia/usertesting', permanent: true },
+      { source: '/en/guia/testio', destination: '/en/guia/usertesting', permanent: true },
+      {
+        source: '/es/comparativa/serpclix-vs-testio',
+        destination: '/es/comparativa/serpclix-vs-usertesting',
+        permanent: true,
+      },
+      {
+        source: '/en/comparativa/serpclix-vs-testio',
+        destination: '/en/comparativa/serpclix-vs-usertesting',
+        permanent: true,
+      },
     ];
   },
   images: {

@@ -110,7 +110,7 @@
         "webTesting": {
             "title": "Web Testing",
             "description": "Get paid to browse websites and apps as a real user and share your feedback. Companies need to know if their products are easy to use before they launch, and they pay well for that insight. No technical skills required — just a computer, headphones, and the ability to say what you think as you navigate.",
-            "tip": "SerpClix is the best entry point: you get paid to search keywords on Google and click on results, no technical skills needed. Test IO requires more methodology but pays more per bug found. With both active you maximise your opportunities."
+            "tip": "SerpClix is the best entry point: you get paid to search keywords on Google and click on results, no technical skills needed. UserTesting pays considerably more per test, but first you have to pass the practice test and wait for your profile to match. With both active you maximise your opportunities."
         },
         "aiTraining": {
             "title": "AI Training Jobs",
@@ -228,10 +228,10 @@
             "bonus": "direct access to the clicker dashboard to start receiving missions from day one.",
             "monthlyEarnings": "$20–$60/month"
         },
-        "testio": {
-            "description": "A professional testing platform where software companies pay freelance testers to find bugs and assess product quality before launch. You can specialise in exploratory, functional, or regression testing. The more systematic you are and the more valid bugs you report, the higher your earnings.",
-            "bonus": "immediate access to the tester dashboard to start receiving testing missions.",
-            "monthlyEarnings": "$50–$300/month"
+        "usertesting": {
+            "description": "The world's leading usability testing platform. The biggest companies on the planet pay to watch real users navigate their websites, apps, and prototypes before launch. Your job is to complete specific tasks and narrate your thoughts out loud. No technical knowledge required: you just need to express yourself clearly. Each test lasts 15 to 20 minutes and pays $10 on average.",
+            "bonus": "direct access to tester sign-up and the practice test that unlocks real tests.",
+            "monthlyEarnings": "$40–$200/month"
         },
         "micro1": {
             "description": "A Palo Alto company that recruits experts and turns their knowledge into training data for the leading AI labs. The initial screening is an interview with their own AI, and once you are in you pick which projects to apply for from the opportunities portal. Of the two, it has more open projects and the better hourly rate.",

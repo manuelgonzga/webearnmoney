@@ -1344,63 +1344,6 @@ export const guides: AppGuides = {
     },
   },
 
-  testio: {
-    es: {
-      tagline: 'Encuentra bugs en software real y cobra como tester freelance profesional',
-      intro: 'Test IO es una plataforma de testing profesional que conecta a empresas de software con testers freelance de todo el mundo. Las empresas publican misiones de testing para probar webs, apps móviles y software antes de cada lanzamiento o actualización. Tu trabajo es ejecutar casos de prueba definidos o realizar testing exploratorio libre para detectar errores reales. Cuantos más bugs válidos encuentres y mejor los documentes, mayores serán tus ingresos y más misiones de alta prioridad recibirás.',
-      steps: [
-        { title: 'Regístrate y completa el proceso de incorporación', text: 'Accede a test.io y crea tu cuenta como tester freelance. El proceso incluye una formación inicial sobre cómo documentar bugs correctamente y cómo evaluar la severidad de los errores. Dedica tiempo a este módulo: la calidad de tus reportes desde el principio determina la velocidad a la que asciendes en la plataforma.' },
-        { title: 'Configura tus dispositivos de prueba', text: 'Test IO paga más a quienes tienen más dispositivos disponibles: navegadores distintos, sistemas operativos diferentes, móviles Android e iOS, tablets. Indica en tu perfil todos los dispositivos y sistemas operativos que tienes acceso a: cada uno amplía el tipo de misiones que puedes recibir.' },
-        { title: 'Acepta misiones y lee el brief con atención', text: 'Cada misión incluye un brief con el alcance del test, las funciones a probar y los criterios de aceptación. Léelo completo antes de empezar. Muchos testers nuevos fallan porque reportan bugs fuera del alcance o ya conocidos, lo que reduce su puntuación interna.' },
-        { title: 'Documenta cada bug con precisión y detalle', text: 'Un bug mal documentado es un bug no pagado. Cada reporte debe incluir: pasos exactos para reproducirlo, resultado esperado, resultado real, capturas de pantalla o vídeo y nivel de severidad. Cuanto más claro y reproducible sea el reporte, más probabilidades tiene de ser aceptado y pagado.' },
-        { title: 'Realiza también el testing exploratorio', text: 'Además de los casos de prueba definidos, Test IO valora el testing exploratorio: probar el producto de forma libre buscando errores inesperados. Este tipo de testing es el que mejor paga porque requiere experiencia y criterio. Con el tiempo aprendes qué áreas de un producto suelen tener más fallos.' },
-        { title: 'Cobra por bugs aceptados y por tiempo de testing', text: 'Test IO paga de dos formas: por cada bug válido aceptado (entre $5 y $30 según la severidad) y a veces por el tiempo dedicado al test en ciclos de testing más extensos. Los pagos se realizan mensualmente por PayPal o transferencia bancaria.' },
-      ],
-      pros: [
-        'Ingresos potenciales mucho más altos que otras plataformas de testing',
-        'Trabajo real con software de empresas que pagan bien por calidad',
-        'Desarrollas habilidades de QA profesionales que tienen valor en el mercado laboral',
-        'Flexibilidad total: decides cuándo y cuánto trabajas',
-        'Sistema de reputación que da acceso a misiones mejor pagadas con el tiempo',
-      ],
-      cons: [
-        'Requiere un enfoque más metódico y técnico que otras plataformas',
-        'Los reportes mal documentados no se pagan y afectan a tu puntuación',
-        'Las misiones no son constantes: hay ciclos de alta y baja demanda',
-        'La curva de aprendizaje inicial es más pronunciada que en otras plataformas',
-      ],
-      tips: 'La calidad siempre supera a la cantidad en Test IO. Es mejor enviar cinco reportes perfectamente documentados que veinte reportes mediocres. Los testers que ascienden más rápido son los que consiguen una tasa de aceptación alta desde el principio: estudia bien las guías de documentación de bugs, practica con los ciclos de prueba de menor exigencia y especialízate en el tipo de plataforma (web, iOS, Android) donde más cómodo te sientas. Con el tiempo, los testers con buena reputación reciben invitaciones directas a misiones exclusivas.',
-      ctaText: 'Unirse como tester en Test IO',
-    },
-    en: {
-      tagline: 'Find bugs in real software and get paid as a professional freelance tester',
-      intro: 'Test IO is a professional testing platform that connects software companies with freelance testers worldwide. Companies publish testing missions to check websites, mobile apps, and software before each release or update. Your job is to execute defined test cases or conduct free exploratory testing to detect real errors. The more valid bugs you find and the better you document them, the higher your earnings and the more high-priority missions you will receive.',
-      steps: [
-        { title: 'Sign up and complete the onboarding process', text: 'Go to test.io and create your freelance tester account. The process includes initial training on how to document bugs correctly and how to assess error severity. Take your time with this module: the quality of your reports from the start determines how quickly you advance on the platform.' },
-        { title: 'Set up your test devices', text: 'Test IO pays more to testers who have more devices available: different browsers, different operating systems, Android and iOS phones, tablets. List all the devices and operating systems you have access to in your profile — each one expands the types of missions you can receive.' },
-        { title: 'Accept missions and read the brief carefully', text: 'Each mission includes a brief with the test scope, functions to test, and acceptance criteria. Read it in full before starting. Many new testers fail because they report bugs that are out of scope or already known, which lowers their internal score.' },
-        { title: 'Document every bug with precision and detail', text: 'A poorly documented bug is an unpaid bug. Every report must include: exact steps to reproduce it, expected result, actual result, screenshots or video, and severity level. The clearer and more reproducible the report, the more likely it is to be accepted and paid.' },
-        { title: 'Also carry out exploratory testing', text: 'In addition to defined test cases, Test IO values exploratory testing: freely testing the product to find unexpected errors. This type of testing pays the best because it requires experience and judgment. Over time you learn which areas of a product tend to have the most issues.' },
-        { title: 'Get paid for accepted bugs and testing time', text: 'Test IO pays in two ways: for each valid accepted bug (between $5 and $30 depending on severity) and sometimes for time spent testing in more extensive testing cycles. Payments are made monthly via PayPal or bank transfer.' },
-      ],
-      pros: [
-        'Much higher earning potential than other testing platforms',
-        'Real work with software from companies that pay well for quality',
-        'You develop professional QA skills that have real market value',
-        'Complete flexibility: you decide when and how much you work',
-        'Reputation system that gives access to better-paying missions over time',
-      ],
-      cons: [
-        'Requires a more methodical and technical approach than other platforms',
-        'Poorly documented reports are not paid and affect your score',
-        'Missions are not constant: there are cycles of high and low demand',
-        'The initial learning curve is steeper than on other platforms',
-      ],
-      tips: 'Quality always beats quantity on Test IO. Five perfectly documented reports are worth more than twenty mediocre ones. The testers who advance fastest are those who achieve a high acceptance rate from the start: study the bug documentation guides carefully, practise with lower-demand test cycles, and specialise in the type of platform (web, iOS, Android) where you feel most comfortable. Over time, testers with a strong reputation receive direct invitations to exclusive missions.',
-      ctaText: 'Join as a tester on Test IO',
-    },
-  },
-
   ember: {
     es: {
       tagline: 'Gana satoshis de Bitcoin cada día con solo pulsar un botón desde tu móvil',
