@@ -38,7 +38,7 @@ export async function generateMetadata({
     alternates: {
       canonical: pageUrl,
       languages: {
-        'x-default': `${SITE_URL}/es/herramientas`,
+        'x-default': `${SITE_URL}/en/herramientas`,
         es: `${SITE_URL}/es/herramientas`,
         en: `${SITE_URL}/en/herramientas`,
       },

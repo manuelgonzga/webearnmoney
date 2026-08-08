@@ -23,7 +23,7 @@ export async function generateMetadata({
       : 'A practical and honest guide to combining 20+ extra income methods without burning out. Surveys, gaming, freelance, cashback, savings, investing, and more. Where to start based on your profile.',
     alternates: {
       canonical: `${SITE_URL}/${locale}/empezar`,
-      languages: { 'x-default': `${SITE_URL}/es/empezar`, es: `${SITE_URL}/es/empezar`, en: `${SITE_URL}/en/empezar` },
+      languages: { 'x-default': `${SITE_URL}/en/empezar`, es: `${SITE_URL}/es/empezar`, en: `${SITE_URL}/en/empezar` },
     },
   };
 }

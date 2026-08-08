@@ -30,7 +30,7 @@ export async function generateMetadata({
     alternates: {
       canonical: `${SITE_URL}/${locale}/comparativa/${slug}`,
       languages: {
-        'x-default': `${SITE_URL}/es/comparativa/${slug}`,
+        'x-default': `${SITE_URL}/en/comparativa/${slug}`,
         es: `${SITE_URL}/es/comparativa/${slug}`,
         en: `${SITE_URL}/en/comparativa/${slug}`,
       },
