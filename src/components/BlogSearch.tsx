@@ -1,8 +1,8 @@
 'use client';
 
-import { useMemo, useState } from 'react';
+import { useEffect, useMemo, useState } from 'react';
 import { ArticleCard } from './ArticleCard';
-import type { Article } from '@/data/articles';
+import { articleMatches, type Article } from '@/data/articles';
 
 type Props = {
   articles: Article[];
@@ -13,15 +13,19 @@ export function BlogSearch({ articles, locale }: Props) {
   const isEs = locale === 'es';
   const [query, setQuery] = useState('');
 
-  const filtered = useMemo(() => {
-    const q = query.trim().toLowerCase();
-    if (!q) return articles;
-    return articles.filter((a) => {
-      const c = isEs ? a.es : a.en;
-      const haystack = `${c.title} ${c.excerpt} ${c.keywords}`.toLowerCase();
-      return haystack.includes(q);
-    });
-  }, [query, articles, isEs]);
+  // Prefill from ?q= so the app cards can deep-link straight into a filtered
+  // view. Read after mount rather than with useSearchParams so the page stays
+  // statically rendered with every article in the HTML for crawlers.
+  useEffect(() => {
+    const q = new URLSearchParams(window.location.search).get('q');
+    if (q) setQuery(q);
+  }, []);
+
+  // Filters the prop, not the raw catalog, so the newest-first order survives.
+  const filtered = useMemo(
+    () => articles.filter((a) => articleMatches(a, query, locale)),
+    [query, articles, locale]
+  );
 
   return (
     <section>

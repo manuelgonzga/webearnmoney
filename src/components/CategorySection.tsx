@@ -199,11 +199,14 @@ export async function CategorySection({ category, index = 0 }: Props) {
           const orderClass = pickSecond
             ? (index === 1 ? 'order-1' : 'order-2')
             : '';
+          // Deep-link into the blog search prefiltered by the app name. Shown on
+          // every card by design, even for apps with no article yet: the search
+          // simply comes back empty until one is written.
           return (
             <AppCard
               key={app.name}
               {...app}
-              guideHref={`/${locale}/guia/${app.slug}`}
+              guideHref={`/${locale}/blog?q=${encodeURIComponent(app.name)}`}
               recommended={recommended}
               className={orderClass}
             />

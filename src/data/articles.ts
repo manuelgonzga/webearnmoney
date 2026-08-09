@@ -2299,6 +2299,14 @@ export function getArticleBySlug(slug: string): Article | undefined {
   return articles.find((a) => a.slug === slug);
 }
 
+/** Free-text matcher behind the blog search box. */
+export function articleMatches(article: Article, query: string, locale: string): boolean {
+  const q = query.trim().toLowerCase();
+  if (!q) return true;
+  const c = locale === 'es' ? article.es : article.en;
+  return `${c.title} ${c.excerpt} ${c.keywords}`.toLowerCase().includes(q);
+}
+
 export function getArticlesByCategory(category: string): Article[] {
   return articles.filter((a) => a.category === category);
 }
