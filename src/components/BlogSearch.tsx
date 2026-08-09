@@ -12,19 +12,25 @@ type Props = {
 export function BlogSearch({ articles, locale }: Props) {
   const isEs = locale === 'es';
   const [query, setQuery] = useState('');
+  const [appSlug, setAppSlug] = useState<string | undefined>(undefined);
 
-  // Prefill from ?q= so the app cards can deep-link straight into a filtered
-  // view. Read after mount rather than with useSearchParams so the page stays
-  // statically rendered with every article in the HTML for crawlers.
+  // Prefill from ?q= (shown in the box) and ?slug= (not shown, but widens the
+  // match to every article that lists this app in relatedAppSlugs even when
+  // its name isn't repeated in that article's title/excerpt/keywords) so the
+  // app cards can deep-link straight into a filtered view. Read after mount
+  // rather than with useSearchParams so the page stays statically rendered
+  // with every article in the HTML for crawlers.
   useEffect(() => {
-    const q = new URLSearchParams(window.location.search).get('q');
+    const params = new URLSearchParams(window.location.search);
+    const q = params.get('q');
     if (q) setQuery(q);
+    setAppSlug(params.get('slug') ?? undefined);
   }, []);
 
   // Filters the prop, not the raw catalog, so the newest-first order survives.
   const filtered = useMemo(
-    () => articles.filter((a) => articleMatches(a, query, locale)),
-    [query, articles, locale]
+    () => articles.filter((a) => articleMatches(a, query, locale, appSlug)),
+    [query, articles, locale, appSlug]
   );
 
   return (

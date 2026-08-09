@@ -45,7 +45,7 @@ export const articles: Article[] = [
       keywords: 'honeygain, ganar dinero con internet, ancho de banda pasivo, honeygain opiniones, honeygain cuánto se gana, tutorial honeygain, ingresos pasivos',
       excerpt: 'Te explico cuánto se gana realmente con Honeygain, cómo funciona su panel paso a paso y los trucos para llegar al mínimo de retiro mucho antes.',
       relatedArticleSlugs: ['attapoll-como-funciona-y-cuanto-paga', '5-errores-que-impiden-ganar-dinero-online', 'gemsloot-opiniones-cofres-y-pagos', 'pawns-app-opiniones-y-cuanto-se-gana'],
-      relatedAppSlugs: ['honeygain', 'pawnsapp'],
+      relatedAppSlugs: ['honeygain'],
       sections: [
         {
           id: 'que-es-honeygain',
@@ -91,7 +91,7 @@ export const articles: Article[] = [
       keywords: 'honeygain, earn money with internet, passive bandwidth, honeygain review, honeygain how much earn, honeygain tutorial, passive income',
       excerpt: 'A clear breakdown of how much Honeygain actually pays, how the dashboard works step by step, and the tricks to reach the withdrawal minimum much faster.',
       relatedArticleSlugs: ['attapoll-como-funciona-y-cuanto-paga', '5-errores-que-impiden-ganar-dinero-online', 'gemsloot-opiniones-cofres-y-pagos', 'pawns-app-opiniones-y-cuanto-se-gana'],
-      relatedAppSlugs: ['honeygain', 'pawnsapp'],
+      relatedAppSlugs: ['honeygain'],
       sections: [
         {
           id: 'what-is-honeygain',
@@ -145,7 +145,7 @@ export const articles: Article[] = [
       keywords: 'attapoll, attapoll opiniones, attapoll paga, encuestas remuneradas, ganar dinero con encuestas, attapoll cuánto se gana, cobrar attapoll paypal, apps de encuestas',
       excerpt: 'Te cuento la verdad sobre AttaPoll: cómo funciona, cuánto paga por encuesta, cómo evitar que te descalifiquen y los trucos para cobrar por PayPal lo antes posible.',
       relatedArticleSlugs: ['honeygain-tutorial-cuanto-se-gana', '5-errores-que-impiden-ganar-dinero-online', 'ganar-dinero-solo-con-el-movil', 'clickworker-opiniones-vale-la-pena', 'por-que-bloquean-tu-cuenta-al-retirar', 'prolific-opiniones-y-trucos', 'que-hacen-con-tus-datos-encuestas', 'top-5-plataformas-de-encuestas'],
-      relatedAppSlugs: ['attapoll', 'swagbucks'],
+      relatedAppSlugs: ['attapoll'],
       sections: [
         {
           id: 'que-es-attapoll',
@@ -219,7 +219,7 @@ export const articles: Article[] = [
       keywords: 'attapoll, attapoll review, does attapoll pay, paid surveys, earn money with surveys, attapoll how much you earn, cash out attapoll paypal, survey apps',
       excerpt: 'The truth about AttaPoll: how it works, how much it pays per survey, how to avoid getting disqualified, and the tricks to cash out via PayPal as soon as possible.',
       relatedArticleSlugs: ['honeygain-tutorial-cuanto-se-gana', '5-errores-que-impiden-ganar-dinero-online', 'ganar-dinero-solo-con-el-movil', 'clickworker-opiniones-vale-la-pena', 'por-que-bloquean-tu-cuenta-al-retirar', 'prolific-opiniones-y-trucos', 'que-hacen-con-tus-datos-encuestas', 'top-5-plataformas-de-encuestas'],
-      relatedAppSlugs: ['attapoll', 'swagbucks'],
+      relatedAppSlugs: ['attapoll'],
       sections: [
         {
           id: 'what-is-attapoll',
@@ -300,8 +300,8 @@ export const articles: Article[] = [
       metaDescription: 'Los 5 errores más comunes al buscar ingresos extra por internet: expectativas irreales, influencers, IA, no diversificar y pagar por trabajar. Aprende a evitarlos.',
       keywords: 'ganar dinero por internet, microtrabajos online, errores ganar dinero online, ingresos extra internet, encuestas remuneradas, estafas ingresos online, ganar dinero desde casa',
       excerpt: 'Los cinco errores que cometen casi todos los principiantes al intentar ganar dinero por internet, y que les hacen tirar la toalla antes de cobrar su primer euro.',
-      relatedArticleSlugs: ['attapoll-como-funciona-y-cuanto-paga', 'honeygain-tutorial-cuanto-se-gana', 'gemsloot-opiniones-cofres-y-pagos', 'ganar-dinero-solo-con-el-movil', 'clickworker-opiniones-vale-la-pena', 'por-que-bloquean-tu-cuenta-al-retirar', 'sms-profit-opiniones-y-peligros', 'mejores-herramientas-ia-crear-shorts', 'ganar-dinero-con-elevenlabs'],
-      relatedAppSlugs: ['attapoll', 'honeygain'],
+      relatedArticleSlugs: ['attapoll-como-funciona-y-cuanto-paga', 'honeygain-tutorial-cuanto-se-gana', 'gemsloot-opiniones-cofres-y-pagos', 'ganar-dinero-solo-con-el-movil', 'clickworker-opiniones-vale-la-pena', 'por-que-bloquean-tu-cuenta-al-retirar', 'sms-profit-opiniones-y-peligros', 'mejores-herramientas-ia-crear-shorts', 'ganar-dinero-con-elevenlabs', 'mejores-webs-trabajo-remoto'],
+      relatedAppSlugs: [],
       sections: [
         {
           id: 'introduccion',
@@ -346,8 +346,8 @@ export const articles: Article[] = [
       metaDescription: 'The 5 most common mistakes when looking for extra income online: unrealistic expectations, influencers, AI, not diversifying, and paying to work. Learn to avoid them.',
       keywords: 'earn money online, online microtasks, mistakes earning money online, extra income internet, paid surveys, online income scams, make money from home',
       excerpt: 'The five mistakes almost every beginner makes when trying to earn money online, the ones that make them quit before cashing out their first dollar.',
-      relatedArticleSlugs: ['attapoll-como-funciona-y-cuanto-paga', 'honeygain-tutorial-cuanto-se-gana', 'gemsloot-opiniones-cofres-y-pagos', 'ganar-dinero-solo-con-el-movil', 'clickworker-opiniones-vale-la-pena', 'por-que-bloquean-tu-cuenta-al-retirar', 'sms-profit-opiniones-y-peligros', 'mejores-herramientas-ia-crear-shorts', 'ganar-dinero-con-elevenlabs'],
-      relatedAppSlugs: ['attapoll', 'honeygain'],
+      relatedArticleSlugs: ['attapoll-como-funciona-y-cuanto-paga', 'honeygain-tutorial-cuanto-se-gana', 'gemsloot-opiniones-cofres-y-pagos', 'ganar-dinero-solo-con-el-movil', 'clickworker-opiniones-vale-la-pena', 'por-que-bloquean-tu-cuenta-al-retirar', 'sms-profit-opiniones-y-peligros', 'mejores-herramientas-ia-crear-shorts', 'ganar-dinero-con-elevenlabs', 'mejores-webs-trabajo-remoto'],
+      relatedAppSlugs: [],
       sections: [
         {
           id: 'introduction',
@@ -401,7 +401,7 @@ export const articles: Article[] = [
       keywords: 'gemsloot, gemsloot opiniones, gemsloot paga, plataforma gpt, ganar dinero jugando, gemsloot cofre bienvenida, cobrar gemsloot paypal, gemsloot truco',
       excerpt: 'Analizo Gemsloot a fondo: cómo funciona, el cofre de bienvenida de hasta $250, cómo se cobra por PayPal o cripto y la función oculta para ganar dinero gratis cada 4 horas.',
       relatedArticleSlugs: ['5-errores-que-impiden-ganar-dinero-online', 'honeygain-tutorial-cuanto-se-gana', 'ganar-dinero-solo-con-el-movil'],
-      relatedAppSlugs: ['gemsloot', 'freecash'],
+      relatedAppSlugs: ['gemsloot'],
       sections: [
         {
           id: 'que-es-gemsloot',
@@ -477,7 +477,7 @@ export const articles: Article[] = [
       keywords: 'gemsloot, gemsloot review, does gemsloot pay, gpt platform, earn money playing games, gemsloot welcome case, cash out gemsloot paypal, gemsloot trick',
       excerpt: 'An in-depth look at Gemsloot: how it works, the welcome case worth up to $250, how to cash out via PayPal or crypto, and the hidden feature to earn free money every 4 hours.',
       relatedArticleSlugs: ['5-errores-que-impiden-ganar-dinero-online', 'honeygain-tutorial-cuanto-se-gana', 'ganar-dinero-solo-con-el-movil'],
-      relatedAppSlugs: ['gemsloot', 'freecash'],
+      relatedAppSlugs: ['gemsloot'],
       sections: [
         {
           id: 'what-is-gemsloot',
@@ -661,7 +661,7 @@ export const articles: Article[] = [
       keywords: 'clickworker, clickworker opiniones, clickworker paga, uhrs, microtareas online, ganar dinero con microtareas, clickworker cuánto se gana, clickworker paypal',
       excerpt: 'Mi experiencia real con Clickworker: quién puede registrarse, qué tareas hay, cuánto se gana de verdad, cómo desbloquear UHRS y cómo se cobra.',
       relatedArticleSlugs: ['ganar-dinero-solo-con-el-movil', '5-errores-que-impiden-ganar-dinero-online', 'attapoll-como-funciona-y-cuanto-paga', 'mejores-plataformas-entrenar-ia', 'usertesting-como-aprobar-el-examen'],
-      relatedAppSlugs: ['clickworker', 'sproutgigs'],
+      relatedAppSlugs: ['clickworker'],
       sections: [
         {
           id: 'que-es-clickworker',
@@ -714,7 +714,7 @@ export const articles: Article[] = [
       keywords: 'clickworker, clickworker review, does clickworker pay, uhrs, online microtasks, earn money with microtasks, clickworker how much you earn, clickworker paypal',
       excerpt: 'My real experience with Clickworker: who can sign up, what tasks are available, how much you really earn, how to unlock UHRS, and how you get paid.',
       relatedArticleSlugs: ['ganar-dinero-solo-con-el-movil', '5-errores-que-impiden-ganar-dinero-online', 'attapoll-como-funciona-y-cuanto-paga', 'mejores-plataformas-entrenar-ia', 'usertesting-como-aprobar-el-examen'],
-      relatedAppSlugs: ['clickworker', 'sproutgigs'],
+      relatedAppSlugs: ['clickworker'],
       sections: [
         {
           id: 'what-is-clickworker',
@@ -774,8 +774,8 @@ export const articles: Article[] = [
       metaDescription: 'Por qué las plataformas de encuestas bloquean cuentas justo al retirar, qué son los falsos positivos y las 6 reglas para blindar tu perfil y no perder tus ganancias.',
       keywords: 'baneo páginas de encuestas, cuenta bloqueada encuestas, bloqueo cuenta al retirar, falsos positivos vpn, evitar baneo plataformas, recuperar cuenta suspendida, encuestas remuneradas seguridad',
       excerpt: 'Por qué las plataformas bloquean cuentas justo al solicitar el pago, cuándo es culpa tuya y cuándo es un falso positivo, y las 6 reglas para blindar tu perfil.',
-      relatedArticleSlugs: ['5-errores-que-impiden-ganar-dinero-online', 'attapoll-como-funciona-y-cuanto-paga', 'ganar-dinero-solo-con-el-movil', 'sms-profit-opiniones-y-peligros', 'prolific-opiniones-y-trucos', 'que-hacen-con-tus-datos-encuestas'],
-      relatedAppSlugs: ['attapoll', 'clickworker'],
+      relatedArticleSlugs: ['5-errores-que-impiden-ganar-dinero-online', 'attapoll-como-funciona-y-cuanto-paga', 'ganar-dinero-solo-con-el-movil', 'sms-profit-opiniones-y-peligros', 'prolific-opiniones-y-trucos', 'que-hacen-con-tus-datos-encuestas', 'mejores-webs-trabajo-remoto'],
+      relatedAppSlugs: [],
       sections: [
         {
           id: 'el-patron-que-se-repite',
@@ -846,8 +846,8 @@ export const articles: Article[] = [
       metaDescription: 'Why survey platforms block accounts right at withdrawal, what false positives are, and the 6 rules to protect your profile so you do not lose your earnings.',
       keywords: 'survey site ban, account blocked surveys, account banned at withdrawal, vpn false positives, avoid platform ban, recover suspended account, paid surveys security',
       excerpt: 'Why platforms block accounts right when you request payment, when it is your fault and when it is a false positive, and the 6 rules to protect your profile.',
-      relatedArticleSlugs: ['5-errores-que-impiden-ganar-dinero-online', 'attapoll-como-funciona-y-cuanto-paga', 'ganar-dinero-solo-con-el-movil', 'sms-profit-opiniones-y-peligros', 'prolific-opiniones-y-trucos', 'que-hacen-con-tus-datos-encuestas'],
-      relatedAppSlugs: ['attapoll', 'clickworker'],
+      relatedArticleSlugs: ['5-errores-que-impiden-ganar-dinero-online', 'attapoll-como-funciona-y-cuanto-paga', 'ganar-dinero-solo-con-el-movil', 'sms-profit-opiniones-y-peligros', 'prolific-opiniones-y-trucos', 'que-hacen-con-tus-datos-encuestas', 'mejores-webs-trabajo-remoto'],
+      relatedAppSlugs: [],
       sections: [
         {
           id: 'the-recurring-pattern',
@@ -927,7 +927,7 @@ export const articles: Article[] = [
       keywords: 'sms profit, sms profit opiniones, sms profit paga, sms profit es segura, ganar dinero recibiendo sms, apk peligroso, apps falsas para ganar dinero, permisos sms riesgo',
       excerpt: 'La verdad sobre SMS Profit: cuánto paga de verdad, cuánto tardarías en cobrar y por qué los permisos de SMS y el APK fuera de Google Play son un riesgo serio.',
       relatedArticleSlugs: ['por-que-bloquean-tu-cuenta-al-retirar', '5-errores-que-impiden-ganar-dinero-online', 'ganar-dinero-solo-con-el-movil'],
-      relatedAppSlugs: ['attapoll', 'honeygain'],
+      relatedAppSlugs: [],
       sections: [
         {
           id: 'que-promete-sms-profit',
@@ -973,7 +973,7 @@ export const articles: Article[] = [
       keywords: 'sms profit, sms profit review, does sms profit pay, is sms profit safe, earn money receiving sms, dangerous apk, fake money making apps, sms permissions risk',
       excerpt: 'The truth about SMS Profit: how much it really pays, how long you would wait to cash out, and why the SMS permissions and the APK outside Google Play are a serious risk.',
       relatedArticleSlugs: ['por-que-bloquean-tu-cuenta-al-retirar', '5-errores-que-impiden-ganar-dinero-online', 'ganar-dinero-solo-con-el-movil'],
-      relatedAppSlugs: ['attapoll', 'honeygain'],
+      relatedAppSlugs: [],
       sections: [
         {
           id: 'what-sms-profit-promises',
@@ -1243,7 +1243,7 @@ export const articles: Article[] = [
       keywords: 'crear shorts con ia, herramientas ia para shorts, capcut opusclip fliki, editar shorts sin saber editar, crear videos con ia, contenido faceless, shorts youtube tiktok instagram, mejores apps para shorts',
       excerpt: 'Las tres herramientas de IA que de verdad merecen la pena para crear shorts en 2026: una para editar, otra para reciclar vídeos largos y otra para crear desde cero sin grabar nada.',
       relatedArticleSlugs: ['ganar-dinero-solo-con-el-movil', '5-errores-que-impiden-ganar-dinero-online', 'prolific-opiniones-y-trucos'],
-      relatedAppSlugs: ['fiverr', 'upwork'],
+      relatedAppSlugs: [],
       sections: [
         {
           id: 'crear-shorts-en-2026',
@@ -1302,7 +1302,7 @@ export const articles: Article[] = [
       keywords: 'create shorts with ai, ai tools for shorts, capcut opusclip fliki, edit shorts without editing skills, create videos with ai, faceless content, shorts youtube tiktok instagram, best apps for shorts',
       excerpt: 'The three AI tools that are genuinely worth it for creating shorts in 2026: one for editing, one for repurposing long videos, and one for creating from scratch without recording anything.',
       relatedArticleSlugs: ['ganar-dinero-solo-con-el-movil', '5-errores-que-impiden-ganar-dinero-online', 'prolific-opiniones-y-trucos'],
-      relatedAppSlugs: ['fiverr', 'upwork'],
+      relatedAppSlugs: [],
       sections: [
         {
           id: 'creating-shorts-in-2026',
@@ -1369,7 +1369,7 @@ export const articles: Article[] = [
       keywords: 'qué hacen con tus datos encuestas, encuestas remuneradas seguras, venden mis datos encuestas, estafas encuestas online, rgpd encuestas, por qué me descalifican encuestas, paypal email encuestas',
       excerpt: 'La verdad sobre qué hacen con tus datos al responder encuestas, por qué te descalifican, cómo detectar las estafas y el error de PayPal que hace perder pagos ya ganados.',
       relatedArticleSlugs: ['por-que-bloquean-tu-cuenta-al-retirar', 'attapoll-como-funciona-y-cuanto-paga', 'prolific-opiniones-y-trucos', 'top-5-plataformas-de-encuestas'],
-      relatedAppSlugs: ['attapoll', 'prolific'],
+      relatedAppSlugs: [],
       sections: [
         {
           id: 'introduccion',
@@ -1450,7 +1450,7 @@ export const articles: Article[] = [
       keywords: 'what they do with your survey data, are paid surveys safe, do surveys sell my data, online survey scams, gdpr surveys, why am i disqualified from surveys, paypal email surveys',
       excerpt: 'The truth about what they do with your data when you answer surveys, why you get disqualified, how to spot scams, and the PayPal mistake that loses payments you already earned.',
       relatedArticleSlugs: ['por-que-bloquean-tu-cuenta-al-retirar', 'attapoll-como-funciona-y-cuanto-paga', 'prolific-opiniones-y-trucos', 'top-5-plataformas-de-encuestas'],
-      relatedAppSlugs: ['attapoll', 'prolific'],
+      relatedAppSlugs: [],
       sections: [
         {
           id: 'introduction',
@@ -1681,7 +1681,7 @@ export const articles: Article[] = [
       keywords: 'mejores páginas de encuestas pagadas, encuestas que pagan de verdad, mejores apps de encuestas 2026, prolific attapoll swagbucks pawns ipsos, cuánto pagan las encuestas, encuestas remuneradas paypal',
       excerpt: 'Mi top 5 de plataformas de encuestas ordenado por una sola cosa: cuánto vale tu tiempo en cada una. De la más fiable a la que mejor paga por hora.',
       relatedArticleSlugs: ['prolific-opiniones-y-trucos', 'attapoll-como-funciona-y-cuanto-paga', 'que-hacen-con-tus-datos-encuestas', 'pawns-app-opiniones-y-cuanto-se-gana'],
-      relatedAppSlugs: ['prolific', 'attapoll'],
+      relatedAppSlugs: ['prolific', 'attapoll', 'pawns-app', 'swagbucks'],
       sections: [
         {
           id: 'ordenadas-por-tu-tiempo',
@@ -1757,7 +1757,7 @@ export const articles: Article[] = [
       keywords: 'best paid survey sites, surveys that actually pay, best survey apps 2026, prolific attapoll swagbucks pawns ipsos, how much surveys pay, paid surveys paypal',
       excerpt: 'My top 5 survey platforms ranked by one thing only: how much your time is worth on each. From the most reliable to the best-paying per hour.',
       relatedArticleSlugs: ['prolific-opiniones-y-trucos', 'attapoll-como-funciona-y-cuanto-paga', 'que-hacen-con-tus-datos-encuestas', 'pawns-app-opiniones-y-cuanto-se-gana'],
-      relatedAppSlugs: ['prolific', 'attapoll'],
+      relatedAppSlugs: ['prolific', 'attapoll', 'pawns-app', 'swagbucks'],
       sections: [
         {
           id: 'ranked-by-your-time',
@@ -1975,7 +1975,7 @@ export const articles: Article[] = [
       keywords: 'ganar dinero con elevenlabs, elevenlabs español, vender tu voz con ia, voice marketplace elevenlabs, doblaje con inteligencia artificial, canales faceless monetización, audiolibros con ia, locuciones con ia',
       excerpt: 'Las cuatro formas reales de ganar dinero con ElevenLabs, con su letra pequeña: locuciones para clientes, doblaje, canales sin rostro y audiolibros, y alquilar tu propia voz.',
       relatedArticleSlugs: ['mejores-herramientas-ia-crear-shorts', 'ganar-dinero-solo-con-el-movil', '5-errores-que-impiden-ganar-dinero-online'],
-      relatedAppSlugs: ['fiverr', 'upwork'],
+      relatedAppSlugs: ['fiverr'],
       sections: [
         {
           id: 'que-es-elevenlabs',
@@ -2048,7 +2048,7 @@ export const articles: Article[] = [
       keywords: 'make money with elevenlabs, elevenlabs review, sell your voice ai, elevenlabs voice marketplace, ai dubbing, faceless channel monetization, ai audiobooks, ai voiceovers',
       excerpt: 'The four real ways to make money with ElevenLabs, with the fine print: client voiceovers, dubbing, faceless channels and audiobooks, and renting out your own voice.',
       relatedArticleSlugs: ['mejores-herramientas-ia-crear-shorts', 'ganar-dinero-solo-con-el-movil', '5-errores-que-impiden-ganar-dinero-online'],
-      relatedAppSlugs: ['fiverr', 'upwork'],
+      relatedAppSlugs: ['fiverr'],
       sections: [
         {
           id: 'what-is-elevenlabs',
@@ -2129,7 +2129,7 @@ export const articles: Article[] = [
       keywords: 'usertesting, usertesting opiniones, usertesting español, usertesting examen, cómo aprobar usertesting, ganar dinero probando apps, pruebas de usabilidad remuneradas, usertesting cuánto se gana, usertesting paypal',
       excerpt: 'Cómo aprobar el examen de entrada de UserTesting, cómo funciona el sistema de estrellas y cuánto se gana de verdad probando webs y aplicaciones.',
       relatedArticleSlugs: ['clickworker-opiniones-vale-la-pena', 'prolific-opiniones-y-trucos', 'por-que-bloquean-tu-cuenta-al-retirar'],
-      relatedAppSlugs: ['usertesting', 'serpclix'],
+      relatedAppSlugs: ['usertesting'],
       sections: [
         {
           id: 'que-es-usertesting',
@@ -2214,7 +2214,7 @@ export const articles: Article[] = [
       keywords: 'usertesting, usertesting review, usertesting practice test, how to pass usertesting, get paid to test apps, paid usability testing, usertesting how much you earn, usertesting paypal',
       excerpt: 'How to pass the UserTesting entry exam, how the star rating system works, and how much you really earn testing websites and apps.',
       relatedArticleSlugs: ['clickworker-opiniones-vale-la-pena', 'prolific-opiniones-y-trucos', 'por-que-bloquean-tu-cuenta-al-retirar'],
-      relatedAppSlugs: ['usertesting', 'serpclix'],
+      relatedAppSlugs: ['usertesting'],
       sections: [
         {
           id: 'what-is-usertesting',
@@ -2293,17 +2293,257 @@ export const articles: Article[] = [
       ],
     },
   },
+  {
+    slug: 'mejores-webs-trabajo-remoto',
+    category: 'guias',
+    publishedAt: '2026-08-09',
+    updatedAt: '2026-08-09',
+    readingTimeMinutes: 10,
+    youtubeId: 'eemXcVwHm5k',
+    es: {
+      title: 'TOP 5 mejores páginas para encontrar TRABAJO REMOTO en 2026',
+      metaTitle: 'Trabajo remoto 2026: las mejores webs y cómo conseguir entrevista',
+      metaDescription: 'Las 5 mejores páginas para encontrar trabajo remoto de verdad en 2026, ordenadas por probabilidad real de conseguir entrevista siendo hispanohablante, más la estrategia para que te respondan.',
+      keywords: 'mejores páginas trabajo remoto, trabajo remoto hispanohablantes, torre.ai, we work remotely, buscar trabajo remoto 2026, trabajo remoto worldwide, work from anywhere, empleo remoto internacional',
+      excerpt: 'Las cinco mejores webs para encontrar trabajo remoto de verdad, ordenadas por probabilidad real de conseguir entrevista siendo hispanohablante, más la estrategia de búsqueda que hace que te respondan.',
+      relatedArticleSlugs: ['5-errores-que-impiden-ganar-dinero-online', 'por-que-bloquean-tu-cuenta-al-retirar', 'ganar-dinero-solo-con-el-movil'],
+      relatedAppSlugs: ['upwork'],
+      sections: [
+        {
+          id: 'introduccion',
+          heading: 'El trabajo remoto es la única forma de cobrar viviendo donde quieras',
+          content: 'El trabajo remoto es hoy la única forma real de cobrar viviendo donde tú quieras. Pero hay un problema: la mayoría de la gente busca en los sitios equivocados, manda cien currículums a ofertas que nunca fueron remotas de verdad, y acaba pensando que esto no funciona.\n\nAquí tienes los cinco mejores sitios para encontrar trabajo remoto de verdad, ordenados del cinco al uno. El número uno probablemente no lo conoces, porque casi nadie en español habla de él, y es precisamente el que mejor funciona si eres hispanohablante buscando trabajo internacional. Al final tienes además la estrategia de búsqueda que hace que te respondan, que es tan importante como saber dónde buscar.',
+        },
+        {
+          id: 'el-criterio',
+          heading: 'El criterio de este top',
+          content: 'He ordenado estos cinco sitios por una única pregunta: ¿cuál tiene más probabilidades reales de conseguirte una entrevista siendo hispanohablante? Y ojo, porque no es lo mismo que "cuál tiene más ofertas". Hay webs enormes llenísimas de ofertas que en la práctica no te van a contratar, porque piden residencia en Estados Unidos o porque compites contra tres mil personas por el mismo puesto.\n\nLo que importa no es el volumen de ofertas: es cuántas de esas ofertas puedes conseguir tú.',
+        },
+        {
+          id: 'puesto-5-linkedin',
+          heading: 'Puesto 5 — LinkedIn: úsalo bien y cambia todo',
+          content: 'Sé que estarás pensando "menuda novedad". Pero no está aquí por ser obvio, está aquí porque casi todo el mundo lo usa mal, y usarlo bien cambia por completo los resultados.',
+          subsections: [
+            {
+              heading: 'Los tres errores que te dejan fuera',
+              content: 'El primer error es buscar solo la palabra "remoto" en el filtro. Mucha oferta internacional está publicada en inglés, así que si solo buscas en español te estás perdiendo la mitad del mercado. Busca sobre todo "remote worldwide" o "work from anywhere", que son las palabras exactas que usan las empresas que contratan sin importar el país.\n\nEl segundo error es tener el perfil sin señalizar. Si quieres trabajo remoto, tiene que decirlo tu titular. Pon literalmente la palabra "Remote" o "Trabajo remoto" en el titular del perfil, y destaca cualquier experiencia previa trabajando a distancia, aunque fueran proyectos freelance. Los reclutadores filtran por esas palabras.\n\nEl tercer error es aplicar y esperar. En LinkedIn la diferencia la marca escribir al reclutador o al responsable directo. Un mensaje corto, de tres líneas, diciendo quién eres y qué puedes aportar, te pone por delante de doscientos currículums que nadie va a abrir.',
+            },
+          ],
+        },
+        {
+          id: 'puesto-4-upwork',
+          heading: 'Puesto 4 — Upwork: el primer ingreso más rápido',
+          content: 'Lo pongo aquí por una razón muy concreta: es el sitio donde alguien sin experiencia previa en remoto puede conseguir su primer ingreso más rápido.\n\nUpwork no es una bolsa de empleo tradicional: es un mercado de proyectos. Las empresas publican trabajos concretos, desde diseñar un logo hasta desarrollar una web o llevar unas redes sociales, y tú te postulas con una propuesta. Cobras por proyecto o por horas, y la plataforma gestiona el pago, así que no te la juegas a que un cliente desconocido te pague o no.\n\nLa parte honesta: la competencia es brutal y los primeros trabajos son los más difíciles de conseguir, porque no tienes valoraciones todavía.',
+          subsections: [
+            {
+              heading: 'El truco para romper la barrera de entrada',
+              content: 'Postúlate a pocos proyectos pero escribiendo propuestas personalizadas de verdad, mencionando algo concreto del proyecto del cliente para demostrar que te lo has leído. Y al principio, acepta trabajos pequeños aunque paguen poco, solo para conseguir las primeras valoraciones.\n\nEn cuanto tienes cinco o seis reseñas buenas, el juego cambia por completo y puedes subir tarifas. Puedes ver el acceso a Upwork en nuestra categoría de <a href="/es/trabajo-freelance" class="text-emerald-600 dark:text-emerald-400 font-semibold hover:underline">trabajo freelance</a>.',
+            },
+          ],
+        },
+        {
+          id: 'puesto-3-reddit',
+          heading: 'Puesto 3 — Reddit: hablas directamente con quien contrata',
+          content: 'La primera sorpresa del top, y no es ninguna broma: tiene una ventaja que ninguna bolsa de empleo tradicional puede darte.\n\nEn Reddit, las ofertas las publican muchas veces directamente el fundador de la empresa o el responsable que va a contratar. No hay sistema automático de selección filtrando currículums, no hay formulario de cinco páginas y no hay departamento de recursos humanos por medio. Escribes a la persona y esa persona te lee.',
+          subsections: [
+            {
+              heading: 'Los subreddits que tienes que conocer',
+              content: 'El principal es <strong>r/RemoteJobs</strong>, con más de medio millón de miembros y ofertas de todos los sectores. Luego está <strong>r/forhire</strong>, donde se publican trabajos y donde también puedes ofrecerte tú. <strong>r/WorkOnline</strong>, centrado en trabajo por internet. Y <strong>r/digitalnomad</strong>, más orientado a comunidad y consejos, pero también salen oportunidades.\n\nEl truco de búsqueda que usa la gente que consigue trabajos ahí: en vez de navegar sin rumbo, busca por la etiqueta "Hiring" y ordena los resultados por los más nuevos, porque en Reddit una oferta de hace una semana ya está muerta.',
+            },
+            {
+              heading: 'El aviso obligatorio: cómo detectar estafas',
+              content: 'Reddit es tierra de nadie y hay estafas mezcladas con ofertas legítimas. Antes de contestar a nadie, pincha en el nombre de quien publica y mira su historial. Una persona legítima tiene una cuenta con meses o años de actividad, con comentarios en comunidades de su sector. Si la cuenta se creó ayer y solo tiene esa publicación, huye. Y desconfía de las ofertas que no dicen el nombre de la empresa ni tienen web.\n\nCuando contestes a una oferta, di quién eres, un resultado concreto que hayas conseguido antes, y un enlace a tu portfolio. Nada de párrafos enormes.',
+            },
+          ],
+        },
+        {
+          id: 'puesto-2-weworkremotely',
+          heading: 'Puesto 2 — We Work Remotely: el referente del sector',
+          content: 'Es el sitio de trabajo remoto más grande del mundo y el referente del sector. Si solo vas a visitar una bolsa de empleo remoto en tu vida, es esta.\n\nSu gran virtud es que aquí no hay empresas diciendo "remoto, pero ven tres días a la oficina". Todo lo que se publica es remoto de verdad. Y las empresas que publican aquí ya tienen cultura de trabajo remoto global, lo que significa que no te van a mirar raro por estar en otro país ni en otra zona horaria.\n\nLas categorías cubren programación, diseño, marketing, atención al cliente, ventas, gestión de producto y un largo etcétera, así que no es solo para perfiles técnicos, aunque los técnicos suelen tener más oferta.',
+          subsections: [
+            {
+              heading: 'La pega: cientos de candidaturas por oferta',
+              content: 'Al ser el sitio más conocido, cada oferta recibe cientos de candidaturas. Así que aquí más que en ningún sitio, aplica rápido: una oferta publicada hace una semana ya tiene doscientos candidatos por delante de ti.\n\nSuscríbete a su boletín de correo para recibir las ofertas nuevas el mismo día, y aplica a las que te interesen en las primeras veinticuatro horas.\n\nHay varias hermanas de We Work Remotely que funcionan igual: Remote OK, Remotive, Himalayas, FlexJobs, JustRemote, Working Nomads, entre otras.',
+            },
+          ],
+        },
+        {
+          id: 'puesto-1-torre',
+          heading: 'Puesto 1 — Torre.ai: hecha para hispanohablantes',
+          content: 'El número uno de esta lista es Torre.ai, y está por encima de los demás por un motivo muy claro.\n\nTorre.ai está construida desde el principio pensando en conectar talento latinoamericano e hispanohablante con empresas internacionales. No es una web estadounidense donde tú eres el candidato raro de fuera: aquí eres exactamente el perfil que buscan.\n\nAhora mismo tienen más de 6.000 ofertas remotas abiertas de más de 1.300 empresas, y tienen secciones específicas para trabajo remoto en Latinoamérica, incluida una dedicada a puestos de inteligencia artificial, que es donde más se está contratando ahora mismo.',
+          subsections: [
+            {
+              heading: 'Cómo funciona: te empareja en vez de que apliques a ciegas',
+              content: 'En lugar de que mandes currículums a ciegas a una lista infinita de ofertas, creas un perfil detallado con tus habilidades, tus valores y lo que buscas, y la plataforma te empareja con las oportunidades que encajan.\n\nLa parte honesta: al ser una plataforma menos masiva que LinkedIn, el volumen de ofertas es menor en términos absolutos. Pero como decíamos al principio, lo que importa no es el volumen sino cuántas de esas ofertas puedes conseguir tú, y aquí la proporción juega muchísimo más a tu favor.',
+            },
+          ],
+        },
+        {
+          id: 'estrategia-de-busqueda',
+          heading: 'La estrategia que hace que te respondan',
+          content: 'Puedes conocer los cinco mejores sitios del mundo y no conseguir nada si aplicas mal. Estos cinco puntos valen para las cinco plataformas.',
+          subsections: [
+            {
+              heading: '1. Distingue "remoto" de "remoto desde cualquier lugar"',
+              content: 'Muchísimas ofertas dicen remoto pero luego exigen residir en un país o zona horaria concreta. Busca expresiones como "worldwide", "work from anywhere" o "remote global", y lee siempre la letra pequeña de la oferta antes de invertir media hora en una candidatura que te van a descartar por ubicación.',
+            },
+            {
+              heading: '2. Aplica el mismo día',
+              content: 'En trabajo remoto la velocidad lo es casi todo. Una oferta con una semana de publicación ya tiene cientos de candidatos. Suscríbete a los boletines de estas plataformas para enterarte el primer día.',
+            },
+            {
+              heading: '3. Personaliza siempre',
+              content: 'Mandar el mismo currículum a cincuenta sitios no funciona, y además muchas empresas usan sistemas automáticos que filtran por palabras clave. Coge las palabras exactas de la oferta y úsalas en tu currículum y en tu carta.',
+            },
+            {
+              heading: '4. Lleva un registro de tus candidaturas',
+              content: 'Una hoja de cálculo con todas tus candidaturas, la fecha y el estado. Suena aburridísimo, pero es lo que te permite hacer seguimiento.',
+            },
+            {
+              heading: '5. Cuidado con las estafas',
+              content: 'En trabajo remoto abundan. Ninguna empresa legítima te va a pedir dinero por adelantado para "formación", ni por un kit de inicio, ni por tramitar tu contrato. Si te piden pagar para trabajar, es estafa, siempre, sin excepción. Es el mismo patrón que explico en <a href="/es/blog/por-que-bloquean-tu-cuenta-al-retirar" class="text-emerald-600 dark:text-emerald-400 font-semibold hover:underline">por qué bloquean tu cuenta al retirar</a>.',
+            },
+          ],
+        },
+        {
+          id: 'conclusion',
+          heading: 'Conclusión: dónde buscar y cómo aplicar',
+          content: 'Si empiezas hoy: revisa Torre.ai y We Work Remotely para las ofertas serias, usa Reddit para llegar directamente a quien contrata, prueba Upwork si necesitas tu primer ingreso ya, y arregla tu perfil de LinkedIn para que el resto de tu búsqueda funcione mejor. Con eso cubres todo el espectro.\n\nSi además del empleo remoto tradicional te interesan otras formas de generar ingresos por internet, tienes todas las plataformas que probamos y verificamos en el <a href="/es" class="text-emerald-600 dark:text-emerald-400 font-semibold hover:underline">directorio completo</a>, cada una con su análisis.',
+        },
+      ],
+    },
+    en: {
+      title: 'TOP 5 best websites to find REMOTE WORK in 2026',
+      metaTitle: 'Remote work 2026: the best websites and how to land an interview',
+      metaDescription: 'The 5 best websites to find real remote work in 2026, ranked by real odds of landing an interview as a non-US candidate, plus the search strategy that gets you replies.',
+      keywords: 'best remote work websites, remote jobs worldwide, torre.ai, we work remotely, find remote job 2026, remote work worldwide, work from anywhere, international remote employment',
+      excerpt: 'The five best websites to find real remote work, ranked by real odds of landing an interview, plus the search strategy that actually gets you replies.',
+      relatedArticleSlugs: ['5-errores-que-impiden-ganar-dinero-online', 'por-que-bloquean-tu-cuenta-al-retirar', 'ganar-dinero-solo-con-el-movil'],
+      relatedAppSlugs: ['upwork'],
+      sections: [
+        {
+          id: 'introduction',
+          heading: 'Remote work is the only real way to get paid living wherever you want',
+          content: 'Remote work is today the only real way to get paid while living wherever you want. But there is a problem: most people search in the wrong places, send a hundred résumés to listings that were never truly remote, and end up thinking this does not work.\n\nHere are the five best sites to find genuinely remote work, ranked from five to one. Number one you probably do not know, because almost nobody talks about it, and it is precisely the one that works best if you are a non-US candidate looking for international work. At the end you also get the search strategy that actually gets you replies, which matters just as much as knowing where to look.',
+        },
+        {
+          id: 'the-criteria',
+          heading: 'The criteria behind this ranking',
+          content: 'I ranked these five sites by a single question: which one has the best real odds of landing you an interview as a candidate outside the US? And that is not the same as "which has the most listings". There are huge sites packed with listings that in practice will not hire you, because they require US residency or because you are competing against three thousand other people for the same role.\n\nWhat matters is not the volume of listings: it is how many of them you can actually get.',
+        },
+        {
+          id: 'number-5-linkedin',
+          heading: 'Number 5 — LinkedIn: use it right and everything changes',
+          content: 'I know you are thinking "what a surprise". But it is not here for being obvious, it is here because almost everyone uses it wrong, and using it right completely changes the results.',
+          subsections: [
+            {
+              heading: 'The three mistakes that leave you out',
+              content: 'The first mistake is only searching the word "remote" in the filter. A lot of international listings are posted in English, so if you only search in Spanish you are missing half the market. Search especially for "remote worldwide" or "work from anywhere", the exact phrases used by companies that hire regardless of country.\n\nThe second mistake is having an unmarked profile. If you want remote work, your headline has to say so. Put the word "Remote" literally in your profile headline, and highlight any previous remote experience, even freelance projects. Recruiters filter by those words.\n\nThe third mistake is applying and waiting. On LinkedIn, what makes the difference is messaging the recruiter or the hiring manager directly. A short, three-line message saying who you are and what you can bring puts you ahead of two hundred résumés nobody is going to open.',
+            },
+          ],
+        },
+        {
+          id: 'number-4-upwork',
+          heading: 'Number 4 — Upwork: the fastest first income',
+          content: 'I put this here for a very specific reason: it is the site where someone with no prior remote experience can get their first income the fastest.\n\nUpwork is not a traditional job board: it is a marketplace of projects. Companies post specific jobs, from designing a logo to building a website or running social media, and you apply with a proposal. You get paid per project or by the hour, and the platform handles the payment, so you are not gambling on whether an unknown client will pay you.\n\nThe honest part: competition is brutal and the first jobs are the hardest to land, because you have no reviews yet.',
+          subsections: [
+            {
+              heading: 'The trick to breaking the entry barrier',
+              content: 'Apply to few projects but write genuinely personalized proposals, mentioning something specific about the client project to prove you actually read it. And at the start, accept small jobs even if they pay little, just to get your first reviews.\n\nOnce you have five or six good reviews, the game changes completely and you can raise your rates. You can find access to Upwork in our <a href="/en/freelance-work" class="text-emerald-600 dark:text-emerald-400 font-semibold hover:underline">freelance work</a> category.',
+            },
+          ],
+        },
+        {
+          id: 'number-3-reddit',
+          heading: 'Number 3 — Reddit: you talk directly to whoever is hiring',
+          content: 'The first surprise on this list, and it is no joke: it has an advantage no traditional job board can give you.\n\nOn Reddit, listings are often posted directly by the company founder or the person who will do the hiring. There is no automated screening system filtering résumés, no five-page form, and no HR department in between. You write to the person and that person reads you.',
+          subsections: [
+            {
+              heading: 'The subreddits you need to know',
+              content: 'The main one is <strong>r/RemoteJobs</strong>, with more than half a million members and listings across every sector. Then there is <strong>r/forhire</strong>, where jobs are posted and where you can also offer your services. <strong>r/WorkOnline</strong>, focused on online work. And <strong>r/digitalnomad</strong>, more community and advice oriented, but opportunities show up there too.\n\nThe search trick used by people who actually land jobs there: instead of browsing aimlessly, search by the "Hiring" flair and sort results by newest, because on Reddit a listing from a week ago is already dead.',
+            },
+            {
+              heading: 'The mandatory warning: how to spot scams',
+              content: 'Reddit is a wild west and there are scams mixed in with legitimate listings. Before replying to anyone, click on the poster name and check their history. A legitimate person has an account with months or years of activity, with comments in communities related to their field. If the account was created yesterday and only has that one post, walk away. And be suspicious of listings that do not name the company or have no website.\n\nWhen you reply to a listing, say who you are, one concrete result you have achieved before, and a link to your portfolio. No huge paragraphs.',
+            },
+          ],
+        },
+        {
+          id: 'number-2-weworkremotely',
+          heading: 'Number 2 — We Work Remotely: the reference of the sector',
+          content: 'It is the largest remote work site in the world and the reference of the sector. If you are only going to visit one remote job board in your life, this is it.\n\nIts great strength is that here there are no companies saying "remote, but come to the office three days a week". Everything posted is genuinely remote. And the companies that post here already have a global remote work culture, which means they will not look at you strangely for being in a different country or time zone.\n\nThe categories cover programming, design, marketing, customer support, sales, product management, and a long list of others, so it is not only for technical profiles, although technical ones tend to have more listings.',
+          subsections: [
+            {
+              heading: 'The catch: hundreds of applicants per listing',
+              content: 'Being the best-known site, every listing gets hundreds of applications. So here more than anywhere, apply fast: a listing posted a week ago already has two hundred candidates ahead of you.\n\nSubscribe to their email newsletter to get new listings the same day, and apply to the ones you like within the first twenty-four hours.\n\nThere are several siblings of We Work Remotely that work the same way: Remote OK, Remotive, Himalayas, FlexJobs, JustRemote, Working Nomads, among others.',
+            },
+          ],
+        },
+        {
+          id: 'number-1-torre',
+          heading: 'Number 1 — Torre.ai: built for Spanish speakers',
+          content: 'Number one on this list is Torre.ai, and it is above the rest for a very clear reason.\n\nTorre.ai was built from the ground up to connect Latin American and Spanish-speaking talent with international companies. It is not a US site where you are the odd candidate from abroad: here you are exactly the profile they are looking for.\n\nRight now they have more than 6,000 open remote listings from more than 1,300 companies, and they have sections specifically for remote work in Latin America, including one dedicated to artificial intelligence roles, which is where the most hiring is happening right now.',
+          subsections: [
+            {
+              heading: 'How it works: it matches you instead of blind applications',
+              content: 'Instead of sending résumés blindly down an endless list of listings, you build a detailed profile with your skills, your values, and what you are looking for, and the platform matches you with opportunities that fit.\n\nThe honest part: being a less massive platform than LinkedIn, the volume of listings is lower in absolute terms. But as mentioned at the start, what matters is not the volume but how many of those listings you can actually get, and here the odds work much more in your favour.',
+            },
+          ],
+        },
+        {
+          id: 'the-strategy',
+          heading: 'The strategy that gets you replies',
+          content: 'You can know the five best sites in the world and get nowhere if you apply badly. These five points apply across all five platforms.',
+          subsections: [
+            {
+              heading: '1. Tell "remote" apart from "remote from anywhere"',
+              content: 'Countless listings say remote but then require residing in a specific country or time zone. Search for phrases like "worldwide", "work from anywhere", or "remote global", and always read the fine print of the listing before spending half an hour on an application that will get rejected over location.',
+            },
+            {
+              heading: '2. Apply the same day',
+              content: 'In remote work, speed is almost everything. A listing posted a week ago already has hundreds of applicants. Subscribe to these platforms newsletters to find out the same day.',
+            },
+            {
+              heading: '3. Always personalize',
+              content: 'Sending the same résumé to fifty places does not work, and many companies use automated systems that filter by keywords. Take the exact words from the listing and use them in your résumé and cover letter.',
+            },
+            {
+              heading: '4. Track your applications',
+              content: 'A spreadsheet with every application, the date, and the status. It sounds tedious, but it is what lets you follow up.',
+            },
+            {
+              heading: '5. Watch out for scams',
+              content: 'They are common in remote work. No legitimate company will ask you for money upfront for "training", for a starter kit, or to process your contract. If they ask you to pay to work, it is a scam, always, no exceptions. It is the same pattern I explain in <a href="/en/blog/por-que-bloquean-tu-cuenta-al-retirar" class="text-emerald-600 dark:text-emerald-400 font-semibold hover:underline">why platforms block your account at withdrawal</a>.',
+            },
+          ],
+        },
+        {
+          id: 'conclusion',
+          heading: 'Conclusion: where to look and how to apply',
+          content: 'If you start today: check Torre.ai and We Work Remotely for the serious listings, use Reddit to reach whoever is hiring directly, try Upwork if you need your first income now, and fix your LinkedIn profile so the rest of your search works better. That covers the whole spectrum.\n\nIf besides traditional remote employment you are interested in other ways to generate income online, you have every platform we test and verify in the <a href="/en" class="text-emerald-600 dark:text-emerald-400 font-semibold hover:underline">complete directory</a>, each with its own analysis.',
+        },
+      ],
+    },
+  },
 ];
 
 export function getArticleBySlug(slug: string): Article | undefined {
   return articles.find((a) => a.slug === slug);
 }
 
-/** Free-text matcher behind the blog search box. */
-export function articleMatches(article: Article, query: string, locale: string): boolean {
+/**
+ * Matcher behind the blog search box. `appSlug`, when given, is checked
+ * against the article's curated `relatedAppSlugs` first — that catches every
+ * article that genuinely discusses the app even when its exact name isn't
+ * repeated in the free-text fields (e.g. a listicle whose keywords only name
+ * the top picks). Free-text search over title + excerpt + keywords is the
+ * fallback, and the only path used for what a visitor types by hand.
+ */
+export function articleMatches(article: Article, query: string, locale: string, appSlug?: string): boolean {
+  const c = locale === 'es' ? article.es : article.en;
+  if (appSlug && c.relatedAppSlugs.includes(appSlug)) return true;
   const q = query.trim().toLowerCase();
   if (!q) return true;
-  const c = locale === 'es' ? article.es : article.en;
   return `${c.title} ${c.excerpt} ${c.keywords}`.toLowerCase().includes(q);
 }
 
