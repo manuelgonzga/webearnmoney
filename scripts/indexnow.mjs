@@ -12,7 +12,7 @@
  * cambia la clave hay que renombrar ese archivo y actualizar INDEXNOW_KEY.
  */
 
-const INDEXNOW_KEY = '8c1414b08372949ecef4b824ffa6cd88';
+const INDEXNOW_KEY = '27c4f502283e43b29f9f7d95e58d3b36';
 const SITE_URL = process.env.NEXT_PUBLIC_SITE_URL ?? 'https://extraearnings.co';
 const ENDPOINT = 'https://api.indexnow.org/indexnow';
 
