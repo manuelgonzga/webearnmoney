@@ -8,6 +8,7 @@ import { ReferralNudge } from '@/components/ReferralNudge';
 import { QuizModal } from '@/components/QuizModal';
 import { SparkleEffect } from '@/components/SparkleEffect';
 import { ScrollIllustrations } from '@/components/ScrollIllustrations';
+import { HeroOrb } from '@/components/HeroOrb';
 import { routing } from '@/i18n/routing';
 import '@/app/globals.css';
 
@@ -77,13 +78,17 @@ gtag('config', 'G-ZET0QTRY44');`,
         <script id="cookieyes" type="text/javascript" src="https://cdn-cookieyes.com/client_data/24ea447f7a2493f805292af0a9787f5b/script.js" />
       </head>
       <body className={`${inter.variable} font-sans bg-white dark:bg-gray-950 antialiased relative`}>
-        <ThemeProvider attribute="class" defaultTheme="system" enableSystem disableTransitionOnChange>
+        <ThemeProvider attribute="class" defaultTheme="dark" enableSystem disableTransitionOnChange>
           <NextIntlClientProvider messages={messages}>
-            {/* Ambient background blobs — only visible in desktop margins */}
+            {/* Ambient background — AI-generated loop as a soft color wash, plus a
+                faint dot grid and grain on top, site-wide (fixed = follows scroll). */}
             <div className="pointer-events-none fixed inset-0 -z-10 overflow-hidden">
-              <div className="animate-blob absolute -top-32 -left-32 w-[480px] h-[480px] rounded-full bg-emerald-300/20 dark:bg-emerald-500/10 blur-3xl" />
-              <div className="animate-blob animation-delay-2000 absolute top-1/3 -right-40 w-[420px] h-[420px] rounded-full bg-teal-300/15 dark:bg-teal-500/8 blur-3xl" />
-              <div className="animate-blob animation-delay-4000 absolute -bottom-40 left-1/4 w-[500px] h-[500px] rounded-full bg-emerald-200/20 dark:bg-emerald-600/8 blur-3xl" />
+              <HeroOrb className="absolute top-0 left-1/2 -translate-x-1/2 w-[130vw] max-w-[1400px] aspect-video blur-3xl opacity-60 dark:opacity-50" />
+              <div
+                className="absolute inset-0 bg-dot-grid opacity-40 dark:opacity-20
+                  [mask-image:radial-gradient(ellipse_80%_60%_at_50%_0%,black,transparent)]"
+              />
+              <div className="absolute inset-0 bg-grain opacity-[0.35] dark:opacity-25 mix-blend-overlay" />
             </div>
             <ScrollIllustrations />
             <Navbar />

@@ -52,19 +52,6 @@ export async function Hero() {
 
   return (
     <section className="relative min-h-[92vh] flex items-center px-4 pt-20 pb-36 overflow-hidden">
-      {/* ── Animated gradient blobs — masked so they dissolve before the section edge ── */}
-      <div
-        className="absolute inset-0 -z-10 overflow-hidden
-          [mask-image:linear-gradient(to_bottom,black_70%,transparent_98%)]"
-        aria-hidden="true"
-      >
-        <div className="absolute top-1/4 left-1/4 w-80 h-80 bg-emerald-300 dark:bg-emerald-700 rounded-full opacity-20 dark:opacity-10 blur-3xl animate-blob" />
-        <div className="absolute top-1/3 right-1/4 w-96 h-96 bg-teal-300 dark:bg-teal-700 rounded-full opacity-15 dark:opacity-10 blur-3xl animate-blob animation-delay-2000" />
-        <div className="absolute bottom-1/4 left-1/3 w-72 h-72 bg-cyan-200 dark:bg-cyan-800 rounded-full opacity-20 dark:opacity-10 blur-3xl animate-blob animation-delay-4000" />
-        {/* Grain on top of the gradients so they read as designed, not generated */}
-        <div className="absolute inset-0 bg-grain opacity-[0.35] dark:opacity-25 mix-blend-overlay" />
-      </div>
-
       {/* ── Two-column grid ── */}
       <div className="relative z-10 max-w-6xl mx-auto w-full grid lg:grid-cols-2 gap-12 lg:gap-20 items-center">
 
