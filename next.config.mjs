@@ -96,9 +96,9 @@ const nextConfig = {
   },
   images: {
     remotePatterns: [
-      // logo.clearbit.com se retiró: Clearbit cerró su Logo API y el host dejó
-      // de resolver en DNS. Los iconos salen ahora de los favicons de Google.
-      { protocol: 'https', hostname: 'www.google.com', pathname: '/s2/favicons**' },
+      // Los favicons de Google ya no se piden directo desde el cliente (ver
+      // /api/icon y src/lib/appIcon.ts) — pasan por nuestro propio origen, así
+      // que no hace falta declarar google.com aquí.
       { protocol: 'https', hostname: 'images.unsplash.com' },
       { protocol: 'https', hostname: 'img.youtube.com' },
     ],
