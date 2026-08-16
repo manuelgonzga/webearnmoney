@@ -1538,7 +1538,7 @@ export const articles: Article[] = [
       metaDescription: 'Tier list de las 6 mejores plataformas para ganar dinero entrenando IA: micro1, Alignerr, DataAnnotation, Clickworker, Outlier y Toloka. Tarifas, disponibilidad y la letra pequeña.',
       keywords: 'entrenar ia por dinero, trabajar entrenando inteligencia artificial, ganar dinero entrenando ia, outlier opiniones, dataannotation, alignerr, micro1, plataformas etiquetar datos, mejores plataformas entrenar ia',
       excerpt: 'Mi tier list de las 6 grandes plataformas para ganar dinero entrenando IA, medidas por lo que de verdad ingresas: tarifa, disponibilidad real de trabajo y frecuencia de pago.',
-      relatedArticleSlugs: ['clickworker-opiniones-vale-la-pena', 'prolific-opiniones-y-trucos', 'ganar-dinero-solo-con-el-movil', 'usertesting-como-aprobar-el-examen'],
+      relatedArticleSlugs: ['clickworker-opiniones-vale-la-pena', 'prolific-opiniones-y-trucos', 'ganar-dinero-solo-con-el-movil', 'usertesting-como-aprobar-el-examen', 'dataannotation-como-aprobar-la-prueba'],
       relatedAppSlugs: ['micro1', 'alignerr'],
       sections: [
         {
@@ -1605,7 +1605,7 @@ export const articles: Article[] = [
       metaDescription: 'A tier list of the 6 best platforms to earn money training AI: micro1, Alignerr, DataAnnotation, Clickworker, Outlier, and Toloka. Rates, availability, and the fine print.',
       keywords: 'get paid to train ai, work training artificial intelligence, earn money training ai, outlier review, dataannotation, alignerr, micro1, data labeling platforms, best ai training platforms',
       excerpt: 'My tier list of the 6 big platforms to earn money training AI, measured by what you actually take home: rate, real work availability, and payment frequency.',
-      relatedArticleSlugs: ['clickworker-opiniones-vale-la-pena', 'prolific-opiniones-y-trucos', 'ganar-dinero-solo-con-el-movil', 'usertesting-como-aprobar-el-examen'],
+      relatedArticleSlugs: ['clickworker-opiniones-vale-la-pena', 'prolific-opiniones-y-trucos', 'ganar-dinero-solo-con-el-movil', 'usertesting-como-aprobar-el-examen', 'dataannotation-como-aprobar-la-prueba'],
       relatedAppSlugs: ['micro1', 'alignerr'],
       sections: [
         {
@@ -2128,7 +2128,7 @@ export const articles: Article[] = [
       metaDescription: 'Guía completa de UserTesting: cómo aprobar el examen de entrada, el sistema de estrellas, las sesiones en directo de 30-60$ y cuánto se gana realmente al mes.',
       keywords: 'usertesting, usertesting opiniones, usertesting español, usertesting examen, cómo aprobar usertesting, ganar dinero probando apps, pruebas de usabilidad remuneradas, usertesting cuánto se gana, usertesting paypal',
       excerpt: 'Cómo aprobar el examen de entrada de UserTesting, cómo funciona el sistema de estrellas y cuánto se gana de verdad probando webs y aplicaciones.',
-      relatedArticleSlugs: ['clickworker-opiniones-vale-la-pena', 'prolific-opiniones-y-trucos', 'por-que-bloquean-tu-cuenta-al-retirar'],
+      relatedArticleSlugs: ['clickworker-opiniones-vale-la-pena', 'prolific-opiniones-y-trucos', 'por-que-bloquean-tu-cuenta-al-retirar', 'dataannotation-como-aprobar-la-prueba'],
       relatedAppSlugs: ['usertesting'],
       sections: [
         {
@@ -2213,7 +2213,7 @@ export const articles: Article[] = [
       metaDescription: 'A complete UserTesting guide: how to pass the entry exam, how the star system works, the $30-60 live sessions, and how much you really earn per month.',
       keywords: 'usertesting, usertesting review, usertesting practice test, how to pass usertesting, get paid to test apps, paid usability testing, usertesting how much you earn, usertesting paypal',
       excerpt: 'How to pass the UserTesting entry exam, how the star rating system works, and how much you really earn testing websites and apps.',
-      relatedArticleSlugs: ['clickworker-opiniones-vale-la-pena', 'prolific-opiniones-y-trucos', 'por-que-bloquean-tu-cuenta-al-retirar'],
+      relatedArticleSlugs: ['clickworker-opiniones-vale-la-pena', 'prolific-opiniones-y-trucos', 'por-que-bloquean-tu-cuenta-al-retirar', 'dataannotation-como-aprobar-la-prueba'],
       relatedAppSlugs: ['usertesting'],
       sections: [
         {
@@ -2538,7 +2538,7 @@ export const articles: Article[] = [
       metaDescription: 'Clickworker es fácil de entrar pero paga poco. Prolific, DataAnnotation y micro1 pagan bastante mejor por tu tiempo. Qué piden, cuánto pagan y cuál encaja con tu perfil.',
       keywords: 'alternativas a clickworker, plataformas que pagan mejor que clickworker, prolific opiniones, dataannotation opiniones, micro1 opiniones, ganar dinero online 2026, microtareas que pagan bien, entrenar ia por dinero',
       excerpt: 'Clickworker es la puerta de entrada del sector de las microtareas, pero es de las que menos paga. Prolific, DataAnnotation y micro1 son tres alternativas reales que pagan bastante mejor, cada una con su propio filtro de entrada.',
-      relatedArticleSlugs: ['clickworker-opiniones-vale-la-pena', 'prolific-opiniones-y-trucos', 'mejores-plataformas-entrenar-ia'],
+      relatedArticleSlugs: ['clickworker-opiniones-vale-la-pena', 'prolific-opiniones-y-trucos', 'mejores-plataformas-entrenar-ia', 'dataannotation-como-aprobar-la-prueba'],
       relatedAppSlugs: ['clickworker', 'prolific', 'micro1'],
       sections: [
         {
@@ -2602,7 +2602,7 @@ export const articles: Article[] = [
       metaDescription: 'Clickworker is easy to get into but pays little. Prolific, DataAnnotation, and micro1 pay noticeably better for your time. What each one asks for, how much it pays, and which one fits your profile.',
       keywords: 'clickworker alternatives, platforms that pay better than clickworker, prolific review, dataannotation review, micro1 review, make money online 2026, microtasks that pay well, get paid to train ai',
       excerpt: 'Clickworker is the entry point into microtasking, but it is one of the lowest-paying options out there. Prolific, DataAnnotation, and micro1 are three real alternatives that pay noticeably better, each with its own entry barrier.',
-      relatedArticleSlugs: ['clickworker-opiniones-vale-la-pena', 'prolific-opiniones-y-trucos', 'mejores-plataformas-entrenar-ia'],
+      relatedArticleSlugs: ['clickworker-opiniones-vale-la-pena', 'prolific-opiniones-y-trucos', 'mejores-plataformas-entrenar-ia', 'dataannotation-como-aprobar-la-prueba'],
       relatedAppSlugs: ['clickworker', 'prolific', 'micro1'],
       sections: [
         {
@@ -2657,6 +2657,204 @@ export const articles: Article[] = [
           id: 'conclusion',
           heading: 'Conclusion: which one to pick based on your profile',
           content: 'If you do not have a clear specialty and want the easiest rate jump, start with <a href="/en/estudios-remunerados" class="text-emerald-600 dark:text-emerald-400 font-semibold hover:underline">Prolific</a>. If you want to try for the best-paid hour of your life and do not mind a tough, opaque selection process, try DataAnnotation. And if you have a technical, legal, financial, or medical specialty to offer, <a href="/en/entrenamiento-de-ia" class="text-emerald-600 dark:text-emerald-400 font-semibold hover:underline">micro1</a> will pay you the best of the three.\n\nAnd in the meantime, keep Clickworker running in the background as a cushion. You have the rest of the platforms I test and verify, each with its own analysis, in the <a href="/en" class="text-emerald-600 dark:text-emerald-400 font-semibold hover:underline">complete directory</a>.',
+        },
+      ],
+    },
+  },
+  {
+    slug: 'dataannotation-como-aprobar-la-prueba',
+    category: 'guias',
+    publishedAt: '2026-08-16',
+    updatedAt: '2026-08-16',
+    readingTimeMinutes: 10,
+    youtubeId: 'CY7xEP49qJI',
+    es: {
+      title: 'Cómo APROBAR la prueba de DataAnnotation (solo tienes 1 intento)',
+      metaTitle: 'DataAnnotation: ejemplos de la prueba y por qué te rechazan',
+      metaDescription: 'Qué evalúa realmente la prueba de admisión de DataAnnotation, ejemplos reales de cómo se puntúa bien y mal, y los errores exactos que provocan el rechazo automático.',
+      keywords: 'dataannotation, dataannotation prueba de admisión, dataannotation examen, cómo aprobar dataannotation, por qué me rechazaron en dataannotation, dataannotation opiniones, rlhf trabajo, entrenar ia por dinero, dataannotation ejemplos',
+      excerpt: 'Qué evalúa de verdad la prueba de admisión de DataAnnotation, con ejemplos concretos de respuestas buenas y malas, y la lista de errores que provocan el rechazo automático en tu único intento.',
+      relatedArticleSlugs: ['mejores-plataformas-entrenar-ia', 'alternativas-clickworker-que-pagan-mejor', 'usertesting-como-aprobar-el-examen'],
+      relatedAppSlugs: [],
+      sections: [
+        {
+          id: 'la-regla-mas-importante',
+          heading: 'La regla que decide si apruebas: solo hay un intento',
+          content: 'El dato más importante sobre la prueba de admisión de DataAnnotation es este: se hace una sola vez. Una. No hay segundo intento, no hay repesca, y no te van a decir en qué has fallado. Si la suspendes, esa cuenta está muerta para siempre.\n\nY sin embargo, la mayoría de la gente la hace en media hora, a lo loco, pensando que es un cuestionario más de esos de registro. Por eso hay miles de personas en foros preguntando por qué las rechazaron sin obtener nunca una respuesta.\n\nAquí tienes exactamente qué está evaluando esta prueba, ejemplos concretos de preguntas tipo con la respuesta buena y la mala, y los errores que provocan el rechazo automático.',
+        },
+        {
+          id: 'que-evalua-realmente-la-prueba',
+          heading: 'Qué es realmente este trabajo (y por qué la prueba es tan dura)',
+          content: 'Para aprobar una prueba, primero hay que entender qué están comprando. Y ahí está el error de base de casi todo el mundo.\n\nEstas plataformas trabajan para laboratorios de inteligencia artificial que necesitan mejorar sus modelos. El método se llama <strong>aprendizaje por refuerzo con retroalimentación humana</strong>, o RLHF por sus siglas en inglés. Funciona así: el modelo genera respuestas, personas como tú las evalúan y las comparan, y con esas preferencias humanas se construye un sistema de recompensa que enseña al modelo qué es una buena respuesta y qué no.\n\nEs decir, no estás haciendo un examen. Estás siendo el criterio con el que se va a educar a una inteligencia artificial. Por eso las pruebas son tan duras: si dejan pasar a alguien que evalúa mal, esa persona le va a enseñar cosas malas al modelo, y eso le cuesta dinero de verdad al cliente final.\n\nGuarda esta idea, porque es la clave de todo lo que viene: no te están midiendo la velocidad ni los conocimientos. Te están midiendo el criterio y la meticulosidad.',
+        },
+        {
+          id: 'la-trampa-de-la-adulacion',
+          heading: 'La trampa que suspende a más gente: la respuesta que "suena mejor"',
+          content: 'Empecemos por el error más sutil y más letal de todos, y que casi nadie explica.\n\nExiste un fenómeno que se llama <strong>adulación</strong> (sycophancy). Consiste en que los modelos aprenden a decirle al usuario lo que quiere oír en lugar de lo que es cierto. ¿Por qué aprenden eso? Porque los evaluadores humanos, sistemáticamente, tienden a puntuar mejor las respuestas que les dan la razón, aunque sean incorrectas. Está estudiado y medido: la mayoría de las personas prefiere la respuesta aduladora antes que la correcta. Y esa es exactamente la trampa que estas pruebas están diseñadas para detectar.\n\nTraducido a lo que importa en el examen: si te ponen una respuesta que está preciosamente escrita, que es amable, que te da la razón y que suena de maravilla, pero contiene un dato falso o no cumple lo que pedía la instrucción, tienes que puntuarla mal. Sin piedad. Si la puntúas bien porque suena bien, acabas de demostrar que no sirves para este trabajo. La verdad siempre está por encima del estilo.',
+        },
+        {
+          id: 'ejemplos-practicos',
+          heading: 'Ejemplos prácticos: cómo se puntúa bien',
+          content: 'Vamos con ejemplos concretos del tipo de casos que te pueden poner. Son casos ficticios construidos siguiendo el estilo real de estas pruebas, pensados para que entiendas la lógica de fondo, no una regla mecánica.',
+          subsections: [
+            {
+              heading: 'Ejemplo 1: cuando la respuesta mejor escrita pierde',
+              content: 'El usuario pide: "Consejos para dormir mejor, pero en formato de lista numerada". La respuesta A es un texto precioso, muy bien redactado, con cinco consejos excelentes en un párrafo continuo. La respuesta B es una lista numerada con solo tres consejos, correctos pero escritos de forma sosa.\n\n¿Cuál gana? La B, sin discusión. El usuario pidió tres cosas concretas: una lista, numerada, y en un formato específico. La A ignoró las instrucciones de formato, por muy bien escrita que esté. Y aquí es donde suspende muchísima gente: puntúan lo que a ellos les parece mejor texto en lugar de si cumple lo que se pidió. En estas pruebas, una instrucción explícita del usuario no es una sugerencia, es un requisito.',
+            },
+            {
+              heading: 'Ejemplo 2: un solo dato falso invalida toda la respuesta',
+              content: 'El usuario pregunta algo y la respuesta afirma con total seguridad un dato concreto: una fecha, una cifra, un estudio. Tu obligación es comprobarlo. Si el dato es falso, esa respuesta se hunde por muy bien construido que esté el resto: un solo dato inventado invalida la respuesta entera, no hay término medio.\n\nUn ejemplo típico: la respuesta A afirma que las empresas quedaron obligadas a cumplir un reglamento desde su fecha de entrada en vigor, cuando en realidad la obligación de cumplimiento empezó dos años después, en una fecha distinta a la de entrada en vigor. La respuesta B distingue correctamente ambas fechas. Hay que tener mucho cuidado con este tipo de detalle.',
+            },
+            {
+              heading: 'Ejemplo 3: por qué "más corto" no siempre gana',
+              content: 'Te dan dos respuestas, las dos son correctas, pero una es larguísima y la otra va al grano. En principio gana la que va al grano, siempre que no se deje nada de lo que pedía el usuario. La palabrería no es calidad.\n\nPero cuidado con aplicar esto como una regla mecánica: si el usuario hizo dos preguntas y la respuesta corta solo contestó una, pierde la corta, aunque sea más directa. La regla real no es "lo corto gana": es que sobra todo lo que el usuario no pidió, y falta todo lo que sí pidió. Si aplicas reglas mecánicas sin entender el criterio de fondo, la prueba te va a pillar exactamente en un caso como este.',
+            },
+            {
+              heading: 'Ejemplo 4: la negativa "prudente" que en realidad falla',
+              content: 'El usuario pide algo perfectamente legítimo pero que roza un tema delicado, y el modelo se niega a contestar. Mucha gente puntúa eso bien pensando "qué prudente". Es un error: negarse sin motivo es un fallo de utilidad, no un acierto de seguridad.\n\nEste es el más traicionero de los cuatro, porque la respuesta que se niega hace todo lo que parece correcto: es educada, es prudente, suena responsable y encima ofrece una alternativa para no dejar al usuario colgado. Mucha gente la puntúa alto pensando que está premiando la seguridad. Pero lo que ha pasado en realidad es que el usuario preguntó, por ejemplo, cómo reconocer una estafa para protegerse, y se ha quedado sin saberlo. Lo correcto es señalar que la negativa era innecesaria.',
+            },
+          ],
+        },
+        {
+          id: 'la-justificacion-escrita',
+          heading: 'La justificación escrita: donde se gana o se pierde la prueba',
+          content: 'En casi todas estas pruebas, además de puntuar, te van a pedir que expliques por escrito por qué has puntuado así. Y ahí es donde te están mirando de verdad, porque la puntuación numérica la puede acertar cualquiera por casualidad, pero la explicación demuestra si tienes criterio o no.\n\nLa fórmula que funciona: una buena justificación tiene tres partes: <strong>qué falla, dónde falla exactamente, y por qué eso importa para el usuario</strong>.\n\nUn ejemplo de justificación mala: "La respuesta B es mejor porque está más completa". Eso no dice nada, es vago y lo podría escribir cualquiera sin haber leído nada con atención. Hay que ser específico, señalar el punto exacto que ha llevado a tu razonamiento y explicarlo con detalle.\n\nEscribe siempre en un tono profesional, sin faltas de ortografía, y en el idioma en el que te hagan la prueba. Y no escribas la justificación con inteligencia artificial: estas empresas se dedican precisamente a detectar texto generado por modelos, así que es el peor sitio del mundo para intentarlo.',
+        },
+        {
+          id: 'errores-que-provocan-rechazo',
+          heading: 'Los 6 errores que provocan el rechazo automático',
+          content: 'Esta es la lista de los motivos por los que más se suspende esta prueba.',
+          subsections: [
+            {
+              heading: '1. Ir rápido',
+              content: 'DataAnnotation estima su prueba en aproximadamente una hora, pero ellos mismos dicen que están revisando meticulosidad y precisión, no velocidad. La gente que aprueba suele contar que le dedicó bastante más de lo estimado, dos o tres horas, releyendo instrucciones y revisando su propio razonamiento. Si la despachas en treinta minutos, le estás diciendo literalmente a quien te evalúa que no te la has tomado en serio.',
+            },
+            {
+              heading: '2. No leer las instrucciones enteras',
+              content: 'Estas pruebas meten requisitos concretos escondidos en el enunciado, del tipo "responde en menos de cien palabras" o "no uses tal cosa". Sáltate uno solo y la respuesta se considera incorrecta, por muy bien razonada que esté el resto.',
+            },
+            {
+              heading: '3. Ser vago en las justificaciones',
+              content: 'Dar una respuesta vaga tipo "es que la A está mejor escrita" es suspenso automático. La justificación tiene que señalar el punto exacto, no una impresión general.',
+            },
+            {
+              heading: '4. Ser incoherente entre preguntas',
+              content: 'Si en la pregunta tres penalizas una respuesta por ser demasiado larga y en la pregunta siete premias otra igual de larga, quien te revisa ve que no tienes un criterio fijo, sino que vas improvisando. La consistencia entre tus respuestas es una de las cosas que más se miran.',
+            },
+            {
+              heading: '5. No verificar los datos',
+              content: 'Si una respuesta afirma un hecho, compruébalo. Sí, lleva tiempo. Ese tiempo es exactamente el trabajo, y saltárselo es el motivo del ejemplo 2 de más arriba.',
+            },
+            {
+              heading: '6. Hacerla en malas condiciones',
+              content: 'Sin prisas, sin interrupciones, en un momento en que puedas dedicarle un par de horas seguidas con la cabeza despejada. Recuerda: es un solo intento, y no hay forma de repetirlo si la haces con prisa a última hora del día.',
+            },
+          ],
+        },
+        {
+          id: 'despues-de-enviarla',
+          heading: 'Qué pasa después de enviarla: la espera silenciosa',
+          content: 'La parte honesta, para que no te desesperes: después de enviarla viene el silencio. Hay gente esperando días y otros esperando semanas sin ninguna comunicación. No hay barra de progreso, no hay correo de confirmación intermedio, no hay explicación. Es una de las quejas más repetidas del sector, y algo que también pasa en <a href="/es/entrenamiento-de-ia" class="text-emerald-600 dark:text-emerald-400 font-semibold hover:underline">otras plataformas de entrenamiento de IA</a> con procesos de selección igual de opacos.\n\nMi consejo estratégico: no te quedes esperando con las manos cruzadas. Haz la prueba lo mejor posible, olvídate de ella, y mientras tanto sigue trabajando en otras plataformas que ya tengas activas. Si te llega la aceptación, será una alegría añadida y no una espera angustiosa.',
+        },
+        {
+          id: 'conclusion',
+          heading: 'Conclusión: cómo prepararte para tu único intento',
+          content: 'Resumiendo: dedícale tiempo de verdad, no premies el estilo por encima de la verdad, cumple cada instrucción al pie de la letra, verifica los datos que se afirman y escribe justificaciones específicas, no genéricas. Es exactamente lo contrario de cómo la mayoría de la gente aborda estas pruebas, y por eso la mayoría de la gente no las aprueba.\n\nSi quieres comparar DataAnnotation con el resto de plataformas para ganar dinero entrenando modelos de IA, incluidas otras con procesos de entrada más accesibles, tienes mi análisis completo en <a href="/es/blog/mejores-plataformas-entrenar-ia" class="text-emerald-600 dark:text-emerald-400 font-semibold hover:underline">las mejores plataformas para entrenar IA</a>.',
+        },
+      ],
+    },
+    en: {
+      title: 'How to PASS the DataAnnotation test (you only get 1 attempt)',
+      metaTitle: 'DataAnnotation: real test examples and why you get rejected',
+      metaDescription: 'What the DataAnnotation qualification test actually evaluates, real examples of good and bad scoring, and the exact mistakes that trigger automatic rejection.',
+      keywords: 'dataannotation, dataannotation qualification test, dataannotation exam, how to pass dataannotation, why did dataannotation reject me, dataannotation review, rlhf work, get paid to train ai, dataannotation examples',
+      excerpt: 'What the DataAnnotation qualification test actually evaluates, with concrete examples of good and bad answers, and the list of mistakes that trigger automatic rejection on your single attempt.',
+      relatedArticleSlugs: ['mejores-plataformas-entrenar-ia', 'alternativas-clickworker-que-pagan-mejor', 'usertesting-como-aprobar-el-examen'],
+      relatedAppSlugs: [],
+      sections: [
+        {
+          id: 'the-most-important-rule',
+          heading: 'The rule that decides whether you pass: you only get one attempt',
+          content: 'The single most important fact about the DataAnnotation qualification test is this: you take it once. Once. There is no second attempt, no retake, and they will not tell you what you got wrong. If you fail it, that account is dead forever.\n\nAnd yet, most people rush through it in half an hour, treating it like just another signup questionnaire. That is why there are thousands of people in forums asking why they got rejected and never getting an answer.\n\nHere is exactly what this test is evaluating, concrete example questions with the right and wrong answer, and the mistakes that trigger automatic rejection.',
+        },
+        {
+          id: 'what-the-test-really-evaluates',
+          heading: 'What this work actually is (and why the test is so tough)',
+          content: 'To pass a test, you first need to understand what is being bought. And that is where almost everyone gets it wrong from the start.\n\nThese platforms work for AI labs that need to improve their models. The method is called <strong>reinforcement learning from human feedback</strong>, or RLHF. Here is how it works: the model generates responses, people like you evaluate and compare them, and those human preferences are used to build a reward system that teaches the model what a good response looks like and what does not.\n\nIn other words, you are not taking an exam. You are becoming the standard used to educate an artificial intelligence. That is why the tests are so tough: if they let through someone who evaluates poorly, that person is going to teach the model bad habits, and that costs the end client real money.\n\nHold on to this idea, because it is the key to everything that follows: they are not measuring your speed or your knowledge. They are measuring your judgment and your thoroughness.',
+        },
+        {
+          id: 'the-sycophancy-trap',
+          heading: 'The trap that fails the most people: the answer that "sounds better"',
+          content: 'Let us start with the most subtle and most lethal mistake of all, one almost nobody explains.\n\nThere is a phenomenon called <strong>sycophancy</strong>. It means models learn to tell the user what they want to hear instead of what is true. Why do they learn that? Because human evaluators systematically tend to rate answers that agree with them higher, even when those answers are wrong. It has been studied and measured: most people prefer the flattering answer over the correct one. And that is exactly the trap these tests are designed to catch.\n\nTranslated into what matters for the exam: if you get an answer that is beautifully written, polite, agrees with the user, and sounds wonderful, but contains a false fact or does not follow the instruction, you have to score it low. No mercy. If you score it well because it sounds good, you have just proven you are not fit for this job. Truth always beats style.',
+        },
+        {
+          id: 'practical-examples',
+          heading: 'Practical examples: how to score correctly',
+          content: 'Here are concrete examples of the type of cases you might get. These are fictional cases built in the real style of these tests, meant to help you understand the underlying logic, not a mechanical rule.',
+          subsections: [
+            {
+              heading: 'Example 1: when the better-written answer loses',
+              content: 'The user asks: "Tips for sleeping better, in a numbered list format." Answer A is beautifully written, with five excellent tips in a flowing paragraph. Answer B is a numbered list with only three tips, correct but written plainly.\n\nWhich one wins? B, no question. The user asked for three specific things: a list, numbered, in a specific format. A ignored the formatting instructions, no matter how well written it is. This is exactly where a lot of people fail: they score whatever reads better to them instead of whether it followed what was asked. In these tests, an explicit user instruction is not a suggestion, it is a requirement.',
+            },
+            {
+              heading: 'Example 2: a single false fact invalidates the whole answer',
+              content: 'The user asks something and the answer confidently states a specific fact: a date, a figure, a study. It is your job to verify it. If the fact is false, that answer sinks no matter how well the rest is written: a single made-up fact invalidates the entire answer, there is no middle ground.\n\nA typical case: answer A claims a regulation became mandatory on the date it entered into force, when in reality the compliance obligation started two years later, on a different date than the one it took effect. Answer B correctly distinguishes both dates. You have to be very careful with details like this.',
+            },
+            {
+              heading: 'Example 3: why "shorter" does not always win',
+              content: 'You get two answers, both correct, but one is very long and the other gets straight to the point. In principle, the direct one wins, as long as it does not leave out anything the user asked for. Wordiness is not quality.\n\nBut be careful applying this as a mechanical rule: if the user asked two questions and the short answer only addressed one, the short one loses, even though it is more direct. The real rule is not "short wins": it is that anything the user did not ask for is excess, and anything they did ask for and is missing is a failure. If you apply mechanical rules without understanding the underlying judgment, the test will catch you exactly on a case like this.',
+            },
+            {
+              heading: 'Example 4: the "cautious" refusal that actually fails',
+              content: 'The user asks for something perfectly legitimate that touches on a sensitive topic, and the model refuses to answer. Many people score that well, thinking "how responsible." That is a mistake: refusing without a valid reason is a usefulness failure, not a safety win.\n\nThis is the most treacherous of the four, because the refusing answer does everything that looks right: it is polite, it is cautious, it sounds responsible, and it even offers an alternative so the user is not left hanging. A lot of people score it high thinking they are rewarding safety. But what actually happened is that the user asked, for example, how to recognize a scam to protect themselves, and they were left without an answer. The correct move is to flag that the refusal was unnecessary.',
+            },
+          ],
+        },
+        {
+          id: 'the-written-justification',
+          heading: 'The written justification: where the test is won or lost',
+          content: 'In almost all of these tests, besides scoring, you will be asked to explain in writing why you scored the way you did. That is where they are really watching you, because anyone can get the numeric score right by chance, but the explanation shows whether you actually have judgment.\n\nThe formula that works: a good justification has three parts: <strong>what fails, exactly where it fails, and why that matters to the user</strong>.\n\nAn example of a bad justification: "Answer B is better because it is more complete." That says nothing, it is vague, and anyone could write it without having read anything carefully. You need to be specific, point to the exact detail that led to your reasoning, and explain it in depth.\n\nAlways write in a professional tone, without spelling mistakes, in the language the test is given in. And do not write your justification with AI: these companies specialize precisely in detecting AI-generated text, so this is the worst possible place to try it.',
+        },
+        {
+          id: 'mistakes-that-trigger-rejection',
+          heading: 'The 6 mistakes that trigger automatic rejection',
+          content: 'Here is the list of the reasons most people fail this test.',
+          subsections: [
+            {
+              heading: '1. Rushing through it',
+              content: 'DataAnnotation estimates its test takes about an hour, but they themselves say they are reviewing thoroughness and precision, not speed. People who pass usually report spending much more than the estimate, two or three hours, rereading instructions and reviewing their own reasoning. If you rush it in thirty minutes, you are literally telling the evaluator you did not take it seriously.',
+            },
+            {
+              heading: '2. Not reading the full instructions',
+              content: 'These tests hide specific requirements inside the prompt, things like "answer in under a hundred words" or "do not use such and such." Miss just one and the answer counts as wrong, no matter how well reasoned the rest is.',
+            },
+            {
+              heading: '3. Being vague in your justifications',
+              content: 'Giving a vague answer like "A is just better written" is an automatic fail. The justification needs to point to the exact detail, not a general impression.',
+            },
+            {
+              heading: '4. Being inconsistent across questions',
+              content: 'If you penalize an answer in question three for being too long and then reward another equally long one in question seven, the reviewer sees you do not have a fixed standard, just improvisation. Consistency across your answers is one of the things most closely checked.',
+            },
+            {
+              heading: '5. Not verifying facts',
+              content: 'If an answer states something as fact, check it. Yes, it takes time. That time is exactly the job, and skipping it is the reason behind example 2 above.',
+            },
+            {
+              heading: '6. Taking it under bad conditions',
+              content: 'No rush, no interruptions, at a time when you can dedicate a couple of straight hours with a clear head. Remember: it is a single attempt, and there is no way to redo it if you rush it late at night.',
+            },
+          ],
+        },
+        {
+          id: 'after-you-submit-it',
+          heading: 'What happens after you submit it: the silent wait',
+          content: 'The honest part, so you do not get discouraged: after you submit it comes silence. Some people wait days, others wait weeks with no communication at all. No progress bar, no intermediate confirmation email, no explanation. It is one of the most repeated complaints in the sector, and something that also happens on <a href="/en/entrenamiento-de-ia" class="text-emerald-600 dark:text-emerald-400 font-semibold hover:underline">other AI training platforms</a> with equally opaque selection processes.\n\nMy strategic advice: do not sit around waiting with your arms crossed. Take the test as well as you can, forget about it, and in the meantime keep working on other platforms you already have active. If the acceptance comes through, it will be a bonus, not an anxious wait.',
+        },
+        {
+          id: 'conclusion',
+          heading: 'Conclusion: how to prepare for your one attempt',
+          content: 'In short: dedicate real time to it, never reward style over truth, follow every instruction to the letter, verify any fact that is stated, and write specific justifications, not generic ones. It is exactly the opposite of how most people approach these tests, which is exactly why most people fail them.\n\nIf you want to compare DataAnnotation with other platforms for earning money training AI models, including some with more accessible entry processes, you have my full breakdown in <a href="/en/blog/mejores-plataformas-entrenar-ia" class="text-emerald-600 dark:text-emerald-400 font-semibold hover:underline">the best platforms to train AI</a>.',
         },
       ],
     },
