@@ -2,6 +2,7 @@
 
 import { useEffect, useRef, useState } from 'react';
 import { createPortal } from 'react-dom';
+import { usePathname } from 'next/navigation';
 
 const ANSWERS_KEY = 'quiz_answers';
 
@@ -144,7 +145,7 @@ const QUIZ_ICON = (
   </svg>
 );
 
-export function SectionsMenu({ items, menuTitle, sectionsLabel, quizLabels, mobileLinks = [] }: {
+export function SectionsMenu({ items, menuTitle, sectionsLabel, quizLabels, mobileLinks = [], locale }: {
   items: Item[];
   menuTitle: string;
   sectionsLabel: string;
@@ -152,7 +153,10 @@ export function SectionsMenu({ items, menuTitle, sectionsLabel, quizLabels, mobi
   /** Top-bar entries that are hidden below `sm`; they reappear here as
       first-class actions alongside the quiz. */
   mobileLinks?: { href: string; label: string; id: string }[];
+  /** Used to flip a mobileLink to "Inicio"/"Home" when already on its page. */
+  locale?: string;
 }) {
+  const pathname = usePathname();
   const [open, setOpen] = useState(false);
   const [mounted, setMounted] = useState(false);
   const [hasQuizResults, setHasQuizResults] = useState(false);
@@ -243,22 +247,28 @@ export function SectionsMenu({ items, menuTitle, sectionsLabel, quizLabels, mobi
                   {hasQuizResults ? quizLabels.profile : quizLabels.quiz}
                 </button>
               )}
-              {mobileLinks.map((link) => (
-                <a
-                  key={link.href}
-                  href={link.href}
-                  onClick={() => setOpen(false)}
-                  className="flex items-center gap-3 px-3 py-2.5 rounded-xl text-sm font-semibold
-                    text-emerald-600 dark:text-emerald-400
-                    bg-emerald-50 dark:bg-emerald-950/50
-                    hover:bg-emerald-100 dark:hover:bg-emerald-900/50 transition-colors"
-                >
-                  <span className="flex items-center justify-center w-8 h-8 rounded-lg bg-emerald-100 dark:bg-emerald-900/60 text-emerald-600 dark:text-emerald-400 shrink-0">
-                    {ICONS[link.id]}
-                  </span>
-                  {link.label}
-                </a>
-              ))}
+              {mobileLinks.map((link) => {
+                // Once you're already on that page, offer the way back home instead.
+                const isActive = locale && pathname?.startsWith(link.href);
+                const href = isActive ? `/${locale}` : link.href;
+                const label = isActive ? (locale === 'es' ? 'Inicio' : 'Home') : link.label;
+                return (
+                  <a
+                    key={link.href}
+                    href={href}
+                    onClick={() => setOpen(false)}
+                    className="flex items-center gap-3 px-3 py-2.5 rounded-xl text-sm font-semibold
+                      text-emerald-600 dark:text-emerald-400
+                      bg-emerald-50 dark:bg-emerald-950/50
+                      hover:bg-emerald-100 dark:hover:bg-emerald-900/50 transition-colors"
+                  >
+                    <span className="flex items-center justify-center w-8 h-8 rounded-lg bg-emerald-100 dark:bg-emerald-900/60 text-emerald-600 dark:text-emerald-400 shrink-0">
+                      {ICONS[link.id]}
+                    </span>
+                    {label}
+                  </a>
+                );
+              })}
             </div>
           )}
 
@@ -319,7 +329,7 @@ export function SectionsMenu({ items, menuTitle, sectionsLabel, quizLabels, mobi
         onClick={() => setOpen(true)}
         aria-label="Abrir menú"
         aria-expanded={open}
-        className="p-2 rounded-md text-gray-600 dark:text-gray-400 hover:bg-gray-100 dark:hover:bg-gray-800 transition-colors"
+        className="p-1.5 sm:p-2 rounded-md text-gray-600 dark:text-gray-400 hover:bg-gray-100 dark:hover:bg-gray-800 transition-colors"
       >
         <MenuIcon />
       </button>

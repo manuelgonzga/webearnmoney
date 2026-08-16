@@ -5,6 +5,7 @@ import { ThemeToggle } from './ThemeToggle';
 import { SectionsMenu } from './SectionsMenu';
 import { QuizNavButton } from './QuizNavButton';
 import { ArticlesNavLink } from './ArticlesNavLink';
+import { ToolsNavLink } from './ToolsNavLink';
 import { LocaleSwitchLink } from './LocaleSwitchLink';
 import { categories } from '@/data/methods';
 
@@ -30,7 +31,7 @@ export async function Navbar() {
 
   return (
     <nav className="sticky top-0 z-50 border-b border-gray-200/70 dark:border-gray-800/70 bg-white/80 dark:bg-gray-950/80 backdrop-blur-md">
-      <div className="max-w-5xl mx-auto px-2.5 sm:px-4 h-16 flex items-center justify-between gap-x-3">
+      <div className="max-w-5xl mx-auto px-2 sm:px-4 h-16 flex items-center justify-between gap-x-1.5 sm:gap-x-3">
         {/* Logo */}
         <Link
           href={`/${locale}`}
@@ -41,8 +42,9 @@ export async function Navbar() {
             <Image src="/logo.png" alt="Logo" width={40} height={40} className="object-cover w-full h-full" priority />
           </div>
 
-          {/* Brand name */}
-          <span className="flex flex-col items-start leading-none gap-[3px]">
+          {/* Brand name — hidden on mobile so Artículos/Herramientas have room to
+              sit directly in the header instead of behind the drawer. */}
+          <span className="hidden sm:flex flex-col items-start leading-none gap-[3px]">
             <span className="text-[8.5px] font-black tracking-[0.38em] text-emerald-500 dark:text-emerald-400 leading-none uppercase">
               extra
             </span>
@@ -56,19 +58,15 @@ export async function Navbar() {
         </Link>
 
         {/* Right controls */}
-        <div className="flex items-center gap-2">
+        <div className="flex items-center gap-1 sm:gap-2">
           <ArticlesNavLink locale={locale} />
-          {/* Below `sm` this lives in the drawer instead, next to the quiz —
-              same breakpoint as QuizNavButton so it is never missing at any width. */}
-          <Link
-            href={`/${locale}/herramientas`}
-            className="hidden sm:inline-flex text-sm font-semibold px-3 py-1.5 rounded-lg
+          <ToolsNavLink
+            locale={locale}
+            className="inline-flex items-center justify-center w-[111px] sm:w-[128px] text-sm font-semibold py-1.5 rounded-lg
               transition-all duration-200
               text-emerald-600 dark:text-emerald-400 border border-emerald-400 dark:border-emerald-500
               hover:bg-emerald-500 hover:text-white dark:hover:bg-emerald-500 dark:hover:text-white hover:border-transparent"
-          >
-            {locale === 'es' ? 'Herramientas' : 'Tools'}
-          </Link>
+          />
           <div className="hidden sm:block">
             <QuizNavButton />
           </div>
@@ -81,16 +79,12 @@ export async function Navbar() {
           <ThemeToggle />
           <SectionsMenu
             items={menuItems}
+            locale={locale}
             menuTitle={t('navMenuTitle')}
             sectionsLabel={t('navMenuSections')}
             quizLabels={locale === 'es'
               ? { quiz: 'Test rápido', profile: 'Tu perfil' }
               : { quiz: 'Quick quiz', profile: 'Your profile' }}
-            mobileLinks={[{
-              id: 'tools',
-              href: `/${locale}/herramientas`,
-              label: locale === 'es' ? 'Herramientas' : 'Tools',
-            }]}
           />
         </div>
       </div>
