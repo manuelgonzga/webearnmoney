@@ -1,6 +1,8 @@
 import Image from 'next/image';
-import { getTranslations } from 'next-intl/server';
+import { getLocale, getTranslations } from 'next-intl/server';
 import { HeroCta } from './HeroCta';
+import { canarina } from '@/lib/fonts';
+import { HighlightedText } from './HighlightedText';
 
 function CheckIcon() {
   return (
@@ -41,8 +43,15 @@ function ArrowDownIcon() {
 }
 
 
+const HEADLINE_KEYWORDS: Record<string, Set<string>> = {
+  es: new Set(['pruebo', 'pagar', 'hacen']),
+  en: new Set(['test', 'pay', 'do']),
+};
+
 export async function Hero() {
   const t = await getTranslations('hero');
+  const locale = await getLocale();
+  const keywords = HEADLINE_KEYWORDS[locale] ?? HEADLINE_KEYWORDS.es;
 
   const stats = [
     { value: t('stat1Value'), label: t('stat1Label') },
@@ -67,10 +76,9 @@ export async function Hero() {
             {t('badge3')}
           </div>
 
-          {/* Headline */}
-          <h1 className="animate-fade-in-up animation-delay-100 text-4xl md:text-5xl lg:text-6xl font-extrabold max-w-xl leading-[1.08] tracking-tight">
-            <span className="gradient-text dark:hidden">{t('headline')}</span>
-            <span className="hidden dark:inline gradient-text-dark">{t('headline')}</span>
+          {/* Headline — Canarina display font, only the keywords in green */}
+          <h1 className={`${canarina.className} animate-fade-in-up animation-delay-100 text-4xl md:text-5xl lg:text-6xl max-w-xl leading-[1.08] tracking-tight text-gray-900 dark:text-white`}>
+            <HighlightedText text={t('headline')} keywords={keywords} />
           </h1>
 
           {/* Subheadline */}

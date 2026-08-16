@@ -7,6 +7,8 @@ import { AppLogo } from './AppLogo';
 import { quizQuestions, getRecommendations, type RecommendedApp } from '@/data/quiz';
 import { useFirstVisit } from '@/hooks/useFirstVisit';
 import { trackReferralClick } from '@/lib/analytics';
+import { canarina } from '@/lib/fonts';
+import { HighlightedText } from './HighlightedText';
 
 type Lang = 'es' | 'en';
 type Screen = 'intro' | 'question' | 'results';
@@ -389,8 +391,8 @@ export function QuizModal() {
 
               {/* Challenge line */}
               <div className="animate-notif-in mb-6" style={{ animationDelay: '1250ms' }}>
-                <h2 className="text-[1.45rem] font-black tracking-tight text-gray-900 dark:text-white leading-[1.2] max-w-[300px] mx-auto">
-                  {t.headline}
+                <h2 className={`${canarina.className} text-[1.6rem] text-gray-900 dark:text-white leading-[1.2] max-w-[300px] mx-auto`}>
+                  <HighlightedText text={t.headline} keywords={lang === 'es' ? ['primera'] : ['yours']} />
                 </h2>
                 <p className="mt-2 text-[13px] font-medium text-gray-500 dark:text-white/45 leading-snug max-w-[280px] mx-auto">
                   {t.headlineSub}

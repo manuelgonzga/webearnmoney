@@ -4,6 +4,8 @@ import { faqsEs, faqsEn } from '@/components/SchemaMarkup';
 import { getLocale } from 'next-intl/server';
 import Link from 'next/link';
 import type { Metadata } from 'next';
+import { canarina } from '@/lib/fonts';
+import { HighlightedText } from '@/components/HighlightedText';
 
 const SITE_URL = process.env.NEXT_PUBLIC_SITE_URL ?? 'https://extraearnings.co';
 
@@ -186,8 +188,8 @@ export default async function StartGuidePage() {
           {/* Hero */}
           <div className="mb-10">
             <p className="text-xs font-bold uppercase tracking-widest text-emerald-600 dark:text-emerald-400 mb-3">Guía de inicio</p>
-            <h1 className="text-3xl md:text-4xl font-extrabold text-gray-900 dark:text-gray-100 leading-tight mb-4">
-              Cómo empezar sin agobiarte
+            <h1 className={`${canarina.className} text-3xl md:text-4xl text-gray-900 dark:text-gray-100 leading-tight mb-4`}>
+              <HighlightedText text="Cómo empezar sin agobiarte" keywords={['empezar']} />
             </h1>
             <p className="text-lg text-gray-600 dark:text-gray-400 leading-relaxed">
               Una guía honesta sobre por dónde empezar, qué combinar y cómo encajar estos métodos en tu día a día según tu perfil. Sin instalar todo el primer día, sin expectativas infladas.
@@ -591,7 +593,7 @@ export default async function StartGuidePage() {
 
         </main>
 
-        <FaqSection title="Preguntas frecuentes" faqs={faqsEs} />
+        <FaqSection title="Preguntas frecuentes" faqs={faqsEs} keywords={['frecuentes']} />
         <Footer />
       </>
     );
@@ -615,8 +617,8 @@ export default async function StartGuidePage() {
 
         <div className="mb-10">
           <p className="text-xs font-bold uppercase tracking-widest text-emerald-600 dark:text-emerald-400 mb-3">Getting started</p>
-          <h1 className="text-3xl md:text-4xl font-extrabold text-gray-900 dark:text-gray-100 leading-tight mb-4">
-            How to start without burning out
+          <h1 className={`${canarina.className} text-3xl md:text-4xl text-gray-900 dark:text-gray-100 leading-tight mb-4`}>
+            <HighlightedText text="How to start without burning out" keywords={['start']} />
           </h1>
           <p className="text-lg text-gray-600 dark:text-gray-400 leading-relaxed">
             An honest guide on where to begin, what to combine, and how to fit these methods into your daily life based on your profile. Without installing everything on day one, without inflated expectations.
@@ -1010,7 +1012,7 @@ export default async function StartGuidePage() {
 
       </main>
 
-      <FaqSection title="Frequently asked questions" faqs={faqsEn} />
+      <FaqSection title="Frequently asked questions" faqs={faqsEn} keywords={['frequently']} />
       <Footer />
     </>
   );

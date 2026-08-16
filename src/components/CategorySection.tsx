@@ -4,6 +4,22 @@ import { AppLogo } from './AppLogo';
 import type { Category } from '@/data/methods';
 import { getComparisonByApps } from '@/data/comparisons';
 import { SectionDoodle } from './SectionDoodle';
+import { canarina } from '@/lib/fonts';
+import { HighlightedText } from './HighlightedText';
+
+/** The one word in each category title that actually carries the benefit. */
+const CATEGORY_KEYWORDS: Record<string, Record<string, string[]>> = {
+  bandwidth: { es: ['conexión'], en: ['connection'] },
+  aiTraining: { es: ['ia'], en: ['ai'] },
+  surveys: { es: ['remuneradas'], en: ['paid'] },
+  cashback: { es: ['cashback'], en: ['cashback'] },
+  gaming: { es: ['dinero'], en: ['rewards'] },
+  research: { es: ['investigación'], en: ['research'] },
+  fintech: { es: ['criptomonedas'], en: ['crypto'] },
+  microtasks: { es: ['microtareas'], en: ['microtasks'] },
+  freelance: { es: ['freelance'], en: ['freelance'] },
+  webTesting: { es: ['tester'], en: ['testing'] },
+};
 
 /* ── Category SVG icons ──────────────────────────── */
 
@@ -177,8 +193,11 @@ export async function CategorySection({ category, index = 0 }: Props) {
           {categoryIcons[category.id]}
         </span>
         <div>
-          <h2 className="text-2xl md:text-3xl font-extrabold text-gray-900 dark:text-gray-100 leading-tight">
-            {t(category.titleKey)}
+          <h2 className={`${canarina.className} text-2xl md:text-3xl text-gray-900 dark:text-gray-100 leading-tight`}>
+            <HighlightedText
+              text={t(category.titleKey)}
+              keywords={CATEGORY_KEYWORDS[category.id]?.[locale] ?? []}
+            />
           </h2>
           <p className="mt-2 text-gray-600 dark:text-gray-400 max-w-2xl leading-relaxed">
             {t(category.descriptionKey)}

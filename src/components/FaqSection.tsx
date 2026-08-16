@@ -1,6 +1,8 @@
 'use client';
 
 import { useState } from 'react';
+import { canarina } from '@/lib/fonts';
+import { HighlightedText } from './HighlightedText';
 
 type Faq = { question: string; answer: string };
 
@@ -50,13 +52,15 @@ function FaqItem({ faq }: { faq: Faq }) {
 type Props = {
   faqs: Faq[];
   title: string;
+  /** Words in `title` to color green — defaults to none. */
+  keywords?: string[];
 };
 
-export function FaqSection({ faqs, title }: Props) {
+export function FaqSection({ faqs, title, keywords = [] }: Props) {
   return (
     <section id="faq" className="max-w-3xl mx-auto px-4 py-16">
-      <h2 className="text-2xl font-bold text-gray-900 dark:text-gray-100 mb-8 text-center">
-        {title}
+      <h2 className={`${canarina.className} text-2xl text-gray-900 dark:text-gray-100 mb-8 text-center`}>
+        <HighlightedText text={title} keywords={keywords} />
       </h2>
       <div className="rounded-2xl border border-gray-200 dark:border-gray-800 bg-white dark:bg-gray-900 divide-y divide-gray-100 dark:divide-gray-800 px-6">
         {faqs.map((faq, i) => (

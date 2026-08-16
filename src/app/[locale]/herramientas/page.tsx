@@ -3,6 +3,8 @@ import { ToolCard } from '@/components/ToolCard';
 import { tools } from '@/data/tools';
 import type { Metadata } from 'next';
 import { jsonLd } from '@/lib/jsonLd';
+import { canarina } from '@/lib/fonts';
+import { HighlightedText } from '@/components/HighlightedText';
 
 const SITE_URL = process.env.NEXT_PUBLIC_SITE_URL ?? 'https://extraearnings.co';
 
@@ -144,8 +146,11 @@ export default async function ToolsPage({
 
         {/* Intro */}
         <header className="mb-8">
-          <h1 className="text-3xl md:text-4xl font-extrabold text-gray-900 dark:text-gray-100 leading-tight mb-3">
-            {isEs ? 'Herramientas para ganar dinero online' : 'Tools to earn money online'}
+          <h1 className={`${canarina.className} text-3xl md:text-4xl text-gray-900 dark:text-gray-100 leading-tight mb-3`}>
+            <HighlightedText
+              text={isEs ? 'Herramientas para ganar dinero online' : 'Tools to earn money online'}
+              keywords={isEs ? ['dinero'] : ['money']}
+            />
           </h1>
           <p className="text-gray-600 dark:text-gray-400 leading-relaxed max-w-2xl">
             {isEs

@@ -91,6 +91,7 @@ export default async function HomePage({
       <FaqSection
         faqs={locale === 'es' ? faqsEs : faqsEn}
         title={locale === 'es' ? 'Preguntas frecuentes' : 'Frequently asked questions'}
+        keywords={locale === 'es' ? ['frecuentes'] : ['frequently']}
       />
       <Footer />
     </>

@@ -2,6 +2,7 @@ import { Footer } from '@/components/Footer';
 import { getLocale } from 'next-intl/server';
 import Link from 'next/link';
 import type { Metadata } from 'next';
+import { canarina } from '@/lib/fonts';
 
 const SITE_URL = process.env.NEXT_PUBLIC_SITE_URL ?? 'https://extraearnings.co';
 
@@ -49,7 +50,7 @@ export default async function AboutPage() {
             Volver al inicio
           </Link>
 
-          <h1 className="text-3xl font-extrabold text-gray-900 dark:text-gray-100 mb-2">Sobre esta web</h1>
+          <h1 className={`${canarina.className} text-3xl text-gray-900 dark:text-gray-100 mb-2`}>Sobre esta web</h1>
           <p className="text-sm text-emerald-600 dark:text-emerald-400 font-medium mb-10">ExtraEarnings.co · Manu G.</p>
 
           <section className="mb-10">
@@ -120,7 +121,7 @@ export default async function AboutPage() {
           Back to home
         </Link>
 
-        <h1 className="text-3xl font-extrabold text-gray-900 dark:text-gray-100 mb-2">About this site</h1>
+        <h1 className={`${canarina.className} text-3xl text-gray-900 dark:text-gray-100 mb-2`}>About this site</h1>
         <p className="text-sm text-emerald-600 dark:text-emerald-400 font-medium mb-10">ExtraEarnings.co · Manu G.</p>
 
         <section className="mb-10">
