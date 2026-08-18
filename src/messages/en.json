@@ -17,7 +17,7 @@
         "badge1": "No investment required",
         "badge2": "Verified methods",
         "badge3": "Updated 2026",
-        "stat1Value": "10+",
+        "stat1Value": "20+",
         "stat1Label": "Verified apps",
         "stat2Value": "Earn extra",
         "stat2Label": "from home",
@@ -129,6 +129,10 @@
             "bonus": "a free 300 SB ($3) bonus after you earn your first 300 SB.",
             "monthlyEarnings": "$20–$40/month"
         },
+        "ipsosisay": {
+            "description": "The survey panel run by Ipsos, one of the world's largest market research companies. You answer questions on consumer habits, brands, and current events, earning points redeemable for gift cards or cash sweepstakes entries. Fewer surveys than other apps, but longer and better-paid ones thanks to its direct relationship with real brands.",
+            "bonus": "direct access to sign up for the panel."
+        },
         "prolific": {
             "description": "The go-to platform for academic research teams looking for participants. Studies come from real universities worldwide, are clearly explained, and payment is always guaranteed. Average pay runs between $8 and $12 per active hour.",
             "bonus": "direct and secure access to the platform.",
@@ -156,6 +160,14 @@
             "description": "One of the best-paying platforms for playing games and testing apps on Android and iOS. Complete missions, install apps, or hit in-game levels and get paid through PayPal, crypto, or gift cards. Clean interface, responsive support, and a large active community.",
             "bonus": "a free Mystery Reward Box on sign-up with prizes up to $250.",
             "monthlyEarnings": "$30–$150/month"
+        },
+        "repocket": {
+            "description": "A passive bandwidth app that advertises one of the highest per-GB rates in the sector and has over 2 million registered users. Its real strength is the referral program: if you plan on inviting other people, it pays off the most long-term. Install it, share your spare connection, and get paid based on what you share.",
+            "bonus": "$3.00 welcome credit added to your balance the moment you sign up through this link."
+        },
+        "bytelixir": {
+            "description": "The passive bandwidth app on the fastest rise in the sector: no limit on connected devices, up to $0.85 per GB shared on mobile data, and a minimum withdrawal of just $5. You also earn a lifetime 50% of what the people you invite make. Works on Windows and Android; no Mac, Linux, or iOS client yet, and payouts are in cryptocurrency.",
+            "bonus": "$1.00 welcome credit added to your balance the moment you sign up."
         },
         "honeygain": {
             "description": "Install the app, leave it running in the background, and earn money while your internet connection does the work. Honeygain uses your unused bandwidth for business intelligence networks and CDN. No setup, no tasks: just passive income month after month.",
@@ -233,6 +245,10 @@
             "bonus": "direct access to tester sign-up and the practice test that unlocks real tests.",
             "monthlyEarnings": "$40–$200/month"
         },
+        "testio": {
+            "description": "A global community of testers who try out real apps, websites, and products from companies like Uber, Adidas, and Skyscanner. You join 'test cycles' when they open, hunt for bugs or give usability feedback as requested, and get paid for every valid bug or report you submit. The better your track record, the more cycles you get invited to.",
+            "bonus": "direct access to tester sign-up through this page."
+        },
         "micro1": {
             "description": "A Palo Alto company that recruits experts and turns their knowledge into training data for the leading AI labs. The initial screening is an interview with their own AI, and once you are in you pick which projects to apply for from the opportunities portal. Of the two, it has more open projects and the better hourly rate.",
             "bonus": "direct access to the expert opportunities portal."
@@ -240,6 +256,14 @@
         "alignerr": {
             "description": "An AI training platform from the Labelbox team, focused on evaluating and aligning model responses. It takes a wide range of profiles, from writing and translation through to technical and scientific specialities. Access is selective and project availability comes in waves, so it works better as a supplement than as your main source.",
             "bonus": "direct access to the contributor sign-up form."
+        },
+        "outlier": {
+            "description": "A Scale AI platform that connects experts with training projects for top-tier AI models, covering everything from math and coding to writing and reasoning. The screening process includes a subject-area assessment, and once you're in, available projects vary with demand for each speciality.",
+            "bonus": "direct access to the subject-area screening process."
+        },
+        "dataannotation": {
+            "description": "One of the longest-running data annotation platforms, with projects covering writing, code review, and evaluating AI responses. Sign-up is quick and requires no prior experience, though the volume of available work depends on the assessments you pass inside the platform.",
+            "bonus": "direct access to sign-up and the initial assessment."
         }
     },
     "tags": {

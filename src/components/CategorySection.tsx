@@ -6,6 +6,7 @@ import { getComparisonByApps } from '@/data/comparisons';
 import { SectionDoodle } from './SectionDoodle';
 import { canarina } from '@/lib/fonts';
 import { HighlightedText } from './HighlightedText';
+import { AppCarousel } from './AppCarousel';
 
 /** The one word in each category title that actually carries the benefit. */
 const CATEGORY_KEYWORDS: Record<string, Record<string, string[]>> = {
@@ -175,11 +176,18 @@ const categoryIcons: Record<string, React.ReactNode> = {
 type Props = {
   category: Category;
   index?: number;
+  /** 'preview' (default) = home grid capped at 2 apps + VS comparison. 'full' = category page carousel with every app, no VS. */
+  variant?: 'preview' | 'full';
 };
 
-export async function CategorySection({ category, index = 0 }: Props) {
+export async function CategorySection({ category, index = 0, variant = 'preview' }: Props) {
   const t = await getTranslations();
   const locale = await getLocale();
+  const isFull = variant === 'full';
+  const displayApps = isFull ? category.apps : category.apps.slice(0, 2);
+  // Two cards already fill the row on desktop, so a carousel would have nothing
+  // left to reveal — only paginate once there is a third app to reach.
+  const useCarousel = isFull && category.apps.length > 2;
 
   return (
     <section
@@ -192,8 +200,11 @@ export async function CategorySection({ category, index = 0 }: Props) {
         <span className="flex items-center justify-center w-11 h-11 rounded-xl bg-emerald-50 dark:bg-emerald-950/50 text-emerald-600 dark:text-emerald-400 border border-emerald-100 dark:border-emerald-900/50 shrink-0">
           {categoryIcons[category.id]}
         </span>
-        <div>
-          <h2 className={`${canarina.className} text-2xl md:text-3xl text-gray-900 dark:text-gray-100 leading-tight`}>
+        {/* One link, two placements: pinned top-right from sm up, and flowing
+            after the description on mobile, where the title row has no spare
+            width for it. `sm:pr-*` keeps the title clear of the pinned copy. */}
+        <div className="relative flex-1 min-w-0">
+          <h2 className={`${canarina.className} text-2xl md:text-3xl text-gray-900 dark:text-gray-100 leading-tight ${isFull ? '' : 'sm:pr-28'}`}>
             <HighlightedText
               text={t(category.titleKey)}
               keywords={CATEGORY_KEYWORDS[category.id]?.[locale] ?? []}
@@ -202,46 +213,81 @@ export async function CategorySection({ category, index = 0 }: Props) {
           <p className="mt-2 text-gray-600 dark:text-gray-400 max-w-2xl leading-relaxed">
             {t(category.descriptionKey)}
           </p>
+          {!isFull && (
+            <a
+              href={`/${locale}/${category.slugs[locale as 'es' | 'en'] ?? category.slugs.es}`}
+              className="mt-3 inline-flex items-center gap-1 text-sm font-medium text-gray-400 hover:text-emerald-500 dark:text-gray-500 dark:hover:text-emerald-400 transition-colors sm:mt-0 sm:absolute sm:top-1.5 sm:right-0 sm:font-normal"
+            >
+              {locale === 'es' ? 'Ver todas' : 'View all'}
+              <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.2" strokeLinecap="round" strokeLinejoin="round">
+                <path d="M9 18l6-6-6-6" />
+              </svg>
+            </a>
+          )}
         </div>
       </div>
 
-      {/* ── App cards grid ── */}
-      <div className="grid grid-cols-1 sm:grid-cols-2 gap-4 mb-6">
-        {category.apps.map((app, index) => {
-          // Categories where the second-listed app (index 1) is the pick, shown
-          // first and badged "recommended" on any device:
-          //   bandwidth → Pawns, surveys → Swagbucks.
-          const pickSecond = category.id === 'bandwidth' || category.id === 'surveys';
-          const recommended: boolean | 'mobile' | 'desktop' = pickSecond
-            ? index === 1
-            : index === 0;
-          const orderClass = pickSecond
-            ? (index === 1 ? 'order-1' : 'order-2')
-            : '';
-          // Deep-link into the blog search prefiltered by the app name, plus its
-          // slug so BlogSearch also matches articles that discuss the app via
-          // their curated relatedAppSlugs even when the exact name isn't
-          // repeated in that article's title/excerpt/keywords. Shown on every
-          // card by design, even for apps with no article yet: the search
-          // simply comes back empty until one is written.
-          return (
-            <AppCard
-              key={app.name}
-              {...app}
-              guideHref={`/${locale}/blog?q=${encodeURIComponent(app.name)}&slug=${encodeURIComponent(app.slug)}`}
-              recommended={recommended}
-              className={orderClass}
-            />
-          );
-        })}
-      </div>
+      {/* ── App cards: grid on the home preview, carousel on a full page with 3+ apps ── */}
+      {useCarousel ? (
+        <div className="mb-6">
+          <AppCarousel>
+            {displayApps.map((app, index) => {
+              const pickSecond = category.id === 'surveys';
+              const recommended: boolean | 'mobile' | 'desktop' = pickSecond
+                ? index === 1
+                : index === 0;
+              return (
+                <AppCard
+                  key={app.name}
+                  {...app}
+                  guideHref={`/${locale}/blog?q=${encodeURIComponent(app.name)}&slug=${encodeURIComponent(app.slug)}`}
+                  recommended={recommended}
+                  className="h-full"
+                />
+              );
+            })}
+          </AppCarousel>
+        </div>
+      ) : (
+        <div className="grid grid-cols-1 sm:grid-cols-2 gap-4 mb-6">
+          {displayApps.map((app, index) => {
+            // Categories where the second-listed app (index 1) is the pick, shown
+            // first and badged "recommended" on any device:
+            //   surveys → Swagbucks. (bandwidth's pick, Bytelixir, is already first.)
+            const pickSecond = category.id === 'surveys';
+            const recommended: boolean | 'mobile' | 'desktop' = pickSecond
+              ? index === 1
+              : index === 0;
+            const orderClass = pickSecond
+              ? (index === 1 ? 'order-1' : 'order-2')
+              : '';
+            // Deep-link into the blog search prefiltered by the app name, plus its
+            // slug so BlogSearch also matches articles that discuss the app via
+            // their curated relatedAppSlugs even when the exact name isn't
+            // repeated in that article's title/excerpt/keywords. Shown on every
+            // card by design, even for apps with no article yet: the search
+            // simply comes back empty until one is written.
+            return (
+              <AppCard
+                key={app.name}
+                {...app}
+                guideHref={`/${locale}/blog?q=${encodeURIComponent(app.name)}&slug=${encodeURIComponent(app.slug)}`}
+                recommended={recommended}
+                className={orderClass}
+              />
+            );
+          })}
+        </div>
+      )}
 
-      {/* ── Comparison button ── */}
-      {category.apps.length === 2 && (() => {
-        const comparison = getComparisonByApps(category.apps[0].slug, category.apps[1].slug);
+      {/* ── Comparison button (home preview only — never inside "ver todas") ──
+          Always compares the two apps actually shown in the preview grid, even
+          when the category has grown past 2 apps for its own "ver todas" page. ── */}
+      {!isFull && displayApps.length === 2 && (() => {
+        const comparison = getComparisonByApps(displayApps[0].slug, displayApps[1].slug);
         if (!comparison) return null;
-        const app1 = category.apps[0];
-        const app2 = category.apps[1];
+        const app1 = displayApps[0];
+        const app2 = displayApps[1];
         return (
           <a
             href={`/${locale}/comparativa/${comparison.slug}`}

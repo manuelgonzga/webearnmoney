@@ -11,6 +11,7 @@ type Props = {
   name: string;
   domain: string;
   iconDomain?: string;
+  iconUrl?: string;
   url: string;
   descriptionKey: string;
   tagKeys: string[];
@@ -106,12 +107,12 @@ function ChevronUpIcon() {
   );
 }
 
-export function AppCard({ name, domain, iconDomain, url, descriptionKey, bonusKey, guideHref, publicRating, recommended, className }: Props) {
+export function AppCard({ name, domain, iconDomain, iconUrl, url, descriptionKey, bonusKey, guideHref, publicRating, recommended, className }: Props) {
   const t = useTranslations();
   const { loaded: imgLoaded, failed: imgError, imgProps } = useImageReady();
   const [expanded, setExpanded] = useState(false);
 
-  const resolvedIconDomain = iconDomain ?? domain;
+  const resolvedIconSrc = iconUrl ?? appIconUrl(iconDomain ?? domain);
 
   // Recommended styling can be pinned to a device via CSS (md breakpoint = 768px,
   // matching the app's mobile definition) so it works without client-side JS.
@@ -166,7 +167,7 @@ export function AppCard({ name, domain, iconDomain, url, descriptionKey, bonusKe
                   <div className="absolute inset-0 rounded-xl bg-gray-200 dark:bg-gray-700 animate-pulse" />
                 )}
                 <Image
-                  src={appIconUrl(resolvedIconDomain)}
+                  src={resolvedIconSrc}
                   alt={name}
                   width={32}
                   height={32}

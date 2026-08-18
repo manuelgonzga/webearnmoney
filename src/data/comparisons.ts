@@ -194,6 +194,92 @@ export const comparisons: Comparison[] = [
     },
   },
 
+  /* ── BANDWIDTH: Repocket (4★) vs Honeygain (4★) → Repocket 4-3 empates 2 ── */
+  {
+    slug: 'repocket-vs-honeygain',
+    app1Slug: 'repocket',
+    app2Slug: 'honeygain',
+    es: {
+      title: 'Repocket vs Honeygain: ¿cuál paga más por compartir tu conexión?',
+      intro: 'Repocket y Honeygain comparten el mismo modelo básico —cobrar por el ancho de banda que no usas— pero apuestan por estrategias distintas. Repocket construye su propuesta alrededor de una tarifa por GB agresiva y un programa de referidos muy generoso; Honeygain apuesta por la fiabilidad, la compatibilidad total y años de trayectoria. Esta comparativa te ayuda a decidir cuál encaja mejor con lo que buscas.',
+      criteria: [
+        { label: 'Bono de bienvenida', app1: '$3 en saldo al registrarte desde un enlace de referido, acreditados al instante.', app2: '$3 en saldo al registrarte, acreditados al instante. El mismo bono que Repocket.', winner: 'tie' },
+        { label: 'Tarifa por GB compartido', app1: 'Anuncia una de las tarifas más altas del sector, aunque varios usuarios reportan cobrar menos de lo publicitado en la práctica.', app2: 'Tarifa más conservadora pero consistente y predecible.', winner: 'app1' },
+        { label: 'Programa de referidos', app1: 'El más completo de los dos: recompensa continua por cada persona que invitas, no solo un bono puntual.', app2: 'Sin programa de referidos comparable.', winner: 'app1' },
+        { label: 'Techo de ingresos con red de referidos', app1: 'Si inviertes en invitar gente, el techo de ingresos sube mucho más rápido que compartiendo solo tu propia conexión.', app2: 'Los ingresos dependen casi por completo de tus propios dispositivos.', winner: 'app1' },
+        { label: 'Fiabilidad de los retiros', app1: 'Reseñas recientes reportan retiros rechazados o congelados por su política antifraude.', app2: 'Historial de pagos más consistente y sin ese patrón de quejas.', winner: 'app2' },
+        { label: 'Reputación pública', app1: 'Muy dispar según la plataforma consultada: mejor en tiendas de apps, más floja en foros de reseñas.', app2: 'Reputación más consistente en las principales plataformas de reseñas.', winner: 'tie' },
+        { label: 'Compatibilidad', app1: 'Sin app oficial en Google Play; instalación solo desde su web.', app2: 'Windows, macOS, Linux, Android e iOS. Cobertura total.', winner: 'app2' },
+        { label: 'Tamaño de la comunidad', app1: 'Más de 2 millones de usuarios registrados, según la propia plataforma.', app2: 'Comunidad más reducida pero con más años consolidándose.', winner: 'app1' },
+        { label: 'Facilidad de uso', app1: 'Instala y olvida, sin nada que configurar.', app2: 'Igual de simple, instala y olvida.', winner: 'tie' },
+      ],
+      verdict: 'Repocket gana por un margen ajustado, y casi todo su empuje viene del programa de referidos: si tienes pensado invitar a otras personas, es donde más se rentabiliza a largo plazo. Dicho esto, hay que ser honestos: con Repocket es fácil acabar ganando un poco menos dinero que con Honeygain si solo compartes tu propia conexión, y hay más quejas recientes sobre retiros rechazados. Si no tienes pensado usar el sistema de referidos, la recomendación honesta es Honeygain: paga de forma más predecible, tiene mejor cobertura de dispositivos y un historial de retiros más limpio.',
+      bestFor1: 'Quien piensa invitar activamente a otras personas y quiere sacarle el máximo partido al programa de referidos.',
+      bestFor2: 'Quien no va a usar el sistema de referidos y prefiere ingresos predecibles con un historial de pagos más fiable.',
+    },
+    en: {
+      title: 'Repocket vs Honeygain: which pays more for sharing your connection?',
+      intro: 'Repocket and Honeygain share the same basic model — getting paid for the bandwidth you are not using — but they bet on different strategies. Repocket builds its pitch around an aggressive per-GB rate and a very generous referral program; Honeygain bets on reliability, full compatibility, and years on the market. This comparison helps you decide which one fits what you are looking for.',
+      criteria: [
+        { label: 'Welcome bonus', app1: '$3 in balance when you sign up through a referral link, credited instantly.', app2: '$3 in balance when you sign up, credited instantly. The same bonus as Repocket.', winner: 'tie' },
+        { label: 'Per-GB shared rate', app1: 'Advertises one of the highest rates in the sector, though several users report earning less than advertised in practice.', app2: 'More conservative rate, but consistent and predictable.', winner: 'app1' },
+        { label: 'Referral program', app1: 'The more complete of the two: an ongoing reward for every person you invite, not just a one-off bonus.', app2: 'No comparable referral program.', winner: 'app1' },
+        { label: 'Earnings ceiling with a referral network', app1: 'If you put effort into inviting people, your earnings ceiling rises much faster than sharing only your own connection.', app2: 'Earnings depend almost entirely on your own devices.', winner: 'app1' },
+        { label: 'Withdrawal reliability', app1: 'Recent reviews report rejected or frozen withdrawals due to its anti-fraud policy.', app2: 'More consistent payment track record without that pattern of complaints.', winner: 'app2' },
+        { label: 'Public reputation', app1: 'Quite mixed depending on the platform: better on app-store aggregators, weaker on review forums.', app2: 'More consistent reputation across the major review platforms.', winner: 'tie' },
+        { label: 'Compatibility', app1: 'No official app on Google Play; install only from its website.', app2: 'Windows, macOS, Linux, Android, and iOS. Full coverage.', winner: 'app2' },
+        { label: 'Community size', app1: 'Over 2 million registered users, according to the platform itself.', app2: 'Smaller community, but with more years establishing itself.', winner: 'app1' },
+        { label: 'Ease of use', app1: 'Install and forget, nothing to configure.', app2: 'Just as simple, install and forget.', winner: 'tie' },
+      ],
+      verdict: 'Repocket wins by a narrow margin, and almost all of that edge comes from its referral program: if you plan on inviting other people, that is where it pays off the most long-term. That said, to be honest about it: with Repocket it is easy to end up earning a bit less money than with Honeygain if you are only sharing your own connection, and there are more recent complaints about rejected withdrawals. If you are not planning on using the referral system, the honest recommendation is Honeygain: it pays more predictably, has better device coverage, and a cleaner withdrawal track record.',
+      bestFor1: 'Anyone who plans on actively inviting other people and wants to get the most out of the referral program.',
+      bestFor2: 'Anyone who is not going to use the referral system and prefers predictable earnings with a more reliable payment track record.',
+    },
+  },
+
+  /* ── BANDWIDTH: Bytelixir (5★) vs Honeygain (4★) → Bytelixir 4-3 empates 2 ── */
+  {
+    slug: 'bytelixir-vs-honeygain',
+    app1Slug: 'bytelixir',
+    app2Slug: 'honeygain',
+    es: {
+      title: 'Bytelixir vs Honeygain: ¿cuál paga más por compartir tu conexión?',
+      intro: 'Bytelixir es la incorporación más reciente a las apps de ancho de banda pasivo y ya compite de tú a tú con Honeygain, la más veterana del sector. Bytelixir apuesta por un modelo sin límite de dispositivos y tarifas por GB más altas en datos móviles; Honeygain apuesta por la compatibilidad total y más años de trayectoria. Esta comparativa te ayuda a decidir con cuál empezar.',
+      criteria: [
+        { label: 'Bono de bienvenida', app1: '$1 en saldo al registrarte desde el enlace de un referido.', app2: '$3 en saldo al registrarte. El bono inicial más alto de los dos.', winner: 'app2' },
+        { label: 'Mínimo de retiro', app1: 'Solo $5, uno de los más bajos del sector.', app2: '$20 en PayPal. Bastante más alto que Bytelixir.', winner: 'app1' },
+        { label: 'Ingresos por dispositivo', app1: 'Sin límite de dispositivos conectados y hasta $0.85 por GB en datos móviles, la tarifa más alta de los dos.', app2: 'Enfocado en conexiones domésticas fijas, con tarifas más conservadoras por dispositivo.', winner: 'app1' },
+        { label: 'Compatibilidad', app1: 'Solo Windows y Android por ahora. Sin cliente para Mac, Linux ni iOS.', app2: 'Windows, macOS, Linux, Android e iOS. Cobertura total.', winner: 'app2' },
+        { label: 'Métodos de pago', app1: 'Solo criptomonedas.', app2: 'PayPal, criptomonedas y gift cards de Amazon. Más flexible para cobrar.', winner: 'app2' },
+        { label: 'Reputación', app1: 'Más reciente en el mercado, pero valorada como "Excelente" (4.5/5) en Trustpilot.', app2: 'Más de 6 años en el mercado y la marca más reconocida del sector.', winner: 'tie' },
+        { label: 'Programa de referidos', app1: '50% de por vida de lo que ganen las personas que invites, además del bono inicial de $1 para ellas.', app2: 'Sin programa de referidos comparable.', winner: 'app1' },
+        { label: 'Facilidad de uso', app1: 'Instala y olvida, sin nada que configurar.', app2: 'Igual de simple, instala y olvida.', winner: 'tie' },
+        { label: 'Potencial de ingresos totales', app1: 'El modelo sin límite de dispositivos y las tarifas móviles más altas le dan un techo de ingresos algo mayor.', app2: 'Ingresos más predecibles pero con un techo más bajo por dispositivo.', winner: 'app1' },
+      ],
+      verdict: 'Bytelixir gana por un margen ajustado: mínimo de retiro más bajo, mejores tarifas por dispositivo (sobre todo en móvil) y un programa de referidos mucho más generoso, con un bono de $1 para quien se una desde tu enlace. Honeygain sigue siendo la opción más segura si necesitas compatibilidad total (Mac, Linux, iOS) o cobrar por PayPal, y mantiene la ventaja de más años en el mercado. Para exprimir el máximo, lo ideal es tener las dos activas a la vez si tu dispositivo lo permite.',
+      bestFor1: 'Quien quiere maximizar ingresos por dispositivo y no le importa cobrar en criptomonedas.',
+      bestFor2: 'Quien necesita compatibilidad con Mac, Linux o iOS, o prefiere cobrar directamente por PayPal.',
+    },
+    en: {
+      title: 'Bytelixir vs Honeygain: which pays more for sharing your connection?',
+      intro: 'Bytelixir is the newest addition to the passive bandwidth space and already goes toe to toe with Honeygain, the sector veteran. Bytelixir bets on an unlimited-device model with higher per-GB rates on mobile data; Honeygain bets on full compatibility and more years in the market. This comparison helps you decide which one to start with.',
+      criteria: [
+        { label: 'Welcome bonus', app1: '$1 in balance when you sign up through a referral link.', app2: '$3 in balance when you sign up. The higher of the two starting bonuses.', winner: 'app2' },
+        { label: 'Minimum withdrawal', app1: 'Just $5, one of the lowest in the sector.', app2: '$20 via PayPal. Considerably higher than Bytelixir.', winner: 'app1' },
+        { label: 'Earnings per device', app1: 'No limit on connected devices and up to $0.85 per GB on mobile data, the higher rate of the two.', app2: 'Focused on fixed home connections, with more conservative rates per device.', winner: 'app1' },
+        { label: 'Compatibility', app1: 'Windows and Android only for now. No Mac, Linux, or iOS client.', app2: 'Windows, macOS, Linux, Android, and iOS. Full coverage.', winner: 'app2' },
+        { label: 'Payment methods', app1: 'Cryptocurrency only.', app2: 'PayPal, crypto, and Amazon gift cards. More flexible cash-out options.', winner: 'app2' },
+        { label: 'Reputation', app1: 'Newer to the market, but rated "Excellent" (4.5/5) on Trustpilot.', app2: 'Over 6 years on the market and the most recognised brand in the sector.', winner: 'tie' },
+        { label: 'Referral program', app1: 'A lifetime 50% of what the people you invite earn, plus a $1 starting bonus for them.', app2: 'No comparable referral program.', winner: 'app1' },
+        { label: 'Ease of use', app1: 'Install and forget, nothing to configure.', app2: 'Just as simple, install and forget.', winner: 'tie' },
+        { label: 'Overall earnings potential', app1: 'The unlimited-device model and higher mobile rates give it a somewhat higher earnings ceiling.', app2: 'More predictable earnings but a lower ceiling per device.', winner: 'app1' },
+      ],
+      verdict: 'Bytelixir wins by a narrow margin: a lower minimum withdrawal, better per-device rates (especially on mobile), and a far more generous referral program, with a $1 bonus for anyone who joins through your link. Honeygain is still the safer pick if you need full compatibility (Mac, Linux, iOS) or want to cash out via PayPal, and it keeps the edge on years in the market. To get the most out of both, running them side by side is ideal if your device allows it.',
+      bestFor1: 'Anyone who wants to maximise earnings per device and does not mind getting paid in crypto.',
+      bestFor2: 'Anyone who needs Mac, Linux, or iOS compatibility, or prefers cashing out directly via PayPal.',
+    },
+  },
+
   /* ── BANDWIDTH: Honeygain (5★) vs Pawns.app (4★) → Pawns.app 4-2 empates 3 ── */
   {
     slug: 'honeygain-vs-pawns-app',

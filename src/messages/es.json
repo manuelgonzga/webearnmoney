@@ -17,7 +17,7 @@
         "badge1": "Sin inversión inicial",
         "badge2": "Métodos verificados",
         "badge3": "Actualizado 2026",
-        "stat1Value": "10+",
+        "stat1Value": "20+",
         "stat1Label": "Apps verificadas",
         "stat2Value": "Gana más",
         "stat2Label": "desde casa",
@@ -129,6 +129,10 @@
             "bonus": "un bono de 300 SB ($3) gratis tras ganar tus primeros 300 SB.",
             "monthlyEarnings": "$20–$40/mes"
         },
+        "ipsosisay": {
+            "description": "El panel de encuestas del gigante mundial de investigación de mercado Ipsos. Respondes sobre hábitos de consumo, marcas y actualidad, y acumulas puntos que se canjean por gift cards o sorteos en efectivo. Menos frecuencia que otras apps, pero encuestas más largas y mejor pagadas por su relación directa con marcas reales.",
+            "bonus": "acceso directo al registro en el panel."
+        },
         "prolific": {
             "description": "La plataforma favorita de la comunidad científica para reclutar participantes. Estudios académicos reales de universidades de todo el mundo, bien explicados y con pago garantizado. La media ronda los $8 y $12 por hora de estudio activo.",
             "bonus": "acceso directo y seguro a la plataforma.",
@@ -156,6 +160,14 @@
             "description": "Una de las plataformas que mejor paga por jugar a juegos y probar aplicaciones en Android e iOS. Completa misiones, instala apps o alcanza niveles en juegos y recibe tus ganancias por PayPal, criptomonedas o gift cards. Interfaz moderna, soporte activo y una comunidad muy grande.",
             "bonus": "una Caja de Recompensas (Mystery Box) gratuita al registrarte, con premios de hasta $250.",
             "monthlyEarnings": "$30–$150/mes"
+        },
+        "repocket": {
+            "description": "App de ancho de banda pasivo con una de las tarifas por GB compartido más altas que anuncia el sector y más de 2 millones de usuarios registrados. Su punto realmente fuerte es el programa de referidos: si vas a invitar a otras personas, es la que más rinde a largo plazo. Instala, comparte tu conexión sobrante y cobra según lo que compartas.",
+            "bonus": "$3.00 de bienvenida gratis en tu saldo nada más registrarte desde este enlace."
+        },
+        "bytelixir": {
+            "description": "La app de ancho de banda pasivo con más recorrido al alza del sector: sin límite de dispositivos conectados, hasta $0.85 por GB compartido en datos móviles y retiro mínimo de solo $5. Además, ganas el 50% de por vida de lo que ingresen las personas que invites. Compatible con Windows y Android; de momento sin cliente para Mac, Linux ni iOS, y los pagos se hacen en criptomonedas.",
+            "bonus": "$1.00 de bienvenida gratis en tu saldo nada más registrarte."
         },
         "honeygain": {
             "description": "Instala la app, déjala activa en segundo plano y gana dinero mientras tu conexión a internet trabaja por ti. Honeygain utiliza tu ancho de banda no usado para redes de inteligencia empresarial y CDN. Sin configuración, sin tareas: solo ingresos pasivos mes a mes.",
@@ -233,6 +245,10 @@
             "bonus": "acceso directo al registro como tester y al test de práctica que da acceso a los tests reales.",
             "monthlyEarnings": "$40–$200/mes"
         },
+        "testio": {
+            "description": "Comunidad global de testers que prueban apps, webs y productos reales de empresas como Uber, Adidas o Skyscanner. Te apuntas a 'test cycles' cuando se abren, buscas fallos o das feedback de usabilidad según lo pedido, y cobras por cada bug o informe válido que reportas. Cuanta más calidad demuestres, más ciclos te llegan.",
+            "bonus": "acceso directo al registro como tester a través de esta página."
+        },
         "micro1": {
             "description": "Plataforma con sede en Palo Alto que selecciona expertos para convertir su conocimiento en datos de entrenamiento para los principales laboratorios de IA. La criba inicial es una entrevista con su propia IA y, una vez dentro, eliges tú a qué proyectos aplicas desde el portal de oportunidades. Es la de las dos con más proyectos abiertos y mejor pago por hora.",
             "bonus": "acceso directo al portal de oportunidades para expertos."
@@ -240,6 +256,14 @@
         "alignerr": {
             "description": "Plataforma de entrenamiento de IA del equipo de Labelbox, centrada en evaluar y alinear las respuestas de los modelos. Admite perfiles muy variados, desde redacción y traducción hasta especialidades técnicas y científicas. El acceso es selectivo y la disponibilidad de proyectos va por rachas, así que rinde mejor como complemento que como fuente principal.",
             "bonus": "acceso directo al formulario de registro como colaborador."
+        },
+        "outlier": {
+            "description": "Plataforma de Scale AI que conecta expertos con proyectos de entrenamiento para modelos de IA de primer nivel, desde matemáticas y programación hasta redacción y razonamiento. El proceso de selección incluye una evaluación por área y, una vez dentro, los proyectos disponibles varían según la demanda de cada especialidad.",
+            "bonus": "acceso directo al proceso de selección por especialidad."
+        },
+        "dataannotation": {
+            "description": "Una de las plataformas de anotación de datos más veteranas del sector, con proyectos de redacción, revisión de código y evaluación de respuestas de IA. El registro es rápido y no exige experiencia previa, aunque el volumen de trabajo disponible depende de las evaluaciones que vas superando dentro de la plataforma.",
+            "bonus": "acceso directo al registro y a la evaluación inicial."
         }
     },
     "tags": {

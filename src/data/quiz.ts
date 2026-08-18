@@ -303,13 +303,13 @@ export const appPool: Record<QuizCategory, RecommendedApp> = {
     platforms: ['desktop'],
   },
   passive: {
-    slug: 'pawns-app',
-    name: 'Pawns.app',
-    domain: 'pawns.app',
-    url: 'https://pawns.app/?r=19788865',
+    slug: 'repocket',
+    name: 'Repocket',
+    domain: 'repocket.com',
+    url: 'https://link.repocket.com/Mx7i',
     reason: {
-      es: 'Comparte tu ancho de banda sobrante y gana dinero automáticamente cada mes, con encuestas opcionales para sumar más. Cobros por PayPal y bono de bienvenida.',
-      en: 'Share your spare bandwidth and earn money automatically every month, with optional surveys to earn more. PayPal payouts and a welcome bonus.',
+      es: 'Comparte tu ancho de banda sobrante y gana dinero de forma automática cada mes. Recibes $3 de bienvenida en tu saldo nada más registrarte desde este enlace.',
+      en: 'Share your spare bandwidth and earn money automatically every month. You get a $3 welcome bonus in your balance just for signing up through this link.',
     },
     platforms: ['mobile', 'desktop'],
   },
@@ -388,7 +388,7 @@ export function getRecommendations(answers: Record<string, string[]>, isMobile: 
   });
 
   const device: Platform = isMobile ? 'mobile' : 'desktop';
-  // Pawns.app (passive/bandwidth) is always the top recommendation, on any device.
+  // Repocket (passive/bandwidth) is always the top recommendation, on any device.
   const firstCat: QuizCategory = 'passive';
 
   // Only recommend apps that actually work on the visitor's device

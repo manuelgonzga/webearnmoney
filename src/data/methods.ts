@@ -3,6 +3,13 @@ export type App = {
   slug: string;
   domain: string;
   iconDomain?: string;
+  /**
+   * Ruta local a un icono servido directamente (p. ej. `/app-icons/foo.png`),
+   * para apps cuyo favicon de dominio no coincide con el icono real de la app
+   * (subdominios sin favicon propio, iconos de tienda de apps, etc). Si está
+   * presente, tiene prioridad sobre `domain`/`iconDomain`.
+   */
+  iconUrl?: string;
   url: string;
   descriptionKey: string;
   tagKeys: string[];
@@ -43,16 +50,38 @@ export const categories: Category[] = [
     slugs: { es: 'ingresos-pasivos-internet', en: 'passive-internet-income' },
     apps: [
       {
+        name: 'Repocket',
+        slug: 'repocket',
+        domain: 'repocket.com',
+        url: 'https://link.repocket.com/Mx7i',
+        descriptionKey: 'apps.repocket.description',
+        tagKeys: [],
+        stars: 4,
+        bonusKey: 'apps.repocket.bonus',
+        publicRating: { score: 4.0, count: '', source: 'App Store' },
+      },
+      {
         name: 'Honeygain',
         slug: 'honeygain',
         domain: 'honeygain.com',
         url: 'https://join.honeygain.com/MANUEAD602',
         descriptionKey: 'apps.honeygain.description',
         tagKeys: [],
-        stars: 5,
+        stars: 4,
         bonusKey: 'apps.honeygain.bonus',
         publicRating: { score: 4.6, count: '23K+', source: 'Trustpilot' },
         monthlyEarningsKey: 'apps.honeygain.monthlyEarnings',
+      },
+      {
+        name: 'Bytelixir',
+        slug: 'bytelixir',
+        domain: 'bytelixir.com',
+        url: 'https://bytelixir.com/r/VZLGVZMEDTSW',
+        descriptionKey: 'apps.bytelixir.description',
+        tagKeys: [],
+        stars: 5,
+        bonusKey: 'apps.bytelixir.bonus',
+        publicRating: { score: 4.5, count: '100+', source: 'Trustpilot' },
       },
       {
         name: 'Pawns.app',
@@ -98,6 +127,30 @@ export const categories: Category[] = [
         bonusKey: 'apps.alignerr.bonus',
         publicRating: { score: 4.0, count: '2.2K', source: 'Trustpilot' },
       },
+      {
+        name: 'Outlier',
+        slug: 'outlier',
+        domain: 'outlier.ai',
+        // TODO: sustituir por el enlace de referido propio.
+        url: 'https://outlier.ai/',
+        descriptionKey: 'apps.outlier.description',
+        tagKeys: [],
+        stars: 4,
+        bonusKey: 'apps.outlier.bonus',
+        publicRating: { score: 3.9, count: '900+', source: 'Trustpilot' },
+      },
+      {
+        name: 'DataAnnotation',
+        slug: 'dataannotation',
+        domain: 'dataannotation.tech',
+        // TODO: sustituir por el enlace de referido propio.
+        url: 'https://www.dataannotation.tech/',
+        descriptionKey: 'apps.dataannotation.description',
+        tagKeys: [],
+        stars: 4,
+        bonusKey: 'apps.dataannotation.bonus',
+        publicRating: { score: 4.4, count: '1.5K', source: 'Trustpilot' },
+      },
     ],
   },
   {
@@ -130,6 +183,22 @@ export const categories: Category[] = [
         bonusKey: 'apps.swagbucks.bonus',
         publicRating: { score: 4.26, count: '440K', source: 'Google Play' },
         monthlyEarningsKey: 'apps.swagbucks.monthlyEarnings',
+      },
+      {
+        name: 'Ipsos iSay',
+        slug: 'ipsos-isay',
+        domain: 'isay.ipsos.com',
+        // Ni el favicon del subdominio "isay" ni el del ipsos.com raíz son el
+        // icono real de la app (ese es el logo corporativo de Ipsos, no el de
+        // iSay): usamos el icono real de su ficha en Google Play.
+        iconUrl: '/app-icons/ipsos-isay.png',
+        // TODO: sustituir por el enlace de referido propio.
+        url: 'https://isay.ipsos.com/',
+        descriptionKey: 'apps.ipsosisay.description',
+        tagKeys: [],
+        stars: 4,
+        bonusKey: 'apps.ipsosisay.bonus',
+        publicRating: { score: 4.1, count: '3K+', source: 'Trustpilot' },
       },
     ],
   },
@@ -362,6 +431,17 @@ export const categories: Category[] = [
         bonusKey: 'apps.usertesting.bonus',
         publicRating: { score: 4.0, count: '3.6K', source: 'Trustpilot' },
         monthlyEarningsKey: 'apps.usertesting.monthlyEarnings',
+      },
+      {
+        name: 'Testio',
+        slug: 'testio',
+        domain: 'test.io',
+        url: 'https://tester.test.io/referral/fee41b01cba6386e8bd9fc437144398d',
+        descriptionKey: 'apps.testio.description',
+        tagKeys: [],
+        stars: 4,
+        bonusKey: 'apps.testio.bonus',
+        publicRating: { score: 4.2, count: '1K+', source: 'Trustpilot' },
       },
     ],
   },
