@@ -2,6 +2,7 @@ import { notFound } from 'next/navigation';
 import { Footer } from '@/components/Footer';
 import { ArticleCard } from '@/components/ArticleCard';
 import { ArticleSchema } from '@/components/ArticleSchema';
+import { TrackedArticleBody } from '@/components/TrackedArticleBody';
 import { articles, getArticleBySlug } from '@/data/articles';
 import type { Metadata } from 'next';
 
@@ -224,7 +225,7 @@ export default async function ArticlePage({
         )}
 
         {/* Article content */}
-        <article className="prose-custom">
+        <TrackedArticleBody className="prose-custom">
           {content.sections.map((section) => (
             <section key={section.id} id={section.id} className="mb-10 scroll-mt-24">
               <h2 className="text-xl font-bold text-gray-900 dark:text-gray-100 mb-4">
@@ -247,7 +248,7 @@ export default async function ArticlePage({
               ))}
             </section>
           ))}
-        </article>
+        </TrackedArticleBody>
 
         {/* Related articles */}
         {relatedArticles.length > 0 && (

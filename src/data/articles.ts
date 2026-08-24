@@ -1242,7 +1242,7 @@ export const articles: Article[] = [
       metaDescription: 'Las 3 mejores herramientas de IA para crear shorts en 2026: CapCut para editar, OpusClip para reciclar vídeos largos y Fliki para crear desde cero, con la letra pequeña de cada una.',
       keywords: 'crear shorts con ia, herramientas ia para shorts, capcut opusclip fliki, editar shorts sin saber editar, crear videos con ia, contenido faceless, shorts youtube tiktok instagram, mejores apps para shorts',
       excerpt: 'Las tres herramientas de IA que de verdad merecen la pena para crear shorts en 2026: una para editar, otra para reciclar vídeos largos y otra para crear desde cero sin grabar nada.',
-      relatedArticleSlugs: ['ganar-dinero-solo-con-el-movil', '5-errores-que-impiden-ganar-dinero-online', 'prolific-opiniones-y-trucos'],
+      relatedArticleSlugs: ['ganar-dinero-solo-con-el-movil', '5-errores-que-impiden-ganar-dinero-online', 'prolific-opiniones-y-trucos', 'certificaciones-ia-gratis-cuales-sirven'],
       relatedAppSlugs: [],
       sections: [
         {
@@ -1301,7 +1301,7 @@ export const articles: Article[] = [
       metaDescription: 'The 3 best AI tools to create shorts in 2026: CapCut for editing, OpusClip for repurposing long videos, and Fliki for creating from scratch, with the fine print of each one.',
       keywords: 'create shorts with ai, ai tools for shorts, capcut opusclip fliki, edit shorts without editing skills, create videos with ai, faceless content, shorts youtube tiktok instagram, best apps for shorts',
       excerpt: 'The three AI tools that are genuinely worth it for creating shorts in 2026: one for editing, one for repurposing long videos, and one for creating from scratch without recording anything.',
-      relatedArticleSlugs: ['ganar-dinero-solo-con-el-movil', '5-errores-que-impiden-ganar-dinero-online', 'prolific-opiniones-y-trucos'],
+      relatedArticleSlugs: ['ganar-dinero-solo-con-el-movil', '5-errores-que-impiden-ganar-dinero-online', 'prolific-opiniones-y-trucos', 'certificaciones-ia-gratis-cuales-sirven'],
       relatedAppSlugs: [],
       sections: [
         {
@@ -1538,7 +1538,7 @@ export const articles: Article[] = [
       metaDescription: 'Tier list de las 6 mejores plataformas para ganar dinero entrenando IA: micro1, Alignerr, DataAnnotation, Clickworker, Outlier y Toloka. Tarifas, disponibilidad y la letra pequeña.',
       keywords: 'entrenar ia por dinero, trabajar entrenando inteligencia artificial, ganar dinero entrenando ia, outlier opiniones, dataannotation, alignerr, micro1, plataformas etiquetar datos, mejores plataformas entrenar ia',
       excerpt: 'Mi tier list de las 6 grandes plataformas para ganar dinero entrenando IA, medidas por lo que de verdad ingresas: tarifa, disponibilidad real de trabajo y frecuencia de pago.',
-      relatedArticleSlugs: ['clickworker-opiniones-vale-la-pena', 'prolific-opiniones-y-trucos', 'ganar-dinero-solo-con-el-movil', 'usertesting-como-aprobar-el-examen', 'dataannotation-como-aprobar-la-prueba'],
+      relatedArticleSlugs: ['clickworker-opiniones-vale-la-pena', 'prolific-opiniones-y-trucos', 'ganar-dinero-solo-con-el-movil', 'usertesting-como-aprobar-el-examen', 'dataannotation-como-aprobar-la-prueba', 'certificaciones-ia-gratis-cuales-sirven'],
       relatedAppSlugs: ['micro1', 'alignerr'],
       sections: [
         {
@@ -1605,7 +1605,7 @@ export const articles: Article[] = [
       metaDescription: 'A tier list of the 6 best platforms to earn money training AI: micro1, Alignerr, DataAnnotation, Clickworker, Outlier, and Toloka. Rates, availability, and the fine print.',
       keywords: 'get paid to train ai, work training artificial intelligence, earn money training ai, outlier review, dataannotation, alignerr, micro1, data labeling platforms, best ai training platforms',
       excerpt: 'My tier list of the 6 big platforms to earn money training AI, measured by what you actually take home: rate, real work availability, and payment frequency.',
-      relatedArticleSlugs: ['clickworker-opiniones-vale-la-pena', 'prolific-opiniones-y-trucos', 'ganar-dinero-solo-con-el-movil', 'usertesting-como-aprobar-el-examen', 'dataannotation-como-aprobar-la-prueba'],
+      relatedArticleSlugs: ['clickworker-opiniones-vale-la-pena', 'prolific-opiniones-y-trucos', 'ganar-dinero-solo-con-el-movil', 'usertesting-como-aprobar-el-examen', 'dataannotation-como-aprobar-la-prueba', 'certificaciones-ia-gratis-cuales-sirven'],
       relatedAppSlugs: ['micro1', 'alignerr'],
       sections: [
         {
@@ -1974,7 +1974,7 @@ export const articles: Article[] = [
       metaDescription: 'Las 4 formas reales de ganar dinero con ElevenLabs en 2026: locuciones para clientes, doblaje, canales faceless y audiolibros, y alquilar tu voz en su marketplace.',
       keywords: 'ganar dinero con elevenlabs, elevenlabs español, vender tu voz con ia, voice marketplace elevenlabs, doblaje con inteligencia artificial, canales faceless monetización, audiolibros con ia, locuciones con ia',
       excerpt: 'Las cuatro formas reales de ganar dinero con ElevenLabs, con su letra pequeña: locuciones para clientes, doblaje, canales sin rostro y audiolibros, y alquilar tu propia voz.',
-      relatedArticleSlugs: ['mejores-herramientas-ia-crear-shorts', 'ganar-dinero-solo-con-el-movil', '5-errores-que-impiden-ganar-dinero-online'],
+      relatedArticleSlugs: ['mejores-herramientas-ia-crear-shorts', 'ganar-dinero-solo-con-el-movil', '5-errores-que-impiden-ganar-dinero-online', 'certificaciones-ia-gratis-cuales-sirven'],
       relatedAppSlugs: ['fiverr'],
       sections: [
         {
@@ -2047,7 +2047,7 @@ export const articles: Article[] = [
       metaDescription: 'The 4 real ways to make money with ElevenLabs in 2026: client voiceovers, dubbing, faceless channels and audiobooks, and renting out your voice on its marketplace.',
       keywords: 'make money with elevenlabs, elevenlabs review, sell your voice ai, elevenlabs voice marketplace, ai dubbing, faceless channel monetization, ai audiobooks, ai voiceovers',
       excerpt: 'The four real ways to make money with ElevenLabs, with the fine print: client voiceovers, dubbing, faceless channels and audiobooks, and renting out your own voice.',
-      relatedArticleSlugs: ['mejores-herramientas-ia-crear-shorts', 'ganar-dinero-solo-con-el-movil', '5-errores-que-impiden-ganar-dinero-online'],
+      relatedArticleSlugs: ['mejores-herramientas-ia-crear-shorts', 'ganar-dinero-solo-con-el-movil', '5-errores-que-impiden-ganar-dinero-online', 'certificaciones-ia-gratis-cuales-sirven'],
       relatedAppSlugs: ['fiverr'],
       sections: [
         {
@@ -2855,6 +2855,196 @@ export const articles: Article[] = [
           id: 'conclusion',
           heading: 'Conclusion: how to prepare for your one attempt',
           content: 'In short: dedicate real time to it, never reward style over truth, follow every instruction to the letter, verify any fact that is stated, and write specific justifications, not generic ones. It is exactly the opposite of how most people approach these tests, which is exactly why most people fail them.\n\nIf you want to compare DataAnnotation with other platforms for earning money training AI models, including some with more accessible entry processes, you have my full breakdown in <a href="/en/blog/mejores-plataformas-entrenar-ia" class="text-emerald-600 dark:text-emerald-400 font-semibold hover:underline">the best platforms to train AI</a>.',
+        },
+      ],
+    },
+  },
+  {
+    slug: 'certificaciones-ia-gratis-cuales-sirven',
+    category: 'guias',
+    publishedAt: '2026-08-18',
+    updatedAt: '2026-08-18',
+    readingTimeMinutes: 10,
+    youtubeId: 'ufcqYCIwjZo',
+    es: {
+      title: 'TIER LIST: las mejores certificaciones de IA GRATIS en 2026',
+      metaTitle: 'Certificaciones de IA gratis: cuáles miran los reclutadores (2026)',
+      metaDescription: 'Tier list de certificaciones de IA gratuitas en 2026: cuáles son puro relleno de currículum, cuáles sí valoran los reclutadores y la ruta gratis que yo haría si empezara hoy.',
+      keywords: 'certificaciones de ia gratis, mejores certificaciones de inteligencia artificial, elements of ai, google ai essentials gratis, ibm skillsbuild, google cloud skills boost, microsoft ai-900, certificado ia para el currículum',
+      excerpt: 'Mi tier list de certificaciones de IA gratuitas, de las que no sirven para nada a las que de verdad valoran los reclutadores, más la ruta exacta que yo haría si empezara hoy desde cero.',
+      relatedArticleSlugs: ['mejores-plataformas-entrenar-ia', 'mejores-herramientas-ia-crear-shorts', 'ganar-dinero-con-elevenlabs'],
+      relatedAppSlugs: [],
+      sections: [
+        {
+          id: 'introduccion',
+          heading: 'La habilidad más demandada, con certificaciones que en su mayoría no valen nada',
+          content: 'La inteligencia artificial es la habilidad más demandada del mercado laboral ahora mismo, y hay decenas de certificaciones gratuitas para acreditarla. El problema es que la mayoría no valen absolutamente nada.\n\nAquí tienes mi tier list de certificaciones de IA gratis, de la peor a la mejor: cuáles miran de verdad los reclutadores, cuáles son puro relleno de currículum y cuál haría yo si empezara hoy.',
+        },
+        {
+          id: 'el-criterio',
+          heading: 'El criterio de esta tier list',
+          content: 'Las he ordenado por una sola pregunta: ¿cuánto te acerca esta certificación a ganar dinero? Y eso depende de tres cosas: si la credencial es verificable de verdad y no un PDF que se puede falsificar en dos minutos; si detrás hay una marca que un reclutador reconozca al instante; y si de verdad te enseña a hacer algo. Con esos tres filtros, empezamos.',
+        },
+        {
+          id: 'tier-c',
+          heading: 'Tier C — las que no sirven para nada',
+          content: 'Aquí no hay una certificación concreta, sino toda una categoría, porque es la trampa en la que cae más gente y conviene saber identificarla.\n\nSi buscas en Google "curso de IA gratis con certificado", te van a salir un montón de webs con nombres que no has oído en tu vida, ofreciendo cursos que se llaman igual que los de Google o Microsoft, pero no son de ninguno de estos. Son plataformas que reempaquetan contenido y emiten un certificado con su propio logo, y algunas incluso cobran por ello.\n\nEste certificado no vale para nada, porque el reclutador no reconoce esa marca, la credencial no es verificable contra ninguna fuente oficial, y no has aprendido nada que no estuviera gratis en otro sitio.\n\nLa regla más importante: el certificado tiene que emitirlo la propia empresa u universidad, no un intermediario. Si el curso se llama "Google AI Essentials" pero no lo estás haciendo en una web de Google o en Coursera, no es de Google. Tier C, y ni te molestes.',
+        },
+        {
+          id: 'tier-b',
+          heading: 'Tier B — las que valen, pero con peros',
+          content: 'Empezamos con las buenas.',
+          subsections: [
+            {
+              heading: 'Kaggle Learn y los cursos de Hugging Face',
+              content: 'Son gratis, son cortos y son de lo más práctico que hay: aquí de verdad tocas código y modelos, no solo teoría.\n\n¿Por qué están en B y no más arriba? Porque su reconocimiento es de nicho. Si vas a una entrevista técnica con alguien que sabe del tema, mencionar Kaggle o Hugging Face suma muchísimo. Pero si tu currículum lo filtra un departamento de recursos humanos o un sistema automático, esos nombres no les dicen nada.\n\nTier B: hazlas por lo que aprendes, no por el papel.',
+            },
+            {
+              heading: 'Harvard CS50 AI',
+              content: 'El contenido es gratis, la calidad es espectacular y David Malan es uno de los mejores profesores que vas a escuchar en tu vida.\n\nPero tiene dos peros que la bajan de puesto. El primero es que el certificado verificado es de pago, y no barato. El segundo es la dificultad: es de nivel medio-alto y requiere programar en Python. Mucha gente se apunta con ilusión y lo abandona en la tercera semana.\n\nTier B. Prestigio máximo, pero exige un compromiso que no todo el mundo puede asumir.',
+            },
+          ],
+        },
+        {
+          id: 'tier-a',
+          heading: 'Tier A — las que sí pondría en el currículum',
+          content: 'Aquí ya hablamos de credenciales que un reclutador reconoce.',
+          subsections: [
+            {
+              heading: 'IBM SkillsBuild — AI Foundations',
+              content: 'Es gratuita de verdad y al terminar te dan una insignia digital verificable que se enlaza directamente en LinkedIn.\n\nEsa es la clave de por qué sube a tier A. La insignia digital verificable no es un PDF que te descargas: es una credencial que cualquiera puede comprobar contra IBM. Eso cambia por completo cómo la percibe un reclutador. Y ojo, que IBM lleva décadas en IA empresarial, así que su nombre pesa.\n\nTier A, sobre todo si vienes de un perfil no técnico.',
+            },
+            {
+              heading: 'Google AI Essentials — y el aviso que nadie te da',
+              content: 'La más famosa de todas, la que te van a recomendar en todos los vídeos y en todos los artículos. Diez horas, sin requisitos previos, es el curso de IA generativa más popular de la historia de Coursera, con más de un millón y medio de inscritos, y el certificado lleva el logo de Google.\n\nPero aquí viene el aviso que casi nadie da, y presta atención porque te puede ahorrar un disgusto: <strong>no siempre es gratis</strong>. Depende de por dónde entres y de tu país. En Coursera puede estar incluido en la suscripción de pago o costarte unas decenas de euros, y en la plataforma propia de Google puede pedirte una suscripción con una prueba gratuita de unos días. Hay artículos en español recomendándolo como gratis y gente que se lleva la sorpresa al llegar al final.\n\n¿Cómo se hace gratis de verdad? Hay dos vías. La primera es que Coursera tiene un sistema de ayuda financiera que se solicita rellenando un formulario y suele aprobarse en unos catorce días, y con eso accedes al certificado sin pagar. La segunda es que si te inscribes en cualquier certificado profesional de Google en Coursera, AI Essentials suele venir incluido sin coste adicional.\n\nCon esa letra pequeña en la mano, es tier A: la marca de Google es la que más reconocen los reclutadores no técnicos de toda esta lista. Pero no te lo vendo como gratis sin más, porque no siempre lo es.',
+            },
+          ],
+        },
+        {
+          id: 'tier-s',
+          heading: 'Tier S — las dos que yo haría',
+          content: 'Y llegamos a las mejores de la lista, sin discusión.',
+          subsections: [
+            {
+              heading: 'Elements of AI (Universidad de Helsinki)',
+              content: 'Hay varios motivos para tenerla en el escalón más alto, y todos son buenos. Primero, es gratis de verdad, de principio a fin, sin trampas, sin suscripciones y sin sorpresas al final. Segundo, tiene respaldo universitario real. Tercero, está en español nativo, no en un traductor automático. Y cuarto, la han hecho más de un millón y medio de personas de 170 países, y en 2019 ganó el premio de innovación inclusiva del MIT.\n\nSon unas 30 horas de trabajo y hay una segunda parte, Building AI, para quien quiera meterse en los algoritmos de verdad. Tier S sin discusión: la mejor relación entre lo que cuesta, que es cero, y lo que aporta.',
+            },
+            {
+              heading: 'Google Cloud Skills Boost — Ruta de IA Generativa',
+              content: 'El número uno de esta tier list. Y no está aquí por la marca, que también, sino por una razón muy concreta que la separa de todas las demás.\n\nAquí no ves vídeos y contestas un test. Aquí haces laboratorios prácticos donde te dan acceso temporal a un entorno real de Google Cloud y trabajas con las herramientas de verdad. Es la diferencia entre decir que sabes conducir y haber conducido.\n\nLo que te llevas al terminar cada módulo son insignias de habilidad, es decir, credenciales digitales verificadas que se comparten directamente en LinkedIn y que un reclutador puede comprobar. No es un diploma decorativo, es una prueba de que has ejecutado algo.\n\nY hay un beneficio que casi nadie menciona y que me parece el más importante de todos: estos laboratorios cuentan como experiencia práctica ligera en el currículum. Cuando estás empezando y no tienes nada que enseñar, poder decir que has trabajado en un entorno cloud real, aunque sea en prácticas guiadas, vale mucho más que un certificado de haber visto unos vídeos.\n\nLa letra pequeña: los laboratorios introductorios son gratuitos, pero algunos contenidos avanzados requieren suscripción o créditos. Aprovecha bien la parte gratuita, que es amplísima, y ten claro dónde está la frontera. Tier S y número uno de la lista.',
+            },
+          ],
+        },
+        {
+          id: 'mencion-especial',
+          heading: 'Mención especial: la mejor no es gratis',
+          content: 'Se merece una mención que se sale de la lista, porque sería deshonesto no darla.\n\nSi me preguntas cuál es la certificación de IA con más peso real en un proceso de selección, la respuesta no es ninguna de las gratuitas: es el <strong>AI-900 de Microsoft</strong>, el Azure AI Fundamentals. El examen cuesta unos 99 dólares, pero todo el material de estudio es completamente gratis en Microsoft Learn. No hay requisitos previos, no hace falta saber programar, el examen dura 60 minutos y se aprueba con 700 puntos sobre 1.000.\n\nMi consejo: estúdialo gratis, y si en algún momento te puedes permitir esos 99 dólares, es probablemente la mejor inversión de esta lista. Sobre todo si en tu zona hay muchas empresas trabajando con el ecosistema Microsoft, que son la mayoría.',
+        },
+        {
+          id: 'ruta-si-empezara-hoy',
+          heading: 'Qué haría yo si empezara hoy',
+          content: 'Si empezara desde cero, haría esto en este orden.\n\nPrimero, <strong>Elements of AI</strong>, porque está en español y sin requisitos te monta la base conceptual y te da una credencial universitaria gratis. Después, la <strong>ruta de IA generativa de Google Cloud Skills Boost</strong>, para pasar de la teoría a haber tocado herramientas reales y llenar LinkedIn de insignias verificables. Y con eso ya hecho, si quieres rematar de cara al mercado laboral, el <strong>AI-900 de Microsoft</strong> estudiado gratis y pagando solo el examen.\n\nEsa ruta te sale por cero euros hasta el último paso, y te deja un perfil bastante más sólido que el 90% de la gente que dice tener "conocimientos de IA" en su currículum.',
+        },
+        {
+          id: 'aviso-honesto',
+          heading: 'El aviso honesto: certificación más proyecto',
+          content: 'Ahora la parte que toca decir, aunque no sea lo que quieres oír: ninguna de estas certificaciones te va a conseguir un trabajo por sí sola. Ninguna. Lo que hacen es pasar filtros, demostrar iniciativa y darte vocabulario para una entrevista.\n\nLo que de verdad convierte es <strong>certificación más proyecto</strong>. Un pequeño proyecto propio que puedas enseñar, aunque sea modesto, vale más que cinco diplomas. Así que cuando termines cualquiera de estas, dedica unas horas a construir algo con lo aprendido y ponlo en tu perfil. Ahí está la diferencia entre coleccionar papeles y ser contratable.',
+        },
+        {
+          id: 'conclusion',
+          heading: 'Conclusión: de la certificación a cobrar por ello',
+          content: 'Una vez tengas la credencial y el vocabulario, el siguiente paso lógico es buscar dónde aplicarlo para generar ingresos reales. Tienes el desglose completo de las plataformas que pagan por entrenar y evaluar modelos de IA en <a href="/es/blog/mejores-plataformas-entrenar-ia" class="text-emerald-600 dark:text-emerald-400 font-semibold hover:underline">las mejores plataformas para entrenar IA</a>, y el resto de opciones verificadas en nuestra categoría de <a href="/es/entrenamiento-de-ia" class="text-emerald-600 dark:text-emerald-400 font-semibold hover:underline">entrenamiento de IA</a>.',
+        },
+      ],
+    },
+    en: {
+      title: 'TIER LIST: the best FREE AI certifications in 2026',
+      metaTitle: 'Free AI certifications: which ones recruiters actually check (2026)',
+      metaDescription: 'A tier list of free AI certifications in 2026: which ones are pure résumé filler, which ones recruiters genuinely value, and the free path I would take starting today.',
+      keywords: 'free ai certifications, best artificial intelligence certifications, elements of ai, google ai essentials free, ibm skillsbuild, google cloud skills boost, microsoft ai-900, ai certificate for resume',
+      excerpt: 'My tier list of free AI certifications, from the ones that are worthless to the ones recruiters genuinely value, plus the exact path I would take if I were starting from zero today.',
+      relatedArticleSlugs: ['mejores-plataformas-entrenar-ia', 'mejores-herramientas-ia-crear-shorts', 'ganar-dinero-con-elevenlabs'],
+      relatedAppSlugs: [],
+      sections: [
+        {
+          id: 'introduction',
+          heading: 'The most in-demand skill, with certifications that are mostly worthless',
+          content: 'Artificial intelligence is the most in-demand skill in the job market right now, and there are dozens of free certifications to prove it. The problem is that most of them are worth absolutely nothing.\n\nHere is my tier list of free AI certifications, from worst to best: which ones recruiters genuinely check, which ones are pure résumé filler, and which one I would take if I were starting today.',
+        },
+        {
+          id: 'the-criteria',
+          heading: 'The criteria behind this tier list',
+          content: 'I ranked these by a single question: how much does this certification actually move you toward earning money? That depends on three things: whether the credential is genuinely verifiable and not a PDF that can be faked in two minutes; whether there is a brand behind it that a recruiter recognizes instantly; and whether it genuinely teaches you to do something. With those three filters, let us start.',
+        },
+        {
+          id: 'tier-c',
+          heading: 'Tier C — the ones that are worthless',
+          content: 'There is no specific certification here, but a whole category, because it is the trap most people fall into, and it is worth learning to spot it.\n\nIf you search Google for "free AI course with certificate", you will get a pile of websites with names you have never heard of, offering courses named exactly like Google or Microsoft ones, but that belong to neither. These are platforms that repackage content and issue a certificate with their own logo, and some even charge for it.\n\nThis certificate is worth nothing, because the recruiter does not recognize that brand, the credential is not verifiable against any official source, and you have not learned anything that was not free somewhere else.\n\nThe most important rule: the certificate has to be issued by the actual company or university, not a middleman. If the course is called "Google AI Essentials" but you are not taking it on a Google site or on Coursera, it is not from Google. Tier C, and do not even bother.',
+        },
+        {
+          id: 'tier-b',
+          heading: 'Tier B — worth it, but with catches',
+          content: 'Let us start with the good ones.',
+          subsections: [
+            {
+              heading: 'Kaggle Learn and the Hugging Face courses',
+              content: 'They are free, they are short, and they are among the most hands-on there is: you genuinely touch code and models here, not just theory.\n\nWhy are they in B and not higher? Because their recognition is niche. If you go into a technical interview with someone who knows the field, mentioning Kaggle or Hugging Face carries real weight. But if your résumé is filtered by an HR department or an automated system, those names mean nothing to them.\n\nTier B: do them for what you learn, not for the certificate.',
+            },
+            {
+              heading: 'Harvard CS50 AI',
+              content: 'The content is free, the quality is outstanding, and David Malan is one of the best teachers you will ever listen to.\n\nBut it has two catches that lower its rank. The first is that the verified certificate costs money, and not cheap money. The second is the difficulty: it is medium-to-high level and requires programming in Python. A lot of people sign up excited and drop out in the third week.\n\nTier B. Maximum prestige, but it demands a commitment not everyone can make.',
+            },
+          ],
+        },
+        {
+          id: 'tier-a',
+          heading: 'Tier A — the ones I would actually put on my résumé',
+          content: 'Now we are talking about credentials a recruiter recognizes.',
+          subsections: [
+            {
+              heading: 'IBM SkillsBuild — AI Foundations',
+              content: 'Genuinely free, and once you finish you get a verifiable digital badge that links directly on LinkedIn.\n\nThat is the key to why it rises to tier A. The verifiable digital badge is not a PDF you download: it is a credential anyone can check against IBM. That completely changes how a recruiter perceives it. And IBM has been in enterprise AI for decades, so its name carries weight.\n\nTier A, especially if you come from a non-technical background.',
+            },
+            {
+              heading: 'Google AI Essentials — and the warning nobody gives you',
+              content: 'The most famous one of all, the one you will see recommended in every video and every article. Ten hours, no prerequisites, the most popular generative AI course in Coursera history, with more than 1.5 million enrollments, and the certificate carries the Google logo.\n\nBut here comes the warning almost nobody gives you, and pay attention because it can save you a headache: <strong>it is not always free</strong>. It depends on where you access it from and your country. On Coursera it can be included in the paid subscription or cost you a few dozen dollars, and on the Google platform itself it can require a subscription with a few days of free trial. There are articles recommending it as free, and people who get a nasty surprise at the very end.\n\nHow do you actually get it for free? There are two routes. The first is that Coursera has a financial aid system you apply for by filling out a form, usually approved within about fourteen days, which gets you the certificate without paying. The second is that if you enroll in any Google Professional Certificate on Coursera, AI Essentials is usually included at no extra cost.\n\nWith that fine print in hand, it is tier A: the Google brand is the one non-technical recruiters recognize most on this whole list. But I am not selling it to you as simply free, because it is not always.',
+            },
+          ],
+        },
+        {
+          id: 'tier-s',
+          heading: 'Tier S — the two I would actually take',
+          content: 'And we reach the best of the list, no contest.',
+          subsections: [
+            {
+              heading: 'Elements of AI (University of Helsinki)',
+              content: 'There are several reasons it sits at the top tier, and they are all good ones. First, it is genuinely free, start to finish, no tricks, no subscriptions, and no surprises at the end. Second, it has real university backing. Third, it is in native Spanish (and several other languages), not a machine translation. And fourth, more than 1.5 million people from 170 countries have taken it, and in 2019 it won the MIT inclusive innovation award.\n\nIt takes about 30 hours of work, and there is a second part, Building AI, for anyone who wants to get into the real algorithms. Tier S, no contest: the best ratio between what it costs, which is zero, and what it delivers.',
+            },
+            {
+              heading: 'Google Cloud Skills Boost — Generative AI Path',
+              content: 'Number one on this whole list. And it is not here for the brand, though that helps too, but for one very specific reason that sets it apart from everything else.\n\nHere you do not watch videos and answer a quiz. Here you do hands-on labs where you get temporary access to a real Google Cloud environment and work with the actual tools. It is the difference between saying you can drive and having actually driven.\n\nWhat you take away after finishing each module are skill badges: verified digital credentials that are shared directly on LinkedIn and that a recruiter can check. It is not a decorative diploma, it is proof that you executed something.\n\nAnd there is a benefit almost nobody mentions that I think is the most important of all: these labs count as light hands-on experience on your résumé. When you are starting out and have nothing to show, being able to say you have worked in a real cloud environment, even in guided practice, is worth far more than a certificate of having watched some videos.\n\nThe fine print: the introductory labs are free, but some advanced content requires a subscription or credits. Make the most of the free part, which is very generous, and know where the line is. Tier S and number one on the list.',
+            },
+          ],
+        },
+        {
+          id: 'special-mention',
+          heading: 'Special mention: the best one is not free',
+          content: 'This one deserves a mention outside the ranking, because it would be dishonest not to give it.\n\nIf you ask me which AI certification carries the most real weight in a hiring process, the answer is not any of the free ones: it is the Microsoft <strong>AI-900</strong>, Azure AI Fundamentals. The exam costs around 99 dollars, but every bit of study material is completely free on Microsoft Learn. There are no prerequisites, you do not need to know how to code, the exam takes 60 minutes, and you pass with 700 points out of 1,000.\n\nMy advice: study it for free, and if at some point you can afford those 99 dollars, it is probably the best investment on this whole list. Especially if there are a lot of companies in your area working with the Microsoft ecosystem, which is most of them.',
+        },
+        {
+          id: 'the-path-i-would-take',
+          heading: 'What I would do if I were starting today',
+          content: 'If I were starting from zero, I would do this in this order.\n\nFirst, <strong>Elements of AI</strong>, because it is available in your language with no prerequisites, it builds your conceptual base, and it gives you a free university credential. Then, the <strong>Google Cloud Skills Boost generative AI path</strong>, to go from theory to having actually touched real tools and filling LinkedIn with verifiable badges. And with that done, if you want to round it off for the job market, the Microsoft <strong>AI-900</strong>, studied for free and paying only for the exam.\n\nThat path costs you zero dollars up until the very last step, and leaves you with a far more solid profile than 90% of people who claim "AI knowledge" on their résumé.',
+        },
+        {
+          id: 'the-honest-warning',
+          heading: 'The honest warning: certification plus project',
+          content: 'Now the part I have to say, even though it is not what you want to hear: none of these certifications will land you a job on their own. None. What they do is get you past filters, show initiative, and give you vocabulary for an interview.\n\nWhat genuinely converts is <strong>certification plus project</strong>. A small project of your own that you can show, even a modest one, is worth more than five diplomas. So once you finish any of these, spend a few hours building something with what you learned and put it on your profile. That is the difference between collecting papers and being hireable.',
+        },
+        {
+          id: 'conclusion',
+          heading: 'Conclusion: from certification to actually getting paid for it',
+          content: 'Once you have the credential and the vocabulary, the logical next step is finding where to apply it to generate real income. You have the full breakdown of platforms that pay to train and evaluate AI models in <a href="/en/blog/mejores-plataformas-entrenar-ia" class="text-emerald-600 dark:text-emerald-400 font-semibold hover:underline">the best platforms to train AI</a>, and the rest of the verified options in our <a href="/en/ai-training-jobs" class="text-emerald-600 dark:text-emerald-400 font-semibold hover:underline">AI training</a> category.',
         },
       ],
     },

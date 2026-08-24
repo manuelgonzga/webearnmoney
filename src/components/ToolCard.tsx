@@ -1,5 +1,6 @@
 import Link from 'next/link';
 import { AppLogo } from './AppLogo';
+import { TrackedAffiliateLink } from './TrackedAffiliateLink';
 import type { Tool } from '@/data/tools';
 
 type Props = {
@@ -54,10 +55,9 @@ export function ToolCard({ tool, locale }: Props) {
 
         {/* Actions — pinned to the bottom so cards in a row line up */}
         <div className="flex flex-col gap-2.5 mt-auto">
-          <a
+          <TrackedAffiliateLink
             href={tool.url}
-            target="_blank"
-            rel="noopener noreferrer sponsored"
+            appName={tool.name}
             className="inline-flex items-center justify-center gap-2 px-5 py-2.5 rounded-xl
               bg-gradient-to-r from-emerald-500 to-teal-500 text-white font-bold text-sm
               shadow-lg shadow-emerald-500/25 hover:shadow-xl hover:shadow-emerald-500/40
@@ -70,7 +70,7 @@ export function ToolCard({ tool, locale }: Props) {
               <polyline points="15 3 21 3 21 9" />
               <line x1="10" y1="14" x2="21" y2="3" />
             </svg>
-          </a>
+          </TrackedAffiliateLink>
 
           {/* Guide — a real link once the tool has an article, inert otherwise */}
           {tool.guideSlug ? (
