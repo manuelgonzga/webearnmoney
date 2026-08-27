@@ -560,7 +560,7 @@ export const articles: Article[] = [
       metaDescription: 'Descubre 5 formas reales de ganar dinero solo con tu móvil, sin ordenador: encuestas, apps de juegos, encargos locales, redes sociales y negocios digitales. Todo desde la pantalla táctil.',
       keywords: 'ganar dinero con el móvil, ganar dinero desde el móvil, apps para ganar dinero, ganar dinero sin ordenador, encuestas desde el móvil, ganar dinero jugando en el móvil, ganar dinero android iphone',
       excerpt: 'Cinco formas reales y verificadas de ganar dinero solo con tu móvil, sin necesidad de ordenador: desde encuestas y juegos hasta encargos locales y creación de contenido.',
-      relatedArticleSlugs: ['5-errores-que-impiden-ganar-dinero-online', 'attapoll-como-funciona-y-cuanto-paga', 'gemsloot-opiniones-cofres-y-pagos', 'clickworker-opiniones-vale-la-pena', 'por-que-bloquean-tu-cuenta-al-retirar', 'sms-profit-opiniones-y-peligros', 'prolific-opiniones-y-trucos', 'mejores-herramientas-ia-crear-shorts', 'mejores-plataformas-entrenar-ia', 'pawns-app-opiniones-y-cuanto-se-gana', 'ganar-dinero-con-elevenlabs'],
+      relatedArticleSlugs: ['5-errores-que-impiden-ganar-dinero-online', 'attapoll-como-funciona-y-cuanto-paga', 'gemsloot-opiniones-cofres-y-pagos', 'clickworker-opiniones-vale-la-pena', 'por-que-bloquean-tu-cuenta-al-retirar', 'sms-profit-opiniones-y-peligros', 'prolific-opiniones-y-trucos', 'mejores-herramientas-ia-crear-shorts', 'mejores-plataformas-entrenar-ia', 'pawns-app-opiniones-y-cuanto-se-gana', 'ganar-dinero-con-elevenlabs', 'formas-ganar-dinero-en-tu-ciudad'],
       relatedAppSlugs: ['attapoll', 'freecash', 'fiverr'],
       sections: [
         {
@@ -606,7 +606,7 @@ export const articles: Article[] = [
       metaDescription: 'Discover 5 real ways to make money with only your phone, no computer needed: surveys, game apps, local gig apps, social media, and digital businesses. All from your touchscreen.',
       keywords: 'make money with your phone, earn money from your phone, apps to make money, make money without a computer, surveys on your phone, earn money playing mobile games, make money android iphone',
       excerpt: 'Five real, verified ways to make money with only your phone, no computer required: from surveys and games to local gigs and content creation.',
-      relatedArticleSlugs: ['5-errores-que-impiden-ganar-dinero-online', 'attapoll-como-funciona-y-cuanto-paga', 'gemsloot-opiniones-cofres-y-pagos', 'clickworker-opiniones-vale-la-pena', 'por-que-bloquean-tu-cuenta-al-retirar', 'sms-profit-opiniones-y-peligros', 'prolific-opiniones-y-trucos', 'mejores-herramientas-ia-crear-shorts', 'mejores-plataformas-entrenar-ia', 'pawns-app-opiniones-y-cuanto-se-gana', 'ganar-dinero-con-elevenlabs'],
+      relatedArticleSlugs: ['5-errores-que-impiden-ganar-dinero-online', 'attapoll-como-funciona-y-cuanto-paga', 'gemsloot-opiniones-cofres-y-pagos', 'clickworker-opiniones-vale-la-pena', 'por-que-bloquean-tu-cuenta-al-retirar', 'sms-profit-opiniones-y-peligros', 'prolific-opiniones-y-trucos', 'mejores-herramientas-ia-crear-shorts', 'mejores-plataformas-entrenar-ia', 'pawns-app-opiniones-y-cuanto-se-gana', 'ganar-dinero-con-elevenlabs', 'formas-ganar-dinero-en-tu-ciudad'],
       relatedAppSlugs: ['attapoll', 'freecash', 'fiverr'],
       sections: [
         {
@@ -660,7 +660,7 @@ export const articles: Article[] = [
       metaDescription: 'Análisis honesto de Clickworker: cómo funciona, qué tareas hay, cuánto se gana de verdad, cómo desbloquear UHRS y sus métodos de pago con mínimo de 10 €.',
       keywords: 'clickworker, clickworker opiniones, clickworker paga, uhrs, microtareas online, ganar dinero con microtareas, clickworker cuánto se gana, clickworker paypal',
       excerpt: 'Mi experiencia real con Clickworker: quién puede registrarse, qué tareas hay, cuánto se gana de verdad, cómo desbloquear UHRS y cómo se cobra.',
-      relatedArticleSlugs: ['ganar-dinero-solo-con-el-movil', '5-errores-que-impiden-ganar-dinero-online', 'attapoll-como-funciona-y-cuanto-paga', 'mejores-plataformas-entrenar-ia', 'usertesting-como-aprobar-el-examen'],
+      relatedArticleSlugs: ['ganar-dinero-solo-con-el-movil', '5-errores-que-impiden-ganar-dinero-online', 'attapoll-como-funciona-y-cuanto-paga', 'mejores-plataformas-entrenar-ia', 'usertesting-como-aprobar-el-examen', 'formas-ganar-dinero-en-tu-ciudad'],
       relatedAppSlugs: ['clickworker'],
       sections: [
         {
@@ -713,7 +713,7 @@ export const articles: Article[] = [
       metaDescription: 'An honest Clickworker review: how it works, what tasks are available, how much you really earn, how to unlock UHRS, and its payment methods with a €10 minimum.',
       keywords: 'clickworker, clickworker review, does clickworker pay, uhrs, online microtasks, earn money with microtasks, clickworker how much you earn, clickworker paypal',
       excerpt: 'My real experience with Clickworker: who can sign up, what tasks are available, how much you really earn, how to unlock UHRS, and how you get paid.',
-      relatedArticleSlugs: ['ganar-dinero-solo-con-el-movil', '5-errores-que-impiden-ganar-dinero-online', 'attapoll-como-funciona-y-cuanto-paga', 'mejores-plataformas-entrenar-ia', 'usertesting-como-aprobar-el-examen'],
+      relatedArticleSlugs: ['ganar-dinero-solo-con-el-movil', '5-errores-que-impiden-ganar-dinero-online', 'attapoll-como-funciona-y-cuanto-paga', 'mejores-plataformas-entrenar-ia', 'usertesting-como-aprobar-el-examen', 'formas-ganar-dinero-en-tu-ciudad'],
       relatedAppSlugs: ['clickworker'],
       sections: [
         {
@@ -2306,7 +2306,7 @@ export const articles: Article[] = [
       metaDescription: 'Las 5 mejores páginas para encontrar trabajo remoto de verdad en 2026, ordenadas por probabilidad real de conseguir entrevista siendo hispanohablante, más la estrategia para que te respondan.',
       keywords: 'mejores páginas trabajo remoto, trabajo remoto hispanohablantes, torre.ai, we work remotely, buscar trabajo remoto 2026, trabajo remoto worldwide, work from anywhere, empleo remoto internacional',
       excerpt: 'Las cinco mejores webs para encontrar trabajo remoto de verdad, ordenadas por probabilidad real de conseguir entrevista siendo hispanohablante, más la estrategia de búsqueda que hace que te respondan.',
-      relatedArticleSlugs: ['5-errores-que-impiden-ganar-dinero-online', 'por-que-bloquean-tu-cuenta-al-retirar', 'ganar-dinero-solo-con-el-movil'],
+      relatedArticleSlugs: ['5-errores-que-impiden-ganar-dinero-online', 'por-que-bloquean-tu-cuenta-al-retirar', 'ganar-dinero-solo-con-el-movil', 'formas-ganar-dinero-en-tu-ciudad'],
       relatedAppSlugs: ['upwork'],
       sections: [
         {
@@ -2418,7 +2418,7 @@ export const articles: Article[] = [
       metaDescription: 'The 5 best websites to find real remote work in 2026, ranked by real odds of landing an interview as a non-US candidate, plus the search strategy that gets you replies.',
       keywords: 'best remote work websites, remote jobs worldwide, torre.ai, we work remotely, find remote job 2026, remote work worldwide, work from anywhere, international remote employment',
       excerpt: 'The five best websites to find real remote work, ranked by real odds of landing an interview, plus the search strategy that actually gets you replies.',
-      relatedArticleSlugs: ['5-errores-que-impiden-ganar-dinero-online', 'por-que-bloquean-tu-cuenta-al-retirar', 'ganar-dinero-solo-con-el-movil'],
+      relatedArticleSlugs: ['5-errores-que-impiden-ganar-dinero-online', 'por-que-bloquean-tu-cuenta-al-retirar', 'ganar-dinero-solo-con-el-movil', 'formas-ganar-dinero-en-tu-ciudad'],
       relatedAppSlugs: ['upwork'],
       sections: [
         {
@@ -3045,6 +3045,164 @@ export const articles: Article[] = [
           id: 'conclusion',
           heading: 'Conclusion: from certification to actually getting paid for it',
           content: 'Once you have the credential and the vocabulary, the logical next step is finding where to apply it to generate real income. You have the full breakdown of platforms that pay to train and evaluate AI models in <a href="/en/blog/mejores-plataformas-entrenar-ia" class="text-emerald-600 dark:text-emerald-400 font-semibold hover:underline">the best platforms to train AI</a>, and the rest of the verified options in our <a href="/en/ai-training-jobs" class="text-emerald-600 dark:text-emerald-400 font-semibold hover:underline">AI training</a> category.',
+        },
+      ],
+    },
+  },
+  {
+    slug: 'formas-ganar-dinero-en-tu-ciudad',
+    category: 'guias',
+    publishedAt: '2026-08-24',
+    updatedAt: '2026-08-24',
+    readingTimeMinutes: 9,
+    youtubeId: 'azr6Js7YZxs',
+    es: {
+      title: '6 formas de ganar dinero EXTRA en tu ciudad (sin currículum)',
+      metaTitle: 'Ganar dinero en tu ciudad sin experiencia: 6 opciones reales (2026)',
+      metaDescription: 'Seis formas reales de ganar dinero extra en tu propia ciudad, sin currículum ni entrevistas: desde clases online y paseos de perros hasta reparto, microtareas presenciales y anuncios que sí funcionan.',
+      keywords: 'ganar dinero en mi ciudad, trabajillos extra sin experiencia, ganar dinero sin currículum, trabajos locales que pagan bien, milanuncios servicios, clickworker tareas presenciales, ganar dinero paseando perros, uber eats cuánto se gana',
+      excerpt: 'Seis formas reales de ganar dinero extra en tu propia ciudad esta misma semana, sin currículum ni entrevistas, ordenadas de la seis a la uno.',
+      relatedArticleSlugs: ['clickworker-opiniones-vale-la-pena', 'ganar-dinero-solo-con-el-movil', 'mejores-webs-trabajo-remoto'],
+      relatedAppSlugs: ['clickworker', 'preply'],
+      sections: [
+        {
+          id: 'introduccion',
+          heading: 'La categoría de ingresos que casi nadie cubre',
+          content: 'Todo el mundo habla de ganar dinero por internet, pero hay una categoría entera que casi nadie cubre y que paga bastante mejor: los trabajillos de tu propia ciudad. Cosas que puedes hacer esta semana, sin currículum y sin entrevistas.\n\nAquí tienes seis, ordenadas de la seis a la uno. La número uno te va a sorprender.',
+        },
+        {
+          id: 'puesto-6-jobandtalent',
+          heading: 'Puesto 6 — Jobandtalent: trabajo temporal rápido',
+          content: 'Jobandtalent es la mayor plataforma de empleo temporal de Europa y opera en nueve países, incluidos España, México y Colombia.\n\nAquí no hablamos de trabajillos sueltos sino de contratos de verdad: te registras en la app y te llegan ofertas de turnos, sobre todo de logística, almacenes y fabricación. Es de las vías más rápidas de conseguir un contrato sin procesos largos.\n\nLa parte honesta: en las reseñas hay quejas repetidas sobre el cómputo de horas y los pagos a fin de mes, y sobre lo difícil que es hablar con una persona real porque la atención está muy automatizada. Si la usas, lleva tu propio registro de horas con fechas y turnos. Ese consejo te puede ahorrar bastante dinero.',
+        },
+        {
+          id: 'puesto-5-preply',
+          heading: 'Puesto 5 — Preply: clases particulares online',
+          content: 'Creas tu perfil de profesor con lo que enseñas, grabas un vídeo corto de presentación y pones tu tarifa por hora. Y aquí hay una ventaja enorme: las clases son online, así que tus alumnos no son solo los de tu ciudad, son los de todo el mundo, y muchos pagando en euros o en dólares.\n\nEl error número uno de la gente aquí es creer que hay que ser profesor titulado. No hace falta. Lo que más se busca en <a href="https://preply.com/es/?pref=MjY4MTA2MDE=&id=1787758379.168611&ep=w1" target="_blank" rel="noopener noreferrer sponsored" class="text-emerald-600 dark:text-emerald-400 font-semibold hover:underline">Preply</a> es enseñar español a extranjeros, y para eso tu ventaja es que eres nativo. Si hablas español, ya tienes un producto que se vende. También se dan clases de otros idiomas, de asignaturas y de materias concretas.',
+          subsections: [
+            {
+              heading: 'Los dos detalles que marcan la diferencia',
+              content: 'El vídeo de presentación es lo que decide si te eligen o no, así que grábalo con buena luz, mirando a cámara y sonriendo: es literalmente tu escaparate.\n\nAl principio pon una tarifa por debajo de la media para conseguir tus primeras reseñas, y súbela en cuanto tengas cinco o seis buenas. Es la misma lógica de todas estas plataformas: primero reputación y después precio.',
+            },
+          ],
+        },
+        {
+          id: 'puesto-4-rover',
+          heading: 'Puesto 4 — Rover: cuidar y pasear perros',
+          content: 'El favorito de mucha gente porque ni parece trabajo: cuidar y pasear perros con Rover.\n\nPuedes ofrecer paseos sueltos, visitas a domicilio, guardería de día o alojamiento, que es básicamente quedarte al perro para dormir. Y ojo, porque el alojamiento es con diferencia el que más paga: una sola reserva de fin de semana te puede dejar lo que quince paseos.',
+          subsections: [
+            {
+              heading: 'La estrategia para empezar sin reseñas',
+              content: 'El problema al empezar es que nadie deja su perro a alguien sin valoraciones. La estrategia es clara: empieza con paseos a precio bajo hasta tener cinco reseñas, y en cuanto las tengas, sube tarifas y abre el alojamiento, que es donde está el dinero.\n\nUn detalle que parece tontería pero es lo que da las cinco estrellas: manda fotos y mensajes al dueño durante el servicio. Eso es lo que hace que te repitan.',
+            },
+          ],
+        },
+        {
+          id: 'puesto-3-clickworker',
+          heading: 'Puesto 3 — Clickworker: tareas presenciales en tu ciudad',
+          content: 'La meto aquí por algo que casi nadie sabe: mucha gente conoce <a href="https://www.clickworker.com/clickworker?customer=false&utm_source=27688065&utm_campaign=CW4CW&utm_medium=email" target="_blank" rel="noopener noreferrer sponsored" class="text-emerald-600 dark:text-emerald-400 font-semibold hover:underline">Clickworker</a> por sus microtareas online, pero también tiene tareas presenciales en tu ciudad, que es de lo que va este artículo.\n\n¿Qué tipo de tareas? Visitas de cliente misterioso a tiendas físicas, hacer fotos de productos o escaparates, grabaciones de audio y vídeo, y recopilación de datos sobre el terreno. Cosas que haces mientras das una vuelta por donde ya ibas.\n\nSu gran ventaja es la barrera de entrada: aceptan prácticamente cualquier país, hay tareas de todos los niveles y no te someten a exámenes eliminatorios brutales para empezar. Y siempre hay algo que hacer, así que no te vas a quedar mirando una pantalla vacía.\n\nLa parte honesta: las tarifas son modestas, esto no te va a dar un sueldo. Y en las tareas presenciales, calcula siempre el tiempo de desplazamiento antes de aceptar, porque si te tienes que cruzar la ciudad por unos pocos euros, no compensa. Tienes el análisis completo de la plataforma, incluido cómo desbloquear más volumen de tareas, en la guía de <a href="/es/blog/clickworker-opiniones-vale-la-pena" class="text-emerald-600 dark:text-emerald-400 font-semibold hover:underline">Clickworker y si vale la pena</a>.',
+        },
+        {
+          id: 'puesto-2-uber',
+          heading: 'Puesto 2 — Uber: conducir y repartir',
+          content: 'Está tan arriba por un motivo muy simple: es de los pocos de esta lista donde decides tú cuántas horas echar y, por tanto, cuánto ganar.\n\nHay dos vías. La de conductor con Uber Driver, que es la que más paga pero también la que más requisitos tiene, ya que en España hace falta licencia VTC. Y la vía de reparto con Uber Eats, mucho más accesible, que puedes hacer en bici, moto o coche según la ciudad.',
+          subsections: [
+            {
+              heading: 'Las horas importan más que los días',
+              content: 'El consejo que marca la diferencia entre ganar poco y ganar bien: franjas de comida y cena, viernes, sábados y días de lluvia, que es cuando hay demanda y bonus. Repartir un martes a las cuatro de la tarde es perder el tiempo.',
+            },
+          ],
+        },
+        {
+          id: 'puesto-1-milanuncios',
+          heading: 'Puesto 1 — Milanuncios: el tablón de anuncios de toda la vida',
+          content: 'El número uno, como adelantaba al principio, no es una app moderna: es Milanuncios, el tablón de anuncios de toda la vida.\n\n¿Por qué está por encima de todo lo demás? Por una razón que lo cambia todo: es la única de esta lista donde nadie se lleva comisión por tu trabajo.\n\nVas a la sección de servicios y publicas lo que sepas hacer: mudanzas, montaje de muebles de Ikea, pintura, chapuzas del hogar, jardinería, limpieza, informática a domicilio, transporte con furgoneta.',
+          subsections: [
+            {
+              heading: 'La fórmula del anuncio que funciona',
+              content: 'El 90% de los anuncios están mal hechos. Esto es lo que marca la diferencia:\n\n<strong>Título con servicio y zona.</strong> Algo tipo "Chofer Uber y Bolt en Marbella", no un título genérico.\n\n<strong>Precio orientativo desde el principio</strong>, porque la gente descarta los anuncios sin precio.\n\n<strong>Fotos de trabajos hechos</strong>, aunque sean de tu propia casa.\n\n<strong>Renueva el anuncio cada pocos días</strong> para que vuelva arriba en los listados. Casi nadie lo hace, y es literalmente lo que decide si te llaman o no.',
+            },
+          ],
+        },
+        {
+          id: 'conclusion',
+          heading: 'Conclusión: la disponibilidad cambia mucho según tu ciudad',
+          content: 'Estas seis opciones no dependen de tu currículum, sino de tus ganas y de tu ciudad: la disponibilidad real varía muchísimo de un sitio a otro, así que prueba dos o tres a la vez y quédate con las que mejor funcionen donde vives.\n\nSi además te interesan las opciones online, tienes todas las plataformas que probamos y verificamos en el <a href="/es" class="text-emerald-600 dark:text-emerald-400 font-semibold hover:underline">directorio completo</a>, y si lo que buscas es algo más flexible sin salir de casa, échale un vistazo a las <a href="/es/blog/ganar-dinero-solo-con-el-movil" class="text-emerald-600 dark:text-emerald-400 font-semibold hover:underline">formas de ganar dinero solo con el móvil</a>.',
+        },
+      ],
+    },
+    en: {
+      title: '6 ways to make EXTRA money in your city (no résumé needed)',
+      metaTitle: 'Make money in your city with no experience: 6 real options (2026)',
+      metaDescription: 'Six real ways to make extra money in your own city, no résumé or interviews needed: from online tutoring and dog walking to delivery, in-person microtasks, and ads that actually work.',
+      keywords: 'make money in my city, extra gigs no experience, make money without a resume, local jobs that pay well, classifieds services, clickworker in-person tasks, make money walking dogs, how much do uber eats drivers make',
+      excerpt: 'Six real ways to make extra money in your own city this very week, no résumé or interviews needed, ranked from six to one.',
+      relatedArticleSlugs: ['clickworker-opiniones-vale-la-pena', 'ganar-dinero-solo-con-el-movil', 'mejores-webs-trabajo-remoto'],
+      relatedAppSlugs: ['clickworker', 'preply'],
+      sections: [
+        {
+          id: 'introduction',
+          heading: 'The income category almost nobody covers',
+          content: 'Everyone talks about making money online, but there is an entire category almost nobody covers, and it pays quite a bit better: gigs in your own city. Things you can do this very week, with no résumé and no interviews.\n\nHere are six, ranked from six to one. Number one is going to surprise you.',
+        },
+        {
+          id: 'number-6-jobandtalent',
+          heading: 'Number 6 — Jobandtalent: fast temporary work',
+          content: 'Jobandtalent is the largest temporary employment platform in Europe and operates in nine countries, including Spain, Mexico, and Colombia.\n\nThis is not about odd little gigs but real contracts: you sign up in the app and shift offers come in, mostly in logistics, warehouses, and manufacturing. It is one of the fastest routes to a contract with no lengthy process.\n\nThe honest part: reviews repeatedly complain about hour tracking and end-of-month payments, and about how hard it is to reach a real person because support is heavily automated. If you use it, keep your own log of hours with dates and shifts. That tip alone can save you real money.',
+        },
+        {
+          id: 'number-5-preply',
+          heading: 'Number 5 — Preply: online private tutoring',
+          content: 'You build a tutor profile with what you teach, record a short intro video, and set your hourly rate. And there is a huge advantage here: the lessons are online, so your students are not just in your city, they are all over the world, and many pay in euros or dollars.\n\nThe number one mistake people make here is thinking you need to be a qualified teacher. You do not. What is most in demand on <a href="https://preply.com/es/?pref=MjY4MTA2MDE=&id=1787758379.168611&ep=w1" target="_blank" rel="noopener noreferrer sponsored" class="text-emerald-600 dark:text-emerald-400 font-semibold hover:underline">Preply</a> is teaching Spanish to foreigners, and your advantage there is simply being a native speaker. If you speak Spanish, you already have a product that sells. Lessons in other languages, school subjects, and specific skills are also in demand.',
+          subsections: [
+            {
+              heading: 'The two details that make the difference',
+              content: 'The intro video is what decides whether you get picked or not, so record it with good lighting, looking at the camera, and smiling: it is literally your shop window.\n\nAt the start, set a rate below average to land your first reviews, and raise it once you have five or six good ones. It is the same logic across all these platforms: reputation first, price second.',
+            },
+          ],
+        },
+        {
+          id: 'number-4-rover',
+          heading: 'Number 4 — Rover: dog walking and pet sitting',
+          content: 'A favourite for a lot of people because it barely feels like work: walking and caring for dogs with Rover.\n\nYou can offer one-off walks, drop-in visits, day care, or boarding, which is basically keeping the dog overnight. And note that boarding pays by far the most: a single weekend booking can earn you what fifteen walks would.',
+          subsections: [
+            {
+              heading: 'The strategy to start with zero reviews',
+              content: 'The problem when starting out is that nobody leaves their dog with someone who has no ratings. The strategy is clear: start with low-priced walks until you have five reviews, and once you do, raise your rates and open up boarding, which is where the money is.\n\nOne detail that sounds trivial but is what earns the five-star ratings: send the owner photos and updates during the service. That is what gets you repeat bookings.',
+            },
+          ],
+        },
+        {
+          id: 'number-3-clickworker',
+          heading: 'Number 3 — Clickworker: in-person tasks in your city',
+          content: 'I am including it here for something almost nobody knows: a lot of people know <a href="https://www.clickworker.com/clickworker?customer=false&utm_source=27688065&utm_campaign=CW4CW&utm_medium=email" target="_blank" rel="noopener noreferrer sponsored" class="text-emerald-600 dark:text-emerald-400 font-semibold hover:underline">Clickworker</a> for its online microtasks, but it also has in-person tasks in your city, which is what this article is about.\n\nWhat kind of tasks? Mystery shopper visits to physical stores, taking photos of products or storefronts, audio and video recordings, and on-the-ground data collection. Things you do while out and about anyway.\n\nIts big advantage is the low barrier to entry: it accepts practically any country, there are tasks at every level, and it does not put you through brutal elimination exams to get started. And there is always something to do, so you will not be left staring at an empty screen.\n\nThe honest part: the rates are modest, this will not give you a salary. And for in-person tasks, always factor in travel time before accepting, because if you have to cross the city for a few euros, it is not worth it. You have the full breakdown of the platform, including how to unlock more task volume, in the guide on <a href="/en/blog/clickworker-opiniones-vale-la-pena" class="text-emerald-600 dark:text-emerald-400 font-semibold hover:underline">Clickworker and whether it is worth it</a>.',
+        },
+        {
+          id: 'number-2-uber',
+          heading: 'Number 2 — Uber: driving and delivery',
+          content: 'It ranks this high for a very simple reason: it is one of the few on this list where you decide how many hours to put in, and therefore how much you earn.\n\nThere are two routes. Driving with Uber Driver, which pays the most but also has the most requirements, since a for-hire licence is needed in many places. And delivery with Uber Eats, far more accessible, which you can do by bike, scooter, or car depending on the city.',
+          subsections: [
+            {
+              heading: 'Hours matter more than days',
+              content: 'The tip that makes the difference between earning little and earning well: lunch and dinner windows, Fridays, Saturdays, and rainy days, which is when demand and bonuses spike. Delivering on a Tuesday at four in the afternoon is a waste of time.',
+            },
+          ],
+        },
+        {
+          id: 'number-1-classifieds',
+          heading: 'Number 1 — Classifieds sites: the old-school listings board',
+          content: 'Number one, as promised at the start, is not a modern app: it is a classifieds site, the old-school listings board (Milanuncios in Spain, Craigslist and similar in other countries).\n\nWhy does it rank above everything else? For a reason that changes everything: it is the only one on this list where nobody takes a commission from your work.\n\nYou go to the services section and post what you know how to do: moving help, IKEA furniture assembly, painting, home repairs, gardening, cleaning, home IT support, van transport.',
+          subsections: [
+            {
+              heading: 'The ad formula that actually works',
+              content: '90% of listings are done badly. Here is what makes the difference:\n\n<strong>A title with the service and the area.</strong> Something like "Uber and Bolt driver in Marbella", not a generic title.\n\n<strong>A ballpark price from the start</strong>, because people skip listings with no price.\n\n<strong>Photos of finished work</strong>, even if it is from your own home.\n\n<strong>Renew the listing every few days</strong> so it jumps back to the top of the results. Almost nobody does this, and it is literally what decides whether you get called or not.',
+            },
+          ],
+        },
+        {
+          id: 'conclusion',
+          heading: 'Conclusion: availability varies a lot by city',
+          content: 'These six options do not depend on your résumé, but on your drive and your city: real availability varies enormously from one place to another, so try two or three at once and stick with whichever works best where you live.\n\nIf you are also interested in online options, you have every platform we test and verify in the <a href="/en" class="text-emerald-600 dark:text-emerald-400 font-semibold hover:underline">complete directory</a>, and if you want something more flexible without leaving home, take a look at the <a href="/en/blog/ganar-dinero-solo-con-el-movil" class="text-emerald-600 dark:text-emerald-400 font-semibold hover:underline">ways to earn money with only your phone</a>.',
         },
       ],
     },
