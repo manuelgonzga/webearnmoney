@@ -47,22 +47,6 @@ function GuyWallet({ width = 120 }: { width?: number }) {
   );
 }
 
-function WomanBack({ width = 100 }: { width?: number }) {
-  return (
-    <svg width={width} viewBox="0 0 110 140" aria-hidden="true">
-      <rect x="30" y="114" width="50" height="26" rx="7" fill="#5570D4" />
-      <rect x="22" y="56" width="66" height="64" rx="22" fill="#4E9B6F" />
-      <rect x="12" y="66" width="18" height="46" rx="9" fill="#4E9B6F" transform="rotate(6 21 89)" />
-      <rect x="80" y="66" width="18" height="46" rx="9" fill="#4E9B6F" transform="rotate(-6 89 89)" />
-      <rect x="40" y="54" width="30" height="8" rx="4" fill="#3D7C58" />
-      <rect x="47" y="44" width="16" height="14" rx="5" fill="#B98164" />
-      <circle cx="55" cy="32" r="19" fill="#8D9096" />
-      <circle cx="55" cy="12" r="9" fill="#75787E" />
-      <circle cx="73" cy="38" r="2.5" fill="#FFC93D" />
-    </svg>
-  );
-}
-
 function CoinLifter({ width = 110 }: { width?: number }) {
   return (
     <svg width={width} viewBox="0 0 130 160" aria-hidden="true">
@@ -182,31 +166,6 @@ function Wallet({ width = 112 }: { width?: number }) {
   );
 }
 
-function PiggyBank({ width = 118 }: { width?: number }) {
-  return (
-    <svg width={width} viewBox="0 0 130 105" aria-hidden="true">
-      <circle cx="62" cy="14" r="11" fill="#E8A820" />
-      <circle cx="62" cy="14" r="8.5" fill="#FFC93D" />
-      <text x="62" y="18.5" textAnchor="middle" fontSize="10" fontWeight="800" fill="#B97E10" fontFamily="system-ui, sans-serif">€</text>
-      <path d="M80 8 C83 10 84 12 84 15" stroke="#FFD966" strokeWidth="3" fill="none" strokeLinecap="round" />
-      <path d="M44 8 C41 10 40 12 40 15" stroke="#FFD966" strokeWidth="3" fill="none" strokeLinecap="round" />
-      <path d="M34 40 L28 28 L44 33 Z" fill="#DC6E8F" />
-      <path d="M84 38 L92 27 L98 40 Z" fill="#F28CA8" />
-      <ellipse cx="63" cy="66" rx="44" ry="33" fill="#F28CA8" />
-      <path d="M22 74 C28 90 46 99 63 99 C80 99 98 90 104 74 C94 86 78 91 63 91 C48 91 32 86 22 74 Z" fill="#DC6E8F" />
-      <rect x="50" y="32" width="26" height="6" rx="3" fill="#B24E6F" />
-      <rect x="34" y="92" width="12" height="12" rx="4" fill="#DC6E8F" />
-      <rect x="80" y="92" width="12" height="12" rx="4" fill="#DC6E8F" />
-      <ellipse cx="102" cy="62" rx="10" ry="8" fill="#DC6E8F" />
-      <circle cx="99" cy="62" r="1.8" fill="#8F3D57" />
-      <circle cx="105" cy="62" r="1.8" fill="#8F3D57" />
-      <circle cx="86" cy="52" r="2.6" fill="#33302E" />
-      <ellipse cx="80" cy="62" rx="5" ry="3" fill="#F9B7CB" />
-      <path d="M20 62 C12 60 12 52 19 52 C24 52 24 58 19 58" stroke="#DC6E8F" strokeWidth="3.5" fill="none" strokeLinecap="round" />
-    </svg>
-  );
-}
-
 function MoneyPlant({ width = 100 }: { width?: number }) {
   return (
     <svg width={width} viewBox="0 0 110 130" aria-hidden="true">
@@ -318,8 +277,6 @@ const ART_SEQUENCE: Spot[] = [
   { Art: FlyingNote, height: 85, side: 'right', offset: '4%', rotate: 4 },
   { Art: CoinStack, height: 101, side: 'left', offset: '2.5%', rotate: -8 },
   { Art: Sparkle, height: 26, side: 'right', offset: '9%', rotate: 12, width: 22 },
-  { Art: WomanBack, height: 127, side: 'left', offset: '3%', rotate: -4 },
-  { Art: PiggyBank, height: 95, side: 'right', offset: '2%', rotate: -5 },
   { Art: GuyWallet, height: 138, side: 'left', offset: '2.5%', rotate: -5 },
   { Art: Sparkle, height: 28, side: 'right', offset: '8%', rotate: 20, width: 24 },
   { Art: MoneyPlant, height: 118, side: 'left', offset: '3%', rotate: 4 },

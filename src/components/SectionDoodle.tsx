@@ -428,6 +428,45 @@ function AiRanking() {
   );
 }
 
+function TutorHeadset() {
+  return (
+    <svg width="98" viewBox="0 0 100 118" aria-hidden="true">
+      {/* headset band */}
+      <path d="M20 46 C20 20 80 20 80 46" stroke="#1F2937" strokeWidth="6" fill="none" strokeLinecap="round" />
+      {/* head */}
+      <circle cx="50" cy="58" r="30" fill="#F2BE9A" />
+      {/* eyes */}
+      <circle cx="41" cy="58" r="3" fill="#1F2937" />
+      <circle cx="59" cy="58" r="3" fill="#1F2937" />
+      {/* smile */}
+      <path d="M40 68 Q50 76 60 68" stroke="#1F2937" strokeWidth="3" fill="none" strokeLinecap="round" />
+      {/* ear cups */}
+      <circle cx="20" cy="58" r="9" fill="#4F6BD8" />
+      <circle cx="80" cy="58" r="9" fill="#4F6BD8" />
+      {/* mic boom */}
+      <path d="M78 62 C86 66 88 76 80 80" stroke="#1F2937" strokeWidth="4" fill="none" strokeLinecap="round" />
+      <circle cx="80" cy="80" r="5" fill="#10B981" />
+      {/* coin */}
+      <circle cx="18" cy="18" r="10" fill="#E8A820" />
+      <circle cx="18" cy="18" r="8" fill="#FFC93D" />
+      <text x="18" y="22" textAnchor="middle" fontSize="9" fontWeight="800" fill="#B97E10" fontFamily="system-ui, sans-serif">€</text>
+    </svg>
+  );
+}
+
+function LanguageBubbles() {
+  return (
+    <svg width="104" viewBox="0 0 115 95" aria-hidden="true">
+      {/* back bubble */}
+      <path d="M50 8 L100 8 C106 8 111 13 111 19 L111 42 C111 48 106 53 100 53 L86 53 L86 66 L74 53 L50 53 C44 53 39 48 39 42 L39 19 C39 13 44 8 50 8 Z" fill="#4F6BD8" />
+      <text x="75" y="36" textAnchor="middle" fontSize="20" fontWeight="800" fill="#fff" fontFamily="system-ui, sans-serif">A</text>
+      {/* front bubble */}
+      <path d="M15 30 L60 30 C66 30 71 35 71 41 L71 62 C71 68 66 73 60 73 L46 73 L46 86 L34 73 L15 73 C9 73 4 68 4 62 L4 41 C4 35 9 30 15 30 Z" fill="#10B981" />
+      <text x="37" y="58" textAnchor="middle" fontSize="20" fontWeight="800" fill="#fff" fontFamily="system-ui, sans-serif">文</text>
+    </svg>
+  );
+}
+
 const ART_BY_CATEGORY: Record<string, () => React.ReactNode> = {
   aiTraining: AiRobot,
   surveys: SurveyBoard,
@@ -439,6 +478,7 @@ const ART_BY_CATEGORY: Record<string, () => React.ReactNode> = {
   freelance: FreelanceLaptop,
   fintech: FintechCard,
   webTesting: BrowserTest,
+  languages: TutorHeadset,
 };
 
 const SECOND_ART_BY_CATEGORY: Record<string, () => React.ReactNode> = {
@@ -452,6 +492,7 @@ const SECOND_ART_BY_CATEGORY: Record<string, () => React.ReactNode> = {
   freelance: Briefcase,
   fintech: PhoneChart,
   webTesting: DartTarget,
+  languages: LanguageBubbles,
 };
 
 export function SectionDoodle({ categoryId, index = 0 }: { categoryId: string; index?: number }) {

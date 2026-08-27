@@ -135,6 +135,11 @@ const ICONS: Record<string, React.JSX.Element> = {
       <path d="M9 10l2 2 4-4" />
     </svg>
   ),
+  languages: (
+    <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="currentColor">
+      <text x="12" y="17" textAnchor="middle" fontSize="16" fontFamily="system-ui, sans-serif">文</text>
+    </svg>
+  ),
 };
 
 const QUIZ_ICON = (
