@@ -44,7 +44,7 @@ export const articles: Article[] = [
       metaDescription: 'Descubre cuánto se gana realmente con Honeygain, cómo funciona su panel de control, trucos para cobrar más rápido y si merece la pena en 2026.',
       keywords: 'honeygain, ganar dinero con internet, ancho de banda pasivo, honeygain opiniones, honeygain cuánto se gana, tutorial honeygain, ingresos pasivos',
       excerpt: 'Te explico cuánto se gana realmente con Honeygain, cómo funciona su panel paso a paso y los trucos para llegar al mínimo de retiro mucho antes.',
-      relatedArticleSlugs: ['attapoll-como-funciona-y-cuanto-paga', '5-errores-que-impiden-ganar-dinero-online', 'gemsloot-opiniones-cofres-y-pagos', 'pawns-app-opiniones-y-cuanto-se-gana'],
+      relatedArticleSlugs: ['attapoll-como-funciona-y-cuanto-paga', '5-errores-que-impiden-ganar-dinero-online', 'gemsloot-opiniones-cofres-y-pagos', 'pawns-app-opiniones-y-cuanto-se-gana', 'repocket-opiniones-y-referidos'],
       relatedAppSlugs: ['honeygain'],
       sections: [
         {
@@ -90,7 +90,7 @@ export const articles: Article[] = [
       metaDescription: 'Find out how much you actually earn with Honeygain, how the dashboard works, tricks to cash out faster, and whether it is worth it in 2026.',
       keywords: 'honeygain, earn money with internet, passive bandwidth, honeygain review, honeygain how much earn, honeygain tutorial, passive income',
       excerpt: 'A clear breakdown of how much Honeygain actually pays, how the dashboard works step by step, and the tricks to reach the withdrawal minimum much faster.',
-      relatedArticleSlugs: ['attapoll-como-funciona-y-cuanto-paga', '5-errores-que-impiden-ganar-dinero-online', 'gemsloot-opiniones-cofres-y-pagos', 'pawns-app-opiniones-y-cuanto-se-gana'],
+      relatedArticleSlugs: ['attapoll-como-funciona-y-cuanto-paga', '5-errores-que-impiden-ganar-dinero-online', 'gemsloot-opiniones-cofres-y-pagos', 'pawns-app-opiniones-y-cuanto-se-gana', 'repocket-opiniones-y-referidos'],
       relatedAppSlugs: ['honeygain'],
       sections: [
         {
@@ -1840,7 +1840,7 @@ export const articles: Article[] = [
       metaDescription: 'Análisis honesto de Pawns.app: cómo funciona, cuánto se gana compartiendo tu ancho de banda, encuestas, juegos, el sistema de referidos y la comisión que nadie menciona al retirar.',
       keywords: 'pawns.app, pawns app opiniones, pawns app paga, cuánto se gana con pawns, compartir ancho de banda, iproyal pawns, pawns app cobrar paypal, ingresos pasivos internet',
       excerpt: 'Analizo Pawns.app a fondo: sus tres formas de ganar, cuánto se gana de verdad, el bono de bienvenida, el sistema de referidos y la comisión que conviene conocer antes de cobrar.',
-      relatedArticleSlugs: ['honeygain-tutorial-cuanto-se-gana', 'top-5-plataformas-de-encuestas', 'ganar-dinero-solo-con-el-movil'],
+      relatedArticleSlugs: ['honeygain-tutorial-cuanto-se-gana', 'top-5-plataformas-de-encuestas', 'ganar-dinero-solo-con-el-movil', 'repocket-opiniones-y-referidos'],
       relatedAppSlugs: ['pawns-app', 'honeygain'],
       sections: [
         {
@@ -1903,7 +1903,7 @@ export const articles: Article[] = [
       metaDescription: 'An honest Pawns.app review: how it works, how much you earn sharing your bandwidth, surveys, games, the referral system, and the fee nobody mentions before withdrawing.',
       keywords: 'pawns.app, pawns app review, does pawns app pay, how much you earn with pawns, share bandwidth, iproyal pawns, pawns app cash out paypal, passive internet income',
       excerpt: 'An in-depth Pawns.app review: its three ways to earn, how much you really make, the welcome bonus, the referral system, and the fee worth knowing before you cash out.',
-      relatedArticleSlugs: ['honeygain-tutorial-cuanto-se-gana', 'top-5-plataformas-de-encuestas', 'ganar-dinero-solo-con-el-movil'],
+      relatedArticleSlugs: ['honeygain-tutorial-cuanto-se-gana', 'top-5-plataformas-de-encuestas', 'ganar-dinero-solo-con-el-movil', 'repocket-opiniones-y-referidos'],
       relatedAppSlugs: ['pawns-app', 'honeygain'],
       sections: [
         {
@@ -3203,6 +3203,98 @@ export const articles: Article[] = [
           id: 'conclusion',
           heading: 'Conclusion: availability varies a lot by city',
           content: 'These six options do not depend on your résumé, but on your drive and your city: real availability varies enormously from one place to another, so try two or three at once and stick with whichever works best where you live.\n\nIf you are also interested in online options, you have every platform we test and verify in the <a href="/en" class="text-emerald-600 dark:text-emerald-400 font-semibold hover:underline">complete directory</a>, and if you want something more flexible without leaving home, take a look at the <a href="/en/blog/ganar-dinero-solo-con-el-movil" class="text-emerald-600 dark:text-emerald-400 font-semibold hover:underline">ways to earn money with only your phone</a>.',
+        },
+      ],
+    },
+  },
+  {
+    slug: 'repocket-opiniones-y-referidos',
+    category: 'guias',
+    publishedAt: '2026-08-28',
+    updatedAt: '2026-08-28',
+    readingTimeMinutes: 8,
+    youtubeId: 'Xd5YKcRx_bA',
+    es: {
+      title: 'Repocket: ¿paga de verdad o pierdes el tiempo? Análisis honesto',
+      metaTitle: 'Repocket opiniones: cuánto se gana y su sistema de referidos (2026)',
+      metaDescription: 'Análisis honesto de Repocket: cómo funciona, cuánto se gana compartiendo tu ancho de banda, su sistema de referidos a 4 niveles y por qué combinarla con Honeygain y Pawns multiplica lo que ganas.',
+      keywords: 'repocket, repocket opiniones, repocket paga, repocket referidos, compartir ancho de banda, ingresos pasivos internet, repocket cuánto se gana, combinar apps ancho de banda',
+      excerpt: 'Analizo Repocket a fondo: cómo funciona, cuánto se gana compartiendo tu ancho de banda, y su sistema de referidos a 4 niveles, el más generoso que he visto en este tipo de apps.',
+      relatedArticleSlugs: ['honeygain-tutorial-cuanto-se-gana', 'pawns-app-opiniones-y-cuanto-se-gana', 'ganar-dinero-solo-con-el-movil'],
+      relatedAppSlugs: ['repocket', 'honeygain', 'pawns-app'],
+      sections: [
+        {
+          id: 'que-es-repocket',
+          heading: 'Qué es Repocket y por qué te pagan',
+          content: 'Repocket es una aplicación que te paga por compartir el internet que no usas. La instalas, la dejas encendida y genera dinero sola en segundo plano, sin que tengas que hacer nada.\n\nPero lo que de verdad hace especial a esta aplicación no es eso, porque hay más apps que hacen lo mismo. Es su <strong>sistema de invitaciones</strong>, el más generoso que he visto en este tipo de plataformas, y te lo voy a explicar a fondo porque cuando entiendas cómo funciona vas a ver por qué mucha gente gana tanto aquí.\n\n¿Por qué alguien te pagaría por tu internet? Tu conexión casi nunca va al máximo, y hay empresas que necesitan navegar desde direcciones IP residenciales de otros países para vigilar precios de la competencia, comprobar cómo se ven sus anuncios en cada país y hacer estudios de mercado. Ahí entras tú: Repocket te alquila ese excedente y te paga por él. Y que quede claro: no acceden a tu navegación, ni a tus archivos, ni a tus contraseñas.',
+        },
+        {
+          id: 'los-numeros-y-el-panel',
+          heading: 'Los números y el panel: cuánto se gana',
+          content: 'Vamos con lo que se gana. La tarifa ronda los <strong>20 céntimos de dólar por cada gigabyte</strong> compartido, y varía según tu ubicación, porque hay países cuyas IPs están más demandadas que otras.\n\nUn dato que te va a gustar: el mínimo para retirar son solo <strong>2 dólares</strong>, de los más bajos que existen. En nada tienes tu primer pago en la cuenta y compruebas con tus propios ojos que esto paga de verdad.\n\nAhora, la expectativa realista: con un solo dispositivo esto va lento. Son unos pocos dólares al mes, no un sueldo. Pero es dinero que sale sin que hagas literalmente nada. Y ahora vamos con la parte donde esto se pone interesante de verdad.',
+        },
+        {
+          id: 'sistema-de-referidos',
+          heading: 'El sistema de referidos (la parte fuerte)',
+          content: 'Aquí está lo que diferencia a Repocket de todas las demás. Prestad atención, porque es el mejor sistema de invitaciones que he visto en este tipo de aplicaciones, y no exagero.\n\nEmpezamos por el bono de bienvenida: si te registras con un <a href="https://link.repocket.com/Mx7i" target="_blank" rel="noopener noreferrer sponsored" class="text-emerald-600 dark:text-emerald-400 font-semibold hover:underline">enlace de invitación</a>, arrancas con <strong>3 dólares de regalo</strong> directamente en tu saldo. Con un mínimo de retiro de 2 dólares, fíjate en lo que significa eso: empiezas ya por encima del mínimo para cobrar, así que puedes sacar esos 3$ con solo registrarte con un enlace de invitación.\n\nPero eso es solo el principio.',
+          subsections: [
+            {
+              heading: 'Cuatro niveles de comisión, no uno',
+              content: 'Te llevas el <strong>10%</strong> de todo el ancho de banda que comparta la persona que has invitado, de forma continua, mientras siga usando la app.\n\nY aquí está lo que casi ninguna aplicación de este tipo ofrece: cuando esa persona invite a otra, tú también ganas un <strong>2%</strong> de lo que genere esa segunda persona. Y cuando esa segunda invite a una tercera, otro 2%. Y así hasta cuatro niveles por debajo del tuyo.\n\nCon nombres para que se entienda de golpe: invitas a Ana, te llevas el 10% de lo que Ana genere. Ana invita a Luis: tú te llevas un 2% de lo que genere Luis, sin conocerlo de nada. Luis invita a Marta: otro 2% para ti. Y así dos niveles más.\n\n¿Qué significa eso? Que tu red trabaja sola. Invitas a cinco personas, pero si cada una invita a otras cinco, y esas a otras cinco, estás cobrando un porcentaje de una red de gente que ni sabes que existe. Todo generándose en segundo plano, sin que ninguno de ellos tenga que hacer nada más que dejar su app encendida.\n\nY algo que siempre pregunta alguien: nada de esto se lo quitan a tus invitados. Ellos cobran el 100% de lo suyo. Todos esos porcentajes salen de la empresa, no de su bolsillo. Es literalmente un beneficio para todos.\n\nEl ancho de banda de un solo dispositivo tiene un techo bajo; una red de invitaciones, no. Así que si la pruebas, entra con cualquier enlace de invitación y no desde la web a pelo, porque si no pierdes esos 3 dólares de bienvenida. Lo primero que deberías hacer al entrar es sacar el tuyo, porque ahí está el dinero de verdad en esta aplicación.',
+            },
+          ],
+        },
+        {
+          id: 'combinar-apps',
+          heading: 'El truco de combinar apps de ancho de banda',
+          content: 'Un último consejo: no cometas el error que comete casi todo el mundo, que es elegir una sola app de compartición de ancho de banda y quedarse solo con ella.\n\nPuedes tener varias funcionando a la vez en el mismo dispositivo. Repocket, <a href="/es/blog/honeygain-tutorial-cuanto-se-gana" class="text-emerald-600 dark:text-emerald-400 font-semibold hover:underline">Honeygain</a>, <a href="/es/blog/pawns-app-opiniones-y-cuanto-se-gana" class="text-emerald-600 dark:text-emerald-400 font-semibold hover:underline">Pawns</a> y cualquier otra no compiten entre ellas por tu ancho de banda: cada una tiene sus propios clientes y su propia demanda.\n\nCon una sola app, si en ese momento nadie necesita una IP de tu país, no ganas nada y ese tiempo se pierde. Con tres, la probabilidad de que alguna esté generando en cada momento es muchísimo mayor. Estás aprovechando el mismo internet varias veces.\n\nLa única advertencia: si tu conexión es lenta, no te pases instalando diez, porque vas a notar el internet más lento. Con dos o tres está el punto óptimo. Tienes el análisis completo de las otras dos que yo combinaría con esta en las guías de <a href="/es/blog/honeygain-tutorial-cuanto-se-gana" class="text-emerald-600 dark:text-emerald-400 font-semibold hover:underline">Honeygain</a> y de <a href="/es/blog/pawns-app-opiniones-y-cuanto-se-gana" class="text-emerald-600 dark:text-emerald-400 font-semibold hover:underline">Pawns.app</a>.',
+        },
+        {
+          id: 'conclusion',
+          heading: 'Conclusión: ¿merece la pena Repocket?',
+          content: 'Repocket cumple lo que promete: paga de verdad, con un mínimo de retiro bajísimo que te deja comprobarlo en minutos. Pero su verdadero potencial no está en tu propio ancho de banda, que tiene un techo bajo, sino en su sistema de referidos a cuatro niveles, algo que no vas a encontrar igual en ninguna otra app de este tipo.\n\nSi quieres montarte tu propia combinación de apps de ingresos pasivos, tienes el resto de plataformas verificadas en el <a href="/es" class="text-emerald-600 dark:text-emerald-400 font-semibold hover:underline">directorio completo</a>.',
+        },
+      ],
+    },
+    en: {
+      title: 'Repocket: does it really pay or is it a waste of time? Honest review',
+      metaTitle: 'Repocket review: how much you earn and its referral system (2026)',
+      metaDescription: 'An honest Repocket review: how it works, how much you earn sharing your bandwidth, its 4-level referral system, and why combining it with Honeygain and Pawns multiplies your earnings.',
+      keywords: 'repocket, repocket review, does repocket pay, repocket referrals, share bandwidth, passive internet income, repocket how much you earn, combine bandwidth sharing apps',
+      excerpt: 'An in-depth Repocket review: how it works, how much you earn sharing your bandwidth, and its 4-level referral system, the most generous I have seen in this type of app.',
+      relatedArticleSlugs: ['honeygain-tutorial-cuanto-se-gana', 'pawns-app-opiniones-y-cuanto-se-gana', 'ganar-dinero-solo-con-el-movil'],
+      relatedAppSlugs: ['repocket', 'honeygain', 'pawns-app'],
+      sections: [
+        {
+          id: 'what-is-repocket',
+          heading: 'What Repocket is and why it pays you',
+          content: 'Repocket is an app that pays you for sharing the internet bandwidth you do not use. You install it, leave it running, and it generates money on its own in the background, with zero effort from you.\n\nBut what genuinely makes this app special is not that, because plenty of other apps do the same thing. It is its <strong>referral system</strong>, the most generous I have seen in this type of platform, and I am going to explain it in depth because once you understand how it works, you will see why a lot of people earn so much here.\n\nWhy would anyone pay you for your internet? Your connection is almost never running at full capacity, and there are companies that need to browse from residential IP addresses in other countries to monitor competitor pricing, check how their ads look in each country, and run market research. That is where you come in: Repocket rents that surplus and pays you for it. And to be clear: they do not access your browsing, your files, or your passwords.',
+        },
+        {
+          id: 'the-numbers-and-the-dashboard',
+          heading: 'The numbers and the dashboard: how much you earn',
+          content: 'Let us talk about earnings. The rate is around <strong>20 cents per gigabyte</strong> shared, and it varies by your location, since some countries IPs are in higher demand than others.\n\nA detail you are going to like: the withdrawal minimum is just <strong>2 dollars</strong>, one of the lowest that exist. You will have your first payment in your account in no time and can confirm with your own eyes that this genuinely pays.\n\nNow, realistic expectations: with a single device this goes slowly. It is a few dollars a month, not a salary. But it is money that comes in for literally doing nothing. And now let us get to the part where this gets genuinely interesting.',
+        },
+        {
+          id: 'referral-system',
+          heading: 'The referral system (the strong part)',
+          content: 'This is what sets Repocket apart from all the others. Pay attention, because it is the best referral system I have seen in this type of app, and I am not exaggerating.\n\nLet us start with the welcome bonus: if you sign up through a <a href="https://link.repocket.com/Mx7i" target="_blank" rel="noopener noreferrer sponsored" class="text-emerald-600 dark:text-emerald-400 font-semibold hover:underline">referral link</a>, you start with <strong>3 dollars</strong> credited directly to your balance. With a 2-dollar withdrawal minimum, notice what that means: you start out already above the payout threshold, so you can cash out that $3 just for signing up through a referral link.\n\nBut that is only the beginning.',
+          subsections: [
+            {
+              heading: 'Four commission levels, not one',
+              content: 'You earn <strong>10%</strong> of all the bandwidth shared by the person you invited, on an ongoing basis, for as long as they keep using the app.\n\nAnd here is what almost no app of this kind offers: when that person invites someone else, you also earn <strong>2%</strong> of what that second person generates. And when that second person invites a third one, another 2%. And so on, down to four levels below you.\n\nWith names so it clicks instantly: you invite Ana, you get 10% of what Ana generates. Ana invites Luis: you get 2% of what Luis generates, without knowing him at all. Luis invites Marta: another 2% for you. And two more levels the same way.\n\nWhat does that mean? Your network works on its own. You invite five people, but if each of them invites another five, and those invite another five, you are earning a percentage from a network of people you do not even know exist. All of it generated in the background, with none of them having to do anything more than leave their app running.\n\nAnd something people always ask: none of this is taken away from your referrals. They keep 100% of their own earnings. All those percentages come out of the company, not their pocket. It is genuinely a win for everyone.\n\nA single device bandwidth has a low ceiling; a referral network does not. So if you try it, sign up through any referral link and not straight from the website, because otherwise you lose that $3 welcome bonus. The first thing you should do once inside is pull up your own link, because that is where the real money is in this app.',
+            },
+          ],
+        },
+        {
+          id: 'combining-apps',
+          heading: 'The trick of combining bandwidth-sharing apps',
+          content: 'One last piece of advice: do not make the mistake almost everyone makes, which is picking a single bandwidth-sharing app and sticking with only that one.\n\nYou can have several running at once on the same device. Repocket, <a href="/en/blog/honeygain-tutorial-cuanto-se-gana" class="text-emerald-600 dark:text-emerald-400 font-semibold hover:underline">Honeygain</a>, <a href="/en/blog/pawns-app-opiniones-y-cuanto-se-gana" class="text-emerald-600 dark:text-emerald-400 font-semibold hover:underline">Pawns</a>, and any other do not compete with each other for your bandwidth: each has its own clients and its own demand.\n\nWith a single app, if nobody needs an IP from your country at that moment, you earn nothing and that time is wasted. With three, the odds that at least one is generating at any given moment are far higher. You are squeezing the same internet connection several times over.\n\nThe only warning: if your connection is slow, do not go overboard installing ten of them, because you will notice your internet slowing down. Two or three is the sweet spot. You have the full breakdown of the other two I would combine with this one in the guides on <a href="/en/blog/honeygain-tutorial-cuanto-se-gana" class="text-emerald-600 dark:text-emerald-400 font-semibold hover:underline">Honeygain</a> and <a href="/en/blog/pawns-app-opiniones-y-cuanto-se-gana" class="text-emerald-600 dark:text-emerald-400 font-semibold hover:underline">Pawns.app</a>.',
+        },
+        {
+          id: 'conclusion',
+          heading: 'Conclusion: is Repocket worth it?',
+          content: 'Repocket delivers on what it promises: it genuinely pays, with a very low withdrawal minimum that lets you confirm it within minutes. But its real potential is not in your own bandwidth, which has a low ceiling, but in its four-level referral system, something you will not find matched by any other app of this kind.\n\nIf you want to put together your own combination of passive income apps, you have the rest of the verified platforms in the <a href="/en" class="text-emerald-600 dark:text-emerald-400 font-semibold hover:underline">complete directory</a>.',
         },
       ],
     },
