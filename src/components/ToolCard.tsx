@@ -72,10 +72,10 @@ export function ToolCard({ tool, locale }: Props) {
             </svg>
           </TrackedAffiliateLink>
 
-          {/* Guide — a real link once the tool has an article, inert otherwise */}
+          {/* Guide — links to the blog filtered by this tool, inert otherwise */}
           {tool.guideSlug ? (
             <Link
-              href={`/${locale}/blog/${tool.guideSlug}`}
+              href={`/${locale}/blog?q=${encodeURIComponent(tool.name)}&slug=${encodeURIComponent(tool.slug)}`}
               className="inline-flex items-center justify-center gap-2 px-5 py-2.5 rounded-xl
                 border border-emerald-400 dark:border-emerald-500
                 text-emerald-600 dark:text-emerald-400 font-bold text-sm text-center

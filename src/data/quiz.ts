@@ -303,13 +303,13 @@ export const appPool: Record<QuizCategory, RecommendedApp> = {
     platforms: ['desktop'],
   },
   passive: {
-    slug: 'repocket',
-    name: 'Repocket',
-    domain: 'repocket.com',
-    url: 'https://link.repocket.com/Mx7i',
+    slug: 'honeygain',
+    name: 'Honeygain',
+    domain: 'honeygain.com',
+    url: 'https://join.honeygain.com/MANUEAD602',
     reason: {
-      es: 'Comparte tu ancho de banda sobrante y gana dinero de forma automática cada mes. Recibes $3 de bienvenida en tu saldo nada más registrarte desde este enlace.',
-      en: 'Share your spare bandwidth and earn money automatically every month. You get a $3 welcome bonus in your balance just for signing up through this link.',
+      es: 'Comparte tu ancho de banda sobrante y gana dinero de forma automática cada mes. Recibes $3 de bienvenida en tu saldo nada más registrarte, con pagos predecibles y sin nada que hacer.',
+      en: 'Share your spare bandwidth and earn money automatically every month. You get a $3 welcome bonus in your balance just for signing up, with predictable payouts and nothing to do.',
     },
     platforms: ['mobile', 'desktop'],
   },
@@ -388,7 +388,7 @@ export function getRecommendations(answers: Record<string, string[]>, isMobile: 
   });
 
   const device: Platform = isMobile ? 'mobile' : 'desktop';
-  // Repocket (passive/bandwidth) is always the top recommendation, on any device.
+  // Honeygain (passive/bandwidth) is always the top recommendation, on any device.
   const firstCat: QuizCategory = 'passive';
 
   // Only recommend apps that actually work on the visitor's device

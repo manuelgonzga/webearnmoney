@@ -254,7 +254,7 @@ export async function CategorySection({ category, index = 0, variant = 'preview'
           {displayApps.map((app, index) => {
             // Categories where the second-listed app (index 1) is the pick, shown
             // first and badged "recommended" on any device:
-            //   surveys → Swagbucks. (bandwidth's pick, Bytelixir, is already first.)
+            //   surveys → Swagbucks. (bandwidth's pick, Honeygain, is already first.)
             const pickSecond = category.id === 'surveys';
             const recommended: boolean | 'mobile' | 'desktop' = pickSecond
               ? index === 1

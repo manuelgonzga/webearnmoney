@@ -194,46 +194,53 @@ export const comparisons: Comparison[] = [
     },
   },
 
-  /* ── BANDWIDTH: Repocket (4★) vs Honeygain (4★) → Repocket 4-3 empates 2 ── */
+  /* ── BANDWIDTH: Repocket (4★) vs Honeygain (4★) → Honeygain 3-2 empates 3 ──
+     Verificado (ago 2026): Honeygain 4.5-4.6/5 "Excelente" en Trustpilot (~23K
+     reseñas) vs Repocket 2.8-2.9/5 "Bueno"; Honeygain permite hasta 10
+     dispositivos por cuenta (Repocket, 5) y sigue con apps móviles nativas
+     (Repocket retiró su app de Google Play y ya solo funciona en escritorio);
+     Honeygain reporta varios millones de usuarios frente al "+1 millón" que
+     anuncia Repocket. La tarifa por GB de ambas ronda un rango similar y
+     varía mucho por país/tipo de conexión, así que se deja en empate. ── */
   {
     slug: 'repocket-vs-honeygain',
     app1Slug: 'repocket',
     app2Slug: 'honeygain',
     es: {
       title: 'Repocket vs Honeygain: ¿cuál paga más por compartir tu conexión?',
-      intro: 'Repocket y Honeygain comparten el mismo modelo básico —cobrar por el ancho de banda que no usas— pero apuestan por estrategias distintas. Repocket construye su propuesta alrededor de una tarifa por GB agresiva y un programa de referidos muy generoso; Honeygain apuesta por la fiabilidad, la compatibilidad total y años de trayectoria. Esta comparativa te ayuda a decidir cuál encaja mejor con lo que buscas.',
+      intro: 'Repocket y Honeygain comparten el mismo modelo básico —cobrar por el ancho de banda que no usas— pero apuestan por estrategias distintas. Repocket construye su propuesta alrededor de un programa de referidos muy generoso y una disponibilidad amplia por países; Honeygain apuesta por la fiabilidad, la compatibilidad total (incluido el móvil) y una comunidad mucho mayor. Esta comparativa te ayuda a decidir cuál encaja mejor con lo que buscas.',
       criteria: [
         { label: 'Bono de bienvenida', app1: '$3 en saldo al registrarte desde un enlace de referido, acreditados al instante.', app2: '$3 en saldo al registrarte, acreditados al instante. El mismo bono que Repocket.', winner: 'tie' },
-        { label: 'Tarifa por GB compartido', app1: 'Anuncia una de las tarifas más altas del sector, aunque varios usuarios reportan cobrar menos de lo publicitado en la práctica.', app2: 'Tarifa más conservadora pero consistente y predecible.', winner: 'app1' },
-        { label: 'Programa de referidos', app1: 'El más completo de los dos: recompensa continua por cada persona que invitas, no solo un bono puntual.', app2: 'Sin programa de referidos comparable.', winner: 'app1' },
-        { label: 'Techo de ingresos con red de referidos', app1: 'Si inviertes en invitar gente, el techo de ingresos sube mucho más rápido que compartiendo solo tu propia conexión.', app2: 'Los ingresos dependen casi por completo de tus propios dispositivos.', winner: 'app1' },
-        { label: 'Fiabilidad de los retiros', app1: 'Reseñas recientes reportan retiros rechazados o congelados por su política antifraude.', app2: 'Historial de pagos más consistente y sin ese patrón de quejas.', winner: 'app2' },
-        { label: 'Reputación pública', app1: 'Muy dispar según la plataforma consultada: mejor en tiendas de apps, más floja en foros de reseñas.', app2: 'Reputación más consistente en las principales plataformas de reseñas.', winner: 'tie' },
-        { label: 'Compatibilidad', app1: 'Sin app oficial en Google Play; instalación solo desde su web.', app2: 'Windows, macOS, Linux, Android e iOS. Cobertura total.', winner: 'app2' },
-        { label: 'Tamaño de la comunidad', app1: 'Más de 2 millones de usuarios registrados, según la propia plataforma.', app2: 'Comunidad más reducida pero con más años consolidándose.', winner: 'app1' },
+        { label: 'Tarifa por GB compartido', app1: 'Ronda un rango similar al de Honeygain, aunque varía mucho según el país y si tu IP es residencial o de centro de datos.', app2: 'Ronda un rango similar al de Repocket, con la misma dependencia del país y el tipo de conexión.', winner: 'tie' },
+        { label: 'Programa de referidos', app1: 'El más completo de los dos: comisión continua sobre lo que ganen las personas que invitas, no solo un bono puntual.', app2: 'Sin programa de referidos comparable.', winner: 'app1' },
+        { label: 'Disponibilidad por países', app1: 'Activo en más de 195 países, según la propia plataforma.', app2: 'Activo en más de 150 países. Amplia cobertura, pero algo por detrás de Repocket.', winner: 'app1' },
+        { label: 'Dispositivos y compatibilidad', app1: 'Máximo 5 dispositivos por cuenta. Retiró su app de Google Play y ya no ofrece cliente móvil: solo funciona en Windows, Mac, Linux y Docker.', app2: 'Hasta 10 dispositivos por cuenta, con apps nativas para Windows, macOS, Linux, Android e iOS. Cobertura total.', winner: 'app2' },
+        { label: 'Fiabilidad de los retiros', app1: 'Reseñas recientes reportan más quejas sobre retiros o saldo bloqueado.', app2: 'Historial de pagos más consistente, con menos quejas de ese tipo.', winner: 'app2' },
+        { label: 'Reputación pública', app1: 'Valorado como "Bueno" (2.8-2.9/5) en Trustpilot.', app2: 'Valorado como "Excelente" (4.5-4.6/5) en Trustpilot, con más de 20.000 reseñas.', winner: 'app2' },
+        { label: 'Tamaño de la comunidad', app1: 'Supera el millón de usuarios registrados, según la propia plataforma.', app2: 'Varios millones de usuarios activos, según distintas fuentes: la comunidad más grande de las dos con diferencia.', winner: 'app2' },
         { label: 'Facilidad de uso', app1: 'Instala y olvida, sin nada que configurar.', app2: 'Igual de simple, instala y olvida.', winner: 'tie' },
       ],
-      verdict: 'Repocket gana por un margen ajustado, y casi todo su empuje viene del programa de referidos: si tienes pensado invitar a otras personas, es donde más se rentabiliza a largo plazo. Dicho esto, hay que ser honestos: con Repocket es fácil acabar ganando un poco menos dinero que con Honeygain si solo compartes tu propia conexión, y hay más quejas recientes sobre retiros rechazados. Si no tienes pensado usar el sistema de referidos, la recomendación honesta es Honeygain: paga de forma más predecible, tiene mejor cobertura de dispositivos y un historial de retiros más limpio.',
-      bestFor1: 'Quien piensa invitar activamente a otras personas y quiere sacarle el máximo partido al programa de referidos.',
-      bestFor2: 'Quien no va a usar el sistema de referidos y prefiere ingresos predecibles con un historial de pagos más fiable.',
+      verdict: 'Honeygain gana por un margen ajustado: mejor reputación y fiabilidad de pagos en Trustpilot, permite más dispositivos por cuenta y sigue ofreciendo app móvil, algo que Repocket ya no tiene tras retirar su cliente de Google Play. Repocket compensa con un programa de referidos más completo y disponibilidad en más países, y en tarifa por GB y bono de bienvenida están prácticamente empatadas. Si solo vas a compartir tu propia conexión sin construir una red de referidos, Honeygain es hoy la opción más segura; si tienes pensado invitar activamente a otras personas o tu país aún no está cubierto por Honeygain, Repocket sigue mereciendo la pena.',
+      bestFor1: 'Quien piensa invitar activamente a otras personas para aprovechar el programa de referidos, o vive en un país donde Honeygain todavía no está disponible.',
+      bestFor2: 'Quien busca la opción con mejor reputación, más dispositivos permitidos y compatibilidad total, incluido el móvil.',
     },
     en: {
       title: 'Repocket vs Honeygain: which pays more for sharing your connection?',
-      intro: 'Repocket and Honeygain share the same basic model — getting paid for the bandwidth you are not using — but they bet on different strategies. Repocket builds its pitch around an aggressive per-GB rate and a very generous referral program; Honeygain bets on reliability, full compatibility, and years on the market. This comparison helps you decide which one fits what you are looking for.',
+      intro: 'Repocket and Honeygain share the same basic model — getting paid for the bandwidth you are not using — but they bet on different strategies. Repocket builds its pitch around a very generous referral program and broad country availability; Honeygain bets on reliability, full compatibility (mobile included), and a much larger community. This comparison helps you decide which one fits what you are looking for.',
       criteria: [
         { label: 'Welcome bonus', app1: '$3 in balance when you sign up through a referral link, credited instantly.', app2: '$3 in balance when you sign up, credited instantly. The same bonus as Repocket.', winner: 'tie' },
-        { label: 'Per-GB shared rate', app1: 'Advertises one of the highest rates in the sector, though several users report earning less than advertised in practice.', app2: 'More conservative rate, but consistent and predictable.', winner: 'app1' },
-        { label: 'Referral program', app1: 'The more complete of the two: an ongoing reward for every person you invite, not just a one-off bonus.', app2: 'No comparable referral program.', winner: 'app1' },
-        { label: 'Earnings ceiling with a referral network', app1: 'If you put effort into inviting people, your earnings ceiling rises much faster than sharing only your own connection.', app2: 'Earnings depend almost entirely on your own devices.', winner: 'app1' },
-        { label: 'Withdrawal reliability', app1: 'Recent reviews report rejected or frozen withdrawals due to its anti-fraud policy.', app2: 'More consistent payment track record without that pattern of complaints.', winner: 'app2' },
-        { label: 'Public reputation', app1: 'Quite mixed depending on the platform: better on app-store aggregators, weaker on review forums.', app2: 'More consistent reputation across the major review platforms.', winner: 'tie' },
-        { label: 'Compatibility', app1: 'No official app on Google Play; install only from its website.', app2: 'Windows, macOS, Linux, Android, and iOS. Full coverage.', winner: 'app2' },
-        { label: 'Community size', app1: 'Over 2 million registered users, according to the platform itself.', app2: 'Smaller community, but with more years establishing itself.', winner: 'app1' },
+        { label: 'Per-GB shared rate', app1: 'In a similar range to Honeygain, though it varies a lot depending on your country and whether your IP is residential or datacenter.', app2: 'In a similar range to Repocket, with the same dependency on country and connection type.', winner: 'tie' },
+        { label: 'Referral program', app1: 'The more complete of the two: an ongoing commission on what the people you invite earn, not just a one-off bonus.', app2: 'No comparable referral program.', winner: 'app1' },
+        { label: 'Country availability', app1: 'Active in over 195 countries, according to the platform itself.', app2: 'Active in over 150 countries. Broad coverage, but a bit behind Repocket.', winner: 'app1' },
+        { label: 'Devices and compatibility', app1: 'Capped at 5 devices per account. Pulled its app from Google Play and no longer offers a mobile client: desktop only (Windows, Mac, Linux, Docker).', app2: 'Up to 10 devices per account, with native apps for Windows, macOS, Linux, Android, and iOS. Full coverage.', winner: 'app2' },
+        { label: 'Withdrawal reliability', app1: 'Recent reviews report more complaints about withdrawals or frozen balances.', app2: 'More consistent payment track record, with fewer complaints of that kind.', winner: 'app2' },
+        { label: 'Public reputation', app1: 'Rated "Good" (2.8-2.9/5) on Trustpilot.', app2: 'Rated "Excellent" (4.5-4.6/5) on Trustpilot, with over 20,000 reviews.', winner: 'app2' },
+        { label: 'Community size', app1: 'Over 1 million registered users, according to the platform itself.', app2: 'Several million active users across various sources: by far the larger community of the two.', winner: 'app2' },
         { label: 'Ease of use', app1: 'Install and forget, nothing to configure.', app2: 'Just as simple, install and forget.', winner: 'tie' },
       ],
-      verdict: 'Repocket wins by a narrow margin, and almost all of that edge comes from its referral program: if you plan on inviting other people, that is where it pays off the most long-term. That said, to be honest about it: with Repocket it is easy to end up earning a bit less money than with Honeygain if you are only sharing your own connection, and there are more recent complaints about rejected withdrawals. If you are not planning on using the referral system, the honest recommendation is Honeygain: it pays more predictably, has better device coverage, and a cleaner withdrawal track record.',
-      bestFor1: 'Anyone who plans on actively inviting other people and wants to get the most out of the referral program.',
-      bestFor2: 'Anyone who is not going to use the referral system and prefers predictable earnings with a more reliable payment track record.',
+      verdict: 'Honeygain wins by a narrow margin: better reputation and payment reliability on Trustpilot, more devices allowed per account, and it still offers a mobile app, something Repocket no longer has after pulling its client from Google Play. Repocket makes up for it with a more complete referral program and availability in more countries, and the per-GB rate and welcome bonus are practically tied. If you are only going to share your own connection without building a referral network, Honeygain is the safer pick today; if you plan on actively inviting other people or your country is not yet covered by Honeygain, Repocket is still worth it.',
+      bestFor1: 'Anyone who plans on actively inviting other people to make the most of the referral program, or who lives in a country Honeygain does not yet cover.',
+      bestFor2: 'Anyone looking for the option with the better reputation, more allowed devices, and full compatibility, mobile included.',
     },
   },
 

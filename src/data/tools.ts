@@ -41,6 +41,26 @@ export const tools: Tool[] = [
         'Faceless YouTube and TikTok channels: you write the script, it provides the voice, and you publish without recording. Also audiobooks and voiceovers for clients.',
     },
   },
+  {
+    slug: 'creatify',
+    name: 'Creatify',
+    domain: 'creatify.ai',
+    url: 'https://creatify.ai',
+    es: {
+      tagline: 'Anuncios en vídeo con IA',
+      description:
+        'Convierte un enlace de producto o un texto en anuncios de vídeo listos para redes, con avatares de IA, guion y edición automáticos.',
+      earnWith:
+        'Crea y vende anuncios para marcas de ecommerce como freelance, o lanza tu propia tienda con anuncios generados sin equipo de producción.',
+    },
+    en: {
+      tagline: 'AI video ads',
+      description:
+        'Turns a product link or a text prompt into ready-to-run video ads for social media, with AI avatars, scripting, and editing done automatically.',
+      earnWith:
+        'Create and sell ads for ecommerce brands as a freelancer, or launch your own store with generated ads and no production team.',
+    },
+  },
 ];
 
 export function getToolBySlug(slug: string): Tool | undefined {

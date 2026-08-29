@@ -20,13 +20,13 @@ export async function Navbar() {
   // `id` pairs each entry with its icon in SectionsMenu, so reordering the
   // catalog can't leave labels and icons out of sync.
   const menuItems = [
-    { id: 'blog', href: `/${locale}/blog`, label: 'Blog', pinned: true },
-    { id: 'faq', href: '#faq', label: t('faqLink') },
     ...categories.map((cat) => ({
       id: cat.id,
       href: `/${locale}/${locale === 'es' ? cat.slugs.es : cat.slugs.en}`,
       label: tAll(cat.titleKey),
     })),
+    { id: 'faq', href: '#faq', label: t('faqLink'), pinned: true },
+    { id: 'blog', href: `/${locale}/blog`, label: locale === 'es' ? 'Artículos' : 'Articles', pinned: true },
   ];
 
   return (

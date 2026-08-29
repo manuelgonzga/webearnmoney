@@ -50,17 +50,6 @@ export const categories: Category[] = [
     slugs: { es: 'ingresos-pasivos-internet', en: 'passive-internet-income' },
     apps: [
       {
-        name: 'Repocket',
-        slug: 'repocket',
-        domain: 'repocket.com',
-        url: 'https://link.repocket.com/Mx7i',
-        descriptionKey: 'apps.repocket.description',
-        tagKeys: [],
-        stars: 4,
-        bonusKey: 'apps.repocket.bonus',
-        publicRating: { score: 4.0, count: '', source: 'App Store' },
-      },
-      {
         name: 'Honeygain',
         slug: 'honeygain',
         domain: 'honeygain.com',
@@ -71,6 +60,17 @@ export const categories: Category[] = [
         bonusKey: 'apps.honeygain.bonus',
         publicRating: { score: 4.6, count: '23K+', source: 'Trustpilot' },
         monthlyEarningsKey: 'apps.honeygain.monthlyEarnings',
+      },
+      {
+        name: 'Repocket',
+        slug: 'repocket',
+        domain: 'repocket.com',
+        url: 'https://link.repocket.com/Mx7i',
+        descriptionKey: 'apps.repocket.description',
+        tagKeys: [],
+        stars: 4,
+        bonusKey: 'apps.repocket.bonus',
+        publicRating: { score: 4.0, count: '', source: 'App Store' },
       },
       {
         name: 'Bytelixir',
