@@ -1242,7 +1242,7 @@ export const articles: Article[] = [
       metaDescription: 'Las 3 mejores herramientas de IA para crear shorts en 2026: CapCut para editar, OpusClip para reciclar vídeos largos y Fliki para crear desde cero, con la letra pequeña de cada una.',
       keywords: 'crear shorts con ia, herramientas ia para shorts, capcut opusclip fliki, editar shorts sin saber editar, crear videos con ia, contenido faceless, shorts youtube tiktok instagram, mejores apps para shorts',
       excerpt: 'Las tres herramientas de IA que de verdad merecen la pena para crear shorts en 2026: una para editar, otra para reciclar vídeos largos y otra para crear desde cero sin grabar nada.',
-      relatedArticleSlugs: ['ganar-dinero-solo-con-el-movil', '5-errores-que-impiden-ganar-dinero-online', 'prolific-opiniones-y-trucos', 'certificaciones-ia-gratis-cuales-sirven'],
+      relatedArticleSlugs: ['ganar-dinero-solo-con-el-movil', '5-errores-que-impiden-ganar-dinero-online', 'prolific-opiniones-y-trucos', 'certificaciones-ia-gratis-cuales-sirven', 'creatify-crear-anuncios-con-ia'],
       relatedAppSlugs: [],
       sections: [
         {
@@ -1301,7 +1301,7 @@ export const articles: Article[] = [
       metaDescription: 'The 3 best AI tools to create shorts in 2026: CapCut for editing, OpusClip for repurposing long videos, and Fliki for creating from scratch, with the fine print of each one.',
       keywords: 'create shorts with ai, ai tools for shorts, capcut opusclip fliki, edit shorts without editing skills, create videos with ai, faceless content, shorts youtube tiktok instagram, best apps for shorts',
       excerpt: 'The three AI tools that are genuinely worth it for creating shorts in 2026: one for editing, one for repurposing long videos, and one for creating from scratch without recording anything.',
-      relatedArticleSlugs: ['ganar-dinero-solo-con-el-movil', '5-errores-que-impiden-ganar-dinero-online', 'prolific-opiniones-y-trucos', 'certificaciones-ia-gratis-cuales-sirven'],
+      relatedArticleSlugs: ['ganar-dinero-solo-con-el-movil', '5-errores-que-impiden-ganar-dinero-online', 'prolific-opiniones-y-trucos', 'certificaciones-ia-gratis-cuales-sirven', 'creatify-crear-anuncios-con-ia'],
       relatedAppSlugs: [],
       sections: [
         {
@@ -1974,7 +1974,7 @@ export const articles: Article[] = [
       metaDescription: 'Las 4 formas reales de ganar dinero con ElevenLabs en 2026: locuciones para clientes, doblaje, canales faceless y audiolibros, y alquilar tu voz en su marketplace.',
       keywords: 'ganar dinero con elevenlabs, elevenlabs español, vender tu voz con ia, voice marketplace elevenlabs, doblaje con inteligencia artificial, canales faceless monetización, audiolibros con ia, locuciones con ia',
       excerpt: 'Las cuatro formas reales de ganar dinero con ElevenLabs, con su letra pequeña: locuciones para clientes, doblaje, canales sin rostro y audiolibros, y alquilar tu propia voz.',
-      relatedArticleSlugs: ['mejores-herramientas-ia-crear-shorts', 'ganar-dinero-solo-con-el-movil', '5-errores-que-impiden-ganar-dinero-online', 'certificaciones-ia-gratis-cuales-sirven'],
+      relatedArticleSlugs: ['mejores-herramientas-ia-crear-shorts', 'ganar-dinero-solo-con-el-movil', '5-errores-que-impiden-ganar-dinero-online', 'certificaciones-ia-gratis-cuales-sirven', 'creatify-crear-anuncios-con-ia'],
       relatedAppSlugs: ['fiverr'],
       sections: [
         {
@@ -2047,7 +2047,7 @@ export const articles: Article[] = [
       metaDescription: 'The 4 real ways to make money with ElevenLabs in 2026: client voiceovers, dubbing, faceless channels and audiobooks, and renting out your voice on its marketplace.',
       keywords: 'make money with elevenlabs, elevenlabs review, sell your voice ai, elevenlabs voice marketplace, ai dubbing, faceless channel monetization, ai audiobooks, ai voiceovers',
       excerpt: 'The four real ways to make money with ElevenLabs, with the fine print: client voiceovers, dubbing, faceless channels and audiobooks, and renting out your own voice.',
-      relatedArticleSlugs: ['mejores-herramientas-ia-crear-shorts', 'ganar-dinero-solo-con-el-movil', '5-errores-que-impiden-ganar-dinero-online', 'certificaciones-ia-gratis-cuales-sirven'],
+      relatedArticleSlugs: ['mejores-herramientas-ia-crear-shorts', 'ganar-dinero-solo-con-el-movil', '5-errores-que-impiden-ganar-dinero-online', 'certificaciones-ia-gratis-cuales-sirven', 'creatify-crear-anuncios-con-ia'],
       relatedAppSlugs: ['fiverr'],
       sections: [
         {
@@ -3295,6 +3295,120 @@ export const articles: Article[] = [
           id: 'conclusion',
           heading: 'Conclusion: is Repocket worth it?',
           content: 'Repocket delivers on what it promises: it genuinely pays, with a very low withdrawal minimum that lets you confirm it within minutes. But its real potential is not in your own bandwidth, which has a low ceiling, but in its four-level referral system, something you will not find matched by any other app of this kind.\n\nIf you want to put together your own combination of passive income apps, you have the rest of the verified platforms in the <a href="/en" class="text-emerald-600 dark:text-emerald-400 font-semibold hover:underline">complete directory</a>.',
+        },
+      ],
+    },
+  },
+  {
+    slug: 'creatify-crear-anuncios-con-ia',
+    category: 'guias',
+    publishedAt: '2026-08-30',
+    updatedAt: '2026-08-30',
+    readingTimeMinutes: 8,
+    youtubeId: 'a3ETMhlR5gc',
+    es: {
+      title: 'Creatify: crea anuncios de vídeo con IA en 2 minutos (tutorial)',
+      metaTitle: 'Ganar dinero con Creatify: vender anuncios con IA a negocios',
+      metaDescription: 'Cómo funciona Creatify, la plataforma que convierte un enlace de producto en un anuncio de vídeo con IA, y cómo ganar dinero vendiendo esos anuncios a negocios sin tener producto propio.',
+      keywords: 'creatify, creatify opiniones, crear anuncios con ia, ganar dinero creando anuncios, anuncios de vídeo con inteligencia artificial, vender anuncios a negocios locales, herramientas ia para ecommerce, creatify precio',
+      excerpt: 'Cómo funciona Creatify, la web que convierte un enlace de producto en un anuncio de vídeo con IA en minutos, y cómo ganar dinero vendiendo esos anuncios a negocios sin tener producto propio.',
+      relatedArticleSlugs: ['ganar-dinero-con-elevenlabs', 'mejores-herramientas-ia-crear-shorts', 'ganar-dinero-solo-con-el-movil'],
+      relatedAppSlugs: ['creatify', 'fiverr'],
+      sections: [
+        {
+          id: 'que-es-creatify',
+          heading: 'Qué es Creatify y por qué importa',
+          content: 'Grabar un anuncio de vídeo para un producto costaba hasta hace nada varios cientos de euros: necesitabas un actor, una cámara, una localización y alguien que lo editara. Hoy, usando la web de la que voy a hablar, esperas un par de minutos y tienes el anuncio terminado.\n\nEsa web se llama <strong>Creatify</strong>, una plataforma de anuncios con inteligencia artificial. Le das el enlace de un producto, una imagen o simplemente una descripción corta, y te devuelve anuncios en vídeo listos para publicar. Pero sobre todo, aquí voy a contarte cómo se gana dinero con esto sin tener ni producto propio ni tienda, que es lo que casi nadie explica y donde está la oportunidad de verdad.\n\nEsto no es una herramienta más de las mil que salen cada semana: no está entrenada solo para hacer vídeos bonitos, está entrenada con datos de rendimiento publicitario real. Hablamos de más de 15 millones de anuncios analizados, más de 1.000 millones de dólares de gasto publicitario estudiado, y entrenada con la experiencia de más de 3 millones de profesionales del marketing y más de 10.000 empresas.\n\n¿Qué significa eso? Que no genera el anuncio que a la máquina le parece bonito: genera el tipo de anuncio que estadísticamente le va a ir mejor a tu producto. Y esa diferencia es la que separa un vídeo que se ve bien de un vídeo que vende.',
+        },
+        {
+          id: 'la-demo',
+          heading: 'La demo: de un enlace a un anuncio',
+          content: 'Es así de fácil: coges la URL de cualquier producto, la pegas, le das una pequeña descripción y algunos detalles más, y seleccionas el formato que quieras. A partir de ahí la plataforma hace sola todo el trabajo: extrae las imágenes, la información del producto, escribe el guion del anuncio, elige un avatar, genera cada escena y monta el vídeo final.',
+        },
+        {
+          id: 'via-1-vender-a-negocios',
+          heading: 'Vía 1: vender anuncios a negocios pequeños',
+          content: 'La primera vía para monetizar esto es vender la creación de anuncios como servicio.\n\nPiensa en la situación real de una tienda pequeña, de esas que hay a miles. Tiene productos, tiene web, y sabe que debería estar haciendo anuncios en vídeo para TikTok o Instagram. ¿Y qué le pasa? Que grabar un anuncio de verdad le cuesta cientos de euros y no se lo puede permitir, o directamente no sabe ni por dónde empezar.\n\nTú llegas con una herramienta que convierte sus productos en anuncios en minutos. Puedes entregarle cinco anuncios distintos de cinco productos en una tarde. Y el cliente no te paga por darle a un botón: te paga por resolverle un problema que él no sabe resolver.',
+          subsections: [
+            {
+              heading: 'Dónde encontrar clientes',
+              content: 'En tiendas online pequeñas buscando en redes sociales, en negocios locales de tu ciudad o de otras usando Google Maps, o incluso en marketplaces de <a href="/es/trabajo-freelance" class="text-emerald-600 dark:text-emerald-400 font-semibold hover:underline">servicios freelance</a> como Fiverr, donde ya se buscan exactamente estos paquetes.\n\nUn consejo que multiplica tus opciones: no vendas un anuncio suelto, vende paquetes mensuales. Cinco o diez anuncios al mes por una cuota fija. Recuerda que el cliente único es una venta; el cliente recurrente es un ingreso.',
+            },
+          ],
+        },
+        {
+          id: 'via-2-tu-propia-tienda',
+          heading: 'Vía 2: tu propia tienda o producto',
+          content: 'Si tienes tu propia tienda, tu propio producto o haces dropshipping, esta herramienta te quita de encima el mayor cuello de botella que existe.\n\nAquí hay un matiz importante: en publicidad, el que gana no es el que hace un anuncio perfecto, es el que prueba veinte anuncios distintos y se queda con el que mejor funciona. Ese es literalmente el juego. Hasta ahora probar veinte anuncios era carísimo. Con esta herramienta, se hace en una tarde.',
+        },
+        {
+          id: 'precios-y-letra-pequena',
+          heading: 'Los precios y la letra pequeña',
+          content: 'Hay un plan gratuito con 10 créditos al mes, que sirve perfectamente para probar la herramienta y ver la calidad de lo que genera antes de gastar un euro. Después están los planes de pago, con más créditos y funciones.\n\nMi reflexión honesta: no es poco dinero, así que ten en cuenta que esto no es una herramienta para curiosear, es una herramienta de trabajo. Pero si vas a montar un servicio de anuncios para clientes, con un solo cliente ya lo habrás amortizado.',
+          subsections: [
+            {
+              heading: 'Dos peros que te debo',
+              content: 'El primero: es una plataforma orientada sobre todo al mercado en inglés, así que si vas a trabajar en español, revisa muy bien el resultado en cuanto a acento y naturalidad antes de entregarlo a un cliente.\n\nEl segundo, que vale para toda la IA generativa: no publiques nada de lo que salga de aquí sin revisarlo. La herramienta te quita el 80% del trabajo; ese 20% humano que queda es exactamente lo que marca si el anuncio funciona o no.',
+            },
+          ],
+        },
+        {
+          id: 'conclusion',
+          heading: 'Conclusión: la barrera ya no es el presupuesto',
+          content: 'Creatify no elimina la necesidad de criterio publicitario, pero sí elimina la barrera de coste y tiempo que antes hacía imposible probar. Ya sea vendiendo el servicio a negocios que no tienen ni tiempo ni presupuesto, o multiplicando las variantes de anuncio para tu propia tienda, la oportunidad está en usarla para resolver un problema real, no en generar vídeos por generar.\n\nTienes la tarjeta de Creatify junto al resto de herramientas que uso y verifico en <a href="/es/herramientas" class="text-emerald-600 dark:text-emerald-400 font-semibold hover:underline">Herramientas</a>, y todas las plataformas para generar ingresos en el <a href="/es" class="text-emerald-600 dark:text-emerald-400 font-semibold hover:underline">directorio completo</a>.',
+        },
+      ],
+    },
+    en: {
+      title: 'Creatify: create AI video ads in 2 minutes (tutorial)',
+      metaTitle: 'Make money with Creatify: sell AI-made ads to businesses',
+      metaDescription: 'How Creatify works, the platform that turns a product link into an AI video ad, and how to make money selling those ads to businesses without owning a product yourself.',
+      keywords: 'creatify, creatify review, create ads with ai, make money creating ads, ai video ads, sell ads to local businesses, ai tools for ecommerce, creatify pricing',
+      excerpt: 'How Creatify works, the site that turns a product link into an AI video ad in minutes, and how to make money selling those ads to businesses without owning a product yourself.',
+      relatedArticleSlugs: ['ganar-dinero-con-elevenlabs', 'mejores-herramientas-ia-crear-shorts', 'ganar-dinero-solo-con-el-movil'],
+      relatedAppSlugs: ['creatify', 'fiverr'],
+      sections: [
+        {
+          id: 'what-is-creatify',
+          heading: 'What Creatify is and why it matters',
+          content: 'Filming a video ad for a product used to cost several hundred euros until very recently: you needed an actor, a camera, a location, and someone to edit it. Today, using the site I am about to walk through, you wait a couple of minutes and the ad is done.\n\nThat site is called <strong>Creatify</strong>, an AI advertising platform. You give it a product link, an image, or simply a short description, and it hands you back video ads ready to publish. But above all, here I am going to tell you how to make money with this without owning a product or a store yourself, which is what almost nobody explains and where the real opportunity is.\n\nThis is not just another tool out of the thousand that launch every week: it is not trained only to make pretty videos, it is trained on real advertising performance data. We are talking about more than 15 million ads analyzed, more than 1 billion dollars in ad spend studied, and trained with input from more than 3 million marketing professionals and more than 10,000 companies.\n\nWhat does that mean? That it does not generate the ad the machine thinks looks nice: it generates the type of ad that statistically is going to perform best for your product. And that difference is what separates a video that looks good from a video that sells.',
+        },
+        {
+          id: 'the-demo',
+          heading: 'The demo: from a link to an ad',
+          content: 'It really is this easy: you take the URL of any product, paste it in, add a short description and a few more details, and pick the format you want. From there the platform does the entire job on its own: it pulls the images, the product information, writes the ad script, picks an avatar, generates each scene, and puts together the final video.',
+        },
+        {
+          id: 'way-1-sell-to-businesses',
+          heading: 'Way 1: sell ads to small businesses',
+          content: 'The first way to monetize this is selling ad creation as a service.\n\nThink about the real situation of a small shop, one of the thousands out there. It has products, it has a website, and it knows it should be running video ads on TikTok or Instagram. So what happens? Filming a real ad costs it hundreds of euros it cannot afford, or it simply has no idea where to start.\n\nYou show up with a tool that turns its products into ads in minutes. You can hand over five different ads for five products in one afternoon. And the client is not paying you to press a button: they are paying you to solve a problem they do not know how to solve.',
+          subsections: [
+            {
+              heading: 'Where to find clients',
+              content: 'On small online stores you find on social media, on local businesses in your city or others using Google Maps, or even on <a href="/en/freelance-work" class="text-emerald-600 dark:text-emerald-400 font-semibold hover:underline">freelance services</a> marketplaces like Fiverr, where people are already searching for exactly these packages.\n\nOne tip that multiplies your options: do not sell a one-off ad, sell monthly packages. Five or ten ads a month for a fixed fee. Remember that a one-time client is a sale; a recurring client is income.',
+            },
+          ],
+        },
+        {
+          id: 'way-2-your-own-store',
+          heading: 'Way 2: your own store or product',
+          content: 'If you have your own store, your own product, or you do dropshipping, this tool removes the biggest bottleneck that exists.\n\nHere is an important nuance: in advertising, the winner is not the one who makes one perfect ad, it is the one who tests twenty different ads and keeps whichever performs best. That is literally the game. Until now, testing twenty ads was extremely expensive. With this tool, it gets done in an afternoon.',
+        },
+        {
+          id: 'pricing-and-fine-print',
+          heading: 'Pricing and the fine print',
+          content: 'There is a free plan with 10 credits a month, which is perfectly enough to try the tool and see the quality of what it generates before spending a euro. After that come the paid plans, with more credits and features.\n\nMy honest take: it is not cheap, so keep in mind this is not a tool for casually poking around, it is a work tool. But if you are setting up an ad service for clients, a single client already pays it off.',
+          subsections: [
+            {
+              heading: 'Two caveats I owe you',
+              content: 'The first: it is a platform aimed mostly at the English-speaking market, so if you are going to work in Spanish, carefully check the result for accent and naturalness before handing it to a client.\n\nThe second, which applies to all generative AI: do not publish anything that comes out of here without reviewing it. The tool removes 80% of the work; that remaining 20% of human input is exactly what decides whether the ad works or not.',
+            },
+          ],
+        },
+        {
+          id: 'conclusion',
+          heading: 'Conclusion: the barrier is no longer the budget',
+          content: 'Creatify does not remove the need for advertising judgment, but it does remove the cost and time barrier that used to make testing impossible. Whether you sell the service to businesses with no time or budget, or multiply the ad variants for your own store, the opportunity lies in using it to solve a real problem, not in generating videos for the sake of it.\n\nYou have the Creatify card alongside the rest of the tools I use and verify in <a href="/en/herramientas" class="text-emerald-600 dark:text-emerald-400 font-semibold hover:underline">Tools</a>, and every platform for generating income in the <a href="/en" class="text-emerald-600 dark:text-emerald-400 font-semibold hover:underline">complete directory</a>.',
         },
       ],
     },

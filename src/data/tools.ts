@@ -46,6 +46,7 @@ export const tools: Tool[] = [
     name: 'Creatify',
     domain: 'creatify.ai',
     url: 'https://creatify.ai',
+    guideSlug: 'creatify-crear-anuncios-con-ia',
     es: {
       tagline: 'Anuncios en vídeo con IA',
       description:
