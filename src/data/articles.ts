@@ -2306,7 +2306,7 @@ export const articles: Article[] = [
       metaDescription: 'Las 5 mejores páginas para encontrar trabajo remoto de verdad en 2026, ordenadas por probabilidad real de conseguir entrevista siendo hispanohablante, más la estrategia para que te respondan.',
       keywords: 'mejores páginas trabajo remoto, trabajo remoto hispanohablantes, torre.ai, we work remotely, buscar trabajo remoto 2026, trabajo remoto worldwide, work from anywhere, empleo remoto internacional',
       excerpt: 'Las cinco mejores webs para encontrar trabajo remoto de verdad, ordenadas por probabilidad real de conseguir entrevista siendo hispanohablante, más la estrategia de búsqueda que hace que te respondan.',
-      relatedArticleSlugs: ['5-errores-que-impiden-ganar-dinero-online', 'por-que-bloquean-tu-cuenta-al-retirar', 'ganar-dinero-solo-con-el-movil', 'formas-ganar-dinero-en-tu-ciudad'],
+      relatedArticleSlugs: ['5-errores-que-impiden-ganar-dinero-online', 'por-que-bloquean-tu-cuenta-al-retirar', 'ganar-dinero-solo-con-el-movil', 'formas-ganar-dinero-en-tu-ciudad', 'universia-buscar-empleo-sin-experiencia'],
       relatedAppSlugs: ['upwork'],
       sections: [
         {
@@ -2418,7 +2418,7 @@ export const articles: Article[] = [
       metaDescription: 'The 5 best websites to find real remote work in 2026, ranked by real odds of landing an interview as a non-US candidate, plus the search strategy that gets you replies.',
       keywords: 'best remote work websites, remote jobs worldwide, torre.ai, we work remotely, find remote job 2026, remote work worldwide, work from anywhere, international remote employment',
       excerpt: 'The five best websites to find real remote work, ranked by real odds of landing an interview, plus the search strategy that actually gets you replies.',
-      relatedArticleSlugs: ['5-errores-que-impiden-ganar-dinero-online', 'por-que-bloquean-tu-cuenta-al-retirar', 'ganar-dinero-solo-con-el-movil', 'formas-ganar-dinero-en-tu-ciudad'],
+      relatedArticleSlugs: ['5-errores-que-impiden-ganar-dinero-online', 'por-que-bloquean-tu-cuenta-al-retirar', 'ganar-dinero-solo-con-el-movil', 'formas-ganar-dinero-en-tu-ciudad', 'universia-buscar-empleo-sin-experiencia'],
       relatedAppSlugs: ['upwork'],
       sections: [
         {
@@ -2872,7 +2872,7 @@ export const articles: Article[] = [
       metaDescription: 'Tier list de certificaciones de IA gratuitas en 2026: cuáles son puro relleno de currículum, cuáles sí valoran los reclutadores y la ruta gratis que yo haría si empezara hoy.',
       keywords: 'certificaciones de ia gratis, mejores certificaciones de inteligencia artificial, elements of ai, google ai essentials gratis, ibm skillsbuild, google cloud skills boost, microsoft ai-900, certificado ia para el currículum',
       excerpt: 'Mi tier list de certificaciones de IA gratuitas, de las que no sirven para nada a las que de verdad valoran los reclutadores, más la ruta exacta que yo haría si empezara hoy desde cero.',
-      relatedArticleSlugs: ['mejores-plataformas-entrenar-ia', 'mejores-herramientas-ia-crear-shorts', 'ganar-dinero-con-elevenlabs'],
+      relatedArticleSlugs: ['mejores-plataformas-entrenar-ia', 'mejores-herramientas-ia-crear-shorts', 'ganar-dinero-con-elevenlabs', 'universia-buscar-empleo-sin-experiencia'],
       relatedAppSlugs: [],
       sections: [
         {
@@ -2963,7 +2963,7 @@ export const articles: Article[] = [
       metaDescription: 'A tier list of free AI certifications in 2026: which ones are pure résumé filler, which ones recruiters genuinely value, and the free path I would take starting today.',
       keywords: 'free ai certifications, best artificial intelligence certifications, elements of ai, google ai essentials free, ibm skillsbuild, google cloud skills boost, microsoft ai-900, ai certificate for resume',
       excerpt: 'My tier list of free AI certifications, from the ones that are worthless to the ones recruiters genuinely value, plus the exact path I would take if I were starting from zero today.',
-      relatedArticleSlugs: ['mejores-plataformas-entrenar-ia', 'mejores-herramientas-ia-crear-shorts', 'ganar-dinero-con-elevenlabs'],
+      relatedArticleSlugs: ['mejores-plataformas-entrenar-ia', 'mejores-herramientas-ia-crear-shorts', 'ganar-dinero-con-elevenlabs', 'universia-buscar-empleo-sin-experiencia'],
       relatedAppSlugs: [],
       sections: [
         {
@@ -3409,6 +3409,120 @@ export const articles: Article[] = [
           id: 'conclusion',
           heading: 'Conclusion: the barrier is no longer the budget',
           content: 'Creatify does not remove the need for advertising judgment, but it does remove the cost and time barrier that used to make testing impossible. Whether you sell the service to businesses with no time or budget, or multiply the ad variants for your own store, the opportunity lies in using it to solve a real problem, not in generating videos for the sake of it.\n\nYou have the Creatify card alongside the rest of the tools I use and verify in <a href="/en/herramientas" class="text-emerald-600 dark:text-emerald-400 font-semibold hover:underline">Tools</a>, and every platform for generating income in the <a href="/en" class="text-emerald-600 dark:text-emerald-400 font-semibold hover:underline">complete directory</a>.',
+        },
+      ],
+    },
+  },
+  {
+    slug: 'universia-buscar-empleo-sin-experiencia',
+    category: 'guias',
+    publishedAt: '2026-08-31',
+    updatedAt: '2026-08-31',
+    readingTimeMinutes: 8,
+    youtubeId: 'Q57iNQxo0vY',
+    es: {
+      title: 'Cómo encontrar trabajo SIN EXPERIENCIA (Universia)',
+      metaTitle: 'Universia: currículum con IA y ofertas para tu primer empleo',
+      metaDescription: 'Análisis de Universia, la plataforma gratuita para encontrar tu primer empleo: ofertas pensadas para principiantes, generador de currículum con IA y el test competencial con medida antitrampas.',
+      keywords: 'universia, universia opiniones, buscar trabajo sin experiencia, primer empleo sin experiencia, currículum con inteligencia artificial, prácticas para estudiantes, test competencial universia, portal de empleo gratis',
+      excerpt: 'Cómo funciona Universia, la plataforma gratuita cuyas ofertas están pensadas para quien no tiene experiencia: generador de currículum con IA y un test competencial con medida antitrampas incluida.',
+      relatedArticleSlugs: ['mejores-webs-trabajo-remoto', 'certificaciones-ia-gratis-cuales-sirven', '5-errores-que-impiden-ganar-dinero-online'],
+      relatedAppSlugs: [],
+      sections: [
+        {
+          id: 'el-problema-de-buscar-el-primer-trabajo',
+          heading: 'El problema de buscar tu primer trabajo',
+          content: 'El problema de buscar tu primer trabajo es que compites contra gente con diez años de experiencia. Mandas el currículum, y siempre hay alguien por delante.\n\nPues hay una plataforma donde eso no pasa, porque sus ofertas están pensadas para alguien que está empezando. Ahí tu falta de experiencia deja de ser un problema y pasa a ser el requisito. Se llama <strong>Universia</strong>, es gratis, y encima tiene un generador de currículums con inteligencia artificial y un test para saber en qué destacas y a qué ofertas aplicar.',
+        },
+        {
+          id: 'la-bolsa-de-empleo',
+          heading: 'La bolsa de empleo',
+          content: 'Universia es una red universitaria respaldada por el Banco Santander, completamente gratis, y lo que la hace distinta es que la mayor parte de las ofertas que publican son para estudiantes recién titulados que buscan su primer empleo. Ofrecen prácticas, programas de entrenamiento y puestos junior.\n\nY eso cambia por completo tus probabilidades. En otro portal de empleo cualquiera, una oferta junior la ven cuatro mil personas y la mitad tienen más experiencia que tú. Aquí, si no estás empezando, directamente no encajas en las ofertas. Tu perfil deja de ser el débil y pasa a ser el que buscan.',
+          subsections: [
+            {
+              heading: 'El filtro de empleo remoto: leer la letra pequeña',
+              content: 'Además tienen su sección enfocada en empleo remoto. Pero un consejo aquí: filtra por remoto, pero lee siempre la letra pequeña de la oferta, porque muchas ofertas marcadas como remotas exigen residir en un país o zona concreta. Es el error que más tiempo hace perder en cualquier portal de empleo, y lo explico a fondo en la guía de <a href="/es/blog/mejores-webs-trabajo-remoto" class="text-emerald-600 dark:text-emerald-400 font-semibold hover:underline">las mejores webs para trabajo remoto</a>.',
+            },
+          ],
+        },
+        {
+          id: 'generador-de-cv-con-ia',
+          heading: 'El generador de CV con inteligencia artificial',
+          content: 'Universia tiene una sección para crear tu currículum con IA. Metes tus estudios, tu experiencia y tus habilidades, y te genera el currículum entero. Y no es que solo lo haga bonito, sino que lo optimiza para los filtros automáticos que usan las empresas.\n\nEsto es más importante de lo que suena, porque hay muchísima gente con un currículum precioso que el sistema automático no sabe leer, y los descartan sin que ningún humano lo haya mirado nunca. Aquí te estructura el contenido para que lo lean tanto la máquina como el reclutador.\n\nAdemás te sugiere mejoras según el sector al que te dirijas, ya que no es lo mismo un currículum para tecnología que uno para marketing. Y por si no fuera poco, también genera cartas de motivación personalizadas para cada oferta, que es justo lo que más pereza da y lo que casi nadie hace.\n\nEl consejo de siempre con la IA: revísalo y dale tu toque personal. Un currículum generado con IA y entregado sin tocar nada se nota.',
+        },
+        {
+          id: 'el-test-competencial',
+          heading: 'El test competencial: la medida antitrampas que lo cambia todo',
+          content: 'Y ahora la parte que más me ha sorprendido de toda la plataforma: el test competencial, que sirve para identificar en qué habilidades destacas de verdad.\n\nEl detalle que me hizo tomármelo en serio: si tienes dos pantallas conectadas al ordenador, el test no te deja ni empezarlo. Te obliga a desconectar una.\n\nEs una medida antitrampas, para evitar que tengas las respuestas en la otra pantalla, igual que en un examen oficial. Y eso dice dos cosas. La primera, que el resultado pesa, porque nadie blinda un test que no importa. La segunda, que te lo tienes que tomar en serio.',
+          subsections: [
+            {
+              heading: 'Cómo hacerlo bien',
+              content: 'Hazlo con tiempo, sin prisas y sin que nadie te interrumpa. Y responde con honestidad, no intentando adivinar la respuesta que suena mejor, porque estos tests detectan incoherencias y lo único que consigues es un perfil que no te representa.\n\nEl objetivo no es sacar buena nota: es que el resultado se parezca a ti, porque es lo que hace que te emparejen con ofertas donde de verdad encajas.',
+            },
+          ],
+        },
+        {
+          id: 'para-quien-si-y-para-quien-no',
+          heading: 'Para quién sí y para quién no',
+          content: 'Mi balance honesto: si eres estudiante, acabas de terminar o buscas prácticas o tu primer empleo, esta plataforma es de lo mejor que hay. Si buscas un puesto senior o tienes mucha experiencia, aquí vas a encontrar poco y te sirven más los portales generalistas.\n\nMi recomendación, aunque no estés buscando trabajo ahora mismo: entra, móntate un currículum y haz el test. Son dos horas, y te dejan listo lo que más pereza da justo cuando aparece una oferta buena y tienes que aplicar corriendo.',
+        },
+        {
+          id: 'conclusion',
+          heading: 'Conclusión: prepárate antes de que aparezca la oferta',
+          content: 'Universia resuelve el problema real de competir sin experiencia contra quien sí la tiene, y el generador de currículum y el test competencial son las herramientas que te dejan preparado antes de necesitarlas.\n\nSi además del empleo tradicional te interesan las formas de generar ingresos por internet, tienes todas las plataformas que probamos y verificamos en el <a href="/es" class="text-emerald-600 dark:text-emerald-400 font-semibold hover:underline">directorio completo</a>.',
+        },
+      ],
+    },
+    en: {
+      title: 'How to find a job with NO EXPERIENCE (Universia)',
+      metaTitle: 'Universia: AI résumé builder and listings for your first job',
+      metaDescription: 'A look at Universia, the free platform for landing your first job: listings aimed at beginners, an AI résumé generator, and the competency test with an anti-cheating measure.',
+      keywords: 'universia, universia review, find a job with no experience, first job no experience, ai resume builder, internships for students, universia competency test, free job portal',
+      excerpt: 'How Universia works, the free platform whose listings are built for people with no experience: an AI résumé generator and a competency test with a built-in anti-cheating measure.',
+      relatedArticleSlugs: ['mejores-webs-trabajo-remoto', 'certificaciones-ia-gratis-cuales-sirven', '5-errores-que-impiden-ganar-dinero-online'],
+      relatedAppSlugs: [],
+      sections: [
+        {
+          id: 'the-problem-with-your-first-job',
+          heading: 'The problem with looking for your first job',
+          content: 'The problem with looking for your first job is that you are competing against people with ten years of experience. You send in your résumé, and there is always someone ahead of you in line.\n\nThere is a platform where that does not happen, because its listings are built for someone just starting out. There, your lack of experience stops being a problem and becomes the requirement. It is called <strong>Universia</strong>, it is free, and on top of that it has an AI résumé generator and a test to find out what you are genuinely good at and which listings to apply to.',
+        },
+        {
+          id: 'the-job-board',
+          heading: 'The job board',
+          content: 'Universia is a university network backed by Banco Santander, completely free, and what makes it different is that most of the listings posted are for recent graduates looking for their first job. They offer internships, training programs, and junior positions.\n\nThat completely changes your odds. On any other job board, a junior listing gets seen by four thousand people, and half of them have more experience than you. Here, if you are not just starting out, you simply do not fit the listings. Your profile stops being the weak point and becomes exactly what they are looking for.',
+          subsections: [
+            {
+              heading: 'The remote-work filter: read the fine print',
+              content: 'They also have a section focused on remote work. But a word of advice here: filter by remote, but always read the fine print of the listing, because many listings marked as remote require residing in a specific country or region. It is the mistake that wastes the most time on any job board, and I cover it in depth in the guide on the <a href="/en/blog/mejores-webs-trabajo-remoto" class="text-emerald-600 dark:text-emerald-400 font-semibold hover:underline">best websites for remote work</a>.',
+            },
+          ],
+        },
+        {
+          id: 'ai-resume-builder',
+          heading: 'The AI résumé builder',
+          content: 'Universia has a section for building your résumé with AI. You enter your education, experience, and skills, and it generates the entire résumé for you. And it is not just about making it look nice: it optimizes it for the automated filters companies use.\n\nThis matters more than it sounds, because there are a lot of people with a beautiful résumé that the automated system cannot parse, and they get rejected without any human ever looking at it. Here it structures the content so both the machine and the recruiter can read it.\n\nIt also suggests improvements depending on the industry you are targeting, since a résumé for tech is not the same as one for marketing. And on top of that, it also generates personalized cover letters for each listing, which is exactly the part that feels like the most hassle and that almost nobody does.\n\nThe usual advice with AI: review it and add your own personal touch. An AI-generated résumé handed in untouched shows.',
+        },
+        {
+          id: 'the-competency-test',
+          heading: 'The competency test: the anti-cheating measure that changes everything',
+          content: 'And now the part of the whole platform that surprised me most: the competency test, which identifies what skills you are genuinely strong at.\n\nThe detail that made me take it seriously: if you have two monitors connected to your computer, the test will not even let you start. It forces you to unplug one.\n\nIt is an anti-cheating measure, to stop you from having the answers up on the other screen, just like in an official exam. And that tells you two things. First, that the result actually carries weight, because nobody locks down a test that does not matter. Second, that you need to take it seriously.',
+          subsections: [
+            {
+              heading: 'How to do it properly',
+              content: 'Do it with time to spare, no rushing, and with nobody interrupting you. And answer honestly, without trying to guess the answer that sounds best, because these tests detect inconsistencies, and the only thing you end up with is a profile that does not represent you.\n\nThe goal is not to get a good grade: it is for the result to actually look like you, because that is what gets you matched with listings you genuinely fit.',
+            },
+          ],
+        },
+        {
+          id: 'who-its-for',
+          heading: 'Who it is for and who it is not',
+          content: 'My honest take: if you are a student, just graduated, or looking for an internship or your first job, this platform is among the best there is. If you are looking for a senior role or have a lot of experience, you will find little here, and general job boards will serve you better.\n\nMy recommendation, even if you are not job hunting right now: go in, build a résumé, and take the test. It takes about two hours, and it gets the most tedious part out of the way exactly when a good listing shows up and you need to apply in a hurry.',
+        },
+        {
+          id: 'conclusion',
+          heading: 'Conclusion: get ready before the listing shows up',
+          content: 'Universia solves the real problem of competing without experience against people who have it, and the résumé generator and the competency test are the tools that leave you ready before you actually need them.\n\nIf besides traditional employment you are interested in other ways to generate income online, you have every platform we test and verify in the <a href="/en" class="text-emerald-600 dark:text-emerald-400 font-semibold hover:underline">complete directory</a>.',
         },
       ],
     },
