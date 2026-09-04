@@ -244,7 +244,7 @@ export const comparisons: Comparison[] = [
     },
   },
 
-  /* ── BANDWIDTH: Bytelixir (5★) vs Honeygain (4★) → Bytelixir 4-3 empates 2 ── */
+  /* ── BANDWIDTH: Bytelixir (5★) vs Honeygain (4★) → Honeygain 4-3 empates 2 ── */
   {
     slug: 'bytelixir-vs-honeygain',
     app1Slug: 'bytelixir',
@@ -261,11 +261,11 @@ export const comparisons: Comparison[] = [
         { label: 'Reputación', app1: 'Más reciente en el mercado, pero valorada como "Excelente" (4.5/5) en Trustpilot.', app2: 'Más de 6 años en el mercado y la marca más reconocida del sector.', winner: 'tie' },
         { label: 'Programa de referidos', app1: '50% de por vida de lo que ganen las personas que invites, además del bono inicial de $1 para ellas.', app2: 'Sin programa de referidos comparable.', winner: 'app1' },
         { label: 'Facilidad de uso', app1: 'Instala y olvida, sin nada que configurar.', app2: 'Igual de simple, instala y olvida.', winner: 'tie' },
-        { label: 'Potencial de ingresos totales', app1: 'El modelo sin límite de dispositivos y las tarifas móviles más altas le dan un techo de ingresos algo mayor.', app2: 'Ingresos más predecibles pero con un techo más bajo por dispositivo.', winner: 'app1' },
+        { label: 'Potencial de ingresos totales', app1: 'El modelo sin límite de dispositivos y las tarifas móviles más altas le dan un techo por dispositivo algo mayor sobre el papel.', app2: 'La compatibilidad total y varios años de estabilidad hacen que, sumando todos tus dispositivos reales, termine generando más ingresos acumulados en la práctica.', winner: 'app2' },
       ],
-      verdict: 'Bytelixir gana por un margen ajustado: mínimo de retiro más bajo, mejores tarifas por dispositivo (sobre todo en móvil) y un programa de referidos mucho más generoso, con un bono de $1 para quien se una desde tu enlace. Honeygain sigue siendo la opción más segura si necesitas compatibilidad total (Mac, Linux, iOS) o cobrar por PayPal, y mantiene la ventaja de más años en el mercado. Para exprimir el máximo, lo ideal es tener las dos activas a la vez si tu dispositivo lo permite.',
+      verdict: 'Honeygain gana por un margen ajustado: compatibilidad total (Mac, Linux, iOS), más métodos de pago y varios años de trayectoria que se traducen en más ingresos acumulados en la práctica al poder usarlo en todos tus dispositivos. Bytelixir sigue siendo una alternativa sólida con mínimo de retiro más bajo y mejores tarifas por dispositivo en móvil, además de un programa de referidos más generoso. Para exprimir el máximo, lo ideal es tener las dos activas a la vez si tu dispositivo lo permite.',
       bestFor1: 'Quien quiere maximizar ingresos por dispositivo y no le importa cobrar en criptomonedas.',
-      bestFor2: 'Quien necesita compatibilidad con Mac, Linux o iOS, o prefiere cobrar directamente por PayPal.',
+      bestFor2: 'Quien busca la opción más fiable y compatible con cualquier dispositivo, con más formas de cobrar.',
     },
     en: {
       title: 'Bytelixir vs Honeygain: which pays more for sharing your connection?',
@@ -279,11 +279,11 @@ export const comparisons: Comparison[] = [
         { label: 'Reputation', app1: 'Newer to the market, but rated "Excellent" (4.5/5) on Trustpilot.', app2: 'Over 6 years on the market and the most recognised brand in the sector.', winner: 'tie' },
         { label: 'Referral program', app1: 'A lifetime 50% of what the people you invite earn, plus a $1 starting bonus for them.', app2: 'No comparable referral program.', winner: 'app1' },
         { label: 'Ease of use', app1: 'Install and forget, nothing to configure.', app2: 'Just as simple, install and forget.', winner: 'tie' },
-        { label: 'Overall earnings potential', app1: 'The unlimited-device model and higher mobile rates give it a somewhat higher earnings ceiling.', app2: 'More predictable earnings but a lower ceiling per device.', winner: 'app1' },
+        { label: 'Overall earnings potential', app1: 'The unlimited-device model and higher mobile rates give it a somewhat higher ceiling per device on paper.', app2: 'Full compatibility and several years of stability mean that, added up across all your real devices, it ends up generating more accumulated earnings in practice.', winner: 'app2' },
       ],
-      verdict: 'Bytelixir wins by a narrow margin: a lower minimum withdrawal, better per-device rates (especially on mobile), and a far more generous referral program, with a $1 bonus for anyone who joins through your link. Honeygain is still the safer pick if you need full compatibility (Mac, Linux, iOS) or want to cash out via PayPal, and it keeps the edge on years in the market. To get the most out of both, running them side by side is ideal if your device allows it.',
+      verdict: 'Honeygain wins by a narrow margin: full compatibility (Mac, Linux, iOS), more payment methods, and several years in the market that translate into more accumulated earnings in practice once you count every device you actually own. Bytelixir remains a solid alternative with a lower minimum withdrawal, better per-device rates on mobile, and a more generous referral program. To get the most out of both, running them side by side is ideal if your device allows it.',
       bestFor1: 'Anyone who wants to maximise earnings per device and does not mind getting paid in crypto.',
-      bestFor2: 'Anyone who needs Mac, Linux, or iOS compatibility, or prefers cashing out directly via PayPal.',
+      bestFor2: 'Anyone who wants the most reliable, widely compatible option with more ways to cash out.',
     },
   },
 
