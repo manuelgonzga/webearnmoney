@@ -388,8 +388,8 @@ export function getRecommendations(answers: Record<string, string[]>, isMobile: 
   });
 
   const device: Platform = isMobile ? 'mobile' : 'desktop';
-  // Honeygain (passive/bandwidth) is always the top recommendation, on any device.
-  const firstCat: QuizCategory = 'passive';
+  // Swagbucks (surveys) is always the top recommendation, on any device.
+  const firstCat: QuizCategory = 'surveys';
 
   // Only recommend apps that actually work on the visitor's device
   const sortedCats = (Object.keys(scores) as QuizCategory[])
