@@ -774,7 +774,7 @@ export const articles: Article[] = [
       metaDescription: 'Por qué las plataformas de encuestas bloquean cuentas justo al retirar, qué son los falsos positivos y las 6 reglas para blindar tu perfil y no perder tus ganancias.',
       keywords: 'baneo páginas de encuestas, cuenta bloqueada encuestas, bloqueo cuenta al retirar, falsos positivos vpn, evitar baneo plataformas, recuperar cuenta suspendida, encuestas remuneradas seguridad',
       excerpt: 'Por qué las plataformas bloquean cuentas justo al solicitar el pago, cuándo es culpa tuya y cuándo es un falso positivo, y las 6 reglas para blindar tu perfil.',
-      relatedArticleSlugs: ['5-errores-que-impiden-ganar-dinero-online', 'attapoll-como-funciona-y-cuanto-paga', 'ganar-dinero-solo-con-el-movil', 'sms-profit-opiniones-y-peligros', 'prolific-opiniones-y-trucos', 'que-hacen-con-tus-datos-encuestas', 'mejores-webs-trabajo-remoto'],
+      relatedArticleSlugs: ['5-errores-que-impiden-ganar-dinero-online', 'attapoll-como-funciona-y-cuanto-paga', 'ganar-dinero-solo-con-el-movil', 'sms-profit-opiniones-y-peligros', 'prolific-opiniones-y-trucos', 'que-hacen-con-tus-datos-encuestas', 'mejores-webs-trabajo-remoto', 'como-recibir-mas-encuestas-pagadas'],
       relatedAppSlugs: [],
       sections: [
         {
@@ -846,7 +846,7 @@ export const articles: Article[] = [
       metaDescription: 'Why survey platforms block accounts right at withdrawal, what false positives are, and the 6 rules to protect your profile so you do not lose your earnings.',
       keywords: 'survey site ban, account blocked surveys, account banned at withdrawal, vpn false positives, avoid platform ban, recover suspended account, paid surveys security',
       excerpt: 'Why platforms block accounts right when you request payment, when it is your fault and when it is a false positive, and the 6 rules to protect your profile.',
-      relatedArticleSlugs: ['5-errores-que-impiden-ganar-dinero-online', 'attapoll-como-funciona-y-cuanto-paga', 'ganar-dinero-solo-con-el-movil', 'sms-profit-opiniones-y-peligros', 'prolific-opiniones-y-trucos', 'que-hacen-con-tus-datos-encuestas', 'mejores-webs-trabajo-remoto'],
+      relatedArticleSlugs: ['5-errores-que-impiden-ganar-dinero-online', 'attapoll-como-funciona-y-cuanto-paga', 'ganar-dinero-solo-con-el-movil', 'sms-profit-opiniones-y-peligros', 'prolific-opiniones-y-trucos', 'que-hacen-con-tus-datos-encuestas', 'mejores-webs-trabajo-remoto', 'como-recibir-mas-encuestas-pagadas'],
       relatedAppSlugs: [],
       sections: [
         {
@@ -1368,7 +1368,7 @@ export const articles: Article[] = [
       metaDescription: '¿Qué pasa de verdad con tus datos al responder encuestas por dinero? Cómo se usan, por qué te descalifican, las 5 señales de estafa y el error de PayPal que hace perder pagos.',
       keywords: 'qué hacen con tus datos encuestas, encuestas remuneradas seguras, venden mis datos encuestas, estafas encuestas online, rgpd encuestas, por qué me descalifican encuestas, paypal email encuestas',
       excerpt: 'La verdad sobre qué hacen con tus datos al responder encuestas, por qué te descalifican, cómo detectar las estafas y el error de PayPal que hace perder pagos ya ganados.',
-      relatedArticleSlugs: ['por-que-bloquean-tu-cuenta-al-retirar', 'attapoll-como-funciona-y-cuanto-paga', 'prolific-opiniones-y-trucos', 'top-5-plataformas-de-encuestas'],
+      relatedArticleSlugs: ['por-que-bloquean-tu-cuenta-al-retirar', 'attapoll-como-funciona-y-cuanto-paga', 'prolific-opiniones-y-trucos', 'top-5-plataformas-de-encuestas', 'como-recibir-mas-encuestas-pagadas'],
       relatedAppSlugs: [],
       sections: [
         {
@@ -1449,7 +1449,7 @@ export const articles: Article[] = [
       metaDescription: 'What really happens to your data when you answer surveys for money? How it is used, why you get disqualified, the 5 scam warning signs, and the PayPal mistake that loses payments.',
       keywords: 'what they do with your survey data, are paid surveys safe, do surveys sell my data, online survey scams, gdpr surveys, why am i disqualified from surveys, paypal email surveys',
       excerpt: 'The truth about what they do with your data when you answer surveys, why you get disqualified, how to spot scams, and the PayPal mistake that loses payments you already earned.',
-      relatedArticleSlugs: ['por-que-bloquean-tu-cuenta-al-retirar', 'attapoll-como-funciona-y-cuanto-paga', 'prolific-opiniones-y-trucos', 'top-5-plataformas-de-encuestas'],
+      relatedArticleSlugs: ['por-que-bloquean-tu-cuenta-al-retirar', 'attapoll-como-funciona-y-cuanto-paga', 'prolific-opiniones-y-trucos', 'top-5-plataformas-de-encuestas', 'como-recibir-mas-encuestas-pagadas'],
       relatedAppSlugs: [],
       sections: [
         {
@@ -1680,7 +1680,7 @@ export const articles: Article[] = [
       metaDescription: 'Top 5 de las mejores plataformas de encuestas pagadas en 2026, ordenadas por lo que vale tu tiempo: Prolific, AttaPoll, Swagbucks, Pawns e Ipsos i-Say. Con la letra pequeña de cada una.',
       keywords: 'mejores páginas de encuestas pagadas, encuestas que pagan de verdad, mejores apps de encuestas 2026, prolific attapoll swagbucks pawns ipsos, cuánto pagan las encuestas, encuestas remuneradas paypal',
       excerpt: 'Mi top 5 de plataformas de encuestas ordenado por una sola cosa: cuánto vale tu tiempo en cada una. De la más fiable a la que mejor paga por hora.',
-      relatedArticleSlugs: ['prolific-opiniones-y-trucos', 'attapoll-como-funciona-y-cuanto-paga', 'que-hacen-con-tus-datos-encuestas', 'pawns-app-opiniones-y-cuanto-se-gana', 'swagbucks-opiniones-y-cuanto-se-gana'],
+      relatedArticleSlugs: ['prolific-opiniones-y-trucos', 'attapoll-como-funciona-y-cuanto-paga', 'que-hacen-con-tus-datos-encuestas', 'pawns-app-opiniones-y-cuanto-se-gana', 'swagbucks-opiniones-y-cuanto-se-gana', 'como-recibir-mas-encuestas-pagadas'],
       relatedAppSlugs: ['prolific', 'attapoll', 'pawns-app', 'swagbucks'],
       sections: [
         {
@@ -1756,7 +1756,7 @@ export const articles: Article[] = [
       metaDescription: 'The top 5 best paid survey platforms in 2026, ranked by what your time is worth: Prolific, AttaPoll, Swagbucks, Pawns, and Ipsos i-Say. With the fine print of each one.',
       keywords: 'best paid survey sites, surveys that actually pay, best survey apps 2026, prolific attapoll swagbucks pawns ipsos, how much surveys pay, paid surveys paypal',
       excerpt: 'My top 5 survey platforms ranked by one thing only: how much your time is worth on each. From the most reliable to the best-paying per hour.',
-      relatedArticleSlugs: ['prolific-opiniones-y-trucos', 'attapoll-como-funciona-y-cuanto-paga', 'que-hacen-con-tus-datos-encuestas', 'pawns-app-opiniones-y-cuanto-se-gana', 'swagbucks-opiniones-y-cuanto-se-gana'],
+      relatedArticleSlugs: ['prolific-opiniones-y-trucos', 'attapoll-como-funciona-y-cuanto-paga', 'que-hacen-con-tus-datos-encuestas', 'pawns-app-opiniones-y-cuanto-se-gana', 'swagbucks-opiniones-y-cuanto-se-gana', 'como-recibir-mas-encuestas-pagadas'],
       relatedAppSlugs: ['prolific', 'attapoll', 'pawns-app', 'swagbucks'],
       sections: [
         {
@@ -3823,6 +3823,170 @@ export const articles: Article[] = [
           id: 'how-much-with-and-without-tricks',
           heading: 'How much you can earn per month, with real numbers',
           content: 'And now the numbers, no sugarcoating.\n\nWithout applying anything — one device, the app installed, and forgotten about — you are in the 1 to 4 dollar a month range. With the withdrawal minimum at 20 dollars, that is a lot of months before your first payout.\n\nApplying the tricks changes things quite a bit. With two or three different connections you already multiply your base. Add the daily Lucky Pot, which runs around a dollar a month. Add the crypto payout bonus. Add Content Delivery if you get a slot. And add the $3 you get for signing up through a referral link. Now we are talking about a much more decent range, one that could probably cover your Netflix subscription just from having this app installed and doing nothing else.\n\nLet me be clear: this is pocket money generated from something you were already wasting. It is not a salary and it is not meant to be one.\n\nYou have the full step-by-step breakdown of the Honeygain dashboard in the guide on <a href="/en/blog/honeygain-tutorial-cuanto-se-gana" class="text-emerald-600 dark:text-emerald-400 font-semibold hover:underline">Honeygain: how it works and how much you earn</a>, and the rest of the platforms we verify in the <a href="/en" class="text-emerald-600 dark:text-emerald-400 font-semibold hover:underline">complete directory</a>.',
+        },
+      ],
+    },
+  },
+  {
+    slug: 'como-recibir-mas-encuestas-pagadas',
+    category: 'guias',
+    publishedAt: '2026-09-05',
+    updatedAt: '2026-09-05',
+    readingTimeMinutes: 8,
+    youtubeId: '-GiIAamGiUs',
+    es: {
+      title: 'Cómo recibir MÁS encuestas PAGADAS (7 trucos que sí funcionan)',
+      metaTitle: 'Por qué no te llegan encuestas y cómo solucionarlo (guía 2026)',
+      metaDescription: 'Siete cambios concretos para dejar de recibir pocas encuestas: desde un ajuste del navegador hasta cómo rellenar tu perfil para que te lleguen los estudios mejor pagados.',
+      keywords: 'por qué no me llegan encuestas, cómo conseguir más encuestas pagadas, por qué me descalifican de las encuestas, trucos encuestas pagadas, aumentar encuestas paneles online, encuestas remuneradas trucos',
+      excerpt: 'Siete cambios concretos, desde un ajuste del navegador hasta cómo rellenar tu perfil, para dejar de quedarte sin encuestas y empezar a recibir las mejor pagadas.',
+      relatedArticleSlugs: ['top-5-plataformas-de-encuestas', 'que-hacen-con-tus-datos-encuestas', 'por-que-bloquean-tu-cuenta-al-retirar'],
+      relatedAppSlugs: [],
+      sections: [
+        {
+          id: 'por-que-recibis-pocas-encuestas',
+          heading: 'Por qué recibes pocas encuestas (y qué puedes cambiar hoy)',
+          content: 'Si te están llegando pocas encuestas, hay siete cosas que puedes cambiar hoy mismo para revertirlo. Van desde un ajuste del navegador que hace que muchas encuestas ni siquiera te carguen, hasta el motivo por el que unas personas cobran cien veces más que otras por responder exactamente lo mismo, y cómo ponerte tú en ese lado de la balanza.\n\nSoy ingeniero informático y llevo tiempo analizando cómo funcionan estas plataformas por dentro. Esto es lo que de verdad marca la diferencia.',
+        },
+        {
+          id: 'destacar-lo-que-os-hace-escasos',
+          heading: 'Truco 1: destaca lo que te hace un perfil escaso',
+          content: 'Empezamos por uno de los trucos más importantes, y no es simplemente "rellena el perfil": es qué rellenar y por qué.\n\nEn el sector de la investigación de mercados, una respuesta de un consumidor cualquiera cuesta muy poco. Pero una respuesta de un profesional que ya trabaja en una buena empresa cuesta muchísimo más. ¿Y por qué esa diferencia? Por pura oferta y demanda: los paneles de encuestas están llenos de gente joven, de perfiles generalistas y de hogares de ingresos medios y bajos. Si tu perfil es ese, no es que no te quieran: es que sois muchísimos y las plazas se llenan en minutos.\n\nAsí que rellena tu perfil poniendo el foco en todo lo que te haga poco común: tu profesión exacta, qué estás estudiando exactamente, tu sector, si tienes alguna responsabilidad en tu trabajo o en tu universidad, si tienes alguna condición médica, alguna mascota concreta, algún hobby que poca gente tenga.\n\nCada uno de esos datos es una puerta que se abre. Los datos raros son los que valen dinero, precisamente porque sois pocos los que los tenéis. Mucha gente rellena solo lo básico y deja esas secciones vacías, y ahí es literalmente donde están las encuestas mejor pagadas.',
+        },
+        {
+          id: 'arreglar-lo-tecnico',
+          heading: 'Truco 2: arregla los ajustes técnicos del navegador',
+          content: 'Para el truco dos, vamos con la lista de lo que responden las propias plataformas cuando alguien se queja de recibir pocas encuestas. Son ajustes técnicos que puedes revisar en dos minutos.',
+          subsections: [
+            {
+              heading: '1. Desactiva el bloqueador de anuncios',
+              content: 'Muchas encuestas no cargan bien con un bloqueador de anuncios activo. Desactívalo en esas webs concretas antes de empezar.',
+            },
+            {
+              heading: '2. Acepta las cookies de terceros',
+              content: 'Muchas plataformas las necesitan para rastrear que has completado la encuesta y poder pagarte. Si las tienes bloqueadas, puedes hacer la encuesta entera y que no te cuente. Esto le pasa a muchísima gente que luego escribe a soporte sin entender qué ha fallado.',
+            },
+            {
+              heading: '3. Limpia la caché y las cookies de vez en cuando',
+              content: 'Las propias plataformas lo recomiendan para evitar errores de carga.',
+            },
+            {
+              heading: '4. Usa un navegador actualizado',
+              content: 'Chrome o Firefox en versión reciente. Las encuestas usan tecnología que en navegadores antiguos falla con frecuencia.',
+            },
+            {
+              heading: '5. Nada de VPN ni proxies, nunca',
+              content: 'Esto no solo hace que recibas menos encuestas: te puede costar la cuenta entera y todo lo acumulado. Los sistemas antifraude detectan que tu ubicación no cuadra y te marcan como sospechoso.',
+            },
+          ],
+        },
+        {
+          id: 'alternar-movil-ordenador',
+          heading: 'Truco 3: alterna entre móvil y ordenador',
+          content: 'Truco tres, sencillísimo y que casi nadie aplica: no entres siempre desde el mismo dispositivo.\n\nHay encuestas que solo se ofrecen en móvil y otras que solo se ofrecen en ordenador, porque el estudio requiere un formato concreto o porque el cliente quiere específicamente respuestas de usuarios de un tipo de dispositivo. Si siempre entras desde el móvil, te estás perdiendo media plataforma sin saberlo. Y al revés también. La recomendación de las propias plataformas es alternar, y no cuesta nada.',
+        },
+        {
+          id: 'la-velocidad-importa',
+          heading: 'Truco 4: la velocidad importa más que el tiempo que le dediques',
+          content: 'Truco cuatro, y este explica la frustración más común de todas: llegar al final de una encuesta y que te echen.\n\nLos estudios funcionan por cuotas. Un estudio necesita, por ejemplo, quinientos hombres y quinientas mujeres, y un número concreto de cada franja de edad. En el momento en que la cuota de tu perfil se llena, quedas fuera automáticamente, aunque cumplas todos los requisitos a la perfección.\n\nO sea, que muchas veces no te descalifican porque no valgas, sino porque llegaste tarde: alguien igual que tú ya ocupó esa plaza. Por eso, activa las notificaciones y entra a la encuesta en cuanto la recibas. Es mucho más rentable contestar dos encuestas nada más recibir el aviso que sentarte dos horas un domingo por la tarde a esperar que lleguen.',
+        },
+        {
+          id: 'preguntas-filtro',
+          heading: 'Truco 5: contesta bien las preguntas filtro',
+          content: 'Truco cinco: entiende las preguntas del principio, porque hay dos que te descalifican automáticamente y parecen inofensivas.\n\nLa primera es si tú o alguien de tu hogar trabajáis en marketing, publicidad, medios o investigación de mercados. Si dices que sí, se acabó, te echan al instante: asumen que conoces el sector por dentro y que tus respuestas estarían contaminadas.\n\nLa segunda es si has participado en un estudio sobre ese mismo producto en los últimos meses. Si dices que sí, también fuera, porque necesitan opiniones frescas.\n\nAun así, contesta siempre la verdad. Estos sistemas cruzan lo que respondes en ese momento con tus estudios anteriores, detectan incoherencias, y el castigo no es que te echen de esa encuesta, sino que te bajen la reputación interna. Se pierde muchísimo más de lo que se gana mintiendo. Lo que sí es legítimo es que, si la pregunta va sobre tu sector y trabajas en algo que lo roza, ahí sí puedes plantearte responder afirmativamente.',
+        },
+        {
+          id: 'mantener-perfil-vivo',
+          heading: 'Truco 6: mantén el perfil siempre actualizado',
+          content: 'Truco seis: el perfil no se rellena una vez y ya está.\n\nLas plataformas van añadiendo encuestas de perfilado nuevas cada cierto tiempo, esas cortitas que casi no pagan y que la gente se salta porque piensa que no merecen la pena. Eso es un error, porque no te las pagan por la información en sí: te las pagan para poder emparejarte con estudios futuros. Cada encuesta de perfil que completas te hace elegible para una categoría entera de estudios que antes ni te aparecían. Es de las cosas con mejor retorno a medio plazo que puedes hacer, así que respóndelas siempre que aparezcan.',
+        },
+        {
+          id: 'estar-en-varias-plataformas',
+          heading: 'Truco 7: el que más diferencia marca — estar en varias plataformas a la vez',
+          content: 'Y llegamos al truco siete, el que más impacto tiene de todos y el que menos gente aplica: estar en varias plataformas a la vez. Y esto no es simplemente sumar, es multiplicar.\n\nCada panel trabaja con clientes distintos. Los estudios que llegan a una plataforma dependen de qué marcas la hayan contratado en ese momento y para qué mercado. Puede haber una semana en la que tu plataforma esté completamente seca mientras otra está llena de estudios para tu perfil exacto.\n\nCon una sola plataforma dependes de que sus clientes te necesiten justo esa semana. Con cuatro o cinco, la probabilidad de que alguna tenga algo para ti en cada momento es muchísimo mayor. Esto es literalmente lo que separa a quien dice que las encuestas no funcionan de quien se saca un buen extra todos los meses.\n\nPara montar tu propia combinación sin ir plataforma por plataforma, tienes el análisis de las que verificamos en nuestro <a href="/es/blog/top-5-plataformas-de-encuestas" class="text-emerald-600 dark:text-emerald-400 font-semibold hover:underline">top 5 de mejores páginas de encuestas</a>.',
+        },
+        {
+          id: 'lo-que-no-depende-de-vosotros',
+          heading: 'Lo que no depende de ti: geografía y estacionalidad',
+          content: 'Y te debo la parte honesta, para que no te frustres con lo que no puedes cambiar.\n\nLa geografía pesa muchísimo. Si vives en un país donde las marcas invierten menos en investigación de mercados, vas a tener menos volumen hagas lo que hagas.\n\nY también hay estacionalidad. Los estudios se lanzan según lo que las marcas necesitan saber en cada momento: un estudio sobre helados se dispara en verano, uno de juguetes antes de Navidad. Así que suele haber épocas del año más flojas, y no es culpa tuya ni de la plataforma.\n\nSi además te preocupa qué hacen exactamente con tus respuestas, lo explico a fondo en <a href="/es/blog/que-hacen-con-tus-datos-encuestas" class="text-emerald-600 dark:text-emerald-400 font-semibold hover:underline">qué hacen con tus datos en las encuestas</a>, y si alguna vez te bloquean la cuenta justo al ir a cobrar, tienes las causas más comunes en <a href="/es/blog/por-que-bloquean-tu-cuenta-al-retirar" class="text-emerald-600 dark:text-emerald-400 font-semibold hover:underline">por qué bloquean tu cuenta al retirar</a>.',
+        },
+      ],
+    },
+    en: {
+      title: 'How to Get MORE PAID Surveys (7 Tricks That Actually Work)',
+      metaTitle: "Why You're Not Getting Surveys and How to Fix It (2026 Guide)",
+      metaDescription: 'Seven concrete changes to stop getting so few surveys: from a browser setting to how you fill out your profile so the best-paid studies actually reach you.',
+      keywords: 'why am I not getting surveys, how to get more paid surveys, why do surveys screen me out, paid survey tips, increase survey invitations, online survey panel tricks',
+      excerpt: "Seven concrete changes, from a browser setting to how you fill out your profile, to stop missing out on surveys and start getting the best-paid ones.",
+      relatedArticleSlugs: ['top-5-plataformas-de-encuestas', 'que-hacen-con-tus-datos-encuestas', 'por-que-bloquean-tu-cuenta-al-retirar'],
+      relatedAppSlugs: [],
+      sections: [
+        {
+          id: 'why-you-get-so-few-surveys',
+          heading: 'Why you get so few surveys (and what you can change today)',
+          content: 'If you feel like you are barely getting any surveys, there are seven things you can change today to turn that around. They range from a browser setting that stops many surveys from even loading, to the real reason some people get paid a hundred times more than others for answering the exact same questions, and how to put yourself on that side of the equation.\n\nI am a software engineer and I have spent a lot of time analyzing how these platforms actually work under the hood. Here is what genuinely makes a difference.',
+        },
+        {
+          id: 'stand-out-as-a-scarce-profile',
+          heading: 'Trick 1: highlight what makes your profile scarce',
+          content: 'Let us start with one of the most important tricks, and it is not simply "fill out your profile": it is what to fill in and why.\n\nIn market research, a response from an average consumer is worth very little. A response from a professional who already works at a solid company is worth a lot more. Why the difference? Pure supply and demand: survey panels are packed with young people, generalist profiles, and middle-to-low income households. If that is your profile, it is not that nobody wants you: it is that there are a huge number of you, and the slots fill up in minutes.\n\nSo fill out your profile focusing on everything that makes you uncommon: your exact job title, exactly what you are studying, your industry, whether you have any leadership responsibility at work or university, any medical condition, a specific pet, a hobby few people have.\n\nEach piece of data is a door that opens. Rare data points are the ones worth money, precisely because so few people have them. Most people fill in only the basics and leave those sections empty, and that is literally where the best-paid surveys are hiding.',
+        },
+        {
+          id: 'fix-the-technical-side',
+          heading: 'Trick 2: fix your browser settings',
+          content: 'For trick two, here is the list of what the platforms themselves say when someone complains about getting too few surveys. These are technical settings you can check in two minutes.',
+          subsections: [
+            {
+              heading: '1. Turn off your ad blocker',
+              content: 'Many surveys fail to load properly with an ad blocker active. Disable it on these specific sites before you start.',
+            },
+            {
+              heading: '2. Accept third-party cookies',
+              content: 'Many platforms need them to track that you completed the survey so they can pay you. If they are blocked, you can finish an entire survey and have it simply not count. This happens to a huge number of people who then contact support without understanding what went wrong.',
+            },
+            {
+              heading: '3. Clear your cache and cookies from time to time',
+              content: 'The platforms themselves recommend this to avoid loading errors.',
+            },
+            {
+              heading: '4. Use an up-to-date browser',
+              content: 'Recent versions of Chrome or Firefox. Surveys use technology that frequently fails on older browsers.',
+            },
+            {
+              heading: '5. Never use a VPN or proxy',
+              content: 'This does not just mean fewer surveys: it can cost you your entire account and everything you have accumulated. Anti-fraud systems detect that your location does not match up and flag you as suspicious.',
+            },
+          ],
+        },
+        {
+          id: 'alternate-mobile-and-desktop',
+          heading: 'Trick 3: alternate between mobile and desktop',
+          content: 'Trick three is dead simple and almost nobody applies it: do not always log in from the same device.\n\nSome surveys are only offered on mobile and others only on desktop, because the study needs a specific format or the client specifically wants responses from a certain type of device user. If you always log in from your phone, you are missing out on half the platform without even knowing it. And the same applies in reverse. The platforms themselves recommend alternating, and it costs nothing.',
+        },
+        {
+          id: 'speed-matters-more-than-time-spent',
+          heading: 'Trick 4: speed matters more than how much time you put in',
+          content: 'Trick four explains the most common frustration of all: reaching the end of a survey only to get kicked out.\n\nStudies work on quotas. A study might need, say, five hundred men and five hundred women, and a specific number from each age bracket. The moment your profile\'s quota fills up, you get screened out automatically, even if you meet every requirement perfectly.\n\nIn other words, you often do not get disqualified because you are not a good fit, but because you arrived late: someone just like you already took that spot. So turn on notifications and jump into the survey as soon as you get it. Answering two surveys the moment the alert arrives is far more profitable than sitting down for two hours on a Sunday afternoon waiting for them to show up.',
+        },
+        {
+          id: 'answer-screener-questions-correctly',
+          heading: 'Trick 5: answer the screener questions correctly',
+          content: 'Trick five: understand the opening questions, because two of them disqualify you automatically and they look completely harmless.\n\nThe first asks whether you or anyone in your household works in marketing, advertising, media, or market research. Say yes, and you are out instantly: they assume you know the industry from the inside and that your answers would be biased.\n\nThe second asks whether you have taken part in a study about that same product in the past few months. Say yes, and you are out too, because they need fresh opinions.\n\nEven so, always answer honestly. These systems cross-check what you answer now against your previous studies, they detect inconsistencies, and the penalty is not just getting kicked out of that survey — it is a drop in your internal reputation score. You lose far more than you gain by lying. What is legitimate is that if the question is about your industry and you work in something adjacent to it, you can reasonably consider answering yes.',
+        },
+        {
+          id: 'keep-your-profile-up-to-date',
+          heading: 'Trick 6: keep your profile alive, not a one-time thing',
+          content: 'Trick six: your profile is not something you fill out once and forget.\n\nPlatforms keep adding new profiling surveys over time — the short ones that pay almost nothing, which people skip because they assume they are not worth it. That is a mistake, because you are not paid for the information itself: you are paid to become matchable with future studies. Every profiling survey you complete makes you eligible for a whole category of studies that never used to show up for you. It is one of the best medium-term investments you can make, so always answer them when they appear.',
+        },
+        {
+          id: 'be-on-multiple-platforms',
+          heading: 'Trick 7: the one that makes the biggest difference — be on several platforms at once',
+          content: 'And we get to trick seven, the one with the biggest impact of all and the one fewest people apply: being on several platforms at once. And this does not just add up, it multiplies.\n\nEach panel works with different clients. The studies that reach a platform depend on which brands have hired it at that moment, and for which market. There can be a week where your platform is completely dry while another one is packed with studies for your exact profile.\n\nWith a single platform, you depend on its clients needing you that specific week. With four or five, the odds that at least one of them has something for you at any given moment go up massively. This is literally what separates people who say surveys do not work from people who pull in a solid extra income every month.\n\nTo build your own combination without hunting platform by platform, check out the ones we verify in our <a href="/en/blog/top-5-plataformas-de-encuestas" class="text-emerald-600 dark:text-emerald-400 font-semibold hover:underline">top 5 best paid survey sites</a>.',
+        },
+        {
+          id: 'what-is-not-up-to-you',
+          heading: "What is not up to you: geography and seasonality",
+          content: 'And I owe you the honest part, so you do not get frustrated over what you cannot control.\n\nGeography matters a lot. If you live in a country where brands invest less in market research, you are going to get lower volume no matter what you do.\n\nThere is also seasonality. Studies get launched based on what brands need to know at any given time: an ice cream study spikes in summer, a toy study before Christmas. So there tend to be slower stretches during the year, and that is not on you or the platform.\n\nIf you are also wondering exactly what happens to your answers, I cover it in depth in <a href="/en/blog/que-hacen-con-tus-datos-encuestas" class="text-emerald-600 dark:text-emerald-400 font-semibold hover:underline">what they do with your survey data</a>, and if your account ever gets blocked right when you try to cash out, you have the most common causes in <a href="/en/blog/por-que-bloquean-tu-cuenta-al-retirar" class="text-emerald-600 dark:text-emerald-400 font-semibold hover:underline">why platforms block your account at withdrawal</a>.',
         },
       ],
     },
