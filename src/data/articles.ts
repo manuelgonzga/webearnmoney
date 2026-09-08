@@ -3062,7 +3062,7 @@ export const articles: Article[] = [
       metaDescription: 'Seis formas reales de ganar dinero extra en tu propia ciudad, sin currículum ni entrevistas: desde clases online y paseos de perros hasta reparto, microtareas presenciales y anuncios que sí funcionan.',
       keywords: 'ganar dinero en mi ciudad, trabajillos extra sin experiencia, ganar dinero sin currículum, trabajos locales que pagan bien, milanuncios servicios, clickworker tareas presenciales, ganar dinero paseando perros, uber eats cuánto se gana',
       excerpt: 'Seis formas reales de ganar dinero extra en tu propia ciudad esta misma semana, sin currículum ni entrevistas, ordenadas de la seis a la uno.',
-      relatedArticleSlugs: ['clickworker-opiniones-vale-la-pena', 'ganar-dinero-solo-con-el-movil', 'mejores-webs-trabajo-remoto'],
+      relatedArticleSlugs: ['clickworker-opiniones-vale-la-pena', 'ganar-dinero-solo-con-el-movil', 'mejores-webs-trabajo-remoto', 'studentjob-trabajo-para-estudiantes'],
       relatedAppSlugs: ['clickworker', 'preply'],
       sections: [
         {
@@ -3137,7 +3137,7 @@ export const articles: Article[] = [
       metaDescription: 'Six real ways to make extra money in your own city, no résumé or interviews needed: from online tutoring and dog walking to delivery, in-person microtasks, and ads that actually work.',
       keywords: 'make money in my city, extra gigs no experience, make money without a resume, local jobs that pay well, classifieds services, clickworker in-person tasks, make money walking dogs, how much do uber eats drivers make',
       excerpt: 'Six real ways to make extra money in your own city this very week, no résumé or interviews needed, ranked from six to one.',
-      relatedArticleSlugs: ['clickworker-opiniones-vale-la-pena', 'ganar-dinero-solo-con-el-movil', 'mejores-webs-trabajo-remoto'],
+      relatedArticleSlugs: ['clickworker-opiniones-vale-la-pena', 'ganar-dinero-solo-con-el-movil', 'mejores-webs-trabajo-remoto', 'studentjob-trabajo-para-estudiantes'],
       relatedAppSlugs: ['clickworker', 'preply'],
       sections: [
         {
@@ -3426,7 +3426,7 @@ export const articles: Article[] = [
       metaDescription: 'Análisis de Universia, la plataforma gratuita para encontrar tu primer empleo: ofertas pensadas para principiantes, generador de currículum con IA y el test competencial con medida antitrampas.',
       keywords: 'universia, universia opiniones, buscar trabajo sin experiencia, primer empleo sin experiencia, currículum con inteligencia artificial, prácticas para estudiantes, test competencial universia, portal de empleo gratis',
       excerpt: 'Cómo funciona Universia, la plataforma gratuita cuyas ofertas están pensadas para quien no tiene experiencia: generador de currículum con IA y un test competencial con medida antitrampas incluida.',
-      relatedArticleSlugs: ['mejores-webs-trabajo-remoto', 'certificaciones-ia-gratis-cuales-sirven', '5-errores-que-impiden-ganar-dinero-online'],
+      relatedArticleSlugs: ['mejores-webs-trabajo-remoto', 'certificaciones-ia-gratis-cuales-sirven', '5-errores-que-impiden-ganar-dinero-online', 'studentjob-trabajo-para-estudiantes'],
       relatedAppSlugs: [],
       sections: [
         {
@@ -3479,7 +3479,7 @@ export const articles: Article[] = [
       metaDescription: 'A look at Universia, the free platform for landing your first job: listings aimed at beginners, an AI résumé generator, and the competency test with an anti-cheating measure.',
       keywords: 'universia, universia review, find a job with no experience, first job no experience, ai resume builder, internships for students, universia competency test, free job portal',
       excerpt: 'How Universia works, the free platform whose listings are built for people with no experience: an AI résumé generator and a competency test with a built-in anti-cheating measure.',
-      relatedArticleSlugs: ['mejores-webs-trabajo-remoto', 'certificaciones-ia-gratis-cuales-sirven', '5-errores-que-impiden-ganar-dinero-online'],
+      relatedArticleSlugs: ['mejores-webs-trabajo-remoto', 'certificaciones-ia-gratis-cuales-sirven', '5-errores-que-impiden-ganar-dinero-online', 'studentjob-trabajo-para-estudiantes'],
       relatedAppSlugs: [],
       sections: [
         {
@@ -3987,6 +3987,116 @@ export const articles: Article[] = [
           id: 'what-is-not-up-to-you',
           heading: "What is not up to you: geography and seasonality",
           content: 'And I owe you the honest part, so you do not get frustrated over what you cannot control.\n\nGeography matters a lot. If you live in a country where brands invest less in market research, you are going to get lower volume no matter what you do.\n\nThere is also seasonality. Studies get launched based on what brands need to know at any given time: an ice cream study spikes in summer, a toy study before Christmas. So there tend to be slower stretches during the year, and that is not on you or the platform.\n\nIf you are also wondering exactly what happens to your answers, I cover it in depth in <a href="/en/blog/que-hacen-con-tus-datos-encuestas" class="text-emerald-600 dark:text-emerald-400 font-semibold hover:underline">what they do with your survey data</a>, and if your account ever gets blocked right when you try to cash out, you have the most common causes in <a href="/en/blog/por-que-bloquean-tu-cuenta-al-retirar" class="text-emerald-600 dark:text-emerald-400 font-semibold hover:underline">why platforms block your account at withdrawal</a>.',
+        },
+      ],
+    },
+  },
+  {
+    slug: 'studentjob-trabajo-para-estudiantes',
+    category: 'guias',
+    publishedAt: '2026-09-08',
+    updatedAt: '2026-09-08',
+    readingTimeMinutes: 7,
+    youtubeId: 'Fl_gV5coqck',
+    es: {
+      title: 'Cómo Conseguir TRABAJO SIENDO ESTUDIANTE (Sin Experiencia y Fines de Semana)',
+      metaTitle: 'StudentJob: trabajos de fin de semana y sin experiencia en 2026',
+      metaDescription: 'Descubre StudentJob, el portal de empleo para estudiantes con filtros de fin de semana y sin experiencia. Te contamos qué ofertas reales hay dentro, incluidas clases particulares desde 12€/hora.',
+      keywords: 'trabajo para estudiantes sin experiencia, trabajo fines de semana estudiantes, studentjob opiniones, ofertas de empleo estudiantes, trabajo por las tardes estudiantes, clases particulares precio hora, primer empleo sin experiencia',
+      excerpt: 'Te enseño StudentJob por dentro: el filtro que cambia todo si solo puedes trabajar fines de semana o por las tardes, y las ofertas reales que me encontré al buscar, con tarifas incluidas.',
+      relatedArticleSlugs: ['universia-buscar-empleo-sin-experiencia', 'formas-ganar-dinero-en-tu-ciudad', 'top-5-plataformas-de-encuestas'],
+      relatedAppSlugs: [],
+      sections: [
+        {
+          id: 'el-problema-de-buscar-trabajo-de-estudiante',
+          heading: 'El problema de buscar trabajo compatible con estudiar',
+          content: 'Si quieres trabajar los fines de semana, o solo por las tardes, o buscas algo que no te pida experiencia, te puedes pasar horas buscando en portales como LinkedIn o InfoJobs y aun así te van a salir cuarenta ofertas de jornada completa que no te sirven para nada.\n\nPues existe un portal donde con un clic solo te salen ofertas de fin de semana, y con otro clic solo las que no piden experiencia. Se llama <strong>StudentJob</strong>, y en esta guía te enseño exactamente qué hay dentro, con las ofertas y las cifras reales que me encontré al buscar.',
+        },
+        {
+          id: 'que-es-studentjob',
+          heading: 'Qué es StudentJob',
+          content: 'StudentJob es el portal de empleo para jóvenes más grande de Europa, con casi cinco millones de usuarios.\n\nEstá especializado en un solo tipo de candidato: estudiantes, gente sin experiencia y recién titulados. Así que aquí no vas a competir contra gente con quince años de currículum: todas las ofertas están pensadas para alguien que está empezando o que compagina el trabajo con los estudios.\n\nAdemás, no hace falta registrarse para solicitar una oferta. Puedes entrar hoy mismo, buscar y aplicar directamente.',
+        },
+        {
+          id: 'el-filtro-que-lo-cambia-todo',
+          heading: 'El filtro que lo cambia todo: busca por tu hueco libre, no al revés',
+          content: 'Y aquí está lo importante, lo que separa a este portal de los grandes: sus filtros.\n\nFíjate en las opciones que tiene: fines de semana, trabajo por las tardes, trabajo de verano, para estudiantes, sin experiencia.\n\nEsto es más útil de lo que parece. En un portal normal, buscas un trabajo y luego intentas encajarlo en tu vida. Aquí buscas directamente por el hueco que tienes libre: si solo puedes los sábados y domingos, filtras por fin de semana y lo que te sale ya es compatible contigo. No hay que ir descartando oferta por oferta.',
+        },
+        {
+          id: 'que-hay-dentro',
+          heading: 'Qué ofertas hay realmente dentro',
+          content: 'Y ahora lo que de verdad importa: qué hay dentro.',
+          subsections: [
+            {
+              heading: 'Clases particulares: la oferta que más destaca',
+              content: 'Un tipo de oferta que se repite mucho, y que me parece de lo más interesante, son las clases particulares. Hay ofertas para dar clase de idiomas, matemáticas, música o incluso deportes, con tarifas de entre 12 y 30 euros la hora.\n\nY no necesitas ser profesor titulado: para dar clase de matemáticas de primero de la ESO solo hace falta saber la asignatura mejor que un niño de doce años, y si terminaste bachillerato, seguramente la sabes. Además son horas sueltas que encajan en cualquier horario, así que es perfecto si estás estudiando.',
+            },
+            {
+              heading: 'El resto de categorías',
+              content: 'También verás ofertas de hostelería, promociones, ventas, prácticas y trabajos de verano. La variedad es amplia, aunque como en cualquier portal, el volumen depende de tu ciudad.',
+            },
+          ],
+        },
+        {
+          id: 'encuestas-disfrazadas-de-empleo',
+          heading: 'Ojo: dentro también hay encuestas remuneradas disfrazadas de empleo',
+          content: 'Hay algo curioso que me encontré buscando aquí dentro, porque conecta directamente con lo que hacemos en este blog.\n\nEntre las ofertas aparecen anuncios del tipo "te pagaremos por compartir tus opiniones": encuestas remuneradas publicadas como si fueran una oferta de empleo más.\n\nSi eso es lo que buscas, no hace falta que las encuentres por casualidad entre ofertas de camarero. Tenemos recopiladas todas las plataformas de este tipo que probamos y verificamos, cada una con su análisis, su mínimo de retiro y sus pros y contras, en nuestro <a href="/es/blog/top-5-plataformas-de-encuestas" class="text-emerald-600 dark:text-emerald-400 font-semibold hover:underline">top 5 de mejores páginas de encuestas</a>.',
+        },
+        {
+          id: 'conclusion',
+          heading: 'Conclusión: el sitio correcto si tu horario es el problema',
+          content: 'Así que si lo que buscas es un trabajo de fin de semana o compatible con tus estudios, StudentJob es un buen sitio para empezar, sobre todo gracias a sus filtros. Y si además quieres complementarlo con ingresos desde el móvil sin horarios ni jefes, tienes el resto de plataformas que verificamos en el <a href="/es" class="text-emerald-600 dark:text-emerald-400 font-semibold hover:underline">directorio completo</a>.\n\nSi todavía no tienes experiencia y quieres reforzar tu candidatura antes de aplicar, tienes más trucos en la guía de <a href="/es/blog/universia-buscar-empleo-sin-experiencia" class="text-emerald-600 dark:text-emerald-400 font-semibold hover:underline">cómo buscar empleo sin experiencia</a>, y si prefieres algo cerca de casa fuera de estos portales, en <a href="/es/blog/formas-ganar-dinero-en-tu-ciudad" class="text-emerald-600 dark:text-emerald-400 font-semibold hover:underline">formas de ganar dinero en tu ciudad</a> tienes más ideas.',
+        },
+      ],
+    },
+    en: {
+      title: 'How to Get a Job as a Student (No Experience and Weekends)',
+      metaTitle: 'StudentJob: Weekend and No-Experience Jobs in 2026',
+      metaDescription: 'Discover StudentJob, the job portal for students with weekend and no-experience filters. Real listings we found inside, including tutoring gigs starting at €12/hour.',
+      keywords: 'student jobs no experience, weekend jobs for students, studentjob review, part time jobs for students, afternoon jobs for students, private tutoring hourly rate, first job no experience',
+      excerpt: 'A look inside StudentJob: the filter that changes everything if you can only work weekends or afternoons, plus the real listings we found while searching, rates included.',
+      relatedArticleSlugs: ['universia-buscar-empleo-sin-experiencia', 'formas-ganar-dinero-en-tu-ciudad', 'top-5-plataformas-de-encuestas'],
+      relatedAppSlugs: [],
+      sections: [
+        {
+          id: 'the-problem-with-finding-student-friendly-jobs',
+          heading: 'The problem with finding a job that fits around studying',
+          content: 'If you want to work weekends, or only in the afternoons, or you are looking for something that does not require experience, you can spend hours searching on sites like LinkedIn or Indeed and still end up with forty full-time listings that are useless to you.\n\nThere is a portal where one click filters out everything except weekend jobs, and another click leaves only the ones that do not require experience. It is called <strong>StudentJob</strong>, and in this guide I show you exactly what is inside, with the real listings and numbers I found while searching.',
+        },
+        {
+          id: 'what-is-studentjob',
+          heading: 'What StudentJob is',
+          content: 'StudentJob is the largest job portal for young people in Europe, with almost five million users.\n\nIt specializes in a single type of candidate: students, people with no experience, and recent graduates. So you will not be competing against people with fifteen years of resume history: every listing is built for someone who is just starting out or juggling work with studying.\n\nOn top of that, you do not need to register to apply for a listing. You can go in today, search, and apply directly.',
+        },
+        {
+          id: 'the-filter-that-changes-everything',
+          heading: 'The filter that changes everything: search by your free time, not the other way around',
+          content: 'And here is the important part, what separates this portal from the big ones: its filters.\n\nLook at the options it has: weekends, afternoon work, summer jobs, for students, no experience required.\n\nThis is more useful than it sounds. On a normal job board, you find a job and then try to make it fit your life. Here you search directly by the free time slot you actually have: if you can only work Saturdays and Sundays, you filter by weekend and everything that comes up is already compatible with you. No need to discard listing after listing.',
+        },
+        {
+          id: 'what-is-actually-inside',
+          heading: 'What listings are actually inside',
+          content: 'And now for what actually matters: what is inside.',
+          subsections: [
+            {
+              heading: 'Private tutoring: the standout listing type',
+              content: 'One type of listing that comes up a lot, and one I find genuinely interesting, is private tutoring. There are listings to teach languages, math, music, or even sports, with rates between 12 and 30 euros an hour.\n\nAnd you do not need a teaching degree: to tutor first-year middle school math, you just need to know the subject better than a twelve-year-old, and if you finished high school, you probably do. These are also loose hours that fit around any schedule, which makes them perfect if you are still studying.',
+            },
+            {
+              heading: 'The rest of the categories',
+              content: 'You will also see listings in hospitality, promotions, sales, internships, and summer jobs. The variety is wide, though as with any portal, the volume depends on your city.',
+            },
+          ],
+        },
+        {
+          id: 'paid-surveys-disguised-as-jobs',
+          heading: 'Watch out: there are also paid surveys disguised as job listings',
+          content: 'There is something curious I found while searching here, because it connects directly with what we do on this blog.\n\nAmong the listings you will see ads along the lines of "we will pay you to share your opinions": paid surveys posted as if they were just another job listing.\n\nIf that is what you are looking for, you do not need to stumble onto them by chance between waiter listings. We have every platform of that kind we test and verify, each with its own review, withdrawal minimum, and pros and cons, in our <a href="/en/blog/top-5-plataformas-de-encuestas" class="text-emerald-600 dark:text-emerald-400 font-semibold hover:underline">top 5 best paid survey sites</a>.',
+        },
+        {
+          id: 'conclusion',
+          heading: 'Conclusion: the right place if your schedule is the problem',
+          content: 'So if what you are after is a weekend job or one compatible with your studies, StudentJob is a good place to start, mostly thanks to its filters. And if you also want to pair it with income from your phone, no schedules or bosses involved, you have the rest of the platforms we verify in our <a href="/en" class="text-emerald-600 dark:text-emerald-400 font-semibold hover:underline">complete directory</a>.\n\nIf you still lack experience and want to strengthen your application before applying, you have more tips in the guide on <a href="/en/blog/universia-buscar-empleo-sin-experiencia" class="text-emerald-600 dark:text-emerald-400 font-semibold hover:underline">how to job hunt with no experience</a>, and if you would rather find something closer to home outside these portals, <a href="/en/blog/formas-ganar-dinero-en-tu-ciudad" class="text-emerald-600 dark:text-emerald-400 font-semibold hover:underline">ways to earn money in your city</a> has more ideas.',
         },
       ],
     },
