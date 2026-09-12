@@ -74,6 +74,18 @@ export const categories: Category[] = [
         monthlyEarningsKey: 'apps.swagbucks.monthlyEarnings',
       },
       {
+        name: 'Prime Opinion',
+        slug: 'prime-opinion',
+        domain: 'primeopinion.com',
+        url: 'https://primeopinion.com/register?ref=a2b477f5-d305-41d2-a290-40108e4d1053',
+        descriptionKey: 'apps.primeopinion.description',
+        tagKeys: [],
+        stars: 4,
+        bonusKey: 'apps.primeopinion.bonus',
+        publicRating: { score: 3.8, count: '22K+', source: 'Trustpilot' },
+        monthlyEarningsKey: 'apps.primeopinion.monthlyEarnings',
+      },
+      {
         name: 'Ipsos iSay',
         slug: 'ipsos-isay',
         domain: 'isay.ipsos.com',

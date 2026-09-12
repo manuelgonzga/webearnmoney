@@ -233,9 +233,12 @@ export async function CategorySection({ category, index = 0, variant = 'preview'
         <div className="mb-6">
           <AppCarousel>
             {displayApps.map((app, index) => {
+              // Surveys: the pick alternates by device — Attapoll on mobile,
+              // Swagbucks on desktop — via AppCard's CSS-only 'mobile'/'desktop'
+              // badge, so every app stays visible in this full listing.
               const pickSecond = category.id === 'surveys';
               const recommended: boolean | 'mobile' | 'desktop' = pickSecond
-                ? index === 1
+                ? (app.slug === 'attapoll' ? 'mobile' : app.slug === 'swagbucks' ? 'desktop' : false)
                 : index === 0;
               return (
                 <AppCard
@@ -249,19 +252,38 @@ export async function CategorySection({ category, index = 0, variant = 'preview'
             })}
           </AppCarousel>
         </div>
-      ) : (
+      ) : category.id === 'surveys' ? (() => {
+        // Home preview only shows 2 slots: the device-picked recommendation on
+        // the left (Attapoll on mobile, Swagbucks on desktop) and Prime Opinion
+        // on the right, always. Both left candidates render in the DOM and swap
+        // visibility with CSS (md breakpoint) so there's no client JS/hydration
+        // mismatch — same trick AppCard already uses for its badge.
+        const attapoll = category.apps.find((a) => a.slug === 'attapoll');
+        const swagbucks = category.apps.find((a) => a.slug === 'swagbucks');
+        const primeOpinion = category.apps.find((a) => a.slug === 'prime-opinion');
+        const guideHref = (slug: string, name: string) =>
+          `/${locale}/blog?q=${encodeURIComponent(name)}&slug=${encodeURIComponent(slug)}`;
+        return (
+          <div className="grid grid-cols-1 sm:grid-cols-2 gap-4 mb-6">
+            {attapoll && (
+              <div className="md:hidden">
+                <AppCard {...attapoll} guideHref={guideHref(attapoll.slug, attapoll.name)} recommended />
+              </div>
+            )}
+            {swagbucks && (
+              <div className="hidden md:block">
+                <AppCard {...swagbucks} guideHref={guideHref(swagbucks.slug, swagbucks.name)} recommended />
+              </div>
+            )}
+            {primeOpinion && (
+              <AppCard {...primeOpinion} guideHref={guideHref(primeOpinion.slug, primeOpinion.name)} />
+            )}
+          </div>
+        );
+      })() : (
         <div className="grid grid-cols-1 sm:grid-cols-2 gap-4 mb-6">
           {displayApps.map((app, index) => {
-            // Categories where the second-listed app (index 1) is the pick, shown
-            // first and badged "recommended" on any device:
-            //   surveys → Swagbucks. (bandwidth's pick, Honeygain, is already first.)
-            const pickSecond = category.id === 'surveys';
-            const recommended: boolean | 'mobile' | 'desktop' = pickSecond
-              ? index === 1
-              : index === 0;
-            const orderClass = pickSecond
-              ? (index === 1 ? 'order-1' : 'order-2')
-              : '';
+            const recommended: boolean | 'mobile' | 'desktop' = index === 0;
             // Deep-link into the blog search prefiltered by the app name, plus its
             // slug so BlogSearch also matches articles that discuss the app via
             // their curated relatedAppSlugs even when the exact name isn't
@@ -274,7 +296,6 @@ export async function CategorySection({ category, index = 0, variant = 'preview'
                 {...app}
                 guideHref={`/${locale}/blog?q=${encodeURIComponent(app.name)}&slug=${encodeURIComponent(app.slug)}`}
                 recommended={recommended}
-                className={orderClass}
               />
             );
           })}

@@ -256,19 +256,36 @@ export type RecommendedApp = {
   platforms: Platform[];
 };
 
+// The surveys pick alternates by device: Attapoll on mobile, Swagbucks on
+// desktop. Kept separate from appPool.surveys (used below) since that record
+// only holds one app per category.
+const surveysPickMobile: RecommendedApp = {
+  slug: 'attapoll',
+  name: 'Attapoll',
+  domain: 'attapoll.com',
+  url: 'https://attapoll.app/join/ykerm',
+  reason: {
+    es: 'App de encuestas simple y rápida, pensada para el móvil. Pago directo en efectivo por cada encuesta, sin puntos ni conversiones, y mínimo de retiro muy bajo.',
+    en: 'A simple, fast survey app built for mobile. Direct cash payment for every survey, no points or conversions, and a very low withdrawal minimum.',
+  },
+  platforms: ['mobile', 'desktop'],
+};
+
+const surveysPickDesktop: RecommendedApp = {
+  slug: 'swagbucks',
+  name: 'Swagbucks',
+  domain: 'swagbucks.com',
+  url: 'https://www.swagbucks.com/p/register?rb=234753090',
+  reason: {
+    es: 'Encuestas, vídeos, compras online y ofertas: muchas formas de sumar a la vez. Bono de bienvenida y pagos por PayPal o gift cards de más de 50 tiendas.',
+    en: 'Surveys, videos, online shopping, and offers: plenty of ways to add up at once. Welcome bonus and payouts via PayPal or gift cards from 50+ stores.',
+  },
+  platforms: ['mobile', 'desktop'],
+};
+
 // One app per category — the one with the most stars
 export const appPool: Record<QuizCategory, RecommendedApp> = {
-  surveys: {
-    slug: 'swagbucks',
-    name: 'Swagbucks',
-    domain: 'swagbucks.com',
-    url: 'https://www.swagbucks.com/p/register?rb=234753090',
-    reason: {
-      es: 'Encuestas, vídeos, compras online y ofertas: muchas formas de sumar a la vez. Bono de bienvenida y pagos por PayPal o gift cards de más de 50 tiendas.',
-      en: 'Surveys, videos, online shopping, and offers: plenty of ways to add up at once. Welcome bonus and payouts via PayPal or gift cards from 50+ stores.',
-    },
-    platforms: ['mobile', 'desktop'],
-  },
+  surveys: surveysPickDesktop,
   aiTraining: {
     slug: 'micro1',
     name: 'micro1',
@@ -388,15 +405,17 @@ export function getRecommendations(answers: Record<string, string[]>, isMobile: 
   });
 
   const device: Platform = isMobile ? 'mobile' : 'desktop';
-  // Swagbucks (surveys) is always the top recommendation, on any device.
+  // Surveys is always the top recommendation, on any device — the pick itself
+  // alternates: Attapoll on mobile, Swagbucks on desktop.
   const firstCat: QuizCategory = 'surveys';
+  const firstApp: RecommendedApp = isMobile ? surveysPickMobile : surveysPickDesktop;
 
   // Only recommend apps that actually work on the visitor's device
   const sortedCats = (Object.keys(scores) as QuizCategory[])
     .filter((cat) => cat !== firstCat && appPool[cat].platforms.includes(device))
     .sort((a, b) => scores[b] - scores[a]);
 
-  const results: RecommendedApp[] = [appPool[firstCat]];
+  const results: RecommendedApp[] = [firstApp];
 
   for (const cat of sortedCats) {
     if (results.length >= 4) break;

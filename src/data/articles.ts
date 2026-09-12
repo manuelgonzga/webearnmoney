@@ -1974,7 +1974,7 @@ export const articles: Article[] = [
       metaDescription: 'Las 4 formas reales de ganar dinero con ElevenLabs en 2026: locuciones para clientes, doblaje, canales faceless y audiolibros, y alquilar tu voz en su marketplace.',
       keywords: 'ganar dinero con elevenlabs, elevenlabs español, vender tu voz con ia, voice marketplace elevenlabs, doblaje con inteligencia artificial, canales faceless monetización, audiolibros con ia, locuciones con ia',
       excerpt: 'Las cuatro formas reales de ganar dinero con ElevenLabs, con su letra pequeña: locuciones para clientes, doblaje, canales sin rostro y audiolibros, y alquilar tu propia voz.',
-      relatedArticleSlugs: ['mejores-herramientas-ia-crear-shorts', 'ganar-dinero-solo-con-el-movil', '5-errores-que-impiden-ganar-dinero-online', 'certificaciones-ia-gratis-cuales-sirven', 'creatify-crear-anuncios-con-ia'],
+      relatedArticleSlugs: ['mejores-herramientas-ia-crear-shorts', 'ganar-dinero-solo-con-el-movil', '5-errores-que-impiden-ganar-dinero-online', 'certificaciones-ia-gratis-cuales-sirven', 'creatify-crear-anuncios-con-ia', 'negocios-con-ia-que-realmente-pagan'],
       relatedAppSlugs: ['fiverr'],
       sections: [
         {
@@ -2047,7 +2047,7 @@ export const articles: Article[] = [
       metaDescription: 'The 4 real ways to make money with ElevenLabs in 2026: client voiceovers, dubbing, faceless channels and audiobooks, and renting out your voice on its marketplace.',
       keywords: 'make money with elevenlabs, elevenlabs review, sell your voice ai, elevenlabs voice marketplace, ai dubbing, faceless channel monetization, ai audiobooks, ai voiceovers',
       excerpt: 'The four real ways to make money with ElevenLabs, with the fine print: client voiceovers, dubbing, faceless channels and audiobooks, and renting out your own voice.',
-      relatedArticleSlugs: ['mejores-herramientas-ia-crear-shorts', 'ganar-dinero-solo-con-el-movil', '5-errores-que-impiden-ganar-dinero-online', 'certificaciones-ia-gratis-cuales-sirven', 'creatify-crear-anuncios-con-ia'],
+      relatedArticleSlugs: ['mejores-herramientas-ia-crear-shorts', 'ganar-dinero-solo-con-el-movil', '5-errores-que-impiden-ganar-dinero-online', 'certificaciones-ia-gratis-cuales-sirven', 'creatify-crear-anuncios-con-ia', 'negocios-con-ia-que-realmente-pagan'],
       relatedAppSlugs: ['fiverr'],
       sections: [
         {
@@ -3312,7 +3312,7 @@ export const articles: Article[] = [
       metaDescription: 'Cómo funciona Creatify, la plataforma que convierte un enlace de producto en un anuncio de vídeo con IA, y cómo ganar dinero vendiendo esos anuncios a negocios sin tener producto propio.',
       keywords: 'creatify, creatify opiniones, crear anuncios con ia, ganar dinero creando anuncios, anuncios de vídeo con inteligencia artificial, vender anuncios a negocios locales, herramientas ia para ecommerce, creatify precio',
       excerpt: 'Cómo funciona Creatify, la web que convierte un enlace de producto en un anuncio de vídeo con IA en minutos, y cómo ganar dinero vendiendo esos anuncios a negocios sin tener producto propio.',
-      relatedArticleSlugs: ['ganar-dinero-con-elevenlabs', 'mejores-herramientas-ia-crear-shorts', 'ganar-dinero-solo-con-el-movil'],
+      relatedArticleSlugs: ['ganar-dinero-con-elevenlabs', 'mejores-herramientas-ia-crear-shorts', 'ganar-dinero-solo-con-el-movil', 'negocios-con-ia-que-realmente-pagan'],
       relatedAppSlugs: ['creatify', 'fiverr'],
       sections: [
         {
@@ -3365,7 +3365,7 @@ export const articles: Article[] = [
       metaDescription: 'How Creatify works, the platform that turns a product link into an AI video ad, and how to make money selling those ads to businesses without owning a product yourself.',
       keywords: 'creatify, creatify review, create ads with ai, make money creating ads, ai video ads, sell ads to local businesses, ai tools for ecommerce, creatify pricing',
       excerpt: 'How Creatify works, the site that turns a product link into an AI video ad in minutes, and how to make money selling those ads to businesses without owning a product yourself.',
-      relatedArticleSlugs: ['ganar-dinero-con-elevenlabs', 'mejores-herramientas-ia-crear-shorts', 'ganar-dinero-solo-con-el-movil'],
+      relatedArticleSlugs: ['ganar-dinero-con-elevenlabs', 'mejores-herramientas-ia-crear-shorts', 'ganar-dinero-solo-con-el-movil', 'negocios-con-ia-que-realmente-pagan'],
       relatedAppSlugs: ['creatify', 'fiverr'],
       sections: [
         {
@@ -4097,6 +4097,128 @@ export const articles: Article[] = [
           id: 'conclusion',
           heading: 'Conclusion: the right place if your schedule is the problem',
           content: 'So if what you are after is a weekend job or one compatible with your studies, StudentJob is a good place to start, mostly thanks to its filters. And if you also want to pair it with income from your phone, no schedules or bosses involved, you have the rest of the platforms we verify in our <a href="/en" class="text-emerald-600 dark:text-emerald-400 font-semibold hover:underline">complete directory</a>.\n\nIf you still lack experience and want to strengthen your application before applying, you have more tips in the guide on <a href="/en/blog/universia-buscar-empleo-sin-experiencia" class="text-emerald-600 dark:text-emerald-400 font-semibold hover:underline">how to job hunt with no experience</a>, and if you would rather find something closer to home outside these portals, <a href="/en/blog/formas-ganar-dinero-en-tu-ciudad" class="text-emerald-600 dark:text-emerald-400 font-semibold hover:underline">ways to earn money in your city</a> has more ideas.',
+        },
+      ],
+    },
+  },
+  {
+    slug: 'negocios-con-ia-que-realmente-pagan',
+    category: 'guias',
+    publishedAt: '2026-09-12',
+    updatedAt: '2026-09-12',
+    readingTimeMinutes: 11,
+    youtubeId: 'epk89n61d64',
+    es: {
+      title: '6 Negocios con IA que Realmente Pagan y Funcionan (Tarifas y Datos Reales)',
+      metaTitle: 'Cómo ganar dinero con IA en 2026: negocios reales y tarifas',
+      metaDescription: 'Seis negocios con inteligencia artificial que sí generan ingresos reales: anuncios en vídeo, alquilar tu voz, automatización con n8n, asistentes con RAG, micro-SaaS y agentes de voz. Con tarifas y datos de 2026.',
+      keywords: 'negocios con inteligencia artificial, cómo ganar dinero con ia, ia rentable 2026, automatización de procesos con ia, micro saas con ia, agente de voz ia negocio, ganar dinero con n8n, monetizar inteligencia artificial',
+      excerpt: 'Seis negocios reales con inteligencia artificial, con las tarifas que se están cobrando ahora mismo por cada uno, desde el que puedes montar esta misma tarde hasta el que tiene el mejor modelo de ingresos recurrentes.',
+      relatedArticleSlugs: ['creatify-crear-anuncios-con-ia', 'ganar-dinero-con-elevenlabs', 'certificaciones-ia-gratis-cuales-sirven'],
+      relatedAppSlugs: ['creatify', 'elevenlabs'],
+      sections: [
+        {
+          id: 'que-hace-que-un-negocio-de-ia-sea-real',
+          heading: 'Qué hace que un negocio con IA sea de verdad un negocio',
+          content: 'El problema de casi todos los contenidos sobre ganar dinero con inteligencia artificial es que prometen hacerte rico haciendo cosas que podría hacer cualquiera: restaurar fotos antiguas, quitar fondos, escribir textos genéricos. Eso no es un negocio, es algo que tu cliente puede hacer solo, gratis y en diez segundos en cuanto se entere de que la herramienta existe.\n\nUn negocio de verdad es aquel donde el cliente no puede hacerlo él mismo aunque quiera. Aquí tienes seis negocios con inteligencia artificial donde eso se cumple, con las tarifas reales que se están pagando ahora mismo. El primero lo puedes montar esta misma tarde, y el último es el que tiene el mejor modelo de ingresos de toda la lista.',
+        },
+        {
+          id: 'anuncios-en-video-para-negocios-pequenos',
+          heading: 'Negocio 1: anuncios en vídeo para negocios pequeños',
+          content: 'Empezamos por el que antes te puede dar dinero, ya que es el que menos barrera técnica tiene de los seis.\n\nExiste una herramienta llamada <a href="https://app.creatify.ai/?via=gami" target="_blank" rel="noopener noreferrer sponsored" class="text-emerald-600 dark:text-emerald-400 font-semibold hover:underline">Creatify</a> a la que le pegas el enlace de un producto y en un par de minutos te devuelve un anuncio en vídeo terminado: con un avatar hablando a cámara, un guion optimizado y exportado en los formatos que necesitas para TikTok, Reels o YouTube.\n\nNo es una herramienta más de las miles que salen cada semana. Su motor está entrenado con más de quince millones de anuncios y más de mil millones de dólares de gasto publicitario analizado, así que no genera el vídeo que le parece bonito, sino el tipo de anuncio que estadísticamente tiene éxito.\n\n¿Y dónde está el negocio? Piensa en una tienda pequeña, online o física, de tu ciudad. Sabe que debería tener anuncios, pero grabar uno de verdad le cuesta cientos de euros entre actor, cámara y edición, y no se lo puede permitir. Tú le entregas cinco anuncios de cinco productos en una tarde.\n\nY aunque ese negocio conociera la herramienta, no se va a montar una suscripción, aprender a usarla y ponerse a probar hasta tener algo que le convenza. No le vendes el botón: le vendes el resultado ya hecho y elegido.',
+          subsections: [
+            {
+              heading: 'El truco para que el negocio funcione a largo plazo',
+              content: 'No vendas anuncios sueltos, vende cuotas mensuales: por ejemplo, diez anuncios al mes por una tarifa fija. En publicidad no gana quien hace un anuncio perfecto, gana quien prueba veinte y se queda con el que funciona. Hasta ahora eso era carísimo para un negocio pequeño; tú se lo haces posible.',
+            },
+          ],
+        },
+        {
+          id: 'alquilar-tu-voz',
+          heading: 'Negocio 2: alquilar tu voz',
+          content: 'Este es el único negocio de la lista donde trabajas una vez y cobras para siempre.\n\n<a href="https://try.elevenlabs.io/pt2xla34uooy" target="_blank" rel="noopener noreferrer sponsored" class="text-emerald-600 dark:text-emerald-400 font-semibold hover:underline">ElevenLabs</a> tiene un mercado donde subes un clon de tu voz, y cada vez que alguien en el mundo genera un audio con ella, tú cobras. La plataforma ya ha pagado más de veintidós millones de dólares por esto, y hay más de diez mil personas cobrando ahora mismo.\n\nNo hay clientes que buscar, no hay entregas que hacer, no hay nada que mantener. Y la mayoría de voces del catálogo son en inglés, así que como hispanohablante nativo entras en un mercado con muchísima menos competencia.\n\nActívalo esta misma semana mientras aprendes los negocios que quedan, que sí requieren más tiempo.',
+        },
+        {
+          id: 'automatizar-procesos-de-empresas',
+          heading: 'Negocio 3: automatizar los procesos de una empresa',
+          content: 'Y ahora entramos en los negocios de verdad, los que tienen una barrera técnica real. Empezamos por el que más gente está monetizando ahora mismo en España y Latinoamérica.\n\nConsiste en coger los procesos repetitivos de una empresa y hacer que ocurran solos. Por ejemplo: que los pedidos que llegan por correo se lean solos, se validen contra el stock y se registren sin que nadie los toque. O que los clientes potenciales que entran por la web se clasifiquen y prioricen automáticamente. O que los informes semanales se generen y envíen solos. O que los tickets de soporte se clasifiquen y se deriven al departamento correcto.\n\nPor esto los freelance están cobrando entre 30 y 50 dólares por proyecto, subiendo a entre 50 y 90 dólares con experiencia.\n\n¿Y por qué el cliente no lo hace solo? Porque es un proceso agotador que no se puede permitir: hay que sentarse con él, ver cómo trabaja realmente, detectar qué se puede automatizar y qué no, y montar el flujo contemplando todos los casos raros y todos los errores posibles.\n\nLa herramienta de referencia para esto es <strong>n8n</strong>, y el 84% de las empresas todavía no ha rediseñado sus procesos para integrar inteligencia artificial, así que queda bastante mercado por cubrir.',
+        },
+        {
+          id: 'asistente-que-conoce-tu-empresa',
+          heading: 'Negocio 4: el asistente que conoce tu empresa por dentro (RAG)',
+          content: 'Negocio cuatro, y este es el que más gente confunde con algo sencillo cuando no lo es.\n\nTodo el mundo puede abrir ChatGPT y hacerle preguntas. Lo que nadie puede hacer solo es construir un asistente que conozca al dedillo la documentación interna de su empresa: su catálogo completo con precios y stock, sus manuales técnicos, sus condiciones de garantía, sus procedimientos internos.\n\nEso se llama <strong>RAG</strong> (retrieval-augmented generation), y consiste en darle a la inteligencia artificial acceso a la documentación real de la empresa para que responda con sus datos y no con información genérica de internet. Ahí está la diferencia entre un juguete y un producto: un chatbot genérico contesta cualquier cosa; este contesta que el producto X de la empresa está a un precio exacto y cuántas unidades quedan.\n\n¿Y por qué el cliente no puede hacerlo solo? Porque hay trabajo técnico real detrás: procesar y trocear sus documentos, montar la base de datos que los indexa, conectarlo a sus sistemas y, sobre todo, evaluar que no se invente respuestas, que es la parte más difícil y la que separa a un profesional de alguien que ha visto un tutorial.\n\nEs un servicio que se vende muy bien a empresas con mucha documentación y mucho soporte repetitivo: distribuidoras, empresas técnicas, academias o cualquiera cuyo equipo se pase el día contestando las mismas veinte preguntas.',
+        },
+        {
+          id: 'micro-saas-con-ia',
+          heading: 'Negocio 5: micro-SaaS con IA',
+          content: 'Negocio cinco, y aquí cambia el modelo por completo: en vez de vender tu tiempo a clientes, construyes un producto que se vende solo mientras duermes.\n\nUn <strong>micro-SaaS</strong> es una herramienta pequeña que resuelve un solo problema muy concreto de un nicho muy concreto, y por la que se paga una cuota mensual. La inteligencia artificial ha hecho posible algo que hace tres años era impensable: que una sola persona construya y mantenga un producto así.\n\nY aquí está la clave que casi nadie entiende: el valor no está en el modelo de IA, que es el mismo que puede usar cualquiera. El valor está en el envoltorio: en haber entendido el problema de un gremio concreto, haber montado el flujo exacto que necesita, y habérselo dejado en un botón. El fontanero no quiere aprender a escribir instrucciones a una IA: quiere que su presupuesto se genere solo.\n\nPiensa en nichos aburridos, que es donde está el dinero: gestorías, academias, clínicas, talleres, inmobiliarias pequeñas. Cuanto más aburrido y específico, menos competencia y más dispuesto está el cliente a pagar. Por ejemplo, una IA que transcriba lo que dice el mecánico de tu barrio al dar un presupuesto y lo convierta en un mensaje más profesional. O una IA para una academia de inglés que, con solo pulsar un botón, genere un listado de ejercicios para el temario que están viendo los alumnos.\n\nLa barrera aquí es que hay que saber construirlo, o aprender a hacerlo, y hay que dar soporte. Pero a cambio tienes lo único que escala de verdad: ingresos recurrentes que no dependen de tus horas.',
+        },
+        {
+          id: 'agente-de-voz-que-atiende-el-telefono',
+          heading: 'Negocio 6: el agente de voz que atiende el teléfono',
+          content: 'Y llegamos al sexto, el que tiene el mejor argumento de venta que existe ahora mismo.\n\nConsiste en montar un <strong>agente de voz con inteligencia artificial</strong> que atiende el teléfono de un negocio: coge la llamada, entiende lo que pide la persona, responde con la información real del negocio y le agenda la cita directamente en su calendario.\n\nY los números se venden solos. Operar uno de estos agentes cuesta entre 12 y 30 céntimos de euro por minuto, todo incluido. Un call center subcontratado cuesta entre 70 céntimos y 1,30 euros por minuto: entre tres y seis veces más.\n\nPero el dato que remata la venta es este: un recepcionista en España cuesta de media unos 19.400 euros brutos al año, y cubre en torno al 24% de las horas de la semana. El agente cubre el 100%, no libra, no se pone malo, y atiende varias llamadas a la vez sin coste adicional por línea.\n\n¿Y qué implica montarlo? Bastante más de lo que parece: entrenar al agente con la información real del negocio, integrarlo con su calendario y su CRM para que las citas caigan donde tienen que caer, ajustar la latencia para que no haya silencios incómodos, configurar qué hace cuando alguien pregunta algo fuera de guion, y decidir cuándo pasar la llamada a un humano. Ninguna de esas cosas se resuelve con un tutorial de diez minutos.\n\nEl modelo de cobro es el mejor de toda la lista, porque tiene tres patas: cobras la implementación una vez, una cuota mensual de mantenimiento, y el consumo por minuto. Cada cliente que cierras te deja ingresos recurrentes, no un pago único.\n\n¿A quién se lo vendes? A clínicas dentales, talleres, peluquerías, gestorías, restaurantes... cualquier negocio que pierda llamadas fuera de horario o mientras está atendiendo. No le vendas tecnología, véndele las llamadas que está perdiendo cada semana, que es lo que de verdad le va a doler. Para que el agente suene profesional, <a href="https://try.elevenlabs.io/pt2xla34uooy" target="_blank" rel="noopener noreferrer sponsored" class="text-emerald-600 dark:text-emerald-400 font-semibold hover:underline">ElevenLabs</a> tiene miles de voces distintas entre las que elegir.',
+        },
+        {
+          id: 'cual-elegir',
+          heading: 'Cuál elegir según tu situación',
+          content: 'Los seis negocios comparten algo: en todos ellos el cliente sabe que necesita la solución, pero no puede montársela solo aunque quiera, ni aunque conozca la herramienta de por medio. Ahí es donde está el margen.\n\nSi quieres empezar hoy mismo sin apenas barrera técnica, los anuncios en vídeo y alquilar tu voz son el punto de entrada. Si ya tienes algo más de tiempo y quieres construir algo con barrera de verdad, la automatización de procesos y los asistentes con RAG son los que más se están monetizando ahora mismo. Y si buscas el modelo de ingresos más sólido a largo plazo, el micro-SaaS y los agentes de voz son los que dejan ingresos recurrentes de verdad.\n\nTienes el análisis completo de Creatify y ElevenLabs, con tarifas y capturas reales, en las guías de <a href="/es/blog/creatify-crear-anuncios-con-ia" class="text-emerald-600 dark:text-emerald-400 font-semibold hover:underline">Creatify: crear anuncios con IA</a> y <a href="/es/blog/ganar-dinero-con-elevenlabs" class="text-emerald-600 dark:text-emerald-400 font-semibold hover:underline">ganar dinero con ElevenLabs</a>. Y tienes el resto de herramientas y plataformas que verificamos en el <a href="/es" class="text-emerald-600 dark:text-emerald-400 font-semibold hover:underline">directorio completo</a>.',
+        },
+      ],
+    },
+    en: {
+      title: '6 AI Businesses That Actually Pay and Work (Real Rates and Data)',
+      metaTitle: 'How to Make Money With AI in 2026: Real Businesses and Rates',
+      metaDescription: 'Six AI businesses that generate real income: video ads, voice licensing, process automation, RAG assistants, micro-SaaS, and voice agents. With real 2026 rates and numbers.',
+      keywords: 'ai business ideas, how to make money with ai, profitable ai business 2026, ai process automation, micro saas with ai, ai voice agent business, make money with n8n, monetize artificial intelligence',
+      excerpt: 'Six real AI businesses, with the rates people are actually charging right now for each one, from the one you can set up this afternoon to the one with the best recurring revenue model.',
+      relatedArticleSlugs: ['creatify-crear-anuncios-con-ia', 'ganar-dinero-con-elevenlabs', 'certificaciones-ia-gratis-cuales-sirven'],
+      relatedAppSlugs: ['creatify', 'elevenlabs'],
+      sections: [
+        {
+          id: 'what-makes-an-ai-business-real',
+          heading: 'What actually makes an AI business a real business',
+          content: 'The problem with almost all content about making money with AI is that it promises you will get rich doing things anyone could do: restoring old photos, removing backgrounds, writing generic text. That is not a business, it is something your client can do themselves, for free, in ten seconds, the moment they find out the tool exists.\n\nA real business is one where the client cannot do it themselves even if they wanted to. Here are six AI businesses where that actually holds true, with the real rates being charged right now. The first one you can set up this very afternoon, and the last one has the best revenue model on the whole list.',
+        },
+        {
+          id: 'video-ads-for-small-businesses',
+          heading: 'Business 1: video ads for small businesses',
+          content: 'Let us start with the one that can pay off fastest, since it has the lowest technical barrier of the six.\n\nThere is a tool called <a href="https://app.creatify.ai/?via=gami" target="_blank" rel="noopener noreferrer sponsored" class="text-emerald-600 dark:text-emerald-400 font-semibold hover:underline">Creatify</a> where you paste in a product link and, within a couple of minutes, it hands you back a finished video ad: an avatar talking to camera, an optimized script, exported in the formats you need for TikTok, Reels, or YouTube.\n\nIt is not just another tool out of the thousands launching every week. Its engine is trained on more than fifteen million ads and over a billion dollars of analyzed ad spend, so it does not generate the video it thinks looks nice, it generates the type of ad that statistically performs.\n\nWhere is the business here? Think of a small store, online or physical, in your city. They know they should have video ads, but shooting a real one costs hundreds of euros between the actor, camera, and editing, and they cannot afford it. You deliver five ads for five products in one afternoon.\n\nAnd even if that business knew about the tool, they are not going to set up a subscription, learn to use it, and test until they land on something they like. You are not selling them the button: you are selling them the finished, already-chosen result.',
+          subsections: [
+            {
+              heading: 'The trick to making it work long-term',
+              content: 'Do not sell one-off ads, sell monthly retainers: for example, ten ads a month for a fixed fee. In advertising, the winner is not the one who makes one perfect ad, it is the one who tests twenty and keeps the one that works. Until now that was too expensive for a small business; you make it possible for them.',
+            },
+          ],
+        },
+        {
+          id: 'license-your-voice',
+          heading: 'Business 2: license your voice',
+          content: 'This is the only business on the list where you do the work once and get paid forever.\n\n<a href="https://try.elevenlabs.io/pt2xla34uooy" target="_blank" rel="noopener noreferrer sponsored" class="text-emerald-600 dark:text-emerald-400 font-semibold hover:underline">ElevenLabs</a> has a marketplace where you upload a clone of your voice, and every time someone in the world generates audio with it, you get paid. The platform has already paid out more than 22 million dollars for this, and more than 10,000 people are earning from it right now.\n\nThere are no clients to find, no deliveries to make, nothing to maintain. And most voices in the catalog are in English, so as a native Spanish speaker you are entering a market with far less competition.\n\nSet it up this very week while you learn the businesses that follow, which do take more time.',
+        },
+        {
+          id: 'automate-a-companys-processes',
+          heading: "Business 3: automate a company's processes",
+          content: 'And now we get into the real businesses, the ones with a genuine barrier to entry. Let us start with the one most people are monetizing right now in Spain and Latin America.\n\nIt consists of taking a company\'s repetitive processes and making them happen automatically. For example: orders that arrive by email get read, validated against stock, and logged without anyone touching them. Or leads that come in through the website get classified and prioritized automatically. Or weekly reports get generated and sent on their own. Or support tickets get classified and routed to the right department.\n\nThis is why freelancers are charging between 30 and 50 dollars per project, rising to 50-90 dollars with experience.\n\nWhy can the client not do it themselves? Because it is an exhausting process they cannot afford to take on: someone has to sit down with them, see how they actually work, figure out what can and cannot be automated, and build the flow accounting for every edge case and every possible error.\n\nThe go-to tool for this is <strong>n8n</strong>, and 84% of companies still have not redesigned their processes to integrate AI, so there is still plenty of market left to cover.',
+        },
+        {
+          id: 'the-assistant-that-knows-your-company',
+          heading: "Business 4: the assistant that knows your company inside out (RAG)",
+          content: 'Business four, and this is the one most people mistake for something simple when it is not.\n\nAnyone can open ChatGPT and ask it questions. What nobody can do on their own is build an assistant that knows their company\'s internal documentation inside out: the full product catalog with prices and stock, technical manuals, warranty terms, internal procedures.\n\nThat is called <strong>RAG</strong> (retrieval-augmented generation), and it means giving the AI access to the company\'s real documentation so it answers using its own data instead of generic information from the internet. That is the difference between a toy and a product: a generic chatbot answers anything; this one answers that product X is priced at an exact amount and how many units are left.\n\nWhy can the client not build this alone? Because there is real technical work behind it: processing and chunking their documents, building the database that indexes them, connecting it to their systems, and above all, verifying that it does not make up answers — which is the hardest part, and the one that separates a professional from someone who watched a tutorial.\n\nIt is a service that sells very well to companies with lots of documentation and lots of repetitive support: distributors, technical companies, academies, or anyone whose team spends all day answering the same twenty questions.',
+        },
+        {
+          id: 'micro-saas-with-ai',
+          heading: 'Business 5: micro-SaaS with AI',
+          content: 'Business five, and here the model changes completely: instead of selling your time to clients, you build a product that sells itself while you sleep.\n\nA <strong>micro-SaaS</strong> is a small tool that solves one very specific problem for one very specific niche, paid for with a monthly fee. AI has made possible something that was unthinkable three years ago: a single person building and maintaining a product like this.\n\nAnd here is the key almost nobody understands: the value is not in the AI model itself, which is the same one anyone can use. The value is in the wrapper: having understood the problem of a specific trade, having built the exact flow it needs, and having packaged it into a single button. The plumber does not want to learn how to prompt an AI: they want their quote generated automatically.\n\nThink about boring niches, because that is where the money is: accounting firms, academies, clinics, repair shops, small real estate agencies. The more boring and specific, the less competition and the more willing the client is to pay. For example, an AI that transcribes what your local mechanic says while giving a quote and turns it into a more professional message. Or an AI for an English academy that, with one click, generates a worksheet for whatever unit the students are currently on.\n\nThe barrier here is that you need to know how to build it, or learn to, and you need to provide support. But in exchange you get the one thing that truly scales: recurring revenue that does not depend on your hours.',
+        },
+        {
+          id: 'the-voice-agent-that-answers-the-phone',
+          heading: 'Business 6: the voice agent that answers the phone',
+          content: 'And we reach number six, the one with the best sales pitch out there right now.\n\nIt consists of building an <strong>AI voice agent</strong> that answers a business\'s phone: it picks up the call, understands what the caller needs, responds with the business\'s real information, and books the appointment directly on its calendar.\n\nAnd the numbers sell themselves. Running one of these agents costs between 12 and 30 euro cents per minute, all included. An outsourced call center costs between 70 cents and 1.30 euros per minute: three to six times more.\n\nBut the number that closes the sale is this: a receptionist in Spain costs on average about 19,400 euros gross per year, and covers roughly 24% of the hours in a week. The agent covers 100%, never takes a day off, never gets sick, and handles several calls at once with no extra cost per line.\n\nWhat does building this actually involve? Quite a bit more than it sounds: training the agent on the business\'s real information, integrating it with their calendar and CRM so appointments land where they should, tuning the latency so there are no awkward silences, configuring what happens when someone asks something off-script, and deciding when to hand the call off to a human. None of that gets solved with a ten-minute tutorial.\n\nThe pricing model is the best on the whole list, because it has three legs: you charge for the implementation once, a monthly maintenance fee, and per-minute usage. Every client you close leaves you with recurring revenue, not a one-off payment.\n\nWho do you sell it to? Dental clinics, repair shops, hair salons, accounting firms, restaurants... any business that loses calls outside business hours or while they are already on another line. Do not sell them technology, sell them the calls they are losing every week, because that is what actually hurts. To make the agent sound professional, <a href="https://try.elevenlabs.io/pt2xla34uooy" target="_blank" rel="noopener noreferrer sponsored" class="text-emerald-600 dark:text-emerald-400 font-semibold hover:underline">ElevenLabs</a> has thousands of different voices to choose from.',
+        },
+        {
+          id: 'which-one-to-choose',
+          heading: 'Which one to choose based on your situation',
+          content: 'All six businesses share something in common: in every one of them, the client knows they need the solution, but cannot build it themselves even if they wanted to, even knowing the underlying tool exists. That is exactly where the margin is.\n\nIf you want to start today with almost no technical barrier, video ads and voice licensing are the entry point. If you have a bit more time and want to build something with a real barrier to entry, process automation and RAG assistants are what is being monetized the most right now. And if you are after the strongest long-term revenue model, micro-SaaS and voice agents are the ones that leave you with genuine recurring income.\n\nYou have the full breakdown of Creatify and ElevenLabs, with real rates and screenshots, in the guides on <a href="/en/blog/creatify-crear-anuncios-con-ia" class="text-emerald-600 dark:text-emerald-400 font-semibold hover:underline">Creatify: creating ads with AI</a> and <a href="/en/blog/ganar-dinero-con-elevenlabs" class="text-emerald-600 dark:text-emerald-400 font-semibold hover:underline">making money with ElevenLabs</a>. And you have the rest of the tools and platforms we verify in our <a href="/en" class="text-emerald-600 dark:text-emerald-400 font-semibold hover:underline">complete directory</a>.',
         },
       ],
     },
