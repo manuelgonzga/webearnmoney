@@ -1368,7 +1368,7 @@ export const articles: Article[] = [
       metaDescription: '¿Qué pasa de verdad con tus datos al responder encuestas por dinero? Cómo se usan, por qué te descalifican, las 5 señales de estafa y el error de PayPal que hace perder pagos.',
       keywords: 'qué hacen con tus datos encuestas, encuestas remuneradas seguras, venden mis datos encuestas, estafas encuestas online, rgpd encuestas, por qué me descalifican encuestas, paypal email encuestas',
       excerpt: 'La verdad sobre qué hacen con tus datos al responder encuestas, por qué te descalifican, cómo detectar las estafas y el error de PayPal que hace perder pagos ya ganados.',
-      relatedArticleSlugs: ['por-que-bloquean-tu-cuenta-al-retirar', 'attapoll-como-funciona-y-cuanto-paga', 'prolific-opiniones-y-trucos', 'top-5-plataformas-de-encuestas', 'como-recibir-mas-encuestas-pagadas'],
+      relatedArticleSlugs: ['por-que-bloquean-tu-cuenta-al-retirar', 'attapoll-como-funciona-y-cuanto-paga', 'prolific-opiniones-y-trucos', 'top-5-plataformas-de-encuestas', 'como-recibir-mas-encuestas-pagadas', 'swagbucks-opiniones-y-cuanto-se-gana'],
       relatedAppSlugs: [],
       sections: [
         {
@@ -1449,7 +1449,7 @@ export const articles: Article[] = [
       metaDescription: 'What really happens to your data when you answer surveys for money? How it is used, why you get disqualified, the 5 scam warning signs, and the PayPal mistake that loses payments.',
       keywords: 'what they do with your survey data, are paid surveys safe, do surveys sell my data, online survey scams, gdpr surveys, why am i disqualified from surveys, paypal email surveys',
       excerpt: 'The truth about what they do with your data when you answer surveys, why you get disqualified, how to spot scams, and the PayPal mistake that loses payments you already earned.',
-      relatedArticleSlugs: ['por-que-bloquean-tu-cuenta-al-retirar', 'attapoll-como-funciona-y-cuanto-paga', 'prolific-opiniones-y-trucos', 'top-5-plataformas-de-encuestas', 'como-recibir-mas-encuestas-pagadas'],
+      relatedArticleSlugs: ['por-que-bloquean-tu-cuenta-al-retirar', 'attapoll-como-funciona-y-cuanto-paga', 'prolific-opiniones-y-trucos', 'top-5-plataformas-de-encuestas', 'como-recibir-mas-encuestas-pagadas', 'swagbucks-opiniones-y-cuanto-se-gana'],
       relatedAppSlugs: [],
       sections: [
         {
@@ -1538,7 +1538,7 @@ export const articles: Article[] = [
       metaDescription: 'Tier list de las 6 mejores plataformas para ganar dinero entrenando IA: micro1, Alignerr, DataAnnotation, Clickworker, Outlier y Toloka. Tarifas, disponibilidad y la letra pequeña.',
       keywords: 'entrenar ia por dinero, trabajar entrenando inteligencia artificial, ganar dinero entrenando ia, outlier opiniones, dataannotation, alignerr, micro1, plataformas etiquetar datos, mejores plataformas entrenar ia',
       excerpt: 'Mi tier list de las 6 grandes plataformas para ganar dinero entrenando IA, medidas por lo que de verdad ingresas: tarifa, disponibilidad real de trabajo y frecuencia de pago.',
-      relatedArticleSlugs: ['clickworker-opiniones-vale-la-pena', 'prolific-opiniones-y-trucos', 'ganar-dinero-solo-con-el-movil', 'usertesting-como-aprobar-el-examen', 'dataannotation-como-aprobar-la-prueba', 'certificaciones-ia-gratis-cuales-sirven'],
+      relatedArticleSlugs: ['clickworker-opiniones-vale-la-pena', 'prolific-opiniones-y-trucos', 'ganar-dinero-solo-con-el-movil', 'usertesting-como-aprobar-el-examen', 'dataannotation-como-aprobar-la-prueba', 'certificaciones-ia-gratis-cuales-sirven', 'micro1-entrevista-con-zara-y-tarifas', 'negocios-con-ia-que-realmente-pagan'],
       relatedAppSlugs: ['micro1', 'alignerr'],
       sections: [
         {
@@ -1583,7 +1583,7 @@ export const articles: Article[] = [
           subsections: [
             {
               heading: 'La letra pequeña de micro1',
-              content: 'Con la honestidad de siempre: micro1 busca perfiles con especialidad. Programadores, ingenieros y expertos en materias concretas, porque los proyectos van de razonamiento legal, financiero, médico y similares. Si no tienes una especialidad clara que aportar, aquí lo vas a tener más difícil que en el resto de la lista, y te conviene más empezar por Clickworker o Alignerr y volver a micro1 cuando tengas con qué diferenciarte.\n\nTambién te van a pedir verificación de identidad con documento oficial, y pasar el proceso no garantiza proyecto inmediato: hay gente que tiene que esperar a que salga uno que encaje con su perfil. Pero si tienes un perfil especializado, no hay debate: es la mejor relación entre lo que aportas y lo que cobras de toda la lista. Tier S.',
+              content: 'Con la honestidad de siempre: micro1 busca perfiles con especialidad. Programadores, ingenieros y expertos en materias concretas, porque los proyectos van de razonamiento legal, financiero, médico y similares. Si no tienes una especialidad clara que aportar, aquí lo vas a tener más difícil que en el resto de la lista, y te conviene más empezar por Clickworker o Alignerr y volver a micro1 cuando tengas con qué diferenciarte.\n\nTambién te van a pedir verificación de identidad con documento oficial, y pasar el proceso no garantiza proyecto inmediato: hay gente que tiene que esperar a que salga uno que encaje con su perfil. Pero si tienes un perfil especializado, no hay debate: es la mejor relación entre lo que aportas y lo que cobras de toda la lista. Tier S. Tienes la guía completa de cómo preparar su entrevista y qué tarifa pedir en <a href="/es/blog/micro1-entrevista-con-zara-y-tarifas" class="text-emerald-600 dark:text-emerald-400 font-semibold hover:underline">micro1: entrevista con Zara y tarifas</a>.',
             },
           ],
         },
@@ -1605,7 +1605,7 @@ export const articles: Article[] = [
       metaDescription: 'A tier list of the 6 best platforms to earn money training AI: micro1, Alignerr, DataAnnotation, Clickworker, Outlier, and Toloka. Rates, availability, and the fine print.',
       keywords: 'get paid to train ai, work training artificial intelligence, earn money training ai, outlier review, dataannotation, alignerr, micro1, data labeling platforms, best ai training platforms',
       excerpt: 'My tier list of the 6 big platforms to earn money training AI, measured by what you actually take home: rate, real work availability, and payment frequency.',
-      relatedArticleSlugs: ['clickworker-opiniones-vale-la-pena', 'prolific-opiniones-y-trucos', 'ganar-dinero-solo-con-el-movil', 'usertesting-como-aprobar-el-examen', 'dataannotation-como-aprobar-la-prueba', 'certificaciones-ia-gratis-cuales-sirven'],
+      relatedArticleSlugs: ['clickworker-opiniones-vale-la-pena', 'prolific-opiniones-y-trucos', 'ganar-dinero-solo-con-el-movil', 'usertesting-como-aprobar-el-examen', 'dataannotation-como-aprobar-la-prueba', 'certificaciones-ia-gratis-cuales-sirven', 'micro1-entrevista-con-zara-y-tarifas', 'negocios-con-ia-que-realmente-pagan'],
       relatedAppSlugs: ['micro1', 'alignerr'],
       sections: [
         {
@@ -1650,7 +1650,7 @@ export const articles: Article[] = [
           subsections: [
             {
               heading: 'The fine print of micro1',
-              content: 'With the usual honesty: micro1 looks for specialized profiles. Programmers, engineers, and experts in specific fields, because the projects involve legal, financial, medical, and similar reasoning. If you do not have a clear specialty to offer, you will have a harder time here than on the rest of the list, and you are better off starting with Clickworker or Alignerr and coming back to micro1 when you have something to stand out with.\n\nThey will also ask for identity verification with an official document, and passing the process does not guarantee an immediate project: some people have to wait for one that fits their profile to come up. But if you have a specialized profile, there is no debate: it is the best ratio between what you bring and what you earn on the whole list. Tier S.',
+              content: 'With the usual honesty: micro1 looks for specialized profiles. Programmers, engineers, and experts in specific fields, because the projects involve legal, financial, medical, and similar reasoning. If you do not have a clear specialty to offer, you will have a harder time here than on the rest of the list, and you are better off starting with Clickworker or Alignerr and coming back to micro1 when you have something to stand out with.\n\nThey will also ask for identity verification with an official document, and passing the process does not guarantee an immediate project: some people have to wait for one that fits their profile to come up. But if you have a specialized profile, there is no debate: it is the best ratio between what you bring and what you earn on the whole list. Tier S. You have the full guide on how to prep their interview and what rate to ask for in <a href="/en/blog/micro1-entrevista-con-zara-y-tarifas" class="text-emerald-600 dark:text-emerald-400 font-semibold hover:underline">micro1: Zara interview and rates</a>.',
             },
           ],
         },
@@ -2538,7 +2538,7 @@ export const articles: Article[] = [
       metaDescription: 'Clickworker es fácil de entrar pero paga poco. Prolific, DataAnnotation y micro1 pagan bastante mejor por tu tiempo. Qué piden, cuánto pagan y cuál encaja con tu perfil.',
       keywords: 'alternativas a clickworker, plataformas que pagan mejor que clickworker, prolific opiniones, dataannotation opiniones, micro1 opiniones, ganar dinero online 2026, microtareas que pagan bien, entrenar ia por dinero',
       excerpt: 'Clickworker es la puerta de entrada del sector de las microtareas, pero es de las que menos paga. Prolific, DataAnnotation y micro1 son tres alternativas reales que pagan bastante mejor, cada una con su propio filtro de entrada.',
-      relatedArticleSlugs: ['clickworker-opiniones-vale-la-pena', 'prolific-opiniones-y-trucos', 'mejores-plataformas-entrenar-ia', 'dataannotation-como-aprobar-la-prueba'],
+      relatedArticleSlugs: ['clickworker-opiniones-vale-la-pena', 'prolific-opiniones-y-trucos', 'mejores-plataformas-entrenar-ia', 'dataannotation-como-aprobar-la-prueba', 'micro1-entrevista-con-zara-y-tarifas', 'usertesting-como-aprobar-el-examen'],
       relatedAppSlugs: ['clickworker', 'prolific', 'micro1'],
       sections: [
         {
@@ -2602,7 +2602,7 @@ export const articles: Article[] = [
       metaDescription: 'Clickworker is easy to get into but pays little. Prolific, DataAnnotation, and micro1 pay noticeably better for your time. What each one asks for, how much it pays, and which one fits your profile.',
       keywords: 'clickworker alternatives, platforms that pay better than clickworker, prolific review, dataannotation review, micro1 review, make money online 2026, microtasks that pay well, get paid to train ai',
       excerpt: 'Clickworker is the entry point into microtasking, but it is one of the lowest-paying options out there. Prolific, DataAnnotation, and micro1 are three real alternatives that pay noticeably better, each with its own entry barrier.',
-      relatedArticleSlugs: ['clickworker-opiniones-vale-la-pena', 'prolific-opiniones-y-trucos', 'mejores-plataformas-entrenar-ia', 'dataannotation-como-aprobar-la-prueba'],
+      relatedArticleSlugs: ['clickworker-opiniones-vale-la-pena', 'prolific-opiniones-y-trucos', 'mejores-plataformas-entrenar-ia', 'dataannotation-como-aprobar-la-prueba', 'micro1-entrevista-con-zara-y-tarifas', 'usertesting-como-aprobar-el-examen'],
       relatedAppSlugs: ['clickworker', 'prolific', 'micro1'],
       sections: [
         {
@@ -3540,7 +3540,7 @@ export const articles: Article[] = [
       metaDescription: 'Analizamos Swagbucks a fondo: encuestas, juegos que pagan, cashback en compras y viajes, retos diarios y hasta una app de trivia. Te contamos cuánto se gana realmente al mes y cómo cobrar.',
       keywords: 'swagbucks opiniones, swagbucks paga de verdad, cuánto se gana con swagbucks, cómo cobrar en swagbucks, swagbucks encuestas, swagbucks cashback, trucos swagbucks, puntos SB swagbucks',
       excerpt: 'Te enseño Swagbucks entera: encuestas, juegos, cashback en compras y viajes, retos diarios y hasta una app de trivia. Y al final, cuánto se puede ganar realmente al mes.',
-      relatedArticleSlugs: ['top-5-plataformas-de-encuestas', 'pawns-app-opiniones-y-cuanto-se-gana', 'attapoll-como-funciona-y-cuanto-paga'],
+      relatedArticleSlugs: ['top-5-plataformas-de-encuestas', 'pawns-app-opiniones-y-cuanto-se-gana', 'attapoll-como-funciona-y-cuanto-paga', 'como-recibir-mas-encuestas-pagadas'],
       relatedAppSlugs: ['swagbucks'],
       sections: [
         {
@@ -3630,7 +3630,7 @@ export const articles: Article[] = [
       metaDescription: 'A deep dive into Swagbucks: surveys, paid games, cashback on shopping and travel, daily streaks, and even a trivia app. Real numbers on monthly earnings and how to cash out.',
       keywords: 'swagbucks review, does swagbucks really pay, how much can you earn with swagbucks, how to cash out swagbucks, swagbucks surveys, swagbucks cashback, swagbucks tips and tricks, swagbucks SB points',
       excerpt: 'A full walkthrough of Swagbucks: surveys, games, cashback on shopping and travel, daily challenges, and even a trivia app. Plus, how much you can realistically earn per month.',
-      relatedArticleSlugs: ['top-5-plataformas-de-encuestas', 'pawns-app-opiniones-y-cuanto-se-gana', 'attapoll-como-funciona-y-cuanto-paga'],
+      relatedArticleSlugs: ['top-5-plataformas-de-encuestas', 'pawns-app-opiniones-y-cuanto-se-gana', 'attapoll-como-funciona-y-cuanto-paga', 'como-recibir-mas-encuestas-pagadas'],
       relatedAppSlugs: ['swagbucks'],
       sections: [
         {
@@ -3728,7 +3728,7 @@ export const articles: Article[] = [
       metaDescription: 'Los 5 trucos para maximizar tus ingresos en Honeygain: IPs distintas, Content Delivery, Lucky Pot, cobro en cripto y referidos. Con cifras reales de cuánto se gana al mes.',
       keywords: 'honeygain trucos, honeygain cuánto se gana, honeygain cómo cobrar más rápido, honeygain ips distintas, honeygain content delivery, honeygain lucky pot, honeygain referidos, honeygain opiniones 2026',
       excerpt: 'Los 5 trucos que la mayoría no conoce para maximizar lo que ganas con Honeygain, empezando por el error número uno que casi todo el mundo comete, con cifras reales de cuánto se puede ganar al mes.',
-      relatedArticleSlugs: ['honeygain-tutorial-cuanto-se-gana', 'repocket-opiniones-y-referidos', 'pawns-app-opiniones-y-cuanto-se-gana'],
+      relatedArticleSlugs: ['honeygain-tutorial-cuanto-se-gana', 'repocket-opiniones-y-referidos'],
       relatedAppSlugs: ['honeygain'],
       sections: [
         {
@@ -3780,7 +3780,7 @@ export const articles: Article[] = [
       metaDescription: 'The 5 tricks to maximize your Honeygain earnings: different IPs, Content Delivery, the Lucky Pot, crypto payouts, and referrals. With real numbers on monthly earnings.',
       keywords: 'honeygain tricks, honeygain how much you earn, honeygain how to cash out faster, honeygain different ips, honeygain content delivery, honeygain lucky pot, honeygain referrals, honeygain review 2026',
       excerpt: 'The 5 tricks almost nobody knows to maximize what you earn with Honeygain, starting with the number one mistake most people make, plus real numbers on monthly earnings.',
-      relatedArticleSlugs: ['honeygain-tutorial-cuanto-se-gana', 'repocket-opiniones-y-referidos', 'pawns-app-opiniones-y-cuanto-se-gana'],
+      relatedArticleSlugs: ['honeygain-tutorial-cuanto-se-gana', 'repocket-opiniones-y-referidos'],
       relatedAppSlugs: ['honeygain'],
       sections: [
         {
@@ -3840,7 +3840,7 @@ export const articles: Article[] = [
       metaDescription: 'Siete cambios concretos para dejar de recibir pocas encuestas: desde un ajuste del navegador hasta cómo rellenar tu perfil para que te lleguen los estudios mejor pagados.',
       keywords: 'por qué no me llegan encuestas, cómo conseguir más encuestas pagadas, por qué me descalifican de las encuestas, trucos encuestas pagadas, aumentar encuestas paneles online, encuestas remuneradas trucos',
       excerpt: 'Siete cambios concretos, desde un ajuste del navegador hasta cómo rellenar tu perfil, para dejar de quedarte sin encuestas y empezar a recibir las mejor pagadas.',
-      relatedArticleSlugs: ['top-5-plataformas-de-encuestas', 'que-hacen-con-tus-datos-encuestas', 'por-que-bloquean-tu-cuenta-al-retirar'],
+      relatedArticleSlugs: ['top-5-plataformas-de-encuestas', 'que-hacen-con-tus-datos-encuestas', 'por-que-bloquean-tu-cuenta-al-retirar', 'swagbucks-opiniones-y-cuanto-se-gana'],
       relatedAppSlugs: [],
       sections: [
         {
@@ -3918,7 +3918,7 @@ export const articles: Article[] = [
       metaDescription: 'Seven concrete changes to stop getting so few surveys: from a browser setting to how you fill out your profile so the best-paid studies actually reach you.',
       keywords: 'why am I not getting surveys, how to get more paid surveys, why do surveys screen me out, paid survey tips, increase survey invitations, online survey panel tricks',
       excerpt: "Seven concrete changes, from a browser setting to how you fill out your profile, to stop missing out on surveys and start getting the best-paid ones.",
-      relatedArticleSlugs: ['top-5-plataformas-de-encuestas', 'que-hacen-con-tus-datos-encuestas', 'por-que-bloquean-tu-cuenta-al-retirar'],
+      relatedArticleSlugs: ['top-5-plataformas-de-encuestas', 'que-hacen-con-tus-datos-encuestas', 'por-que-bloquean-tu-cuenta-al-retirar', 'swagbucks-opiniones-y-cuanto-se-gana'],
       relatedAppSlugs: [],
       sections: [
         {
@@ -4004,7 +4004,7 @@ export const articles: Article[] = [
       metaDescription: 'Descubre StudentJob, el portal de empleo para estudiantes con filtros de fin de semana y sin experiencia. Te contamos qué ofertas reales hay dentro, incluidas clases particulares desde 12€/hora.',
       keywords: 'trabajo para estudiantes sin experiencia, trabajo fines de semana estudiantes, studentjob opiniones, ofertas de empleo estudiantes, trabajo por las tardes estudiantes, clases particulares precio hora, primer empleo sin experiencia',
       excerpt: 'Te enseño StudentJob por dentro: el filtro que cambia todo si solo puedes trabajar fines de semana o por las tardes, y las ofertas reales que me encontré al buscar, con tarifas incluidas.',
-      relatedArticleSlugs: ['universia-buscar-empleo-sin-experiencia', 'formas-ganar-dinero-en-tu-ciudad', 'top-5-plataformas-de-encuestas'],
+      relatedArticleSlugs: ['universia-buscar-empleo-sin-experiencia', 'formas-ganar-dinero-en-tu-ciudad', 'top-5-plataformas-de-encuestas', 'mejores-webs-trabajo-remoto'],
       relatedAppSlugs: [],
       sections: [
         {
@@ -4055,7 +4055,7 @@ export const articles: Article[] = [
       metaDescription: 'Discover StudentJob, the job portal for students with weekend and no-experience filters. Real listings we found inside, including tutoring gigs starting at €12/hour.',
       keywords: 'student jobs no experience, weekend jobs for students, studentjob review, part time jobs for students, afternoon jobs for students, private tutoring hourly rate, first job no experience',
       excerpt: 'A look inside StudentJob: the filter that changes everything if you can only work weekends or afternoons, plus the real listings we found while searching, rates included.',
-      relatedArticleSlugs: ['universia-buscar-empleo-sin-experiencia', 'formas-ganar-dinero-en-tu-ciudad', 'top-5-plataformas-de-encuestas'],
+      relatedArticleSlugs: ['universia-buscar-empleo-sin-experiencia', 'formas-ganar-dinero-en-tu-ciudad', 'top-5-plataformas-de-encuestas', 'mejores-webs-trabajo-remoto'],
       relatedAppSlugs: [],
       sections: [
         {
@@ -4114,7 +4114,7 @@ export const articles: Article[] = [
       metaDescription: 'Seis negocios con inteligencia artificial que sí generan ingresos reales: anuncios en vídeo, alquilar tu voz, automatización con n8n, asistentes con RAG, micro-SaaS y agentes de voz. Con tarifas y datos de 2026.',
       keywords: 'negocios con inteligencia artificial, cómo ganar dinero con ia, ia rentable 2026, automatización de procesos con ia, micro saas con ia, agente de voz ia negocio, ganar dinero con n8n, monetizar inteligencia artificial',
       excerpt: 'Seis negocios reales con inteligencia artificial, con las tarifas que se están cobrando ahora mismo por cada uno, desde el que puedes montar esta misma tarde hasta el que tiene el mejor modelo de ingresos recurrentes.',
-      relatedArticleSlugs: ['creatify-crear-anuncios-con-ia', 'ganar-dinero-con-elevenlabs', 'certificaciones-ia-gratis-cuales-sirven'],
+      relatedArticleSlugs: ['creatify-crear-anuncios-con-ia', 'ganar-dinero-con-elevenlabs', 'certificaciones-ia-gratis-cuales-sirven', 'mejores-plataformas-entrenar-ia'],
       relatedAppSlugs: ['creatify', 'elevenlabs'],
       sections: [
         {
@@ -4171,7 +4171,7 @@ export const articles: Article[] = [
       metaDescription: 'Six AI businesses that generate real income: video ads, voice licensing, process automation, RAG assistants, micro-SaaS, and voice agents. With real 2026 rates and numbers.',
       keywords: 'ai business ideas, how to make money with ai, profitable ai business 2026, ai process automation, micro saas with ai, ai voice agent business, make money with n8n, monetize artificial intelligence',
       excerpt: 'Six real AI businesses, with the rates people are actually charging right now for each one, from the one you can set up this afternoon to the one with the best recurring revenue model.',
-      relatedArticleSlugs: ['creatify-crear-anuncios-con-ia', 'ganar-dinero-con-elevenlabs', 'certificaciones-ia-gratis-cuales-sirven'],
+      relatedArticleSlugs: ['creatify-crear-anuncios-con-ia', 'ganar-dinero-con-elevenlabs', 'certificaciones-ia-gratis-cuales-sirven', 'mejores-plataformas-entrenar-ia'],
       relatedAppSlugs: ['creatify', 'elevenlabs'],
       sections: [
         {
@@ -4219,6 +4219,164 @@ export const articles: Article[] = [
           id: 'which-one-to-choose',
           heading: 'Which one to choose based on your situation',
           content: 'All six businesses share something in common: in every one of them, the client knows they need the solution, but cannot build it themselves even if they wanted to, even knowing the underlying tool exists. That is exactly where the margin is.\n\nIf you want to start today with almost no technical barrier, video ads and voice licensing are the entry point. If you have a bit more time and want to build something with a real barrier to entry, process automation and RAG assistants are what is being monetized the most right now. And if you are after the strongest long-term revenue model, micro-SaaS and voice agents are the ones that leave you with genuine recurring income.\n\nYou have the full breakdown of Creatify and ElevenLabs, with real rates and screenshots, in the guides on <a href="/en/blog/creatify-crear-anuncios-con-ia" class="text-emerald-600 dark:text-emerald-400 font-semibold hover:underline">Creatify: creating ads with AI</a> and <a href="/en/blog/ganar-dinero-con-elevenlabs" class="text-emerald-600 dark:text-emerald-400 font-semibold hover:underline">making money with ElevenLabs</a>. And you have the rest of the tools and platforms we verify in our <a href="/en" class="text-emerald-600 dark:text-emerald-400 font-semibold hover:underline">complete directory</a>.',
+        },
+      ],
+    },
+  },
+  {
+    slug: 'micro1-entrevista-con-zara-y-tarifas',
+    category: 'guias',
+    publishedAt: '2026-09-13',
+    updatedAt: '2026-09-13',
+    readingTimeMinutes: 9,
+    youtubeId: 'M78NbrbtD2g',
+    es: {
+      title: 'Cómo ganar hasta $100/h en Micro1: Entrevista con Zara y Tarifas (Review)',
+      metaTitle: 'micro1 opiniones: cómo preparar la entrevista y poner tu tarifa',
+      metaDescription: 'Cómo funciona micro1 por dentro: el proceso completo, cómo preparar la entrevista con Zara, qué tarifa poner sin quedarte corto y cuánto se gana de verdad al mes, con cifras reales.',
+      keywords: 'micro1 opiniones, entrevista con zara micro1, micro1 cuánto se gana, micro1 tarifa por hora, cómo entrar en micro1, micro1 es de fiar, ganar dinero con tu especialidad, trabajo remoto para expertos',
+      excerpt: 'El proceso completo de micro1: cómo preparar la entrevista con Zara, cómo poner tu tarifa sin quedarte corto y cuánto se gana de verdad al mes, con cifras reales.',
+      relatedArticleSlugs: ['mejores-plataformas-entrenar-ia', 'alternativas-clickworker-que-pagan-mejor', 'prolific-opiniones-y-trucos', 'dataannotation-como-aprobar-la-prueba'],
+      relatedAppSlugs: ['micro1'],
+      sections: [
+        {
+          id: 'la-tarifa-la-pones-tu',
+          heading: 'La tarifa te la pones tú: el detalle que cambia las reglas',
+          content: 'En micro1 hay un detalle que cambia las reglas del juego y que casi nadie cuenta: la tarifa por hora a la que vas a trabajar te la pones tú mismo. Eres tú quien decide cuánto vales.\n\nAdemás, tienes que hacer una entrevista al registrarte, y tu puntuación en ella determina la tarifa que puedes pedir y a qué proyectos tienes acceso. No es exactamente un examen de aprobado o suspenso.\n\nPara que te hagas una idea de lo que está en juego: la tarifa media que se anuncia en la plataforma ronda los 70 dólares la hora, y el rango habitual va de 40 a 100 dólares. En esta guía te explico el proceso entero, cómo preparar la entrevista, y sobre todo cómo poner tu tarifa sin quedarte corto, que es donde la mayoría pierde dinero sin enterarse.',
+        },
+        {
+          id: 'que-es-micro1-y-para-quien-es',
+          heading: 'Qué es micro1 y para quién es',
+          content: 'micro1 trabaja con laboratorios de inteligencia artificial punteros. Lo que hacen es buscar expertos humanos de verdad y convertir ese conocimiento en datos de entrenamiento de altísima calidad para los modelos.\n\nEl error que comete mucha gente es no presentarse ni intentarlo porque no son programadores. Sí, contratan ingenieros de software, de backend, DevOps, de IA o de arquitectura en la nube. Pero también contratan médicos y sanitarios, abogados, expertos en finanzas, economistas, lingüistas, gente de cinematografía y doctores en cualquier rama científica.\n\n¿Por qué? Porque para entrenar a un modelo en razonamiento médico o legal no solo hace falta un programador, también hace falta alguien que sepa de medicina o de derecho. Así que si tienes una carrera, una especialidad o experiencia en cualquier campo serio, eres un candidato perfectamente cualificado.',
+        },
+        {
+          id: 'el-proceso-paso-a-paso',
+          heading: 'El proceso paso a paso',
+          content: 'El recorrido completo, para que sepas exactamente lo que te espera.\n\nPrimero, creas tu cuenta para poder aplicar a oportunidades y tienes que verificar tu identidad con un documento oficial.\n\nUna vez verificado, haces la entrevista con <strong>Zara</strong>, su entrevistadora con inteligencia artificial. Para roles técnicos puede haber además una prueba de código aparte. Si pasas todo, recibes una certificación oficial de micro1 y entras en su bolsa de talento. Ya dentro, pones tu tarifa y empiezan a emparejarte con proyectos, aunque también puedes aplicar tú directamente a los que se publican.\n\nUn detalle práctico importante: la entrevista es asíncrona y grabada, no es una videollamada en directo con nadie. Así que la haces cuando quieras y a tu ritmo. Necesitas cámara y micrófono, y te van a pedir compartir la pantalla completa, así que prepárate el entorno antes de empezar.',
+        },
+        {
+          id: 'como-preparar-la-entrevista-con-zara',
+          heading: 'Cómo preparar la entrevista con Zara',
+          content: 'Y ahora la parte más importante de esta guía, porque de esto depende tu tarifa: cómo preparar la entrevista.\n\nZara adapta las preguntas a tu currículum y a tu especialidad. No es un cuestionario cerrado igual para todos: si mencionas un proyecto en una respuesta, te va a preguntar por ese proyecto en la siguiente.\n\nY aquí va el dato que te ahorra horas de preparación mal enfocada: Zara no busca comprobar si eres brillante, busca comprobar si lo que pone en tu currículum es cierto y específico. Es decir, va a sondear tu currículum pidiendo detalles concretos.\n\n¿Qué significa eso? Que la preparación no es estudiar teoría. La preparación es conocer tu propio currículum al dedillo. Si pones que trabajaste en un proyecto, tienes que poder explicar qué hiciste exactamente tú, qué decisiones tomaste, qué problema resolviste y cómo. Si pones una tecnología, tienes que poder hablar de ella con detalle real. Todo lo que esté en tu currículum y no sepas defender juega en tu contra.',
+          subsections: [
+            {
+              heading: 'Piensa en voz alta, no des respuestas secas',
+              content: 'Cuando Zara te pregunta algo, también evalúa cómo comunicas tu razonamiento, no solo si aciertas. Explica cómo llegas a esa respuesta, qué alternativas valoraste y por qué elegiste una. Ese proceso es literalmente parte de lo que puntúa.',
+            },
+            {
+              heading: 'Haz la entrevista de práctica antes de la de verdad',
+              content: 'Zara ofrece entrevistas de práctica personalizadas antes de la real. Puedes ensayar el formato, ver qué tipo de preguntas te hace y acostumbrarte a hablarle a una máquina, que al principio es raro. Hazlo: no tiene coste y te quita el nerviosismo del primer contacto, que es exactamente lo que hunde a mucha gente.',
+            },
+            {
+              heading: 'Cuida el entorno técnico',
+              content: 'Un micrófono decente, una habitación en silencio, buena luz y cero interrupciones. Si no se te entiende bien, no importa lo que sepas.',
+            },
+          ],
+        },
+        {
+          id: 'como-poner-tu-tarifa',
+          heading: 'Cómo poner tu tarifa sin quedarte corto',
+          content: 'Y ahora el momento en el que más gente pierde dinero sin enterarse: cuando toca decir cuánto cobras.\n\nEstos son los números reales para que tengas referencia y no te inventes una cifra a ciegas. En la plataforma, la tarifa media anunciada ronda los 70 dólares la hora, y el rango típico va de 40 a 105.',
+          subsections: [
+            {
+              heading: 'Tarifas orientativas por perfil',
+              content: 'Hablando de perfiles tecnológicos, que es lo que mejor conozco: un desarrollador full-stack de nivel medio se mueve en torno a los 50-65 dólares la hora. Un backend senior, entre 65 y 100. Los roles de ingeniería especializada pueden llegar a los 150. Y en el otro extremo, el trabajo de anotación más básico está alrededor de los 20, con algunas tareas de captura de datos aún más abajo.',
+            },
+            {
+              heading: 'Las 3 reglas para no quedarte corto',
+              content: '<strong>Primera:</strong> no pongas una tarifa baja pensando que así te van a coger antes. Aquí no funciona así. Una tarifa muy por debajo de tu perfil no te hace más atractivo, te hace parecer menos experto, y además te deja anclado en proyectos peor pagados.\n\n<strong>Segunda:</strong> mira la tarifa de las ofertas concretas de tu especialidad antes de decidir la tuya, no la media general de la plataforma. Las medias mezclan anotación básica con ingeniería senior y no sirven de referencia.\n\n<strong>Tercera:</strong> ten en cuenta que tu tarifa inicial está condicionada por tu puntuación en la entrevista. Por eso insisto tanto en prepararla: no es solo entrar o no entrar, es entrar con precio alto o con precio bajo.\n\nLa buena noticia es que la calidad consistente en tus primeros proyectos te permite subir la tarifa después y te da acceso prioritario a los proyectos mejor pagados. El primer proyecto no es solo dinero: es tu carta de presentación para todo lo que venga.',
+            },
+          ],
+        },
+        {
+          id: 'cuanto-se-gana-de-verdad',
+          heading: 'Cuánto se gana de verdad al mes',
+          content: 'Y la pregunta del millón: cuánto se gana de verdad, con honestidad y sin adornos, porque una tarifa por hora alta no significa nada si no tienes horas que facturar.\n\nLa realidad es esta: si no te asignan ningún proyecto activo, ese mes ganas cero. Alguien que empieza y consigue tareas sueltas, unos cientos de dólares. Y alguien con trabajo aprobado de forma estable a tiempo parcial se mueve en el rango de 1.000 a 4.000 dólares al mes antes de impuestos.\n\nFíjate en una palabra que aparece siempre en estas plataformas: <strong>horas aprobadas</strong>. No cobras por el tiempo que estás delante del ordenador, cobras por el trabajo enviado, revisado y aceptado. Así que tu tarifa real siempre es algo menor que la anunciada, porque hay que contar las instrucciones, las revisiones y lo que te rechacen.\n\nY la queja número uno de la plataforma, la más repetida de todas, es el tiempo en el banquillo. Estar certificado y dentro de la bolsa de talento no garantiza que tengas proyecto. Hay gente aceptada esperando a que salga uno que encaje con su perfil.\n\nPor eso mi consejo estratégico es el mismo que doy siempre: no dependas de una sola plataforma. Certifícate aquí, que no cuesta nada, pero ten otras cosas en marcha mientras esperas. Tienes el resto de plataformas de este tipo en la guía de <a href="/es/blog/mejores-plataformas-entrenar-ia" class="text-emerald-600 dark:text-emerald-400 font-semibold hover:underline">mejores plataformas para entrenar IA</a>.',
+        },
+        {
+          id: 'lo-que-no-me-gusta',
+          heading: 'Lo que no me gusta de micro1',
+          content: 'Y la parte crítica, lo que no me gusta de micro1.\n\nPrimero, ya lo he dicho pero lo repito porque es lo importante: el tiempo en el banquillo es real, sobre todo al empezar, aunque poco a poco vas cogiendo rodaje y recibiendo más ofertas.\n\nSegundo, hay reportes de diferencias de tarifa según la ubicación, con profesionales de Estados Unidos y Reino Unido cobrando más por el mismo trabajo. Es una realidad del sector que pasa en cualquier trabajo internacional, pero conviene saberlo.\n\nY tercero, son pocos, pero hay algunos países excluidos, así que comprueba que el tuyo no lo esté antes de invertir tiempo en el proceso.\n\nY algo que sí me parece excepcional, y que casi ninguna plataforma de este tipo hace: si te rechazan, puedes pedir feedback. Te explican por qué. En un sector donde lo normal es el silencio absoluto y no enterarte nunca de qué fallaste, eso es rarísimo y muy valioso. Aunque no entres a la primera, sales sabiendo qué mejorar, y eso te sirve para esta y para cualquier otra plataforma del sector.',
+        },
+        {
+          id: 'conclusion',
+          heading: 'Conclusión: ¿merece la pena?',
+          content: 'micro1 es una de las plataformas mejor pagadas de todo este sector, y el proceso de entrada es de los más limpios que hay, con feedback incluido si te rechazan. Pero no es un grifo abierto: hay que tener una especialidad real que aportar y aceptar que puede haber esperas entre proyectos. Con esas expectativas, es de lo mejor que existe ahora mismo.\n\nPuedes registrarte <a href="https://refer.micro1.ai/referral/jobs?referralCode=99988a51-0054-42c1-ab1c-e0e3e126bab5&amp;utm_source=referral&amp;utm_medium=share&amp;utm_campaign=job_referral" target="_blank" rel="noopener noreferrer sponsored" class="text-emerald-600 dark:text-emerald-400 font-semibold hover:underline">directamente desde aquí</a>, y tienes el resto de plataformas que verificamos en el <a href="/es" class="text-emerald-600 dark:text-emerald-400 font-semibold hover:underline">directorio completo</a>.',
+        },
+      ],
+    },
+    en: {
+      title: 'How to Earn Up to $100/h on Micro1: Zara Interview and Rates (Review)',
+      metaTitle: 'micro1 Review: How to Prep the Interview and Set Your Rate',
+      metaDescription: 'How micro1 actually works: the full process, how to prepare for the Zara interview, what rate to set without underselling yourself, and how much you really earn per month.',
+      keywords: 'micro1 review, zara interview micro1, micro1 how much you earn, micro1 hourly rate, how to get into micro1, is micro1 legit, get paid for your expertise, remote work for experts',
+      excerpt: 'The full micro1 process: how to prepare for the Zara interview, how to set your rate without underselling yourself, and how much you really earn per month, with real numbers.',
+      relatedArticleSlugs: ['mejores-plataformas-entrenar-ia', 'alternativas-clickworker-que-pagan-mejor', 'prolific-opiniones-y-trucos', 'dataannotation-como-aprobar-la-prueba'],
+      relatedAppSlugs: ['micro1'],
+      sections: [
+        {
+          id: 'you-set-your-own-rate',
+          heading: 'You set your own rate: the detail that changes the rules',
+          content: 'On micro1 there is one detail that changes the rules of the game and that almost nobody mentions: you set your own hourly rate. You decide how much you are worth.\n\nOn top of that, you have to do an interview when you sign up, and your score in it determines the rate you can ask for and which projects you can access. It is not exactly a pass-or-fail exam.\n\nTo give you an idea of what is at stake: the average rate advertised on the platform is around 70 dollars an hour, and the usual range runs from 40 to 100 dollars. In this guide I walk you through the entire process, how to prepare for the interview, and above all how to set your rate without underselling yourself, which is where most people lose money without even realizing it.',
+        },
+        {
+          id: 'what-is-micro1-and-who-its-for',
+          heading: 'What micro1 is and who it is for',
+          content: 'micro1 works with leading AI labs. What they do is find real human experts and turn that knowledge into extremely high-quality training data for the models.\n\nThe mistake a lot of people make is not even applying because they are not programmers. Yes, they hire software engineers, backend, DevOps, AI, and cloud architecture specialists. But they also hire doctors and healthcare professionals, lawyers, finance experts, economists, linguists, film industry people, and PhDs in any scientific field.\n\nWhy? Because to train a model on medical or legal reasoning, you do not just need a programmer, you also need someone who actually knows medicine or law. So if you have a degree, a specialty, or experience in any serious field, you are a perfectly qualified candidate.',
+        },
+        {
+          id: 'the-process-step-by-step',
+          heading: 'The process, step by step',
+          content: 'The full journey, so you know exactly what to expect.\n\nFirst, you create your account so you can apply to opportunities, and you need to verify your identity with an official document.\n\nOnce verified, you do the interview with <strong>Zara</strong>, their AI interviewer. For technical roles there may also be a separate coding test. If you pass everything, you get an official micro1 certification and enter their talent pool. Once inside, you set your rate and they start matching you with projects, though you can also apply directly to the ones that get posted.\n\nAn important practical detail: the interview is asynchronous and recorded, not a live video call with anyone. So you do it whenever you want, at your own pace. You need a camera and microphone, and they will ask you to share your full screen, so prepare your setup beforehand.',
+        },
+        {
+          id: 'how-to-prep-the-zara-interview',
+          heading: 'How to prepare for the Zara interview',
+          content: 'And now the most important part of this guide, because your rate depends on it: how to prepare for the interview.\n\nZara adapts its questions to your resume and your specialty. It is not a closed questionnaire that is the same for everyone: if you mention a project in one answer, it will ask you about that project in the next one.\n\nHere is the fact that saves you hours of poorly aimed prep: Zara is not trying to check whether you are brilliant, it is trying to check whether what is on your resume is true and specific. In other words, it probes your resume asking for concrete details.\n\nWhat does that mean? That preparation is not studying theory. Preparation is knowing your own resume inside out. If you say you worked on a project, you need to be able to explain exactly what you did, what decisions you made, what problem you solved, and how. If you list a technology, you need to be able to talk about it with real detail. Anything on your resume you cannot defend works against you.',
+          subsections: [
+            {
+              heading: 'Think out loud, do not give dry answers',
+              content: 'When Zara asks you something, it also evaluates how you communicate your reasoning, not just whether you get it right. Explain how you arrive at that answer, what alternatives you considered, and why you picked one. That process is literally part of what gets scored.',
+            },
+            {
+              heading: 'Do the practice interview before the real one',
+              content: 'Zara offers personalized practice interviews before the real one. You can rehearse the format, see what kind of questions it asks, and get used to talking to a machine, which feels odd at first. Do it: it costs nothing and it removes the first-contact nerves, which is exactly what trips a lot of people up.',
+            },
+            {
+              heading: 'Get your technical setup right',
+              content: 'A decent microphone, a quiet room, good lighting, and zero interruptions. If people cannot understand you clearly, it does not matter what you know.',
+            },
+          ],
+        },
+        {
+          id: 'how-to-set-your-rate',
+          heading: 'How to set your rate without underselling yourself',
+          content: 'And now the moment where most people lose money without realizing it: when it is time to say how much you charge.\n\nHere are the real numbers so you have a reference and do not pull a figure out of thin air. On the platform, the advertised average rate is around 70 dollars an hour, and the typical range runs from 40 to 105.',
+          subsections: [
+            {
+              heading: 'Rough rates by profile',
+              content: 'Talking about tech profiles, which is what I know best: a mid-level full-stack developer sits around 50-65 dollars an hour. A senior backend engineer, between 65 and 100. Specialized engineering roles can reach 150. And at the other end, basic annotation work sits around 20, with some data-capture tasks even lower.',
+            },
+            {
+              heading: 'The 3 rules so you do not undersell yourself',
+              content: '<strong>First:</strong> do not set a low rate thinking it will get you accepted faster. That is not how it works here. A rate well below your profile does not make you more attractive, it makes you look less expert, and it also anchors you into worse-paid projects.\n\n<strong>Second:</strong> check the rate on the specific listings in your specialty before deciding yours, not the platform\'s overall average. Averages mix basic annotation with senior engineering and are not a useful reference.\n\n<strong>Third:</strong> keep in mind that your starting rate is conditioned by your interview score. That is why I keep insisting on preparing for it: it is not just about getting in or not, it is about getting in at a high price or a low one.\n\nThe good news is that consistent quality on your first projects lets you raise your rate afterward and gives you priority access to the best-paid projects. Your first project is not just money: it is your calling card for everything that follows.',
+            },
+          ],
+        },
+        {
+          id: 'how-much-you-really-earn',
+          heading: 'How much you really earn per month',
+          content: 'And the million-dollar question: how much do you actually earn, honestly and with no sugarcoating, because a high hourly rate means nothing if you have no hours to bill.\n\nThe reality is this: if you are not assigned any active project, that month you earn zero. Someone starting out who lands the occasional task earns a few hundred dollars. And someone with steady, approved part-time work sits in the 1,000-4,000 dollar a month range before taxes.\n\nNotice a word that always shows up on these platforms: <strong>approved hours</strong>. You do not get paid for the time you spend sitting at your computer, you get paid for work submitted, reviewed, and accepted. So your real rate is always a bit lower than the advertised one, because you have to factor in instructions, revisions, and what gets rejected.\n\nAnd the number one complaint about the platform, the most repeated one of all, is bench time. Being certified and inside the talent pool does not guarantee you a project. There are accepted people waiting for one that fits their profile to come up.\n\nThat is why my strategic advice is the same as always: do not depend on a single platform. Get certified here, since it costs nothing, but keep other things running while you wait. You have the rest of the platforms of this kind in the guide on <a href="/en/blog/mejores-plataformas-entrenar-ia" class="text-emerald-600 dark:text-emerald-400 font-semibold hover:underline">best platforms to train AI</a>.',
+        },
+        {
+          id: 'what-i-dont-like',
+          heading: 'What I do not like about micro1',
+          content: 'And the critical part, what I do not like about micro1.\n\nFirst, I already said it but I am repeating it because it matters: bench time is real, especially when you are starting out, though you gradually pick up momentum and get more offers.\n\nSecond, there are reports of rate differences based on location, with professionals in the US and UK getting paid more for the same work. That is a reality of the industry that happens in any international job, but it is worth knowing.\n\nAnd third, there are only a few, but some countries are excluded, so check that yours is not one of them before investing time in the process.\n\nAnd something I do find exceptional, that almost no platform of this kind does: if you get rejected, you can ask for feedback. They explain why. In an industry where total silence is the norm and you never find out what went wrong, that is very rare and very valuable. Even if you do not get in on the first try, you walk away knowing what to improve, and that helps you here and on any other platform in the sector.',
+        },
+        {
+          id: 'conclusion',
+          heading: 'Conclusion: is it worth it?',
+          content: 'micro1 is one of the best-paid platforms in this entire sector, and the entry process is one of the cleanest out there, feedback included if you get rejected. But it is not an open tap: you need a real specialty to bring to the table, and you need to accept there can be gaps between projects. With those expectations in place, it is one of the best options out there right now.\n\nYou can sign up <a href="https://refer.micro1.ai/referral/jobs?referralCode=99988a51-0054-42c1-ab1c-e0e3e126bab5&amp;utm_source=referral&amp;utm_medium=share&amp;utm_campaign=job_referral" target="_blank" rel="noopener noreferrer sponsored" class="text-emerald-600 dark:text-emerald-400 font-semibold hover:underline">directly here</a>, and you have the rest of the platforms we verify in the <a href="/en" class="text-emerald-600 dark:text-emerald-400 font-semibold hover:underline">complete directory</a>.',
         },
       ],
     },
