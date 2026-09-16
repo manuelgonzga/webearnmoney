@@ -4381,6 +4381,138 @@ export const articles: Article[] = [
       ],
     },
   },
+  {
+    slug: 'encuestas-sitios-gpt-y-cashback-cual-elegir',
+    category: 'guias',
+    publishedAt: '2026-09-16',
+    updatedAt: '2026-09-16',
+    readingTimeMinutes: 8,
+    youtubeId: 'leagdUVAeWI',
+    es: {
+      title: 'La Verdad Sobre Ganar Dinero Por Internet: Encuestas, Sitios GPT y Cashback',
+      metaTitle: 'Encuestas, GPT y cashback: cuál te conviene según tu perfil',
+      metaDescription: 'Comparamos encuestas remuneradas, sitios GPT y cashback: qué te piden a cambio, ventajas y desventajas de cada uno, y con qué tipo de persona encaja cada modelo para ganar dinero online.',
+      keywords: 'encuestas vs cashback, qué son los sitios gpt, diferencia entre encuestas y gpt, mejores formas de ganar dinero online, cashback cómo funciona, get paid to sites, ganar dinero con encuestas o cashback',
+      excerpt: 'Encuestas, sitios GPT y cashback no son lo mismo ni sirven para la misma persona. Te explico qué te piden a cambio, sus pros y contras, y cuál encaja mejor con tu situación.',
+      relatedArticleSlugs: ['top-5-plataformas-de-encuestas', 'como-recibir-mas-encuestas-pagadas', 'swagbucks-opiniones-y-cuanto-se-gana', 'pawns-app-opiniones-y-cuanto-se-gana'],
+      relatedAppSlugs: [],
+      sections: [
+        {
+          id: 'la-pregunta-que-las-diferencia',
+          heading: 'La pregunta que diferencia a las tres',
+          content: 'Existen tres formas gratuitas y sencillas de sacarte un dinero extra por internet: las encuestas, los sitios GPT y el cashback. Mucha gente las mete a todas en el mismo saco, cuando en realidad funcionan de formas completamente distintas y no le sirven al mismo tipo de persona.\n\nAquí te explico qué es cada una, qué te pide a cambio, qué tiene de bueno y de malo, y sobre todo con qué tipo de persona encaja cada una. Porque elegir la que va contigo es lo que marca la diferencia entre sacarle partido de verdad o dejarlo a las dos semanas.\n\nAntes de entrar en cada una, quédate con esta pregunta: ¿qué le estás dando a cambio del dinero? En las encuestas das tu opinión. En los sitios GPT das tu tiempo y tu atención. Y en el cashback das el consumo que ya ibas a hacer de todas formas. Tres monedas de cambio distintas, y por eso cada una encaja con una situación diferente.',
+        },
+        {
+          id: 'las-encuestas-vendes-tu-opinion',
+          heading: 'Las encuestas: vendes tu opinión',
+          content: 'Empezamos por la más conocida: las encuestas. Las empresas te pagan por tu opinión sobre productos, marcas o campañas. Contestas preguntas y cobras.\n\nLo bueno es que es lo más simple y directo que existe. No hay que aprender nada, no hay que instalar nada raro y puedes empezar hoy mismo. Y hay plataformas donde la relación entre lo que pagan y el tiempo que te lleva no está nada mal para ser algo tan sencillo.\n\nLo malo es que la disponibilidad no depende de ti. Hay días en los que entras y no hay nada para tu perfil. Y luego está la frustración clásica de llevar diez minutos contestando y que te echen porque no encajabas con lo que buscaban.',
+          subsections: [
+            {
+              heading: 'Para quién es',
+              content: 'Para gente con ratos muertos y paciencia, que no espera que haya algo disponible todos los días, y a la que no le importa la rutina de contestar preguntas. Tienes el ranking completo en nuestro <a href="/es/blog/top-5-plataformas-de-encuestas" class="text-emerald-600 dark:text-emerald-400 font-semibold hover:underline">top 5 de mejores páginas de encuestas</a> y los trucos para que te lleguen más en <a href="/es/blog/como-recibir-mas-encuestas-pagadas" class="text-emerald-600 dark:text-emerald-400 font-semibold hover:underline">cómo recibir más encuestas pagadas</a>.',
+            },
+          ],
+        },
+        {
+          id: 'los-sitios-gpt-vendes-tu-tiempo-y-atencion',
+          heading: 'Los sitios GPT: vendes tu tiempo y tu atención',
+          content: 'En la segunda categoría están los <strong>sitios GPT</strong> ("get paid to", que te pagan por hacer cosas). Aquí también hay encuestas, pero además te pagan por descargar aplicaciones y probarlas, por ver vídeos, por jugar a juegos móviles y alcanzar niveles, o por registrarte en otras plataformas.\n\nLo bueno es que siempre hay algo que hacer: el problema de las encuestas de entrar y encontrarte la pantalla vacía aquí no existe. Y las ofertas de juegos pueden pagar cantidades bastante altas comparadas con una encuesta.\n\nLo malo es que no todas las ofertas compensan, ni de lejos. Puedes encontrarte una que promete una cantidad alta pero que te pide alcanzar un nivel que te llevaría semanas. Si te metes sin calcular bien la relación tiempo/ganancia, acabas con la sensación de haber tirado el tiempo.',
+          subsections: [
+            {
+              heading: 'Cómo sacarle partido',
+              content: 'La clave es ser selectivo, no activo. La diferencia entre ganar bien y frustrarte no está en dedicarle más horas, está en elegir mejor. Antes de empezar cualquier oferta, mira qué te piden exactamente y calcula si compensa: si te piden llegar al nivel cincuenta por un euro, pasa de largo.',
+            },
+            {
+              heading: 'Para quién es',
+              content: 'Para gente a la que le gusta variar y no soporta la monotonía de las encuestas. Y sobre todo para quien ya pasa tiempo jugando con el móvil: en ese caso es el mismo tiempo, pero cobrando. <a href="/es/blog/swagbucks-opiniones-y-cuanto-se-gana" class="text-emerald-600 dark:text-emerald-400 font-semibold hover:underline">Swagbucks</a> es el ejemplo más completo de este modelo.',
+            },
+          ],
+        },
+        {
+          id: 'el-cashback-vendes-tu-consumo',
+          heading: 'El cashback: vendes tu consumo',
+          content: 'Y la tercera forma es el <strong>cashback</strong>, que te devuelve un porcentaje del dinero de las compras que ibas a hacer igualmente. Vas a pedir cena, a comprar unas zapatillas o a reservar un vuelo, pasas por la plataforma antes de comprar, y te devuelven una parte.\n\nEste dinero sale de la comisión que la tienda le paga a la plataforma por haberte traído, y esa plataforma comparte una parte contigo.\n\nLo bueno es que no te cambia la rutina en nada. Compras lo mismo que ibas a comprar, solo que entrando por otro sitio. Y las cantidades dependen de tu gasto: un porcentaje de un pedido de comida te va a dar calderilla, pero un porcentaje de un vuelo o de una reserva de hotel de varios cientos de euros ya te dará algo bastante más aceptable.\n\nLo malo es que depende de lo que gastas. Si un mes no compras nada, no ganas nada. Y aquí va el aviso importante: no se te ocurra comprar cosas solo para conseguir el reembolso, porque eso es perder dinero, no ganarlo. Esto solo tiene sentido con compras que ibas a hacer de todas formas.',
+          subsections: [
+            {
+              heading: 'Cómo sacarle partido',
+              content: 'El problema real de esta categoría es acordarte de pasar por la plataforma antes de comprar. Lo típico es ir directo a la tienda y acordarte cuando ya es tarde. Por eso muchas de estas plataformas tienen extensión de navegador: la instalas una vez y te avisa sola cuando estás en una web con devolución disponible.',
+            },
+            {
+              heading: 'Para quién es',
+              content: 'Para gente que ya compra bastante por internet o que viaja, porque ahí es donde las cantidades se notan. Si casi no compras online, esta te va a dar poco. <a href="/es/blog/swagbucks-opiniones-y-cuanto-se-gana" class="text-emerald-600 dark:text-emerald-400 font-semibold hover:underline">Swagbucks</a> también tiene una sección de cashback bastante completa, incluida devolución en viajes.',
+            },
+          ],
+        },
+        {
+          id: 'cual-elegir',
+          heading: 'Entonces, ¿cuál elijo?',
+          content: 'Y ahora lo importante: con cuál te quedas. Y la respuesta depende de ti, no de cuál sea objetivamente mejor, porque las tres tienen su sitio.\n\nSi tienes ratos muertos y te da igual la rutina, las encuestas son lo más directo y donde antes vas a ver dinero por tu tiempo.\n\nSi te aburre contestar preguntas o ya pasas tiempo jugando con el móvil, los sitios GPT te van a encajar mucho mejor, porque hay variedad y siempre tienes algo disponible.\n\nY si compras bastante por internet o viajas a menudo, el cashback es el que más partido te va a sacar sin cambiarte la rutina.\n\nLa opción que de verdad recomiendo: no elijas, combínalas. Se complementan muy bien entre ellas. Las encuestas y los sitios GPT te dan ingresos cuando tienes tiempo, y el cashback suma cuando tienes gasto. Son momentos distintos de tu vida y no compiten entre sí. Y además, estar en varias plataformas es lo que evita que un mes flojo en una de ellas te deje a cero.\n\nY el recordatorio de siempre: ninguna de las tres te va a hacer rico ni te va a dar un sueldo, y quien te diga lo contrario te está engañando. Pero eligiendo bien la que encaja contigo, y combinándolas, es un dinero que se nota a final de mes sin que te cueste prácticamente nada.\n\nTienes plataformas de las tres categorías que probamos y verificamos, cada una con su análisis, en el <a href="/es" class="text-emerald-600 dark:text-emerald-400 font-semibold hover:underline">directorio completo</a>.',
+        },
+      ],
+    },
+    en: {
+      title: 'The Truth About Making Money Online: Surveys, GPT Sites, and Cashback',
+      metaTitle: 'Surveys vs GPT Sites vs Cashback: Which One Fits You',
+      metaDescription: 'A comparison of paid surveys, GPT (get-paid-to) sites, and cashback: what each one asks of you, their pros and cons, and which type of person each model actually fits.',
+      keywords: 'surveys vs cashback, what are gpt sites, difference between surveys and gpt sites, best ways to make money online, how cashback works, get paid to sites, surveys or cashback which is better',
+      excerpt: 'Surveys, GPT sites, and cashback are not the same thing, and they do not fit the same person. What each one asks in exchange, their pros and cons, and which fits your situation best.',
+      relatedArticleSlugs: ['top-5-plataformas-de-encuestas', 'como-recibir-mas-encuestas-pagadas', 'swagbucks-opiniones-y-cuanto-se-gana', 'pawns-app-opiniones-y-cuanto-se-gana'],
+      relatedAppSlugs: [],
+      sections: [
+        {
+          id: 'the-question-that-tells-them-apart',
+          heading: 'The question that tells the three apart',
+          content: 'There are three free, simple ways to make some extra money online: surveys, GPT sites, and cashback. A lot of people lump all three together, when in reality they work in completely different ways and do not fit the same type of person.\n\nHere I explain what each one is, what it asks of you in return, its pros and cons, and above all which type of person each one fits. Because picking the one that fits you is what decides whether you actually get something out of it or drop it after two weeks.\n\nBefore we get into each one, keep this question in mind: what are you giving in exchange for the money? With surveys, you give your opinion. With GPT sites, you give your time and attention. And with cashback, you give the spending you were already going to do. Three different currencies, which is why each one fits a different situation.',
+        },
+        {
+          id: 'surveys-you-sell-your-opinion',
+          heading: 'Surveys: you sell your opinion',
+          content: 'Let us start with the best known one: surveys. Companies pay you for your opinion on products, brands, or campaigns. You answer questions and get paid.\n\nThe upside is that it is the simplest, most direct option there is. There is nothing to learn, nothing odd to install, and you can start today. And on some platforms, the ratio between what they pay and the time it takes is pretty decent for something this simple.\n\nThe downside is that availability is out of your hands. Some days you log in and there is nothing for your profile. And then there is the classic frustration of spending ten minutes answering only to get screened out because you did not match what they were looking for.',
+          subsections: [
+            {
+              heading: 'Who it is for',
+              content: 'For people with spare moments and patience, who do not expect something to be available every single day, and who do not mind the routine of answering questions. You have the full ranking in our <a href="/en/blog/top-5-plataformas-de-encuestas" class="text-emerald-600 dark:text-emerald-400 font-semibold hover:underline">top 5 best paid survey sites</a> and the tricks to get more of them in <a href="/en/blog/como-recibir-mas-encuestas-pagadas" class="text-emerald-600 dark:text-emerald-400 font-semibold hover:underline">how to get more paid surveys</a>.',
+            },
+          ],
+        },
+        {
+          id: 'gpt-sites-you-sell-your-time-and-attention',
+          heading: 'GPT sites: you sell your time and attention',
+          content: 'In the second category are <strong>GPT sites</strong> ("get paid to" sites). There are surveys here too, but they also pay you for downloading and trying out apps, watching videos, playing mobile games and reaching levels, or signing up for other platforms.\n\nThe upside is that there is always something to do. The classic survey problem of logging in to an empty screen does not exist here. And game offers can pay noticeably more than a survey.\n\nThe downside is that not every offer is worth it, not by a long shot. You might find one promising a high payout that requires reaching a level that would take you weeks. If you jump in without weighing the time-to-payout ratio, you end up feeling like you wasted your time.',
+          subsections: [
+            {
+              heading: 'How to make the most of it',
+              content: 'The key is being selective, not active. The difference between earning well and getting frustrated is not putting in more hours, it is choosing better. Before starting any offer, check exactly what it asks for and calculate whether it is worth it: if it asks you to reach level fifty for one euro, skip it.',
+            },
+            {
+              heading: 'Who it is for',
+              content: 'For people who like variety and cannot stand the monotony of surveys. And especially for anyone who already spends time gaming on their phone: in that case, it is the same time, just now it pays. <a href="/en/blog/swagbucks-opiniones-y-cuanto-se-gana" class="text-emerald-600 dark:text-emerald-400 font-semibold hover:underline">Swagbucks</a> is the most complete example of this model.',
+            },
+          ],
+        },
+        {
+          id: 'cashback-you-sell-your-spending',
+          heading: 'Cashback: you sell your spending',
+          content: 'And the third way is <strong>cashback</strong>, which gives you back a percentage of money from purchases you were going to make anyway. You are about to order dinner, buy some sneakers, or book a flight — you go through the platform before buying, and it pays you back a share.\n\nThat money comes from the commission the store pays the platform for bringing you in, and the platform shares part of it with you.\n\nThe upside is that it does not change your routine at all. You buy the same things you were going to buy, just going in through a different door. And the amounts depend on your spending: a percentage of a food order gets you pocket change, but a percentage of a flight or a hotel booking worth several hundred euros gets you something noticeably more worthwhile.\n\nThe downside is that it depends entirely on what you spend. If you do not buy anything one month, you earn nothing. And here is the important warning: never buy things just to get the cashback, because that is losing money, not making it. This only makes sense with purchases you were going to make anyway.',
+          subsections: [
+            {
+              heading: 'How to make the most of it',
+              content: 'The real challenge with this category is remembering to go through the platform before you buy. The typical mistake is going straight to the store and remembering too late. That is why many of these platforms have a browser extension: install it once and it notifies you automatically whenever you land on a site with cashback available.',
+            },
+            {
+              heading: 'Who it is for',
+              content: 'For people who already shop online a fair amount or who travel, because that is where the amounts actually show up. If you barely shop online, this one will not give you much. <a href="/en/blog/swagbucks-opiniones-y-cuanto-se-gana" class="text-emerald-600 dark:text-emerald-400 font-semibold hover:underline">Swagbucks</a> also has a fairly complete cashback section, including travel cashback.',
+            },
+          ],
+        },
+        {
+          id: 'so-which-one-should-i-pick',
+          heading: 'So, which one should I pick?',
+          content: 'And now for the important part: which one you go with. And the answer depends on you, not on which one is objectively best, because all three have their place.\n\nIf you have spare moments and do not mind routine, surveys are the most direct option and where you will see money for your time the fastest.\n\nIf answering questions bores you, or you already spend time gaming on your phone, GPT sites will fit you much better, because there is variety and you always have something available.\n\nAnd if you shop online a lot or travel often, cashback is the one that will get you the most without changing your routine at all.\n\nThe option I genuinely recommend: do not pick just one, combine them. They complement each other really well. Surveys and GPT sites earn you money when you have time, and cashback adds up when you have spending. They cover different moments of your life and do not compete with each other. And being on several platforms is also what stops one slow month on one of them from leaving you at zero.\n\nAnd the usual reminder: none of the three will make you rich or replace a salary, and anyone telling you otherwise is lying to you. But by choosing the one that fits you, and combining them, it is money that shows up by the end of the month without costing you practically any effort.\n\nYou have platforms from all three categories that we test and verify, each with its own review, in the <a href="/en" class="text-emerald-600 dark:text-emerald-400 font-semibold hover:underline">complete directory</a>.',
+        },
+      ],
+    },
+  },
 ];
 
 export function getArticleBySlug(slug: string): Article | undefined {
