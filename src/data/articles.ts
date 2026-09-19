@@ -4513,6 +4513,194 @@ export const articles: Article[] = [
       ],
     },
   },
+  {
+    slug: 'plataformas-ganar-dinero-sin-buscar-clientes',
+    category: 'guias',
+    publishedAt: '2026-09-19',
+    updatedAt: '2026-09-19',
+    readingTimeMinutes: 11,
+    youtubeId: 'L4CTLVRdqso',
+    es: {
+      title: '10 plataformas para ganar dinero sin buscar clientes (Tier List)',
+      metaTitle: 'Trabajar desde casa sin clientes: mejores plataformas y tarifas (2026)',
+      metaDescription: 'Tier list de 10 plataformas donde te dan trabajo sin buscar clientes ni hacer videollamadas, ordenadas por tarifa por hora, volumen de trabajo y fricción social.',
+      keywords: 'ganar dinero sin buscar clientes, trabajo desde casa sin clientes, plataformas para trabajar sin propuestas, tier list plataformas freelance, alternativas a upwork, trabajar entrenando ia, microtareas que pagan bien, trabajo remoto sin videollamadas',
+      excerpt: 'Diez plataformas donde te asignan trabajo en vez de tener que buscarlo, ordenadas de la D a la S por tarifa real por hora, cantidad de trabajo disponible y fricción social.',
+      relatedArticleSlugs: ['mejores-plataformas-entrenar-ia', 'prolific-opiniones-y-trucos', 'micro1-entrevista-con-zara-y-tarifas', 'dataannotation-como-aprobar-la-prueba'],
+      relatedAppSlugs: ['upwork', 'outlier', 'clickworker', 'usertesting', 'elevenlabs', 'prolific', 'dataannotation', 'alignerr', 'micro1'],
+      sections: [
+        {
+          id: 'sin-buscar-clientes',
+          heading: 'Plataformas donde te dan trabajo en vez de tener que buscarlo',
+          content: 'Hay plataformas en las que puedes sacarte un extra sin buscar clientes, sin escribir propuestas y sin hacer videollamadas para que te contraten. Te dan el trabajo, lo haces solo desde casa y cobras.\n\nEn esta guía repaso diez plataformas donde se gana de verdad, con tarifas de 20, 30 y hasta 70 dólares la hora, ordenadas en una tier list de la D a la S. Soy ingeniero informático y conozco este tipo de plataformas muy de cerca.',
+          subsections: [
+            {
+              heading: 'Los 3 criterios con los que está ordenada',
+              content: '<strong>1. Cuánto se paga de verdad por hora.</strong>\n\n<strong>2. Cuánto trabajo hay.</strong> Una tarifa alta en una plataforma donde nunca hay proyectos es como si valiera cero.\n\n<strong>3. Cuánta fricción social exige.</strong> Si hay que conseguir clientes, negociar precios o hacer llamadas, puntúa peor.',
+            },
+          ],
+        },
+        {
+          id: 'tier-d-upwork',
+          heading: 'Tier D — Upwork: el trabajo es conseguir el trabajo',
+          content: 'Upwork es una plataforma de servicios freelance y no es una mala plataforma: es enorme, es legítima y hay muchísima gente viviendo de ella. Pero el problema es estructural para lo que buscamos aquí: en Upwork el trabajo no es el trabajo, el trabajo es conseguir el trabajo.\n\nTienes que escribir propuestas constantemente, competir contra cientos de personas por cada proyecto, negociar precios y hacer videollamadas antes de que te contraten. Y cuando empiezas sin valoraciones, lo habitual es ganar entre 0 y 300 euros los primeros meses. No porque trabajes poco, sino porque te pasas el tiempo intentando que alguien te dé la oportunidad.\n\nSi lo que quieres es que te paguen por trabajar y no por venderte, esta no es tu plataforma.',
+        },
+        {
+          id: 'tier-c-outlier-y-gumroad',
+          heading: 'Tier C — Outlier y Gumroad',
+          content: 'Abrimos el tier C con dos plataformas muy distintas entre sí.',
+          subsections: [
+            {
+              heading: 'Outlier: la famosa que decepciona',
+              content: 'Sé que a más de uno le va a sorprender, porque es la plataforma más famosa de entrenamiento de inteligencia artificial y sale en todos los anuncios. Sus virtudes son reales: tiene el techo de tarifas más alto de esta lista, con proyectos para especialistas que pagan cifras muy altas, y es accesible desde casi cualquier país.\n\nPero se han movido a un sistema de asignación de proyectos sobre la marcha, y el resultado es que puedes tener tres semanas cargadas de trabajo y luego dos sin absolutamente nada, aunque tus valoraciones sean buenas. A eso súmale un soporte lento, con gente reportando esperas de días o semanas para resolver problemas de pago, y cierres de cuenta sin explicación clara.\n\nSe puede ganar dinero en Outlier, y bastante. Pero si buscas algo con lo que contar cada mes, te va a desesperar.',
+            },
+            {
+              heading: 'Gumroad: vendes algo que haces una sola vez',
+              content: 'Aquí no vendes tu tiempo: vendes algo que has hecho una sola vez. Subes productos digitales, plantillas, hojas de cálculo o recursos, y la plataforma gestiona el cobro y la entrega automática. El cliente compra, descarga y se acabó: no hay reuniones, no hay negociación y no hay soporte en tiempo real.\n\nCreadores con dos o tres productos bien optimizados facturan entre 100 y 500 euros al mes de forma pasiva. Y la diferencia no está en el diseño, está en ser específico: un producto genérico es invisible entre mil iguales; uno dirigido a un nicho muy concreto tiene mucha menos competencia y más disposición a pagar.\n\n¿Por qué tier C si el modelo es tan bueno? Por dos motivos. El primero es que Gumroad no tiene tráfico propio, así que tienes que traerlo tú desde redes o desde una web, y dar a conocer tu producto no es nada fácil. El segundo es que los primeros meses son lentos y una sola plantilla rara vez pasa de 50 euros al mes: esto funciona con catálogo, no con un producto suelto.',
+            },
+          ],
+        },
+        {
+          id: 'tier-b-clickworker-usertesting-y-elevenlabs',
+          heading: 'Tier B — Clickworker, UserTesting y ElevenLabs',
+          content: 'El tier B premia la constancia y la accesibilidad más que la tarifa.',
+          subsections: [
+            {
+              heading: 'Clickworker: la más accesible',
+              content: '<a href="https://www.clickworker.com/clickworker?customer=false&amp;utm_source=27688065&amp;utm_campaign=CW4CW&amp;utm_medium=email" target="_blank" rel="noopener noreferrer sponsored" class="text-emerald-600 dark:text-emerald-400 font-semibold hover:underline">Clickworker</a>, pese a ser la que menos paga de toda la lista, sube a tier B porque acierta en los criterios de constancia: la entrada es prácticamente segura, acepta casi cualquier país, no te somete a exámenes eliminatorios duros y siempre hay algo que hacer. No hay sequías de tres semanas mirando una pantalla vacía, que es justo el problema que hunde a otras plataformas de esta lista.\n\nEl trabajo son microtareas: categorización de datos, transcripciones cortas, revisión de textos. Todo en solitario, asíncrono y sin clientes. Y tiene una puerta secundaria que mucha gente no conoce: desde dentro puedes desbloquear el acceso a UHRS, una plataforma externa con miles de microtareas más, pasando una pequeña prueba.\n\nLa parte honesta es que las tarifas son las más modestas de la lista y por sí sola no te va a dar un ingreso relevante. Pero como colchón para los días en que las buenas no tengan proyecto, y para entender cómo funciona este mundo, cumple perfectamente. Tier B por constancia, no por tarifa. Tienes el análisis a fondo en la guía de <a href="/es/blog/clickworker-opiniones-vale-la-pena" class="text-emerald-600 dark:text-emerald-400 font-semibold hover:underline">Clickworker y cómo desbloquear UHRS</a>.',
+            },
+            {
+              heading: 'UserTesting: te pagan por decir en voz alta lo que piensas',
+              content: 'Te pagan por probar webs y aplicaciones grabando tu pantalla y tu voz mientras dices en alto lo que piensas. Las tarifas están bien: unos 10 dólares por unos 20 minutos, y entre 30 y 60 dólares en las sesiones largas moderadas. Por hora, es de lo mejor pagado de su categoría.\n\nY aunque tengas que hablar para sacarte un extra, la realidad es que no hablas con nadie: estás solo grabando, sin nadie escuchando en directo ni interrumpiéndote. Es un monólogo, no una conversación, y mucha gente descubre que se le da bien precisamente porque puede pensar sin tener a alguien delante esperando respuesta.\n\nSe queda en tier B por la disponibilidad. Hay prueba de acceso y la competencia por los tests es brutal: hay quien se presentó a 46 tests sin conseguir ninguno, y usuarios que sacan varios al día. La diferencia está en tener las notificaciones activadas y coger los tests lo más rápido posible. Tienes la guía completa en <a href="/es/blog/usertesting-como-aprobar-el-examen" class="text-emerald-600 dark:text-emerald-400 font-semibold hover:underline">UserTesting: cómo aprobar el examen</a>.',
+            },
+            {
+              heading: 'ElevenLabs: graba una vez y cobra indefinidamente',
+              content: '<a href="https://try.elevenlabs.io/pt2xla34uooy" target="_blank" rel="noopener noreferrer sponsored" class="text-emerald-600 dark:text-emerald-400 font-semibold hover:underline">ElevenLabs</a> es la única de la lista que funciona sin que hagas nada después del primer día. Subes un clon de tu voz a su mercado, y cada vez que alguien en el mundo genera un audio usándola, cobras una parte. La plataforma ya ha pagado más de 22 millones de dólares por esto, con más de 10.000 personas cobrando actualmente.\n\nEl modelo es único en toda la lista: grabas una vez y cobras indefinidamente. No hay clientes, ni entregas, ni plazos, ni nada que mantener. Y ahora mismo la mayoría de voces del catálogo son en inglés, así que un hispanohablante nativo con buena dicción entra en un segmento con bastante menos competencia.\n\n¿Por qué solo tier B con lo bien que suena? Porque es la menos previsible de todas: tus ingresos dependen de que la gente elija tu voz entre miles, y eso no está en tu mano. Puede funcionar muy bien o no generar casi nada. La forma correcta de verlo es como una lotería barata que merece la pena comprar: sube tu voz, olvídate, y si genera, genial. Pero no cuentes con ello para pagar nada. Más detalle en <a href="/es/blog/ganar-dinero-con-elevenlabs" class="text-emerald-600 dark:text-emerald-400 font-semibold hover:underline">ganar dinero con ElevenLabs</a>.',
+            },
+          ],
+        },
+        {
+          id: 'tier-a-prolific-dataannotation-y-alignerr',
+          heading: 'Tier A — Prolific, DataAnnotation y Alignerr',
+          content: 'Entramos en el tier A: fiabilidad, transparencia y tarifas altas, con algún pero en la entrada o en la continuidad.',
+          subsections: [
+            {
+              heading: 'Prolific: tarifa mínima por hora garantizada',
+              content: 'Prolific trata de responder estudios publicados por universidades e investigadores, y tiene una regla que no tiene ninguna otra plataforma de su categoría: obliga a los investigadores a garantizar un pago mínimo por hora. No se puede publicar un estudio de veinte minutos por treinta céntimos porque no se lo permiten, y por eso ves la tarifa por hora escrita en la propia tarjeta antes de entrar.\n\nAdemás, si te descalifican de un estudio cuando llevabas la mitad hecho, la mayoría de las veces te compensan igualmente por el tiempo invertido, algo que pocas plataformas de este estilo hacen.\n\nTier A por fiabilidad y transparencia. La pega es que a veces hay lista de espera según el país y los estudios buenos se llenan rápido, así que hay que estar atento a las notificaciones. Más en <a href="/es/blog/prolific-opiniones-y-trucos" class="text-emerald-600 dark:text-emerald-400 font-semibold hover:underline">Prolific: opiniones y trucos</a>.',
+            },
+            {
+              heading: 'DataAnnotation: tarifa alta y estable, entrada dura',
+              content: 'DataAnnotation tiene tarifas que arrancan alrededor de los 20 dólares la hora y suben notablemente en proyectos técnicos y de programación. El trabajo consiste en entrenar y evaluar modelos de inteligencia artificial: comparar respuestas, corregir textos, valorar cuál de dos resultados es mejor. Si te aceptan, te asignan trabajo y lo haces solo desde casa, y su cola de trabajo es bastante más estable que la de Outlier, con muchas menos sequías.\n\nEntonces, si paga bien y hay trabajo, ¿por qué no está en tier S? Por la puerta de entrada, que es la más dura de toda la lista: hay que hacer tareas de muestra, el proceso es una caja negra donde no te explican nada, y solo tienes un único intento. No hay segunda oportunidad. Si te presentas, tómatelo muy en serio y dedícale tiempo real: tienes la guía en <a href="/es/blog/dataannotation-como-aprobar-la-prueba" class="text-emerald-600 dark:text-emerald-400 font-semibold hover:underline">DataAnnotation: cómo aprobar la prueba</a>.',
+            },
+            {
+              heading: 'Alignerr: el tablón de proyectos más transparente',
+              content: 'Alignerr es una empresa consolidada de infraestructura de datos que trabaja por detrás de buena parte de esta industria. Funciona de la forma más transparente que he visto: en vez de una cola genérica de tareas que te van cayendo, tiene un tablón de proyectos donde ves la tarifa por hora escrita antes de postularte. Eliges el que te interesa y te apuntas. Se acabó aceptar trabajo sin saber qué te van a pagar.\n\nLas tarifas reportadas por la comunidad van de unos 15 a 60 dólares la hora según el proyecto. Y su barrera de entrada es bastante más amable que la de DataAnnotation, así que si quieres empezar en este sector sin jugártelo todo a una prueba de un solo intento, por aquí sería por donde yo entraría.\n\nLo que la deja en A y no en S es que, al trabajar por proyectos, cuando uno termina vuelves al tablón a postularte de nuevo, y puede haber esperas entre unos y otros. La transparencia y los pagos están bien, pero la continuidad no está garantizada.',
+            },
+          ],
+        },
+        {
+          id: 'tier-s-micro1',
+          heading: 'Tier S — micro1: la mejor pagada, sin hablar con nadie',
+          content: 'El tier S tiene un solo nombre: <a href="https://refer.micro1.ai/referral/jobs?referralCode=99988a51-0054-42c1-ab1c-e0e3e126bab5&amp;utm_source=referral&amp;utm_medium=share&amp;utm_campaign=job_referral" target="_blank" rel="noopener noreferrer sponsored" class="text-emerald-600 dark:text-emerald-400 font-semibold hover:underline">micro1</a>.\n\nTrabaja con laboratorios de inteligencia artificial punteros buscando expertos humanos, y no es solo para programadores: contratan médicos, abogados, economistas, lingüistas y doctores de cualquier rama científica, porque para entrenar un modelo de IA en razonamiento legal o médico necesitan a alguien que sepa de derecho o de medicina, no a un informático.\n\nLa tarifa media que se anuncia en la plataforma ronda los 70 dólares la hora, con un rango habitual de 40 a 105. Es, con diferencia, lo mejor pagado de toda la lista.\n\nY la entrevista de acceso la hace una inteligencia artificial y está grabada, no es en directo: la haces cuando quieras, a tu ritmo, sin nadie al otro lado esperando. En todo el proceso de entrada no hablas con un solo ser humano. Cero clientes, cero negociación, cero videollamadas y la tarifa más alta de la lista: tier S sin discusión. La pega es que también puede haber esperas entre proyectos. Tienes el proceso completo y cómo preparar la entrevista en <a href="/es/blog/micro1-entrevista-con-zara-y-tarifas" class="text-emerald-600 dark:text-emerald-400 font-semibold hover:underline">micro1: entrevista con Zara y tarifas</a>.',
+        },
+        {
+          id: 'tier-list-completa',
+          heading: 'La tier list completa y cómo combinarla',
+          content: 'Resumen de la lista: <strong>tier S, micro1</strong>. <strong>Tier A, Prolific, DataAnnotation y Alignerr</strong>. <strong>Tier B, Clickworker, UserTesting y ElevenLabs</strong>. <strong>Tier C, Outlier y Gumroad</strong>. Y <strong>tier D, Upwork</strong>.\n\nPresenta tu candidatura a micro1 si tienes una especialidad clara que aportar, porque es donde tu conocimiento vale más dinero, con diferencia. Preséntate también a DataAnnotation aunque no esté claro que entres, porque no pierdes más que un rato y las tarifas lo justifican. Y si tienes buena voz, súbela a ElevenLabs y olvídate, entendiendo que es una lotería barata y no un plan.\n\nY lo más importante: no dependas de una sola. En este sector la inconsistencia no es un fallo de una plataforma concreta, es la naturaleza de la industria. Cuando una entra en sequía, y va a entrar, las otras te sostienen el mes.\n\nLa idea que une toda la lista: estas plataformas te pagan por lo que haces, no por lo bien que te vendas. Es un mercado donde tu competencia son otros trabajadores y el trabajo que hacen, no lo bien que se venden. Si haces bien el trabajo, subes. Así de simple.\n\nTienes las plataformas de esta lista, con su análisis, en la comparativa de <a href="/es/blog/mejores-plataformas-entrenar-ia" class="text-emerald-600 dark:text-emerald-400 font-semibold hover:underline">mejores plataformas para entrenar IA</a> y en el <a href="/es" class="text-emerald-600 dark:text-emerald-400 font-semibold hover:underline">directorio completo</a>.',
+        },
+      ],
+    },
+    en: {
+      title: '10 Platforms to Make Money Without Finding Clients (Tier List)',
+      metaTitle: 'Work From Home Without Clients: Best Platforms and Rates (2026)',
+      metaDescription: 'A tier list of 10 platforms where work comes to you with no client hunting or video calls, ranked by hourly rate, work volume, and social friction.',
+      keywords: 'make money without finding clients, work from home no clients, platforms with no proposals, freelance platforms tier list, upwork alternatives, get paid to train ai, microtasks that pay well, remote work no video calls',
+      excerpt: 'Ten platforms that hand you work instead of making you chase it, ranked D to S by real hourly rate, how much work is actually available, and how much social friction they demand.',
+      relatedArticleSlugs: ['mejores-plataformas-entrenar-ia', 'prolific-opiniones-y-trucos', 'micro1-entrevista-con-zara-y-tarifas', 'dataannotation-como-aprobar-la-prueba'],
+      relatedAppSlugs: ['upwork', 'outlier', 'clickworker', 'usertesting', 'elevenlabs', 'prolific', 'dataannotation', 'alignerr', 'micro1'],
+      sections: [
+        {
+          id: 'no-client-hunting',
+          heading: 'Platforms that hand you work instead of making you chase it',
+          content: 'There are platforms where you can earn extra money without finding clients, writing proposals, or getting on video calls to get hired. They give you the work, you do it on your own from home, and you get paid.\n\nIn this guide I go through ten platforms where you genuinely earn, with rates of 20, 30, and up to 70 dollars an hour, ranked in a tier list from D to S. I am a software engineer and I know this type of platform very closely.',
+          subsections: [
+            {
+              heading: 'The 3 criteria the list is ranked by',
+              content: '<strong>1. How much you really get paid per hour.</strong>\n\n<strong>2. How much work there is.</strong> A high rate on a platform where projects never show up is worth zero.\n\n<strong>3. How much social friction it demands.</strong> If you have to land clients, negotiate prices, or take calls, it scores lower.',
+            },
+          ],
+        },
+        {
+          id: 'tier-d-upwork',
+          heading: 'Tier D — Upwork: the job is getting the job',
+          content: 'Upwork is a freelance services platform, and it is not a bad platform: it is huge, it is legitimate, and plenty of people make a living from it. But the problem is structural for what we are after here: on Upwork the work is not the work, the work is getting the work.\n\nYou have to write proposals constantly, compete against hundreds of people for every project, negotiate prices, and do video calls before anyone hires you. And when you start with no reviews, the usual result is earning between 0 and 300 euros in the first months. Not because you work little, but because you spend your time trying to get someone to give you a chance.\n\nIf what you want is to get paid for working, not for selling yourself, this is not your platform.',
+        },
+        {
+          id: 'tier-c-outlier-and-gumroad',
+          heading: 'Tier C — Outlier and Gumroad',
+          content: 'We open tier C with two platforms that could not be more different from each other.',
+          subsections: [
+            {
+              heading: 'Outlier: the famous one that disappoints',
+              content: 'I know this will surprise some people, because it is the most famous AI training platform and it shows up in every ad. Its strengths are real: it has the highest rate ceiling on this list, with projects for specialists paying very high figures, and it is accessible from almost any country.\n\nBut they have moved to a project assignment system on the fly, and the result is that you can have three weeks loaded with work and then two with absolutely nothing, even if your ratings are good. On top of that comes slow support, with people reporting waits of days or weeks to resolve payment problems, and account closures with no clear explanation.\n\nYou can make money on Outlier, and quite a lot. But if you are looking for something to count on every month, it will drive you up the wall.',
+            },
+            {
+              heading: 'Gumroad: you sell something you make once',
+              content: 'Here you are not selling your time: you are selling something you made once. You upload digital products, templates, spreadsheets, or resources, and the platform handles payment and automatic delivery. The customer buys, downloads, and that is it: no meetings, no negotiation, and no real-time support.\n\nCreators with two or three well-optimized products bill between 100 and 500 euros a month passively. And the difference is not in the design, it is in being specific: a generic product is invisible among a thousand identical ones; one aimed at a very specific niche has far less competition and more willingness to pay.\n\nWhy tier C if the model is so good? Two reasons. First, Gumroad has no traffic of its own, so you have to bring it yourself from social media or a website, and getting your product known is not easy at all. Second, the first months are slow and a single template rarely goes past 50 euros a month: this works with a catalog, not with a single product.',
+            },
+          ],
+        },
+        {
+          id: 'tier-b-clickworker-usertesting-and-elevenlabs',
+          heading: 'Tier B — Clickworker, UserTesting, and ElevenLabs',
+          content: 'Tier B rewards consistency and accessibility more than rate.',
+          subsections: [
+            {
+              heading: 'Clickworker: the most accessible',
+              content: '<a href="https://www.clickworker.com/clickworker?customer=false&amp;utm_source=27688065&amp;utm_campaign=CW4CW&amp;utm_medium=email" target="_blank" rel="noopener noreferrer sponsored" class="text-emerald-600 dark:text-emerald-400 font-semibold hover:underline">Clickworker</a>, despite paying the least of the whole list, rises to tier B because it nails the consistency criteria: getting in is practically guaranteed, it accepts almost any country, it does not put you through brutal elimination exams, and there is always something to do. There are no three-week droughts staring at an empty screen, which is exactly the problem that sinks other platforms on this list.\n\nThe work is microtasks: data categorization, short transcriptions, text review. All solo, asynchronous, and client-free. And it has a side door many people do not know about: from inside you can unlock access to UHRS, an external platform with thousands more microtasks, by passing a small test.\n\nThe honest part is that the rates are the most modest on the list and on its own it will not give you meaningful income. But as a cushion for the days when the better ones have no projects, and to understand how this world works, it does the job perfectly. Tier B for consistency, not rate. You have the deep dive in the guide on <a href="/en/blog/clickworker-opiniones-vale-la-pena" class="text-emerald-600 dark:text-emerald-400 font-semibold hover:underline">Clickworker and how to unlock UHRS</a>.',
+            },
+            {
+              heading: 'UserTesting: you get paid to say what you think out loud',
+              content: 'You get paid to test websites and apps while recording your screen and your voice as you say out loud what you are thinking. The rates are good: around 10 dollars for about 20 minutes, and between 30 and 60 dollars for longer moderated sessions. Per hour, it is among the best paid in its category.\n\nAnd even though you have to talk to earn something extra, the reality is you are not talking to anyone: you are recording alone, with nobody listening live or interrupting you. It is a monologue, not a conversation, and many people find they are good at it precisely because they can think without someone in front of them waiting for a reply.\n\nIt stays in tier B because of availability. There is an entry test and competition for tests is brutal: one person applied to 46 tests without landing any, while other users get several a day. The difference is having notifications on and grabbing tests as fast as you can. You have the full guide in <a href="/en/blog/usertesting-como-aprobar-el-examen" class="text-emerald-600 dark:text-emerald-400 font-semibold hover:underline">UserTesting: how to pass the exam</a>.',
+            },
+            {
+              heading: 'ElevenLabs: record once and get paid indefinitely',
+              content: '<a href="https://try.elevenlabs.io/pt2xla34uooy" target="_blank" rel="noopener noreferrer sponsored" class="text-emerald-600 dark:text-emerald-400 font-semibold hover:underline">ElevenLabs</a> is the only one on the list that works without you doing anything after day one. You upload a clone of your voice to its marketplace, and every time someone in the world generates audio using it, you earn a share. The platform has already paid out more than 22 million dollars for this, with more than 10,000 people earning right now.\n\nThe model is unique on the whole list: you record once and get paid indefinitely. No clients, no deliveries, no deadlines, nothing to maintain. And right now most voices in the catalog are in English, so a native Spanish speaker with good diction enters a segment with far less competition.\n\nWhy only tier B when it sounds so good? Because it is the least predictable of all: your income depends on people choosing your voice among thousands, and that is out of your hands. It can work very well or generate almost nothing. The right way to see it is as a cheap lottery ticket worth buying: upload your voice, forget about it, and if it earns, great. But do not count on it to pay for anything. More detail in <a href="/en/blog/ganar-dinero-con-elevenlabs" class="text-emerald-600 dark:text-emerald-400 font-semibold hover:underline">making money with ElevenLabs</a>.',
+            },
+          ],
+        },
+        {
+          id: 'tier-a-prolific-dataannotation-and-alignerr',
+          heading: 'Tier A — Prolific, DataAnnotation, and Alignerr',
+          content: 'We enter tier A: reliability, transparency, and high rates, with some catch on entry or continuity.',
+          subsections: [
+            {
+              heading: 'Prolific: a guaranteed minimum hourly rate',
+              content: 'Prolific is about answering studies published by universities and researchers, and it has a rule no other platform in its category has: it forces researchers to guarantee a minimum hourly pay. You cannot publish a twenty-minute study for thirty cents because they do not allow it, which is why you see the hourly rate written on the card itself before you enter.\n\nOn top of that, if you get screened out of a study when you were halfway through, most of the time they compensate you anyway for the time invested, something few platforms of this kind do.\n\nTier A for reliability and transparency. The catch is that there is sometimes a waiting list depending on your country, and good studies fill up fast, so you need to keep an eye on notifications. More in <a href="/en/blog/prolific-opiniones-y-trucos" class="text-emerald-600 dark:text-emerald-400 font-semibold hover:underline">Prolific: reviews and tricks</a>.',
+            },
+            {
+              heading: 'DataAnnotation: high, stable pay, tough entry',
+              content: 'DataAnnotation has rates starting around 20 dollars an hour and rising notably on technical and programming projects. The work is training and evaluating AI models: comparing responses, correcting texts, judging which of two outputs is better. If you get accepted, you are assigned work and do it alone from home, and its work queue is considerably steadier than Outlier\'s, with far fewer droughts.\n\nSo if it pays well and there is work, why is it not in tier S? Because of the front door, which is the toughest on the whole list: you have to do sample tasks, the process is a black box where they explain nothing, and you only get a single attempt. There is no second chance. If you apply, take it very seriously and give it real time: you have the guide in <a href="/en/blog/dataannotation-como-aprobar-la-prueba" class="text-emerald-600 dark:text-emerald-400 font-semibold hover:underline">DataAnnotation: how to pass the test</a>.',
+            },
+            {
+              heading: 'Alignerr: the most transparent project board',
+              content: 'Alignerr is an established data infrastructure company that works behind a good part of this industry. It works in the most transparent way I have seen: instead of a generic queue of tasks that drop on you, it has a project board where you see the hourly rate written before you apply. You pick the one you like and sign up. No more accepting work without knowing what you will be paid.\n\nCommunity-reported rates run from about 15 to 60 dollars an hour depending on the project. And its entry barrier is considerably friendlier than DataAnnotation\'s, so if you want to start in this sector without betting everything on a one-attempt test, this is where I would get in.\n\nWhat keeps it at A and not S is that, since it works by projects, when one ends you go back to the board to apply again, and there can be waits between them. The transparency and payments are good, but continuity is not guaranteed.',
+            },
+          ],
+        },
+        {
+          id: 'tier-s-micro1',
+          heading: 'Tier S — micro1: the best paid, without talking to anyone',
+          content: 'Tier S has a single name: <a href="https://refer.micro1.ai/referral/jobs?referralCode=99988a51-0054-42c1-ab1c-e0e3e126bab5&amp;utm_source=referral&amp;utm_medium=share&amp;utm_campaign=job_referral" target="_blank" rel="noopener noreferrer sponsored" class="text-emerald-600 dark:text-emerald-400 font-semibold hover:underline">micro1</a>.\n\nIt works with leading AI labs looking for human experts, and it is not just for programmers: they hire doctors, lawyers, economists, linguists, and PhDs in any scientific field, because to train an AI model on legal or medical reasoning they need someone who knows law or medicine, not a computer scientist.\n\nThe average rate advertised on the platform is around 70 dollars an hour, with a usual range of 40 to 105. It is, by a wide margin, the best paid on the whole list.\n\nAnd the entry interview is run by an AI and is recorded, not live: you do it whenever you want, at your own pace, with nobody on the other end waiting. In the entire entry process you do not speak to a single human being. Zero clients, zero negotiation, zero video calls, and the highest rate on the list: tier S without debate. The catch is that there can also be waits between projects. You have the full process and how to prep the interview in <a href="/en/blog/micro1-entrevista-con-zara-y-tarifas" class="text-emerald-600 dark:text-emerald-400 font-semibold hover:underline">micro1: Zara interview and rates</a>.',
+        },
+        {
+          id: 'the-full-tier-list',
+          heading: 'The full tier list and how to combine it',
+          content: 'A recap of the list: <strong>tier S, micro1</strong>. <strong>Tier A, Prolific, DataAnnotation, and Alignerr</strong>. <strong>Tier B, Clickworker, UserTesting, and ElevenLabs</strong>. <strong>Tier C, Outlier and Gumroad</strong>. And <strong>tier D, Upwork</strong>.\n\nApply to micro1 if you have a clear specialty to bring, because that is where your knowledge is worth the most money, by far. Apply to DataAnnotation too even if getting in is not certain, because you lose nothing but a little time and the rates justify it. And if you have a good voice, upload it to ElevenLabs and forget about it, understanding that it is a cheap lottery ticket and not a plan.\n\nAnd most important of all: do not depend on just one. In this sector inconsistency is not the flaw of a specific platform, it is the nature of the industry. When one goes into a drought, and it will, the others carry your month.\n\nThe idea that ties the whole list together: these platforms pay you for what you do, not for how well you sell yourself. It is a market where your competition is other workers and the work they do, not how well they sell. If you do the work well, you move up. As simple as that.\n\nYou have the platforms on this list, with their analysis, in the comparison of <a href="/en/blog/mejores-plataformas-entrenar-ia" class="text-emerald-600 dark:text-emerald-400 font-semibold hover:underline">best platforms to train AI</a> and in the <a href="/en" class="text-emerald-600 dark:text-emerald-400 font-semibold hover:underline">complete directory</a>.',
+        },
+      ],
+    },
+  },
 ];
 
 export function getArticleBySlug(slug: string): Article | undefined {
