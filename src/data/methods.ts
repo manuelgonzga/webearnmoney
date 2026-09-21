@@ -86,6 +86,18 @@ export const categories: Category[] = [
         monthlyEarningsKey: 'apps.primeopinion.monthlyEarnings',
       },
       {
+        name: 'TopSurveys',
+        slug: 'topsurveys',
+        domain: 'topsurveys.app',
+        // TODO: sustituir por el enlace de referido propio.
+        url: 'https://www.topsurveys.app/',
+        descriptionKey: 'apps.topsurveys.description',
+        tagKeys: [],
+        stars: 4,
+        bonusKey: 'apps.topsurveys.bonus',
+        publicRating: { score: 4.0, count: '4.9K', source: 'Trustpilot' },
+      },
+      {
         name: 'Ipsos iSay',
         slug: 'ipsos-isay',
         domain: 'isay.ipsos.com',

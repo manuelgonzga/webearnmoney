@@ -4701,6 +4701,148 @@ export const articles: Article[] = [
       ],
     },
   },
+  {
+    slug: 'como-gano-dinero-yo-de-verdad',
+    category: 'guias',
+    publishedAt: '2026-09-21',
+    updatedAt: '2026-09-21',
+    readingTimeMinutes: 8,
+    youtubeId: 'p9AnTSzeamw',
+    es: {
+      title: 'Este canal no me da dinero: así gano yo de verdad',
+      metaTitle: 'Fuentes de ingresos extra reales: trabajo, apps, inversión y plataformas',
+      metaDescription: 'Cómo gano dinero yo de verdad, sin adornos: mi sueldo, apps publicadas en Play Store, fondos indexados, un alquiler, plataformas como micro1 o Prolific y dos proyectos que aún no dan nada.',
+      keywords: 'cómo gano dinero de verdad, fuentes de ingresos extra, ingresos extra siendo programador, cuánto gana un canal de youtube pequeño, apps en play store ingresos, invertir en fondos indexados, ingresos pasivos reales, ganar dinero con plataformas online',
+      excerpt: 'Mis fuentes de ingresos reales, de la que más dinero da a la que menos: un sueldo, apps publicadas, inversiones, un alquiler, plataformas online y dos experimentos que todavía no facturan.',
+      relatedArticleSlugs: ['micro1-entrevista-con-zara-y-tarifas', 'prolific-opiniones-y-trucos', 'usertesting-como-aprobar-el-examen', 'plataformas-ganar-dinero-sin-buscar-clientes'],
+      relatedAppSlugs: ['micro1', 'prolific', 'usertesting'],
+      sections: [
+        {
+          id: 'la-parte-incomoda',
+          heading: 'La parte incómoda: este canal no me ha dado ningún ingreso',
+          content: 'Mucha gente me ha preguntado cómo gano dinero yo realmente. Así que aquí te lo cuento todo, sin adornos y sin dejarme nada.\n\nEmpiezo por la parte incómoda, porque si empezara por otro sitio parecería que te estoy vendiendo algo: este canal, después de algunos meses subiendo vídeos, no me ha dado ningún ingreso. Y más abajo te explico por qué lo sigo haciendo igualmente.\n\nVamos de lo que más dinero me da a lo que menos, y vas a ver que no hay ningún secreto ni ninguna fórmula mágica. Hay un trabajo, unas cuantas cosas construidas con el tiempo y bastantes experimentos.',
+        },
+        {
+          id: 'mi-trabajo-es-la-base',
+          heading: 'Fuente 1: mi trabajo, lo que sostiene todo lo demás',
+          content: 'Empiezo por lo más honesto que puedo decirte: mi principal fuente de ingresos es mi trabajo. No es un canal ni una plataforma. Es un sueldo.\n\nTrabajo en una consultora tecnológica bastante grande como desarrollador fullstack, es decir, tanto en la parte de una web que ve el usuario como en la que hay por detrás. Mi proyecto es la web comercial de una de las empresas líderes del mercado español, así que mi día a día es programar, resolver incidencias y sacar adelante funcionalidades de una web que usa muchísima gente.\n\n¿Por qué cuento esto en un blog de ingresos extra? Por dos razones. La primera, porque quiero que sepas que todo lo demás es un extra: no vivo de esto y no te voy a vender que se pueda dejar el trabajo de un día para otro. La segunda, porque el conocimiento técnico que tengo es lo que me permite entender por dentro muchas de las plataformas que analizo aquí, sobre todo las de inteligencia artificial.',
+        },
+        {
+          id: 'aplicaciones-publicadas-en-play-store',
+          heading: 'Fuente 2: seis aplicaciones publicadas en la Play Store',
+          content: 'Mi segunda fuente de ingresos son seis aplicaciones publicadas en la Play Store, de temáticas completamente distintas entre ellas.\n\nEsto viene de algo que me define bastante y que explica todo este proyecto: me encanta probar negocios nuevos. Se me ocurre una idea, me pico y me pongo a construirla. Unas han funcionado mejor y otras peor, alguna directamente la he acabado dejando, pero la mayoría siguen ahí generando algo.\n\nY te lo digo con honestidad: el ingreso que me dan estas aplicaciones es pequeño. No me estoy comprando un coche con esto. Pero es dinero que entra cada mes sin que yo tenga que hacer nada, porque el trabajo lo hice en su momento. Esa es la gracia de construir cosas: el esfuerzo está al principio y el cobro se reparte después.\n\nSi te interesa este mundo, es una vía real. Cuesta aprender y cuesta tiempo, pero cada aplicación que publicas es un activo que se queda ahí trabajando por ti.',
+        },
+        {
+          id: 'inversiones-fondos-indexados',
+          heading: 'Fuente 3: inversiones en fondos indexados',
+          content: 'Mi tercera fuente, y aquí me paro un momento porque me parece importante, es que invierto.\n\nAntes de nada: <strong>esto no es consejo de inversión</strong>. No soy asesor financiero; te cuento lo que hago yo y ya está. Cada uno tiene que informarse por su cuenta y decidir según su situación.\n\nDicho eso, invierto en fondos indexados, que en lugar de intentar batir al mercado simplemente lo replican. Históricamente este tipo de inversión ha dado rentabilidades medias en torno al 8% anual a largo plazo, aunque el pasado no garantiza resultados futuros.\n\nEs la pieza que más gente se salta, y por eso la menciono en un blog de ingresos extra: de nada sirve sacarte un extra si ese dinero se queda parado en la cuenta perdiendo valor con la inflación. El extra que consigues con las plataformas de esta web es mucho más potente si va a algún sitio que lo haga crecer.\n\nY lo más importante de todo esto: infórmate. De verdad. Dedica tiempo a entender en qué metes tu dinero antes de meterlo, porque es lo que más rentabilidad te puede dar a largo plazo, muchísimo más que casi cualquier plataforma o negocio online.',
+        },
+        {
+          id: 'piso-en-alquiler',
+          heading: 'Fuente 4: un piso en alquiler',
+          content: 'Mi cuarta fuente es que tengo un piso alquilado, y eso me genera un ingreso fijo todos los meses. Es estable porque entra la misma cantidad cada mes, sin sorpresas.\n\nPero soy consciente de que es la fuente menos replicable de todas, y no quiero venderla como una opción para todo el mundo: para tener un piso en alquiler primero hay que tener un piso, y eso no está al alcance de cualquiera ni se consigue de un día para otro. La menciono por transparencia, porque estoy contando todas mis fuentes, no porque sea un consejo que pueda darte hoy.',
+        },
+        {
+          id: 'plataformas-que-uso',
+          heading: 'Fuente 5: las plataformas que analizo en esta web',
+          content: 'Y ahora la parte que más te interesa, porque es de lo que va esta web: sí, uso las plataformas que analizo aquí.\n\nCuando estoy con el ordenador y tengo un rato, voy aplicando a proyectos en plataformas como <a href="https://refer.micro1.ai/referral/jobs?referralCode=99988a51-0054-42c1-ab1c-e0e3e126bab5&amp;utm_source=referral&amp;utm_medium=share&amp;utm_campaign=job_referral" target="_blank" rel="noopener noreferrer sponsored" class="text-emerald-600 dark:text-emerald-400 font-semibold hover:underline">micro1</a>. Y siempre tengo abiertas algunas como Prolific, UserTesting o alguna otra. Para los ratos muertos, tengo algunas aplicaciones de encuestas en el móvil: cuando voy en el metro o estoy esperando en algún sitio y salta una oferta que merece la pena, la hago; y cuando no, no pasa nada.',
+          subsections: [
+            {
+              heading: 'La idea clave: varias cosas en marcha y aprovechar los huecos',
+              content: 'Lo que hago es tener varias cosas en marcha y aprovechar los huecos. Cada plataforma cubre un momento distinto: el ordenador un sábado por la mañana, el móvil en el transporte, alguna que otra que genera sola mientras trabajo.\n\nCon el tiempo he acabado probando un poco de todos los métodos que tengo recopilados en el <a href="/es" class="text-emerald-600 dark:text-emerald-400 font-semibold hover:underline">directorio completo</a>, y precisamente por eso los analizo: porque los he usado. Tienes el detalle de cada una en las guías de <a href="/es/blog/micro1-entrevista-con-zara-y-tarifas" class="text-emerald-600 dark:text-emerald-400 font-semibold hover:underline">micro1</a>, <a href="/es/blog/prolific-opiniones-y-trucos" class="text-emerald-600 dark:text-emerald-400 font-semibold hover:underline">Prolific</a> y <a href="/es/blog/usertesting-como-aprobar-el-examen" class="text-emerald-600 dark:text-emerald-400 font-semibold hover:underline">UserTesting</a>, y una comparativa en <a href="/es/blog/plataformas-ganar-dinero-sin-buscar-clientes" class="text-emerald-600 dark:text-emerald-400 font-semibold hover:underline">10 plataformas para ganar dinero sin buscar clientes</a>.',
+            },
+          ],
+        },
+        {
+          id: 'los-dos-proyectos-nuevos',
+          heading: 'Los dos proyectos nuevos que todavía no dan nada',
+          content: 'Termino con lo que estoy montando ahora mismo: dos cosas que todavía no han dado resultados y que te cuento igual, porque si solo te enseño lo que funciona te estaría dando una foto falsa.',
+          subsections: [
+            {
+              heading: 'Una tienda en TikTok Shop',
+              content: 'La tengo recién empezada. Tan reciente que todavía no puedo evaluar el potencial que tiene ni decirte si merece la pena, porque no tengo datos suficientes. Aquí no te vendo nada: simplemente te digo que lo estoy intentando, y si se queda en nada, también lo contaré.',
+            },
+            {
+              heading: 'Este canal de YouTube y esta web',
+              content: 'Un vídeo de estos me come muchísimo tiempo: buscar la información y contrastarla, escribir el guion, grabarlo, editarlo, montar las miniaturas... son horas y horas por cada vídeo. Llevo ya unos meses con esto y, a día de hoy, no me ha dado casi nada: hablo de ni diez dólares. Siendo sincero, no sé hasta cuándo voy a poder aguantar este ritmo.\n\n¿Y por qué lo sigo haciendo entonces? Porque me hace ilusión. Me gusta que la gente descubra que hay maneras de sacarse un extra que no conocía, y sobre todo me gusta enseñar plataformas donde se puede aplicar a trabajos de verdad y que casi nadie conoce. Cuando alguien me cuenta que ha entrado en una de las que analizo y le ha funcionado, eso me compensa el tiempo. Así de simple.',
+            },
+          ],
+        },
+        {
+          id: 'el-patron-que-lo-une-todo',
+          heading: 'La foto completa y el patrón que lo une todo',
+          content: 'Resumen de la foto completa: un trabajo que paga las facturas, unas aplicaciones que construí en su momento y que van goteando, unas inversiones que crecen solas, un alquiler que entra fijo, unas plataformas que aprovecho en los huecos y dos experimentos que a día de hoy no dan nada.\n\nY hay un patrón: casi todo lo que me da dinero de forma pasiva hoy es algo que construí o decidí hace tiempo. Ninguna de esas cosas dio resultados el primer mes. Las aplicaciones tardaron, la inversión es cuestión de años y el canal, de momento, no ha dado nada.\n\nAsí que si estás empezando y te frustra que las cosas vayan lentas, es normal: va lento para todos. Lo que marca la diferencia no es encontrar el método mágico, es tener varias cosas en marcha y darles tiempo.',
+        },
+      ],
+    },
+    en: {
+      title: "This Channel Doesn't Pay Me: How I Actually Make Money",
+      metaTitle: 'Real Side Income Sources: Job, Apps, Investing, and Online Platforms',
+      metaDescription: 'How I actually make money, no sugarcoating: my salary, apps published on the Play Store, index funds, a rental, platforms like micro1 or Prolific, and two projects that still earn nothing.',
+      keywords: 'how i actually make money, side income sources, side income as a developer, how much does a small youtube channel make, play store apps income, investing in index funds, real passive income, make money with online platforms',
+      excerpt: 'My real income sources, from the one that pays the most to the one that pays the least: a salary, published apps, investments, a rental, online platforms, and two experiments that still earn nothing.',
+      relatedArticleSlugs: ['micro1-entrevista-con-zara-y-tarifas', 'prolific-opiniones-y-trucos', 'usertesting-como-aprobar-el-examen', 'plataformas-ganar-dinero-sin-buscar-clientes'],
+      relatedAppSlugs: ['micro1', 'prolific', 'usertesting'],
+      sections: [
+        {
+          id: 'the-uncomfortable-part',
+          heading: 'The uncomfortable part: this channel has earned me nothing',
+          content: 'A lot of people have asked me how I actually make money. So here it all is, with no sugarcoating and nothing left out.\n\nI start with the uncomfortable part, because if I started anywhere else it would look like I am selling you something: this channel, after several months of uploading videos, has not earned me a single cent. And further down I explain why I keep doing it anyway.\n\nWe go from what pays me the most to what pays me the least, and you will see there is no secret and no magic formula. There is a job, a few things built over time, and quite a few experiments.',
+        },
+        {
+          id: 'my-job-is-the-foundation',
+          heading: 'Source 1: my job, the thing that holds everything else up',
+          content: 'I start with the most honest thing I can tell you: my main source of income is my job. It is not a channel or a platform. It is a salary.\n\nI work at a fairly large tech consultancy as a full-stack developer, meaning I work on both the side of a website users see and the side behind it. My project is the commercial website of one of the leading companies in the Spanish market, so my day-to-day is coding, fixing incidents, and shipping features for a site used by a huge number of people.\n\nWhy mention this on a side-income blog? Two reasons. First, because I want you to know everything else is an extra: I do not live off this and I am not going to sell you the idea that you can quit your job overnight. Second, because the technical knowledge I have is what lets me understand many of the platforms I review here from the inside, especially the AI ones.',
+        },
+        {
+          id: 'apps-published-on-the-play-store',
+          heading: 'Source 2: six apps published on the Play Store',
+          content: 'My second source of income is six apps published on the Play Store, on completely different topics from each other.\n\nThis comes from something that defines me quite a bit and explains this whole project: I love trying new businesses. An idea comes to me, I get hooked, and I start building it. Some have worked better and some worse, a few I have simply dropped, but most are still there generating something.\n\nAnd I will be honest: the income these apps give me is small. I am not buying a car with it. But it is money that comes in every month without me having to do anything, because I did the work back then. That is the beauty of building things: the effort is up front and the payoff is spread out afterward.\n\nIf this world interests you, it is a real path. It takes time and effort to learn, but every app you publish is an asset that stays there working for you.',
+        },
+        {
+          id: 'investing-in-index-funds',
+          heading: 'Source 3: investing in index funds',
+          content: 'My third source, and I want to pause here because I think it matters, is that I invest.\n\nFirst of all: <strong>this is not investment advice</strong>. I am not a financial advisor; I am telling you what I do and that is it. Everyone has to do their own research and decide based on their own situation.\n\nThat said, I invest in index funds, which instead of trying to beat the market simply replicate it. Historically this kind of investment has returned average yields of around 8% a year over the long term, although past performance does not guarantee future results.\n\nIt is the piece the most people skip, which is why I mention it on a side-income blog: there is no point earning extra money if it just sits in your account losing value to inflation. The extra you earn from the platforms on this site is far more powerful if it goes somewhere that makes it grow.\n\nAnd the most important thing about all this: do your research. Seriously. Take the time to understand what you are putting your money into before you do it, because it is what can give you the most return in the long run, far more than almost any platform or online business.',
+        },
+        {
+          id: 'rental-property',
+          heading: 'Source 4: a rental apartment',
+          content: 'My fourth source is that I have an apartment I rent out, and that brings in a fixed income every month. It is stable because the same amount comes in each month with no surprises.\n\nBut I am aware it is the least replicable source of all, and I do not want to sell it as an option for everyone: to have a rental apartment you first need an apartment, and that is not within everyone\'s reach nor something you get overnight. I mention it for transparency, because I am listing all my sources, not because it is advice I can give you today.',
+        },
+        {
+          id: 'platforms-i-use',
+          heading: 'Source 5: the platforms I review on this site',
+          content: 'And now the part you care about most, because it is what this site is about: yes, I use the platforms I review here.\n\nWhen I am at the computer and have a spare moment, I apply to projects on platforms like <a href="https://refer.micro1.ai/referral/jobs?referralCode=99988a51-0054-42c1-ab1c-e0e3e126bab5&amp;utm_source=referral&amp;utm_medium=share&amp;utm_campaign=job_referral" target="_blank" rel="noopener noreferrer sponsored" class="text-emerald-600 dark:text-emerald-400 font-semibold hover:underline">micro1</a>. And I always keep a few open like Prolific, UserTesting, or another one. For spare moments, I have a few survey apps on my phone: when I am on the metro or waiting somewhere and an offer worth doing pops up, I do it; and when it does not, no big deal.',
+          subsections: [
+            {
+              heading: 'The key idea: several things running and using the gaps',
+              content: 'What I do is keep several things running and use the gaps. Each platform covers a different moment: the computer on a Saturday morning, the phone on public transport, one or two that generate on their own while I work.\n\nOver time I have ended up trying a bit of every method I have collected in the <a href="/en" class="text-emerald-600 dark:text-emerald-400 font-semibold hover:underline">complete directory</a>, and that is precisely why I review them: because I have used them. You have the detail on each in the guides for <a href="/en/blog/micro1-entrevista-con-zara-y-tarifas" class="text-emerald-600 dark:text-emerald-400 font-semibold hover:underline">micro1</a>, <a href="/en/blog/prolific-opiniones-y-trucos" class="text-emerald-600 dark:text-emerald-400 font-semibold hover:underline">Prolific</a>, and <a href="/en/blog/usertesting-como-aprobar-el-examen" class="text-emerald-600 dark:text-emerald-400 font-semibold hover:underline">UserTesting</a>, and a comparison in <a href="/en/blog/plataformas-ganar-dinero-sin-buscar-clientes" class="text-emerald-600 dark:text-emerald-400 font-semibold hover:underline">10 platforms to make money without finding clients</a>.',
+            },
+          ],
+        },
+        {
+          id: 'the-two-new-projects',
+          heading: 'The two new projects that still earn nothing',
+          content: 'I finish with what I am building right now: two things that have not produced results yet and that I am telling you about anyway, because if I only showed you what works I would be giving you a false picture.',
+          subsections: [
+            {
+              heading: 'A TikTok Shop store',
+              content: 'I have just started it. So recently that I cannot yet evaluate its potential or tell you whether it is worth it, because I do not have enough data. I am not selling you anything here: I am simply telling you I am trying it, and if it ends up going nowhere, I will tell you that too.',
+            },
+            {
+              heading: 'This YouTube channel and this website',
+              content: 'One of these videos eats a huge amount of time: finding and cross-checking the information, writing the script, recording it, editing it, making the thumbnails... hours and hours for every video. I have been at it for a few months now and, as of today, it has given me almost nothing: I am talking about less than ten dollars. Being honest, I do not know how long I can keep up this pace.\n\nSo why do I keep doing it? Because it excites me. I like people discovering ways to earn extra money they did not know about, and above all I like showing platforms where you can apply for real jobs that almost nobody knows about. When someone tells me they got into one of the platforms I review and it worked for them, that makes up for the time. As simple as that.',
+            },
+          ],
+        },
+        {
+          id: 'the-pattern-that-ties-it-together',
+          heading: 'The full picture and the pattern that ties it together',
+          content: 'A recap of the full picture: a job that pays the bills, a few apps I built back then that trickle in, investments that grow on their own, a rental that comes in fixed, platforms I use in the gaps, and two experiments that earn nothing today.\n\nAnd there is a pattern: almost everything that gives me money passively today is something I built or decided on a long time ago. None of it paid off in the first month. The apps took a while, investing is a matter of years, and the channel, so far, has given nothing.\n\nSo if you are just starting out and it frustrates you that things are slow, that is normal: it is slow for everyone. What makes the difference is not finding the magic method, it is having several things running and giving them time.',
+        },
+      ],
+    },
+  },
 ];
 
 export function getArticleBySlug(slug: string): Article | undefined {
