@@ -660,7 +660,7 @@ export const articles: Article[] = [
       metaDescription: 'Análisis honesto de Clickworker: cómo funciona, qué tareas hay, cuánto se gana de verdad, cómo desbloquear UHRS y sus métodos de pago con mínimo de 10 €.',
       keywords: 'clickworker, clickworker opiniones, clickworker paga, uhrs, microtareas online, ganar dinero con microtareas, clickworker cuánto se gana, clickworker paypal',
       excerpt: 'Mi experiencia real con Clickworker: quién puede registrarse, qué tareas hay, cuánto se gana de verdad, cómo desbloquear UHRS y cómo se cobra.',
-      relatedArticleSlugs: ['ganar-dinero-solo-con-el-movil', '5-errores-que-impiden-ganar-dinero-online', 'attapoll-como-funciona-y-cuanto-paga', 'mejores-plataformas-entrenar-ia', 'usertesting-como-aprobar-el-examen', 'formas-ganar-dinero-en-tu-ciudad'],
+      relatedArticleSlugs: ['ganar-dinero-solo-con-el-movil', '5-errores-que-impiden-ganar-dinero-online', 'attapoll-como-funciona-y-cuanto-paga', 'mejores-plataformas-entrenar-ia', 'usertesting-como-aprobar-el-examen', 'formas-ganar-dinero-en-tu-ciudad', 'clickworker-sin-tareas-panel-vacio', 'alternativas-clickworker-que-pagan-mejor'],
       relatedAppSlugs: ['clickworker'],
       sections: [
         {
@@ -713,7 +713,7 @@ export const articles: Article[] = [
       metaDescription: 'An honest Clickworker review: how it works, what tasks are available, how much you really earn, how to unlock UHRS, and its payment methods with a €10 minimum.',
       keywords: 'clickworker, clickworker review, does clickworker pay, uhrs, online microtasks, earn money with microtasks, clickworker how much you earn, clickworker paypal',
       excerpt: 'My real experience with Clickworker: who can sign up, what tasks are available, how much you really earn, how to unlock UHRS, and how you get paid.',
-      relatedArticleSlugs: ['ganar-dinero-solo-con-el-movil', '5-errores-que-impiden-ganar-dinero-online', 'attapoll-como-funciona-y-cuanto-paga', 'mejores-plataformas-entrenar-ia', 'usertesting-como-aprobar-el-examen', 'formas-ganar-dinero-en-tu-ciudad'],
+      relatedArticleSlugs: ['ganar-dinero-solo-con-el-movil', '5-errores-que-impiden-ganar-dinero-online', 'attapoll-como-funciona-y-cuanto-paga', 'mejores-plataformas-entrenar-ia', 'usertesting-como-aprobar-el-examen', 'formas-ganar-dinero-en-tu-ciudad', 'clickworker-sin-tareas-panel-vacio', 'alternativas-clickworker-que-pagan-mejor'],
       relatedAppSlugs: ['clickworker'],
       sections: [
         {
@@ -4839,6 +4839,152 @@ export const articles: Article[] = [
           id: 'the-pattern-that-ties-it-together',
           heading: 'The full picture and the pattern that ties it together',
           content: 'A recap of the full picture: a job that pays the bills, a few apps I built back then that trickle in, investments that grow on their own, a rental that comes in fixed, platforms I use in the gaps, and two experiments that earn nothing today.\n\nAnd there is a pattern: almost everything that gives me money passively today is something I built or decided on a long time ago. None of it paid off in the first month. The apps took a while, investing is a matter of years, and the channel, so far, has given nothing.\n\nSo if you are just starting out and it frustrates you that things are slow, that is normal: it is slow for everyone. What makes the difference is not finding the magic method, it is having several things running and giving them time.',
+        },
+      ],
+    },
+  },
+  {
+    slug: 'clickworker-sin-tareas-panel-vacio',
+    category: 'guias',
+    publishedAt: '2026-09-23',
+    updatedAt: '2026-09-23',
+    readingTimeMinutes: 8,
+    youtubeId: 'W97QUD5oslo',
+    es: {
+      title: 'Clickworker SIN TAREAS: Por qué tu panel está VACÍO (y cómo solucionarlo)',
+      metaTitle: 'Clickworker no me da tareas: causas, evaluaciones y cómo desbloquear más',
+      metaDescription: 'Por qué no te salen tareas en Clickworker y cómo arreglarlo: las evaluaciones que desbloquean el trabajo, el perfil incompleto, app y web, la espera real de las primeras semanas y el acceso a UHRS.',
+      keywords: 'clickworker no tengo tareas, clickworker panel vacío, clickworker no salen tareas, clickworker evaluaciones, clickworker assessments, clickworker uhrs acceso, por qué no hay tareas en clickworker, clickworker app o navegador',
+      excerpt: 'Si tu panel de Clickworker está vacío, casi siempre falta un paso que nadie explica. Las evaluaciones, el perfil, la app y la web, y por qué conviene aceptar las primeras ofertas aunque paguen poco.',
+      relatedArticleSlugs: ['clickworker-opiniones-vale-la-pena', 'alternativas-clickworker-que-pagan-mejor', 'mejores-plataformas-entrenar-ia', 'plataformas-ganar-dinero-sin-buscar-clientes'],
+      relatedAppSlugs: ['clickworker'],
+      sections: [
+        {
+          id: 'por-que-tu-panel-esta-vacio',
+          heading: 'Por qué tu panel de Clickworker está vacío',
+          content: 'Te registras en <a href="https://www.clickworker.com/clickworker?customer=false&amp;utm_source=27688065&amp;utm_campaign=CW4CW&amp;utm_medium=email" target="_blank" rel="noopener noreferrer sponsored" class="text-emerald-600 dark:text-emerald-400 font-semibold hover:underline">Clickworker</a>, entras en tu panel... y está vacío. Ni una sola tarea. Como eso pasa muchísimo, lo primero que piensa casi todo el mundo es que directamente no hay trabajo para ellos.\n\nEn la mayoría de los casos no es eso: falta un paso que casi nadie explica, y hasta que no lo das, tu panel va a seguir vacío por mucho que entres todos los días. En esta guía te explico exactamente por qué no te salen tareas, cómo funciona por dentro el sistema que decide qué tareas ves y cuáles no, y un truco que puede duplicar las tareas disponibles y que la propia plataforma recomienda pero casi nadie hace.',
+          subsections: [
+            {
+              heading: 'Los 3 motivos que da el soporte oficial de Clickworker',
+              content: '<strong>1. No estás cualificado para los proyectos activos:</strong> bien porque no has hecho las evaluaciones correspondientes, o bien porque tu puntuación quedó por debajo del mínimo que pide ese proyecto.\n\n<strong>2. Los trabajos disponibles son solo para grupos concretos:</strong> por ejemplo, hablantes nativos de un idioma determinado o gente con conocimientos específicos.\n\n<strong>3. Simplemente no hay muchos trabajos disponibles en ese momento.</strong> Es el único motivo que no depende de ti.\n\nY aquí está la clave: de esos tres motivos, los dos primeros sí los puedes arreglar tú, y son los que seguramente te estén afectando.',
+            },
+          ],
+        },
+        {
+          id: 'las-evaluaciones-desbloquean-las-tareas',
+          heading: 'Motivo principal: las evaluaciones desbloquean las tareas',
+          content: 'El motivo número uno por el que un panel está vacío, y el que menos gente entiende, son las evaluaciones.\n\nEn Clickworker las tareas no están abiertas para todo el mundo. Cada tipo de tarea tiene detrás una evaluación, y hasta que no la apruebas, esas tareas sencillamente no existen para ti. Así que si tu panel está vacío, lo primero que tienes que hacer es ir a la sección de evaluaciones y ver cuáles tienes disponibles. Cada una que apruebes desbloquea una categoría entera de trabajo que antes no veías.\n\nUn ejemplo de cómo son, para que no te pillen desprevenido: una de las más comunes es la de redacción. Primero te dan frases con varias opciones y tienes que elegir la correcta, y se calcula un porcentaje con tus aciertos que no puede bajar de un mínimo. Si lo superas, pasas a la segunda parte, que consiste en escribir un texto sobre un tema concreto siguiendo unas instrucciones muy específicas.\n\nUn aviso importante: algunas evaluaciones se pueden repetir pasado un tiempo, pero otras solo se pueden hacer una vez, así que no las hagas con prisa.',
+        },
+        {
+          id: 'tu-puntuacion-se-mueve',
+          heading: 'El detalle que casi nadie sabe: tu puntuación se mueve',
+          content: 'Muchísima gente desconoce esto, y explica por qué a algunos les desaparecen tareas que antes sí tenían.\n\nTu puntuación en una evaluación no se queda fija para siempre: va cambiando según lo bien que hagas las tareas de esa categoría. Cuando entregas un trabajo, un revisor lo corrige, y ese resultado afecta a tu porcentaje. Si haces las cosas bien, el porcentaje sube y puede desbloquearse trabajo nuevo o evaluaciones a las que antes no tenías acceso. Pero funciona igual en la otra dirección: si el revisor no queda satisfecho con varias tareas seguidas, tu porcentaje baja, y puede bajar tanto que incluso esas tareas dejen de estar disponibles para ti.\n\nEsto cambia por completo cómo hay que plantearse la plataforma: no se trata de hacer muchas tareas rápido, se trata de hacerlas bien. Cada tarea que entregas está construyendo o destruyendo tu acceso al trabajo futuro. Si vas corriendo para sacar unos céntimos más, lo que haces es cerrarte puertas sin darte cuenta.',
+        },
+        {
+          id: 'perfil-incompleto',
+          heading: 'Segundo motivo: el perfil a medias',
+          content: 'Este es el más fácil de arreglar. La propia Clickworker lo recomienda expresamente: completa tu perfil todo lo que puedas.\n\nHay una razón muy concreta: existen proyectos que solo se ofrecen a grupos específicos, como hablantes nativos de un idioma, gente con conocimientos de un sector determinado o residentes en una zona concreta. Si tu perfil no dice que eres hablante nativo de español, el proyecto que busca hablantes nativos de español no te va a aparecer, y no vas a enterarte nunca de que existía.',
+          subsections: [
+            {
+              heading: 'Qué rellenar en tu perfil',
+              content: 'Dedícale un rato y añade: idiomas y tu nivel en cada uno, estudios, sectores en los que tienes experiencia y conocimientos particulares. Cada dato que rellenas es una puerta más que se abre, y es probablemente el rato mejor invertido de toda la plataforma.',
+            },
+          ],
+        },
+        {
+          id: 'truco-app-y-navegador',
+          heading: 'El truco que casi nadie hace: usa la app y el navegador',
+          content: 'Este truco lo dice la propia plataforma en su respuesta oficial y, aun así, casi nadie lo aplica: la aplicación móvil y la versión de navegador ofrecen tipos de proyectos diferentes. No son lo mismo con dos aspectos distintos: hay trabajos que solo están en una y trabajos que solo están en la otra.\n\nClickworker recomienda visitar las dos regularmente. Si solo entras desde el móvil, o solo desde el ordenador, te estás perdiendo la mitad del catálogo sin saberlo: puede que tu panel del ordenador esté vacío mientras en la aplicación hay tareas esperándote, o al revés. Basta con instalar la aplicación y acostumbrarte a mirar las dos: cinco minutos de trabajo para duplicar lo que ves.',
+        },
+        {
+          id: 'la-espera-real',
+          heading: 'La espera real (y el error que la alarga)',
+          content: 'Hay una parte que sí es cuestión de paciencia. Usuarios con años en la plataforma cuentan que, cuando se registraron, su panel estuvo prácticamente vacío durante casi dos meses antes de que empezaran a aparecerles evaluaciones. Así que si llevas una semana y no ves nada, no es necesariamente que algo vaya mal: puede que simplemente todavía no te toque.',
+          subsections: [
+            {
+              heading: 'El error que te deja estancado: ignorar las primeras oportunidades',
+              content: 'Cuando por fin empiecen a aparecer las primeras oportunidades, hay que completarlas. Si ignoras las primeras que te ofrecen, las siguientes dejan de aparecer con tanta facilidad: el sistema te observa desde el principio, y si te llega una evaluación y la dejas ahí porque pagaba poco o no te apetecía, le estás diciendo a la plataforma que no estás activo, y eso te dará menos oportunidades después.\n\nLa regla es sencilla: al principio, acepta todo lo que te ofrezcan, aunque pague poco. Los primeros trabajos no son por el dinero, son para abrirte el grifo.',
+            },
+          ],
+        },
+        {
+          id: 'uhrs-la-puerta-que-multiplica-el-trabajo',
+          heading: 'La puerta que multiplica el trabajo: UHRS',
+          content: 'Si después de todo esto sigues queriendo más volumen de trabajo, hay una puerta que mucha gente ni sabe que existe: desde dentro de Clickworker puedes desbloquear el acceso a <strong>UHRS</strong>, una plataforma externa con miles de microtareas. Clickworker es uno de los intermediarios para acceder a ella, y una vez dentro el volumen de trabajo disponible es de otro nivel.\n\nPara entrar hay que pasar una prueba que no es especialmente difícil, pero sí requiere atención y un rato de tu tiempo. Merece muchísimo la pena: si tu problema es que no te salen tareas, esta es la vía que más lo soluciona. Tienes el proceso en la guía de <a href="/es/blog/clickworker-opiniones-vale-la-pena" class="text-emerald-600 dark:text-emerald-400 font-semibold hover:underline">Clickworker y cómo desbloquear UHRS</a>.',
+        },
+        {
+          id: 'cuando-el-problema-no-eres-tu',
+          heading: 'Cuándo el problema no eres tú',
+          content: 'Y la parte honesta, porque no todo se arregla con trucos. Hay factores que no dependen de ti: tu país y tu idioma pesan muchísimo, porque hay proyectos que simplemente no se ofrecen en determinadas zonas, y hay épocas con menos volumen de trabajo que otras sin más explicación.\n\nTambién te digo lo que pienso de la plataforma en general: Clickworker es legítima y paga, lleva funcionando desde 2005 y tiene millones de usuarios registrados. Pero las tarifas son modestas, y hay quejas sobre descalificaciones a mitad de tarea y sobre trabajos que llevan bastante tiempo para lo que pagan.\n\nMi consejo sincero: aplica todo lo de esta guía, porque te va a llenar el panel, pero no dependas solo de Clickworker. Tenla como una de varias, no como tu única fuente, o te va a desesperar. Tienes alternativas que pagan mejor en <a href="/es/blog/alternativas-clickworker-que-pagan-mejor" class="text-emerald-600 dark:text-emerald-400 font-semibold hover:underline">3 alternativas a Clickworker</a>, una comparativa en <a href="/es/blog/mejores-plataformas-entrenar-ia" class="text-emerald-600 dark:text-emerald-400 font-semibold hover:underline">mejores plataformas para entrenar IA</a> y el resto de plataformas que verificamos en el <a href="/es" class="text-emerald-600 dark:text-emerald-400 font-semibold hover:underline">directorio completo</a>.',
+        },
+      ],
+    },
+    en: {
+      title: 'Clickworker With NO TASKS: Why Your Dashboard Is EMPTY (and How to Fix It)',
+      metaTitle: 'Clickworker Not Giving Me Tasks: Causes, Assessments, and How to Unlock More',
+      metaDescription: 'Why you get no tasks on Clickworker and how to fix it: the assessments that unlock work, an incomplete profile, app vs web, the real wait in the first weeks, and access to UHRS.',
+      keywords: 'clickworker no tasks, clickworker empty dashboard, clickworker no tasks available, clickworker assessments, clickworker qualifications, clickworker uhrs access, why are there no tasks on clickworker, clickworker app vs browser',
+      excerpt: 'If your Clickworker dashboard is empty, a step almost nobody explains is usually missing. Assessments, your profile, the app and the browser, and why you should accept the first offers even if they pay little.',
+      relatedArticleSlugs: ['clickworker-opiniones-vale-la-pena', 'alternativas-clickworker-que-pagan-mejor', 'mejores-plataformas-entrenar-ia', 'plataformas-ganar-dinero-sin-buscar-clientes'],
+      relatedAppSlugs: ['clickworker'],
+      sections: [
+        {
+          id: 'why-your-dashboard-is-empty',
+          heading: 'Why your Clickworker dashboard is empty',
+          content: 'You sign up for <a href="https://www.clickworker.com/clickworker?customer=false&amp;utm_source=27688065&amp;utm_campaign=CW4CW&amp;utm_medium=email" target="_blank" rel="noopener noreferrer sponsored" class="text-emerald-600 dark:text-emerald-400 font-semibold hover:underline">Clickworker</a>, log in to your dashboard... and it is empty. Not a single task. Since this happens a lot, the first thing almost everyone thinks is that there is simply no work for them.\n\nIn most cases that is not it: a step almost nobody explains is missing, and until you take it, your dashboard will stay empty no matter how often you log in. In this guide I explain exactly why you are not getting tasks, how the system that decides which tasks you see works on the inside, and a trick that can double the tasks available to you, which the platform itself recommends but almost nobody does.',
+          subsections: [
+            {
+              heading: "The 3 reasons Clickworker's official support gives",
+              content: '<strong>1. You are not qualified for the active projects:</strong> either because you have not taken the relevant assessments, or because your score fell below the minimum that project requires.\n\n<strong>2. The available jobs are only for specific groups:</strong> for example, native speakers of a given language or people with specific knowledge.\n\n<strong>3. There simply are not many jobs available at that moment.</strong> This is the only reason that does not depend on you.\n\nAnd here is the key: of those three reasons, the first two you can fix yourself, and they are the ones most likely affecting you.',
+            },
+          ],
+        },
+        {
+          id: 'assessments-unlock-tasks',
+          heading: 'Main reason: assessments unlock tasks',
+          content: 'The number one reason a dashboard is empty, and the one the fewest people understand, is assessments.\n\nOn Clickworker, tasks are not open to everyone. Each type of task has an assessment behind it, and until you pass it, those tasks simply do not exist for you. So if your dashboard is empty, the first thing to do is go to the assessments section and see which ones you have available. Every one you pass unlocks an entire category of work you could not see before.\n\nAn example of what they are like, so they do not catch you off guard: one of the most common is the writing assessment. First they give you sentences with several options and you have to pick the right one, and a percentage of your correct answers is calculated, which cannot fall below a minimum. If you clear it, you move on to the second part, which is writing a text on a specific topic following very specific instructions.\n\nAn important warning: some assessments can be retaken after a while, but others can only be done once, so do not rush them.',
+        },
+        {
+          id: 'your-score-moves',
+          heading: 'The detail almost nobody knows: your score moves',
+          content: 'A huge number of people are unaware of this, and it explains why some users see tasks disappear that they used to have.\n\nYour score on an assessment does not stay fixed forever: it changes depending on how well you do the tasks in that category. When you submit work, a reviewer checks it, and that result affects your percentage. If you do things well, your percentage goes up and new work or assessments you did not have access to before can unlock. But it works the same way in the other direction: if the reviewer is unhappy with several tasks in a row, your percentage drops, and it can drop far enough that even those tasks stop being available to you.\n\nThis completely changes how you should approach the platform: it is not about doing lots of tasks fast, it is about doing them well. Every task you submit is building or destroying your access to future work. If you rush to squeeze out a few extra cents, what you are really doing is closing doors without realizing it.',
+        },
+        {
+          id: 'incomplete-profile',
+          heading: 'Second reason: a half-finished profile',
+          content: 'This is the easiest one to fix. Clickworker itself explicitly recommends it: complete your profile as much as you can.\n\nThere is a very concrete reason: some projects are only offered to specific groups, such as native speakers of a language, people with knowledge of a particular industry, or residents of a specific area. If your profile does not say you are a native Spanish speaker, the project looking for native Spanish speakers will not show up for you, and you will never find out it existed.',
+          subsections: [
+            {
+              heading: 'What to fill in on your profile',
+              content: 'Give it some time and add: languages and your level in each, education, industries where you have experience, and any particular knowledge. Every piece of data you fill in is another door that opens, and it is probably the best-spent time on the whole platform.',
+            },
+          ],
+        },
+        {
+          id: 'trick-use-the-app-and-the-browser',
+          heading: 'The trick almost nobody uses: use both the app and the browser',
+          content: 'The platform itself says this in its official answer and yet almost nobody applies it: the mobile app and the browser version offer different types of projects. They are not the same thing with two different looks: some jobs are only in one and some are only in the other.\n\nClickworker recommends visiting both regularly. If you only log in from your phone, or only from your computer, you are missing half the catalog without knowing it: your desktop dashboard may be empty while there are tasks waiting for you in the app, or the other way around. Just install the app and get used to checking both: five minutes of work to double what you see.',
+        },
+        {
+          id: 'the-real-wait',
+          heading: 'The real wait (and the mistake that stretches it)',
+          content: 'There is a part that really is a matter of patience. Users with years on the platform report that when they signed up, their dashboard stayed practically empty for almost two months before assessments started to appear. So if you have been at it for a week and see nothing, it is not necessarily that something is wrong: it may just not be your turn yet.',
+          subsections: [
+            {
+              heading: 'The mistake that leaves you stuck: ignoring the first opportunities',
+              content: 'When the first opportunities finally start to appear, you have to complete them. If you ignore the first ones they offer you, the following ones stop showing up as easily: the system has been watching you from the start, and if an assessment arrives and you leave it sitting because it paid little or you did not feel like it, you are telling the platform you are not active, and that will give you fewer opportunities later.\n\nThe rule is simple: at the beginning, accept everything they offer you, even if it pays little. The first jobs are not about the money, they are about opening the tap.',
+            },
+          ],
+        },
+        {
+          id: 'uhrs-the-door-that-multiplies-work',
+          heading: 'The door that multiplies your work: UHRS',
+          content: 'If after all this you still want more volume of work, there is a door many people do not even know exists: from inside Clickworker you can unlock access to <strong>UHRS</strong>, an external platform with thousands of microtasks. Clickworker is one of the intermediaries for accessing it, and once inside, the volume of work available is on another level.\n\nTo get in you have to pass a test that is not especially hard, but it does require attention and a bit of your time. It is absolutely worth it: if your problem is that no tasks show up, this is the route that solves it the most. You have the process in the guide on <a href="/en/blog/clickworker-opiniones-vale-la-pena" class="text-emerald-600 dark:text-emerald-400 font-semibold hover:underline">Clickworker and how to unlock UHRS</a>.',
+        },
+        {
+          id: 'when-the-problem-is-not-you',
+          heading: 'When the problem is not you',
+          content: 'And the honest part, because not everything gets fixed with tricks. Some factors do not depend on you: your country and language weigh a lot, because some projects simply are not offered in certain areas, and there are periods with less volume of work than others for no clear reason.\n\nI will also tell you what I think of the platform overall: Clickworker is legitimate and it pays, it has been running since 2005 and has millions of registered users. But the rates are modest, and there are complaints about being disqualified mid-task and about jobs that take quite a bit of time for what they pay.\n\nMy sincere advice: apply everything in this guide, because it will fill your dashboard, but do not depend on Clickworker alone. Treat it as one of several, not your only source, or it will drive you crazy. You have alternatives that pay better in <a href="/en/blog/alternativas-clickworker-que-pagan-mejor" class="text-emerald-600 dark:text-emerald-400 font-semibold hover:underline">3 alternatives to Clickworker</a>, a comparison in <a href="/en/blog/mejores-plataformas-entrenar-ia" class="text-emerald-600 dark:text-emerald-400 font-semibold hover:underline">best platforms to train AI</a>, and the rest of the platforms we verify in the <a href="/en" class="text-emerald-600 dark:text-emerald-400 font-semibold hover:underline">complete directory</a>.',
         },
       ],
     },

@@ -90,7 +90,7 @@ export const categories: Category[] = [
         slug: 'topsurveys',
         domain: 'topsurveys.app',
         // TODO: sustituir por el enlace de referido propio.
-        url: 'https://www.topsurveys.app/',
+        url: 'https://topsurveys.app/register?ref=a1bf3a33-1951-4fca-9a97-85217d15287f',
         descriptionKey: 'apps.topsurveys.description',
         tagKeys: [],
         stars: 4,
