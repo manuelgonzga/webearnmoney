@@ -83,9 +83,9 @@
             "tip": "Clickworker paga mejor y tiene tareas más variadas, pero requiere pasar una evaluación inicial. SproutGigs es más sencillo de empezar y tiene tareas para todos los niveles. Usar las dos te garantiza siempre algo disponible."
         },
         "languages": {
-            "title": "Clases de idiomas online",
-            "description": "Si dominas un idioma puedes cobrar por enseñarlo a personas de todo el mundo desde casa. El inglés es el más demandado, pero hay alumnos buscando profesores de español, francés, alemán, chino y muchos más. Tú fijas tu precio, tu horario y el número de clases que quieres dar. Sin titulación obligatoria para empezar.",
-            "tip": "Preply tiene más volumen de alumnos y un sistema de posicionamiento que te da visibilidad desde el principio si optimizas bien tu perfil. iTalki te da más libertad para fijar tus propias tarifas y condiciones. Muchos profesores usan las dos para tener más alumnos y más ingresos."
+            "title": "Clases particulares online",
+            "description": "Si dominas una materia puedes cobrar por enseñarla a otras personas desde casa: idiomas, matemáticas, música, programación o cualquier asignatura que domines. Tú fijas tu precio, tu horario y el número de clases que quieres dar. Sin titulación obligatoria para empezar.",
+            "tip": "Preply e iTalki son las mejores opciones para idiomas, con más volumen de alumnos internacionales. Superprof, Classgap y TusClasesParticulares cubren cualquier materia y están más orientadas al mercado hispanohablante. Combinar varias plataformas te da más visibilidad y más alumnos."
         },
         "cashback": {
             "title": "Cashback en compras",
@@ -206,6 +206,18 @@
             "description": "Marketplace global de aprendizaje de idiomas donde puedes registrarte como Tutor Comunitario (sin titulación) o como Profesor Profesional. Tú fijas tu precio, aceptas las reservas que quieras y cobras directamente por cada clase. Más de 5 millones de alumnos activos en más de 150 idiomas.",
             "bonus": "$5 de crédito al gastar $20 en clases."
         },
+        "superprof": {
+            "description": "La plataforma de clases particulares más grande del mundo, con profesores de cualquier materia: idiomas, música, matemáticas, deporte, informática y mucho más. Creas tu perfil gratis, fijas tu propia tarifa por hora y los alumnos te contactan directamente. Sin comisión sobre tus clases presenciales.",
+            "bonus": "perfil gratuito y primera clase de prueba ofrecida a tus alumnos."
+        },
+        "classgap": {
+            "description": "Plataforma de clases particulares online con aula virtual integrada, pizarra digital y grabación de sesiones. Cubre cualquier materia, no solo idiomas. Tú fijas tu tarifa y tu disponibilidad; Classgap se queda una comisión solo sobre las clases que cierras a través de la plataforma.",
+            "bonus": "acceso gratuito para crear tu perfil de profesor."
+        },
+        "tusclasesparticulares": {
+            "description": "Uno de los mayores portales de clases particulares en español, con alumnos buscando profesores de todas las asignaturas y niveles. Publicas tu anuncio, fijas tu precio por hora y los alumnos te contactan para acordar las clases directamente contigo.",
+            "bonus": "publicación gratuita de tu anuncio como profesor."
+        },
         "upwork": {
             "description": "La plataforma de freelance más grande del mundo para proyectos profesionales. Puedes ofrecer servicios por hora o por proyecto en categorías como programación, diseño, marketing, redacción, finanzas y más. Los clientes son empresas y particulares de todo el mundo con presupuestos reales.",
             "bonus": "acceso directo y gratuito para crear tu perfil de freelancer y empezar a aplicar a proyectos.",
@@ -256,6 +268,15 @@
         },
         "testio": {
             "description": "Comunidad global de testers que prueban apps, webs y productos reales de empresas como Uber, Adidas o Skyscanner. Te apuntas a 'test cycles' cuando se abren, buscas fallos o das feedback de usabilidad según lo pedido, y cobras por cada bug o informe válido que reportas. Cuanta más calidad demuestres, más ciclos te llegan.",
+            "bonus": "acceso directo al registro como tester a través de esta página."
+        },
+        "userlytics": {
+            "description": "Plataforma de pruebas de usabilidad remota donde grabas tu pantalla y tu voz mientras navegas por una web o app siguiendo un guion de tareas. Los estudios suelen durar entre 15 y 30 minutos y se pagan directamente por PayPal al aprobarse. No requiere cámara ni experiencia previa.",
+            "bonus": "acceso directo al registro como panelista a través de esta página.",
+            "monthlyEarnings": "$20–$80/mes"
+        },
+        "testbirds": {
+            "description": "Red de crowdtesting alemana donde pruebas apps, webs y dispositivos reales buscando errores funcionales y de usabilidad. Te apuntas a los tests disponibles para tu perfil, reportas cada fallo encontrado y cobras según la validez y calidad de tus informes, aprobados por el 'BirdMaster' del proyecto.",
             "bonus": "acceso directo al registro como tester a través de esta página."
         },
         "micro1": {

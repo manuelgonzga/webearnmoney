@@ -83,9 +83,9 @@
             "tip": "Clickworker pays better and has more variety, but you need to pass an initial assessment first. SproutGigs is easier to jump into and has tasks for all levels. Using both means you will always find something available."
         },
         "languages": {
-            "title": "Online Language Tutoring",
-            "description": "If you speak a language well you can get paid to teach it to people around the world from home. English is the most in-demand, but there are students looking for Spanish, French, German, Chinese, and many more. You set your own price, your own schedule, and how many classes you want to take on. No mandatory qualifications to get started.",
-            "tip": "Preply has higher student volume and a ranking system that gives you visibility from the start if you optimise your profile well. iTalki gives you more freedom to set your own rates and conditions. Many tutors use both to reach more students and increase their income."
+            "title": "Online Private Tutoring",
+            "description": "If you know a subject well you can get paid to teach it to other people from home: languages, math, music, coding, or any subject you're good at. You set your own price, your own schedule, and how many classes you want to take on. No mandatory qualifications to get started.",
+            "tip": "Preply and iTalki are the best picks for language tutoring, with higher international student volume. Superprof, Classgap, and TusClasesParticulares cover any subject and are more geared toward the Spanish-speaking market. Combining several platforms gives you more visibility and more students."
         },
         "cashback": {
             "title": "Cashback Shopping",
@@ -206,6 +206,18 @@
             "description": "A global language learning marketplace where you can sign up as a Community Tutor (no qualifications needed) or as a Professional Teacher. You set your own price, accept the bookings you want, and get paid directly for each lesson. Over 5 million active students across more than 150 languages.",
             "bonus": "$5 credit when you spend $20 on lessons."
         },
+        "superprof": {
+            "description": "The world's largest private tutoring platform, covering any subject: languages, music, math, sports, computer science, and more. You create a free profile, set your own hourly rate, and students contact you directly. No commission on in-person lessons.",
+            "bonus": "free profile and a trial lesson offered to your students."
+        },
+        "classgap": {
+            "description": "An online tutoring platform with a built-in virtual classroom, digital whiteboard, and session recording. Covers any subject, not just languages. You set your own rate and availability; Classgap only takes a commission on lessons booked through the platform.",
+            "bonus": "free access to create your tutor profile."
+        },
+        "tusclasesparticulares": {
+            "description": "One of the largest Spanish-language tutoring portals, with students looking for teachers in every subject and level. Post your listing, set your hourly rate, and students reach out to arrange lessons directly with you.",
+            "bonus": "free listing as a tutor."
+        },
         "upwork": {
             "description": "The world's largest freelance platform for professional projects. You can offer services by the hour or per project across categories like coding, design, marketing, writing, finance, and more. Clients are businesses and individuals from around the world with real budgets.",
             "bonus": "direct and free access to create your freelancer profile and start applying to projects.",
@@ -256,6 +268,15 @@
         },
         "testio": {
             "description": "A global community of testers who try out real apps, websites, and products from companies like Uber, Adidas, and Skyscanner. You join 'test cycles' when they open, hunt for bugs or give usability feedback as requested, and get paid for every valid bug or report you submit. The better your track record, the more cycles you get invited to.",
+            "bonus": "direct access to tester sign-up through this page."
+        },
+        "userlytics": {
+            "description": "A remote usability testing platform where you record your screen and voice while navigating a website or app following a task script. Studies typically run 15 to 30 minutes and pay out directly via PayPal once approved. No camera or prior experience required.",
+            "bonus": "direct access to panelist sign-up through this page.",
+            "monthlyEarnings": "$20–$80/month"
+        },
+        "testbirds": {
+            "description": "A German crowdtesting network where you test real apps, websites, and devices hunting for functional and usability bugs. You join the tests open to your profile, report every bug you find, and get paid based on the validity and quality of your reports, approved by the project's 'BirdMaster'.",
             "bonus": "direct access to tester sign-up through this page."
         },
         "micro1": {

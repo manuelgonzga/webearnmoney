@@ -397,11 +397,11 @@ export default async function StartGuidePage() {
             />
             <CategoryCard
               icon={LANGUAGES_ICON}
-              title="Clases de idiomas"
-              effort="Requiere nivel avanzado en un idioma"
-              desc="Si dominas un idioma puedes cobrar por enseñarlo desde casa. Preply tiene más volumen de alumnos; iTalki te da más control sobre tus tarifas. Las primeras valoraciones son el punto de inflexión."
+              title="Clases particulares online"
+              effort="Requiere dominio de una materia"
+              desc="Si dominas una materia puedes cobrar por enseñarla desde casa: idiomas, matemáticas, música o lo que sea. Preply e iTalki para idiomas; Superprof, Classgap y TusClasesParticulares para cualquier asignatura."
               cta="Ver guías"
-              href={`/${locale}/clases-de-idiomas`}
+              href={`/${locale}/clases-online`}
             />
             <CategoryCard
               icon={FREELANCE_ICON}
@@ -822,11 +822,11 @@ export default async function StartGuidePage() {
           />
           <CategoryCard
             icon={LANGUAGES_ICON}
-            title="Language tutoring"
-            effort="Requires advanced level in a language"
-            desc="If you speak a language well you can charge to teach it from home. Preply has more student volume; iTalki gives more control over your rates. First reviews are the turning point."
+            title="Online private tutoring"
+            effort="Requires mastery of a subject"
+            desc="If you know a subject well you can charge to teach it from home: languages, math, music, or anything else. Preply and iTalki for languages; Superprof, Classgap, and TusClasesParticulares for any subject."
             cta="View guides"
-            href={`/${locale}/language-tutoring`}
+            href={`/${locale}/online-tutoring`}
           />
           <CategoryCard
             icon={FREELANCE_ICON}

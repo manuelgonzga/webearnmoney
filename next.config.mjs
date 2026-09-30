@@ -92,6 +92,11 @@ const nextConfig = {
         destination: '/en/comparativa/serpclix-vs-usertesting',
         permanent: true,
       },
+      // La categoría "clases de idiomas" pasó a ser "clases online" genérica
+      // (se sumaron Superprof, Classgap y TusClasesParticulares, que cubren
+      // cualquier materia, no solo idiomas). El slug cambió con ella.
+      { source: '/es/clases-de-idiomas', destination: '/es/clases-online', permanent: true },
+      { source: '/en/language-tutoring', destination: '/en/online-tutoring', permanent: true },
     ];
   },
   images: {

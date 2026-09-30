@@ -20,7 +20,7 @@ const CATEGORY_KEYWORDS: Record<string, Record<string, string[]>> = {
   microtasks: { es: ['microtareas'], en: ['microtasks'] },
   freelance: { es: ['freelance'], en: ['freelance'] },
   webTesting: { es: ['tester'], en: ['testing'] },
-  languages: { es: ['idiomas'], en: ['language'] },
+  languages: { es: ['particulares'], en: ['private'] },
 };
 
 /* ── Category SVG icons ──────────────────────────── */
