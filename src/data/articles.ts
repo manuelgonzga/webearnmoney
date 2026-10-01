@@ -5177,6 +5177,197 @@ export const articles: Article[] = [
       ],
     },
   },
+
+  {
+    slug: 'trabajo-remoto-de-noche-y-fines-de-semana',
+    category: 'guias',
+    publishedAt: '2026-10-01',
+    updatedAt: '2026-10-01',
+    readingTimeMinutes: 12,
+    youtubeId: 'yaJjD9Hemrc',
+    es: {
+      title: 'Trabajo remoto de noche y fines de semana: 6 opciones reales',
+      metaTitle: 'Trabajo remoto de noche y fines de semana: 6 opciones (2026)',
+      metaDescription: 'Seis formas reales de ganar dinero en remoto de madrugada y los fines de semana, ordenadas de menos a más, con el sitio exacto y el filtro que hay que usar en cada una.',
+      keywords: 'trabajo remoto de noche, trabajo remoto fines de semana, ganar dinero de madrugada, trabajo nocturno desde casa, plus de nocturnidad, analista soc remoto, entrenador de ia, tutor online, testear apps pagado, trabajo online sin horario fijo',
+      excerpt: 'Seis formas reales de ganar dinero en remoto por la noche y los fines de semana, ordenadas de menos a más según lo que se gana y lo que cuesta entrar, con el sitio exacto y el filtro que hay que usar en cada una.',
+      relatedArticleSlugs: ['plataformas-ganar-dinero-sin-buscar-clientes', 'micro1-entrevista-con-zara-y-tarifas', 'dataannotation-como-aprobar-la-prueba', 'usertesting-como-aprobar-el-examen'],
+      relatedAppSlugs: ['usertesting', 'userlytics', 'testbirds', 'testio', 'preply', 'italki', 'superprof', 'tusclasesparticulares', 'classgap', 'upwork', 'micro1', 'dataannotation', 'alignerr'],
+      sections: [
+        {
+          id: 'introduccion',
+          heading: '6 formas de ganar dinero en remoto de madrugada y los fines de semana',
+          content: 'Si tienes las noches libres o los fines de semana sueltos, esa disponibilidad vale dinero de verdad. Aquí tienes seis formas de ganarlo en remoto, con el sitio exacto donde se encuentra cada una y el filtro concreto que hay que poner para encontrarla, no solo el nombre suelto.\n\nVan ordenadas de menos a más, según lo que se puede llegar a ganar de verdad y lo que cuesta entrar. Y en el puesto número uno el horario de madrugada no es algo que tengas que aguantar: es literalmente el motivo por el que se paga lo que se paga. Empezamos por el seis.',
+        },
+        {
+          id: 'puesto-6-testear-webs-y-aplicaciones',
+          heading: 'Puesto 6 — Testear webs y aplicaciones',
+          content: 'El trabajo consiste en que una empresa te da su web o su app, tú la usas mientras vas diciendo en voz alta qué te resulta confuso, qué no encuentras y dónde te atascas, y te graban la pantalla y la voz. Un test típico son unos veinte minutos y se paga alrededor de diez dólares, aunque hay pruebas más largas, con entrevista en directo, que pagan bastante más.\n\nEstá en el puesto seis por una razón muy concreta: el techo es bajo y no depende de ti. No puedes decidir trabajar más horas porque los tests aparecen cuando aparecen, se los queda el primero que los coge, y algunas semanas no te sale ninguno que encaje con tu perfil. Es un extra, no una fuente estable.\n\nTiene dos cosas muy a favor para noches y fines de semana: no hay ningún horario que cumplir, y el examen de entrada en casi todas es una grabación de prueba en la que solo tienes que demostrar que hablas con claridad. No hace falta experiencia de nada.',
+          subsections: [
+            {
+              heading: 'Dónde se encuentra: regístrate en varias, no en una sola',
+              content: 'Las principales son <a href="https://www.usertesting.com/get-paid-to-test" target="_blank" rel="noopener noreferrer sponsored" class="text-emerald-600 dark:text-emerald-400 font-semibold hover:underline">UserTesting</a>, que es la que más suele pagar por test; <a href="https://www.userlytics.com/panelists/" target="_blank" rel="noopener noreferrer sponsored" class="text-emerald-600 dark:text-emerald-400 font-semibold hover:underline">Userlytics</a>, que acepta perfiles de España sin problema; <a href="https://nest.testbirds.com/" target="_blank" rel="noopener noreferrer sponsored" class="text-emerald-600 dark:text-emerald-400 font-semibold hover:underline">Testbirds</a>, que es europea y manda bastantes pruebas en español; y <a href="https://tester.test.io/referral/fee41b01cba6386e8bd9fc437144398d" target="_blank" rel="noopener noreferrer sponsored" class="text-emerald-600 dark:text-emerald-400 font-semibold hover:underline">Testio</a>.\n\nEl movimiento correcto es registrarse en las cuatro, no en una. Como los tests se agotan rápido, tener cuatro fuentes multiplica las veces que consigues entrar a uno.',
+            },
+          ],
+        },
+        {
+          id: 'puesto-5-tutor-en-linea',
+          heading: 'Puesto 5 — Tutor en línea',
+          content: 'El alumno típico de clases particulares online no es un niño de primaria, sino alguien que solo puede darte las ocho o las nueve de la noche, o el sábado por la mañana. Esas dos franjas son las de más demanda y las que menos profesores cubren, precisamente porque casi nadie quiere trabajar ahí.\n\nNo hace falta ser profesor titulado: se dan clases de lo que sabes, ya sea matemáticas de instituto, programación, Excel, inglés si lo tienes bien, o español a extranjeros. La tarifa la pones tú, y ahí está la gracia: es de lo poco de esta lista donde tu precio por hora sube con el tiempo en lugar de quedarse congelado. Empiezas cobrando poco para conseguir reseñas y en unos meses estás en otro rango.\n\nLa parte mala es el arranque. Las primeras semanas no te escribe nadie, porque tienes cero valoraciones compitiendo contra perfiles con cincuenta. Hay que aguantar ese tramo bajando precio o dando la primera clase muy barata. Si necesitas dinero esta misma semana, este no es tu puesto.',
+          subsections: [
+            {
+              heading: 'Dónde se encuentra: idiomas por un lado, todo lo demás por otro',
+              content: '<a href="https://preply.com/es/?pref=MjY4MTA2MDE=&id=1787758379.168611&ep=w1" target="_blank" rel="noopener noreferrer sponsored" class="text-emerald-600 dark:text-emerald-400 font-semibold hover:underline">Preply</a> e <a href="https://www.italki.com/es/i/ref/A6bBbE0?hl=es&utm_medium=user_referral&utm_source=copylink_share" target="_blank" rel="noopener noreferrer sponsored" class="text-emerald-600 dark:text-emerald-400 font-semibold hover:underline">iTalki</a> para idiomas, que son las dos grandes y donde está la demanda de español para extranjeros. <a href="https://www.superprof.es/apuntarse.html" target="_blank" rel="noopener noreferrer sponsored" class="text-emerald-600 dark:text-emerald-400 font-semibold hover:underline">Superprof</a> y <a href="https://www.tusclasesparticulares.com/hazte-profe" target="_blank" rel="noopener noreferrer sponsored" class="text-emerald-600 dark:text-emerald-400 font-semibold hover:underline">TusClasesParticulares</a> para todo lo demás, que funcionan muy bien en España y cubren desde matemáticas hasta música. Y <a href="https://www.classgap.com/es/hazte-profesor" target="_blank" rel="noopener noreferrer sponsored" class="text-emerald-600 dark:text-emerald-400 font-semibold hover:underline">Classgap</a>, que es española y tiene el aula virtual integrada, así que no tienes que montarte nada por tu cuenta.',
+            },
+          ],
+        },
+        {
+          id: 'puesto-4-corrector-textos-legales',
+          heading: 'Puesto 4 — Corrector y revisor de textos legales',
+          content: 'Este es el que menos gente conoce de toda la lista. No hablamos de corregir faltas de ortografía en un blog, que eso está muy saturado y se paga fatal, sino de revisar contratos, escrituras, sentencias, transcripciones de juicios y documentación jurídica.\n\n¿Por qué se paga tanto mejor que la corrección normal? Por dos motivos. El primero es que en un texto jurídico una coma mal puesta cambia el significado de una cláusula, así que el cliente no busca al más barato, busca al que no se equivoca. El segundo es que es un trabajo que la inteligencia artificial todavía no puede entregar sin supervisión humana, porque nadie firma un contrato revisado solo por una máquina. Eso protege la tarifa de una forma que la transcripción normal ya ha perdido.\n\nEncaja perfecto con noches y fines de semana porque es trabajo por encargo con fecha de entrega: a nadie le importa si lo haces un domingo por la noche mientras entregues el lunes. La pega es que aquí sí hay una barrera de entrada: no te van a dar un contrato si no demuestras que entiendes el lenguaje jurídico. Si has estudiado derecho, trabajado en una gestoría, una notaría o administración, tienes la puerta medio abierta. Si no, hay que empezar por encargos más sencillos, tipo revisión de textos de webs de despachos o condiciones legales, e ir subiendo.',
+          subsections: [
+            {
+              heading: 'Dónde se encuentra: tres vías distintas',
+              content: 'La primera y más directa es <strong>Rev</strong>, que tiene una categoría específica de transcriptor legal, con tarifas que van desde cincuenta y cinco céntimos hasta más de dos dólares por minuto de audio, pagos semanales por PayPal y sin compromiso de horas mínimas. Es donde más rápido puedes empezar, aunque su trabajo legal es de terminología estadounidense, así que necesitas inglés.\n\nLa segunda es <a href="https://www.upwork.com" target="_blank" rel="noopener noreferrer sponsored" class="text-emerald-600 dark:text-emerald-400 font-semibold hover:underline">Upwork</a> y <a href="https://go.fiverr.com/visit/?bta=1169491&brand=fiverrmarketplace&landingPage=https%253A%252F%252Fwww.fiverr.com%252Fsellers%252Ffreelance-jobs" target="_blank" rel="noopener noreferrer sponsored" class="text-emerald-600 dark:text-emerald-400 font-semibold hover:underline">Fiverr</a>, buscando en inglés por "contract review". Y la tercera, la que casi nadie prueba y la que mejor funciona en España, es escribir directamente a despachos de abogados medianos y agencias de traducción jurídica ofreciendo revisión externa. Busca en InfoJobs y en LinkedIn "revisión de textos jurídicos" y "corrector jurídico" para ver quién lo está pidiendo, y a partir de ahí hazte una lista y escribe tú primero.',
+            },
+          ],
+        },
+        {
+          id: 'puesto-3-teleoperador-remoto',
+          heading: 'Puesto 3 — Despachador remoto y soporte al cliente',
+          content: 'Sube hasta aquí por algo que ninguno de los anteriores tiene: es un contrato de verdad, con alta en la Seguridad Social, nómina, y una cosa muy concreta que te interesa mucho.\n\nEl Estatuto de los Trabajadores define el trabajo nocturno como el que se hace entre las diez de la noche y las seis de la mañana, y establece que tiene que tener una retribución específica: el plus de nocturnidad. La cantidad exacta la fija cada convenio, pero en ofertas reales de este sector se ven complementos que suman varios euros brutos por cada hora nocturna sobre el precio hora base. Sobre un sueldo de once o doce euros la hora, eso es subir tu tarifa casi un tercio por hacer exactamente el mismo trabajo.\n\nExisten contratos diseñados literalmente para este caso: puestos de solo fin de semana, de viernes a lunes, y turnos de noche estructurados, muchos en remoto desde casa, porque el soporte por teléfono y por chat ya no necesita oficina. Si estás estudiando o tienes un trabajo de mañana, este es el formato que mejor encaja de toda la lista: horas concentradas y dinero garantizado a fin de mes.\n\nLa primera pega es que es horario fijo: si lo que querías era entrar y salir cuando te apetezca, esto no es. Y la ley también dice que la jornada nocturna no puede pasar de ocho horas de media en quince días y que en trabajo nocturno no se pueden hacer horas extra. Eso te protege, pero también significa que no puedes estirarlo indefinidamente.',
+          subsections: [
+            {
+              heading: 'Dónde se encuentra: el filtro importa más que la web',
+              content: 'En InfoJobs busca "atención al cliente" o "teleoperador", activa el filtro de teletrabajo y luego filtra por jornada parcial. Esa combinación es la que saca las ofertas de fin de semana y de noche, que si buscas a pelo se te pierden entre mil ofertas de jornada completa presencial.\n\nLa segunda vía, que funciona todavía mejor, es ir directamente a las páginas de empleo de las empresas que se dedican a esto: Konecta, Teleperformance, Concentrix, TELUS y Transcom son las grandes que operan en España y publican constantemente puestos remotos con turnos partidos y de noche, muchos de ellos fuera de los portales generalistas.',
+            },
+          ],
+        },
+        {
+          id: 'puesto-2-entrenador-de-ia',
+          heading: 'Puesto 2 — Entrenador de inteligencia artificial',
+          content: 'Evaluar respuestas de modelos, corregir razonamientos, escribir ejemplos de calidad para que el modelo aprenda. Es lo mejor pagado de esta lista si lo medimos por euro por hora frente a lo que cuesta entrar: hablamos de decenas de dólares la hora según tu especialidad, y lo principal que te piden es pasar una prueba.\n\nPara noches y fines de semana es el formato perfecto: no hay turnos, no hay jefe, no hay horario. Entras a la plataforma, coges tareas, y cuando te cansas cierras. Cobras por lo que has hecho. Si un fin de semana puedes meter diez horas, metes diez; si a la siguiente no puedes, no pasa nada.\n\nLa pega real es la prueba de acceso: en varias de estas plataformas tienes un único intento, y si la suspendes no te dejan volver a presentarte. Prepárala en serio, con tiempo y con la cabeza despejada, no a las dos de la madrugada después de un día entero de curro. Y el volumen de tareas fluctúa, con semanas llenas y semanas muertas, así que no lo plantees como un sueldo fijo.',
+          subsections: [
+            {
+              heading: 'Dónde se encuentra',
+              content: 'Las plataformas que mejor funcionan ahora mismo son <a href="https://refer.micro1.ai/referral/jobs?referralCode=99988a51-0054-42c1-ab1c-e0e3e126bab5&utm_source=referral&utm_medium=share&utm_campaign=job_referral" target="_blank" rel="noopener noreferrer sponsored" class="text-emerald-600 dark:text-emerald-400 font-semibold hover:underline">micro1</a>, <a href="https://www.dataannotation.tech/" target="_blank" rel="noopener noreferrer sponsored" class="text-emerald-600 dark:text-emerald-400 font-semibold hover:underline">DataAnnotation</a> y <a href="https://alignerr.com/" target="_blank" rel="noopener noreferrer sponsored" class="text-emerald-600 dark:text-emerald-400 font-semibold hover:underline">Alignerr</a>. Tienes en el blog una <a href="/es/blog/plataformas-ganar-dinero-sin-buscar-clientes" class="text-emerald-600 dark:text-emerald-400 font-semibold hover:underline">tier list comparándolas todas</a> y guías explicando exactamente cómo son las pruebas de acceso de <a href="/es/blog/micro1-entrevista-con-zara-y-tarifas" class="text-emerald-600 dark:text-emerald-400 font-semibold hover:underline">micro1</a> y de <a href="/es/blog/dataannotation-como-aprobar-la-prueba" class="text-emerald-600 dark:text-emerald-400 font-semibold hover:underline">DataAnnotation</a>.',
+            },
+          ],
+        },
+        {
+          id: 'puesto-1-analista-soc',
+          heading: 'Puesto 1 — Analista de centro de operaciones de seguridad (SOC)',
+          content: 'Un SOC es el equipo que vigila los sistemas de una empresa buscando ataques. Y los ataques no ocurren en horario de oficina: ocurren de madrugada y en festivos, precisamente porque es cuando hay menos gente mirando. Por eso un SOC funciona veinticuatro horas, siete días a la semana, y se organiza en turnos rotativos. El turno de noche y el de fin de semana no son un castigo que te toca: son la mitad del servicio, y son los que a estas empresas más les cuesta cubrir.\n\nAhí está la diferencia con todo lo anterior. En los otros cinco puestos, tu disponibilidad nocturna es una comodidad. Aquí es exactamente el perfil que están buscando y no encuentran. El trabajo del analista de nivel uno es el escalón de entrada: recibes las alertas que salta el sistema, las revisas, descartas las falsas y escalas las reales al nivel dos. Se hace en remoto cada vez con más frecuencia, y en España hay muchísima demanda sin cubrir.\n\nAhora la parte honesta: esto no es para mañana. Es el único de la lista que exige formación previa, porque necesitas entender redes, sistemas y lo básico de análisis de amenazas. La buena noticia es que no hace falta una carrera: el camino real que sigue la gente que entra en esto es formarse por su cuenta y demostrarlo.\n\nPor eso te doy dónde se encuentran las dos partes: dónde formarte y dónde buscar el puesto.',
+          subsections: [
+            {
+              heading: 'Dónde formarte',
+              content: 'Lo que de verdad se valora es la ruta <strong>SOC Level 1</strong> de TryHackMe, que es práctica, en laboratorios, y tiene su propia certificación de analista de seguridad nivel uno, y la certificación <strong>BTL1</strong> de Security Blue Team, que es la referencia de nivel de entrada en equipo azul.',
+            },
+            {
+              heading: 'Dónde buscar el puesto',
+              content: 'En InfoJobs y en LinkedIn busca literalmente "analista SOC" o "analista de ciberseguridad" y filtra por remoto. Y esto casi nadie lo dice: ve directamente a las páginas de empleo de las empresas que prestan el servicio de SOC a otras, que son las que tienen los turnos abiertos todo el año. Las consultoras tecnológicas grandes y las empresas españolas especializadas en ciberseguridad tienen procesos de selección permanentes para nivel uno.\n\nResumiendo por qué es el número uno: es el único de los seis que en lugar de un ingreso extra te puede dar un cambio de carrera. Empiezas cubriendo noches y fines de semana porque es el hueco que nadie quiere, y en dos años estás en nivel dos ganando lo que no gana nadie de esta lista. Los otros cinco te dan dinero. Este te da dinero y una puerta.',
+            },
+          ],
+        },
+        {
+          id: 'aviso-final',
+          heading: 'Aviso final: lo que cuesta de verdad trabajar de noche',
+          content: 'Trabajar de noche de forma continuada pasa factura. No es una frase de relleno: la propia ley reconoce que el trabajo nocturno es distinto, por eso limita la jornada y obliga a pagarlo aparte. Dormir mal de forma sostenida afecta a la concentración, al ánimo y a la salud, y eso al final sale más caro que lo que se gana.\n\nLa recomendación sincera es usar las noches y los fines de semana como un empujón con fecha y con objetivo, no como un estado permanente. Si notas que estás arrastrando el cansancio a tu trabajo o a tus estudios principales, baja el ritmo: el ingreso extra tiene que sumar, no restar.\n\nTienes el análisis completo de varias de las plataformas de esta lista, con lo que pagan de verdad y sus pegas, en la <a href="/es/blog/plataformas-ganar-dinero-sin-buscar-clientes" class="text-emerald-600 dark:text-emerald-400 font-semibold hover:underline">tier list de plataformas sin buscar clientes</a> y en el <a href="/es" class="text-emerald-600 dark:text-emerald-400 font-semibold hover:underline">directorio completo</a>.',
+        },
+      ],
+    },
+    en: {
+      title: 'Remote Work at Night and on Weekends: 6 Real Options',
+      metaTitle: 'Remote work at night and on weekends: 6 options (2026)',
+      metaDescription: 'Six real ways to make money remotely at night and on weekends, ranked from lowest to highest pay, with the exact site and the exact filter to use for each one.',
+      keywords: 'remote work at night, weekend remote jobs, make money overnight, night shift work from home, night shift differential pay, remote soc analyst, ai trainer jobs, online tutoring jobs, get paid to test apps, flexible remote jobs no fixed schedule',
+      excerpt: 'Six real ways to make money remotely at night and on weekends, ranked from lowest to highest by real pay and how hard it is to get in, with the exact site and the exact filter to use for each one.',
+      relatedArticleSlugs: ['plataformas-ganar-dinero-sin-buscar-clientes', 'micro1-entrevista-con-zara-y-tarifas', 'dataannotation-como-aprobar-la-prueba', 'usertesting-como-aprobar-el-examen'],
+      relatedAppSlugs: ['usertesting', 'userlytics', 'testbirds', 'testio', 'preply', 'italki', 'superprof', 'tusclasesparticulares', 'classgap', 'upwork', 'micro1', 'dataannotation', 'alignerr'],
+      sections: [
+        {
+          id: 'introduction',
+          heading: '6 ways to make money remotely overnight and on weekends',
+          content: 'If your nights are free or your weekends are open, that availability is actually worth money. Here are six real ways to earn it remotely, with the exact site where each one lives and the exact filter to use to find it, not just a bare name.\n\nThey are ranked from lowest to highest, based on what you can realistically earn and how hard it is to get in. And in the number one spot, the overnight schedule is not something you have to put up with: it is literally the reason it pays what it pays. Let us start with number six.',
+        },
+        {
+          id: 'number-6-testing-websites-and-apps',
+          heading: 'Number 6 — Testing websites and apps',
+          content: 'The job is simple: a company gives you its website or app, you use it while saying out loud what confuses you, what you cannot find, and where you get stuck, and they record your screen and voice. A typical test runs about twenty minutes and pays around ten dollars, though there are longer, live-interview tests that pay quite a bit more.\n\nIt sits at number six for one specific reason: the ceiling is low and it is not up to you. You cannot decide to work more hours, because tests show up when they show up, whoever grabs them first gets them, and some weeks nothing matches your profile. It is an extra, not a stable income source.\n\nIt has two things strongly in its favor for nights and weekends: there is no schedule to follow, and the entry exam on most platforms is just a sample recording where you only have to prove you speak clearly. No experience needed.',
+          subsections: [
+            {
+              heading: 'Where to find it: sign up to several, not just one',
+              content: 'The main ones are <a href="https://www.usertesting.com/get-paid-to-test" target="_blank" rel="noopener noreferrer sponsored" class="text-emerald-600 dark:text-emerald-400 font-semibold hover:underline">UserTesting</a>, which usually pays the most per test; <a href="https://www.userlytics.com/panelists/" target="_blank" rel="noopener noreferrer sponsored" class="text-emerald-600 dark:text-emerald-400 font-semibold hover:underline">Userlytics</a>, which accepts applicants from pretty much anywhere without issue; <a href="https://nest.testbirds.com/" target="_blank" rel="noopener noreferrer sponsored" class="text-emerald-600 dark:text-emerald-400 font-semibold hover:underline">Testbirds</a>, a European network with plenty of tests in several languages; and <a href="https://tester.test.io/referral/fee41b01cba6386e8bd9fc437144398d" target="_blank" rel="noopener noreferrer sponsored" class="text-emerald-600 dark:text-emerald-400 font-semibold hover:underline">Testio</a>.\n\nThe right move is to register on all four, not just one. Since tests run out fast, having four sources multiplies how often you actually land one.',
+            },
+          ],
+        },
+        {
+          id: 'number-5-online-tutor',
+          heading: 'Number 5 — Online tutor',
+          content: 'The typical online tutoring student is not an elementary school kid. It is someone who can only make it at eight or nine at night, or Saturday morning. Those two slots have the highest demand and the fewest tutors covering them, precisely because almost nobody wants to work then.\n\nYou do not need a teaching degree: you teach what you know, whether that is high school math, coding, Excel, English if yours is solid, or Spanish to foreign learners. You set the rate, and here is the fun part: this is one of the few items on this list where your hourly rate actually rises over time instead of staying frozen. You start charging little to get reviews, and within a few months you are in a different bracket.\n\nThe bad part is the start. Nobody books you the first few weeks, because you have zero reviews competing against profiles with fifty. You have to get through that stretch by lowering your price or offering a very cheap first lesson. If you need money this very week, this is not your spot.',
+          subsections: [
+            {
+              heading: 'Where to find it: languages on one side, everything else on the other',
+              content: '<a href="https://preply.com/es/?pref=MjY4MTA2MDE=&id=1787758379.168611&ep=w1" target="_blank" rel="noopener noreferrer sponsored" class="text-emerald-600 dark:text-emerald-400 font-semibold hover:underline">Preply</a> and <a href="https://www.italki.com/es/i/ref/A6bBbE0?hl=es&utm_medium=user_referral&utm_source=copylink_share" target="_blank" rel="noopener noreferrer sponsored" class="text-emerald-600 dark:text-emerald-400 font-semibold hover:underline">iTalki</a> for languages, the two big ones with the most demand for teaching Spanish to foreign learners. <a href="https://www.superprof.es/apuntarse.html" target="_blank" rel="noopener noreferrer sponsored" class="text-emerald-600 dark:text-emerald-400 font-semibold hover:underline">Superprof</a> and <a href="https://www.tusclasesparticulares.com/hazte-profe" target="_blank" rel="noopener noreferrer sponsored" class="text-emerald-600 dark:text-emerald-400 font-semibold hover:underline">TusClasesParticulares</a> for everything else, both strong in the Spanish-speaking market and covering everything from math to music. And <a href="https://www.classgap.com/es/hazte-profesor" target="_blank" rel="noopener noreferrer sponsored" class="text-emerald-600 dark:text-emerald-400 font-semibold hover:underline">Classgap</a>, which comes with a built-in virtual classroom, so you do not have to set anything up yourself.',
+            },
+          ],
+        },
+        {
+          id: 'number-4-legal-proofreader-and-editor',
+          heading: 'Number 4 — Legal proofreader and editor',
+          content: 'This is the least known item on the whole list. We are not talking about fixing typos on a blog, which is oversaturated and pays terribly, but about reviewing contracts, deeds, rulings, trial transcripts, and legal documentation.\n\nWhy does it pay so much better than regular proofreading? Two reasons. First, in a legal text a misplaced comma can change the meaning of a clause, so clients are not looking for the cheapest option, they are looking for the one who does not make mistakes. Second, it is work AI still cannot deliver without human oversight, because nobody signs a contract reviewed only by a machine. That protects the rate in a way regular transcription has already lost.\n\nIt fits nights and weekends perfectly because it is deadline-based work on assignment: nobody cares if you do it on Sunday night as long as you deliver Monday. The catch is there is a real barrier to entry: nobody hands you a contract if you cannot show you understand legal language. If you have studied law or worked in an administrative, notary, or legal office, the door is half open. If not, start with simpler assignments, like proofreading law firm websites or terms and conditions, and work your way up.',
+          subsections: [
+            {
+              heading: 'Where to find it: three different routes',
+              content: 'The first and most direct is <strong>Rev</strong>, which has a specific legal transcriptionist category, with rates from fifty-five cents to over two dollars per audio minute, weekly PayPal payouts, and no minimum hours required. It is the fastest place to get started, though its legal work uses US terminology, so you need solid English.\n\nThe second is <a href="https://www.upwork.com" target="_blank" rel="noopener noreferrer sponsored" class="text-emerald-600 dark:text-emerald-400 font-semibold hover:underline">Upwork</a> and <a href="https://go.fiverr.com/visit/?bta=1169491&brand=fiverrmarketplace&landingPage=https%253A%252F%252Fwww.fiverr.com%252Fsellers%252Ffreelance-jobs" target="_blank" rel="noopener noreferrer sponsored" class="text-emerald-600 dark:text-emerald-400 font-semibold hover:underline">Fiverr</a>, searching for "contract review". And the third, the one almost nobody tries and the one that works best, is writing directly to mid-size law firms and legal translation agencies offering external review. Search job boards and LinkedIn for "legal proofreader" and "contract reviewer" to see who is hiring, build your own list, and reach out first.',
+            },
+          ],
+        },
+        {
+          id: 'number-3-remote-dispatcher-and-customer-support',
+          heading: 'Number 3 — Remote dispatcher and customer support',
+          content: 'This climbs up the list for something none of the above has: it is a real employment contract, with payroll, benefits, and one very specific detail that matters a lot.\n\nIn many countries labor law defines night work as hours worked roughly between 10pm and 6am, and requires it to carry a specific extra payment: a night shift differential. The exact amount depends on the employer or the local regulation, but real listings in this sector show add-ons worth a meaningful chunk on top of the base hourly rate. On an entry-level hourly wage, that can push your effective rate up by close to a third for doing the exact same work.\n\nContracts exist that are literally built for this: weekend-only positions, Friday-to-Monday schedules, and structured night shifts, many of them remote from home, because phone and chat support no longer needs an office. If you are studying or have a day job, this is the format that fits best on this whole list: concentrated hours and guaranteed money at the end of the month.\n\nThe first catch is that it is a fixed schedule: if you wanted to log in and out whenever you felt like it, this is not it. And labor law also caps how many night hours you can average over a reference period and generally bans overtime on night shifts. That protects you, but it also means you cannot stretch it indefinitely.',
+          subsections: [
+            {
+              heading: 'Where to find it: the filter matters more than the site',
+              content: 'On a job board, search "customer support" or "call center agent", turn on the remote filter, and then filter by part-time. That combination surfaces the weekend and night listings that get buried among a thousand full-time, in-office postings if you search without filters.\n\nThe second route, which works even better, is going straight to the careers pages of the companies that specialize in this: Konecta, Teleperformance, Concentrix, TELUS, and Transcom are major players that constantly post remote positions with split and night shifts, many of which never make it to the generic job boards.',
+            },
+          ],
+        },
+        {
+          id: 'number-2-ai-trainer',
+          heading: 'Number 2 — AI trainer',
+          content: 'Evaluating model responses, correcting reasoning, writing quality examples for the model to learn from. It is the best paid item on this list measured in pay per hour against how hard it is to get in: we are talking tens of dollars an hour depending on your specialty, and the main thing required is passing a test.\n\nFor nights and weekends it is simply the perfect format: no shifts, no boss, no schedule. You log into the platform, grab tasks, and close whenever you are tired. You get paid for what you did. If you can put in ten hours one weekend, you put in ten; if you cannot the next, nothing happens.\n\nThe real catch is the entry test: on several of these platforms you get a single attempt, and if you fail it you do not get to try again. Prepare it seriously, with time and a clear head, not at two in the morning after a full day of work. And task volume fluctuates, with full weeks and dead weeks, so do not treat it as a fixed salary.',
+          subsections: [
+            {
+              heading: 'Where to find it',
+              content: 'The platforms working best right now are <a href="https://refer.micro1.ai/referral/jobs?referralCode=99988a51-0054-42c1-ab1c-e0e3e126bab5&utm_source=referral&utm_medium=share&utm_campaign=job_referral" target="_blank" rel="noopener noreferrer sponsored" class="text-emerald-600 dark:text-emerald-400 font-semibold hover:underline">micro1</a>, <a href="https://www.dataannotation.tech/" target="_blank" rel="noopener noreferrer sponsored" class="text-emerald-600 dark:text-emerald-400 font-semibold hover:underline">DataAnnotation</a>, and <a href="https://alignerr.com/" target="_blank" rel="noopener noreferrer sponsored" class="text-emerald-600 dark:text-emerald-400 font-semibold hover:underline">Alignerr</a>. You have a <a href="/en/blog/plataformas-ganar-dinero-sin-buscar-clientes" class="text-emerald-600 dark:text-emerald-400 font-semibold hover:underline">full tier list comparing all of them</a> on the blog, plus guides on exactly what the entry tests look like for <a href="/en/blog/micro1-entrevista-con-zara-y-tarifas" class="text-emerald-600 dark:text-emerald-400 font-semibold hover:underline">micro1</a> and <a href="/en/blog/dataannotation-como-aprobar-la-prueba" class="text-emerald-600 dark:text-emerald-400 font-semibold hover:underline">DataAnnotation</a>.',
+            },
+          ],
+        },
+        {
+          id: 'number-1-soc-analyst',
+          heading: 'Number 1 — Security Operations Center (SOC) analyst',
+          content: 'A SOC is the team that watches a company\'s systems looking for attacks. And attacks do not happen during office hours: they happen overnight and on holidays, precisely because that is when fewer people are watching. That is why a SOC runs 24/7 and is organized into rotating shifts. The night shift and the weekend shift are not a punishment you get stuck with: they are half the service, and the hardest shifts for these companies to staff.\n\nThat is the real difference with everything above. On the other five jobs, your night availability is a convenience. Here it is exactly the profile companies are looking for and cannot find. The level-one analyst job is the entry rung: you receive the alerts the system raises, review them, dismiss the false ones, and escalate the real ones to level two. It is increasingly done remotely, and demand for it far outstrips supply.\n\nNow the honest part: this is not for tomorrow. It is the only item on this list that requires prior training, because you need to understand networking, systems, and the basics of threat analysis. The good news is you do not need a degree: the real path people take into this field is training on their own and proving it.\n\nSo here is where to find both halves: where to train and where to look for the job.',
+          subsections: [
+            {
+              heading: 'Where to train',
+              content: 'What is genuinely valued is the <strong>SOC Level 1</strong> path on TryHackMe, which is hands-on, lab-based, and comes with its own entry-level security analyst certification, and the <strong>BTL1</strong> certification from Security Blue Team, the reference entry-level credential for blue team roles.',
+            },
+            {
+              heading: 'Where to look for the job',
+              content: 'On job boards and LinkedIn, search literally "SOC analyst" and filter by remote. And here is the part almost nobody mentions: go straight to the careers pages of the companies that provide SOC services to other businesses, because those are the ones with openings all year round. Large tech consultancies and specialized cybersecurity firms run permanent hiring pipelines for level-one roles.\n\nTo sum up why it is number one: it is the only one of the six that, instead of just extra income, can give you an actual career change. You start by covering nights and weekends because that is the gap nobody wants, and within two years you are at level two earning more than anyone else on this list. The other five give you money. This one gives you money and a door.',
+            },
+          ],
+        },
+        {
+          id: 'final-warning',
+          heading: 'Final warning: what working nights actually costs you',
+          content: 'Working nights on an ongoing basis takes a toll. That is not filler: labor law itself recognizes that night work is different, which is why it caps the hours and requires extra pay for it. Sustained poor sleep affects concentration, mood, and health, and that ends up costing more than what you earn.\n\nThe honest recommendation is to use nights and weekends as a push with a date and a goal, not as a permanent state. If you notice the tiredness bleeding into your main job or studies, slow down: extra income should add up, not take away.\n\nYou have the full breakdown of several of the platforms on this list, with what they really pay and their downsides, in the <a href="/en/blog/plataformas-ganar-dinero-sin-buscar-clientes" class="text-emerald-600 dark:text-emerald-400 font-semibold hover:underline">tier list of platforms with no client hunting</a> and in the <a href="/en" class="text-emerald-600 dark:text-emerald-400 font-semibold hover:underline">complete directory</a>.',
+        },
+      ],
+    },
+  },
 ];
 
 export function getArticleBySlug(slug: string): Article | undefined {
