@@ -150,6 +150,7 @@ export default async function CategoryPage({
                   {other.id === 'cashback' && (isEs ? 'Cashback' : 'Cashback')}
                   {other.id === 'fintech' && (isEs ? 'Criptomonedas' : 'Crypto')}
                   {other.id === 'webTesting' && (isEs ? 'Tester web' : 'Web Testing')}
+                  {other.id === 'investing' && (isEs ? 'Inversión' : 'Investing')}
                 </a>
               );
             })}

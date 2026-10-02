@@ -90,7 +90,7 @@
         "cashback": {
             "title": "Cashback Shopping",
             "description": "Get a percentage of what you already spend at online stores back in your account, just by accessing them through these platforms. No change to your shopping habits, no discount codes, no cost at all. The money comes back automatically after each confirmed purchase.",
-            "tip": "Install the browser extension so it alerts you automatically whenever you land on a participating store. TopCashback has the highest commission rates on the market; iGraal stands out for its catalogue of European and Spanish retailers. Use both together to cover more stores."
+            "tip": "Install the browser extension so it alerts you automatically whenever you land on a participating store. TopCashback has the highest commission rates on the market; iGraal stands out for its catalogue of European and Spanish retailers. Use both together to cover more stores. Beruby adds cashback on travel, fashion, and tech, and La Cuponera refunds you on supermarket shopping by uploading your receipt."
         },
         "freelance": {
             "title": "Freelance Work",
@@ -111,6 +111,11 @@
             "title": "Web Testing",
             "description": "Get paid to browse websites and apps as a real user and share your feedback. Companies need to know if their products are easy to use before they launch, and they pay well for that insight. No technical skills required — just a computer, headphones, and the ability to say what you think as you navigate.",
             "tip": "SerpClix is the best entry point: you get paid to search keywords on Google and click on results, no technical skills needed. UserTesting pays considerably more per test, but first you have to pass the practice test and wait for your profile to match. With both active you maximise your opportunities."
+        },
+        "investing": {
+            "title": "Crypto investing",
+            "description": "Grow your money by buying and holding crypto on regulated, easy-to-use platforms. You can start with small amounts, buy with euros, and in some cases earn extra yield through staking. This is a long-term option, not a get-rich-quick method: the value goes up and down. Informational content, not investment advice.",
+            "tip": "Bit2Me is the best main option: good customer support, competitive fees, and investor tools. Coinbase stands out for its simple interface and wide catalogue. Only invest what you can afford to lose and do not put everything in a single coin."
         },
         "aiTraining": {
             "title": "AI Training Jobs",
@@ -198,6 +203,14 @@
             "bonus": "immediate access to start completing tasks and stacking earnings from day one.",
             "monthlyEarnings": "$20–$100/month"
         },
+        "bit2me": {
+            "description": "Platform for buying, selling, and holding crypto with a broad catalogue and 24/7 support. You can buy from the app, trade on its Pro version with tighter fees, set up recurring purchases, and learn with its academy. A full-featured option for your first steps in investing.",
+            "bonus": "$5 when you make your first $100 purchase."
+        },
+        "coinbase": {
+            "description": "One of the world's largest exchanges, publicly listed and known for its simple interface. You buy your first crypto in a few steps, get access to a very broad catalogue, and can turn on staking for several coins. A great entry point if you want simplicity and an established brand.",
+            "bonus": "$20 in Bitcoin when you sign up and make your first trade of $20 or more."
+        },
         "preply": {
             "description": "One of the largest online tutoring platforms in the world with millions of active students. You set your hourly rate, your availability, and the language you teach. The platform assigns students to you directly and handles payments, reminders, and the virtual classroom. No mandatory qualification, though having one improves your ranking.",
             "bonus": "70% off your trial lesson."
@@ -247,6 +260,14 @@
             "description": "A very popular cashback platform in Spain and France with over 1,800 partner stores. Particularly strong in fashion, travel, and online supermarkets. Has a browser extension that alerts you automatically when you land on a store with available cashback.",
             "bonus": "a €3.00 welcome bonus automatically added to your balance after verifying your account.",
             "monthlyEarnings": "€5–€25/month"
+        },
+        "beruby": {
+            "description": "Cashback, coupons, and discount codes platform with over 1,000 partner stores, especially in travel, fashion, and tech. You see each store's cashback percentage before buying and the money is paid out as real cash by bank transfer or PayPal, with no points or vouchers. Has a mobile app and a browser extension.",
+            "bonus": "direct sign-up access to beruby from this page."
+        },
+        "lacuponera": {
+            "description": "Cashback app for everyday supermarket shopping: you pick the offers inside the app, buy the products at your usual store, and upload a photo of the receipt to get the refund. Once you reach the minimum, it is paid into your bank account. Built for groceries, personal care, and household products from major brands, and available in Spain.",
+            "bonus": "a $2 gift just for signing up."
         },
         "shutterstock": {
             "description": "One of the biggest stock platforms in the world, with millions of active buyers. Earn a commission every time someone downloads your photo, vector, or video. The more you upload, the more your monthly passive income builds up.",

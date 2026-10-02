@@ -672,6 +672,49 @@ export const comparisons: Comparison[] = [
     },
   },
 
+  /* ── INVESTING: Bit2Me (5★) vs Coinbase (4★) → Bit2Me 4-3 empates 2 ── */
+  {
+    slug: 'bit2me-vs-coinbase',
+    app1Slug: 'bit2me',
+    app2Slug: 'coinbase',
+    es: {
+      title: 'Bit2Me vs Coinbase: ¿cuál es mejor para empezar a invertir en cripto?',
+      intro: 'Bit2Me y Coinbase son dos de los exchanges más usados para comprar criptomonedas. Bit2Me es una plataforma cripto con presencia en varios mercados; Coinbase es el gigante internacional cotizado en bolsa, con una de las interfaces más cuidadas del sector. La diferencia entre ambos es pequeña, y la mejor opción depende de si priorizas atención y costes o catálogo y marca.',
+      criteria: [
+        { label: 'Facilidad para empezar', app1: 'Registro y verificación sencillos, aunque la plataforma ofrece muchas secciones y puede abrumar al principio.', app2: 'Una de las interfaces más limpias y simples del mercado. Ideal para comprar tu primera cripto sin enredarte.', winner: 'app2' },
+        { label: 'Atención al cliente', app1: 'Soporte 24/7 en varios idiomas y con trato cercano.', app2: 'Soporte funcional, pero más impersonal y con tiempos de respuesta más variables.', winner: 'app1' },
+        { label: 'Comisiones', app1: 'Su modalidad Pro permite operar con comisiones por tramos más ajustadas que las de la compra rápida.', app2: 'La compra sencilla suele incluir comisiones más altas; las tarifas bajan en su plataforma avanzada.', winner: 'app1' },
+        { label: 'Catálogo de criptomonedas', app1: 'Catálogo amplio con las principales criptomonedas y bastantes alternativas.', app2: 'Catálogo más extenso, con muchas más monedas y novedades antes que la mayoría.', winner: 'app2' },
+        { label: 'Staking y rendimientos', app1: 'Productos de rentabilidad sobre tus criptos con distintas condiciones según el activo.', app2: 'Staking disponible en varias monedas, con un proceso muy simple.', winner: 'tie' },
+        { label: 'Regulación y seguridad', app1: 'Plataforma registrada y regulada, con custodia en cold wallet y certificaciones de seguridad.', app2: 'Cotizada en bolsa, con licencias en distintas jurisdicciones y una larga trayectoria.', winner: 'tie' },
+        { label: 'Tarjeta cripto y extras', app1: 'Ofrece una tarjeta cripto con cashback y compras recurrentes automáticas para invertir poco a poco.', app2: 'Opciones similares según el país, pero menos centradas en el uso diario de tus criptos.', winner: 'app1' },
+        { label: 'Educación y herramientas', app1: 'Academia propia con contenidos para aprender desde cero y herramientas como informes fiscales.', app2: 'Buenos contenidos educativos, con menos herramientas de apoyo al inversor.', winner: 'app1' },
+        { label: 'Reputación de marca', app1: '4,5 sobre 5 en la App Store con más de 3.800 valoraciones, con quejas puntuales por verificaciones largas.', app2: '4,0 sobre 5 en Trustpilot con más de 23.000 reseñas y reconocimiento mundial.', winner: 'app2' },
+      ],
+      verdict: 'Bit2Me gana por muy poco: ofrece mejor atención al cliente, comisiones más competitivas en su versión Pro, una tarjeta cripto con extras y más herramientas educativas. Coinbase responde con una interfaz más sencilla, un catálogo mayor y una marca más sólida, y empatan en staking y regulación. Si buscas atención cercana y costes ajustados, Bit2Me es la mejor opción principal; si lo que más valoras es la simplicidad y el catálogo, Coinbase es una alternativa excelente. Esta comparativa es solo informativa y no constituye consejo de inversión: invertir en criptos implica riesgo y solo debes invertir lo que puedas permitirte perder.',
+      bestFor1: 'Quien prioriza atención al cliente, costes ajustados y extras como la tarjeta cripto.',
+      bestFor2: 'Quien quiere la interfaz más simple y el mayor catálogo de criptomonedas.',
+    },
+    en: {
+      title: 'Bit2Me vs Coinbase: which is better for starting to invest in crypto?',
+      intro: 'Bit2Me and Coinbase are two of the most widely used exchanges for buying crypto. Bit2Me is a crypto platform with a presence in several markets; Coinbase is the publicly listed international giant, with one of the most polished interfaces in the sector. The gap between them is small, and the best choice depends on whether you prioritise support and costs or catalogue and brand.',
+      criteria: [
+        { label: 'Ease of getting started', app1: 'Simple sign-up and verification, though the platform has many sections and can feel overwhelming at first.', app2: 'One of the cleanest, simplest interfaces on the market. Ideal for buying your first crypto without getting lost.', winner: 'app2' },
+        { label: 'Customer support', app1: '24/7 support in several languages with a personal touch.', app2: 'Functional support, but more impersonal and with more variable response times.', winner: 'app1' },
+        { label: 'Fees', app1: 'Its Pro mode lets you trade with tiered fees that are tighter than quick-buy pricing.', app2: 'Simple purchases usually carry higher fees; rates drop on its advanced platform.', winner: 'app1' },
+        { label: 'Crypto catalogue', app1: 'Broad catalogue with the major cryptocurrencies and plenty of alternatives.', app2: 'Larger catalogue, with many more coins and new listings before most platforms.', winner: 'app2' },
+        { label: 'Staking and yield', app1: 'Yield products on your crypto with conditions that vary by asset.', app2: 'Staking available on several coins, with a very simple process.', winner: 'tie' },
+        { label: 'Regulation and security', app1: 'Registered and regulated platform, with cold-wallet custody and security certifications.', app2: 'Publicly listed, licensed in several jurisdictions, with a long track record.', winner: 'tie' },
+        { label: 'Crypto card and extras', app1: 'Offers a crypto card with cashback and automatic recurring purchases to invest gradually.', app2: 'Similar options depending on the country, but less focused on everyday use of your crypto.', winner: 'app1' },
+        { label: 'Education and tools', app1: 'Its own academy with content to learn from scratch and tools such as tax reports.', app2: 'Good educational content, with fewer investor support tools.', winner: 'app1' },
+        { label: 'Brand reputation', app1: '4.5 out of 5 on the App Store with over 3,800 ratings, with occasional complaints about long verifications.', app2: '4.0 out of 5 on Trustpilot with over 23,000 reviews and worldwide recognition.', winner: 'app2' },
+      ],
+      verdict: 'Bit2Me wins by a very narrow margin: it offers better customer support, more competitive fees on its Pro version, a crypto card with extras, and more educational tools. Coinbase answers with a simpler interface, a bigger catalogue, and a stronger brand, and they tie on staking and regulation. If you want close support and tight costs, Bit2Me is the best main option; if simplicity and catalogue matter most, Coinbase is an excellent alternative. This comparison is for information only and is not investment advice: investing in crypto carries risk and you should only invest what you can afford to lose.',
+      bestFor1: 'Anyone who prioritises customer support, tight costs, and extras like the crypto card.',
+      bestFor2: 'Anyone who wants the simplest interface and the largest crypto catalogue.',
+    },
+  },
+
 ];
 
 export function getComparison(slug: string): Comparison | undefined {

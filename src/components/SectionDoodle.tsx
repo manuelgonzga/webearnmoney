@@ -467,7 +467,49 @@ function LanguageBubbles() {
   );
 }
 
+function InvestGrowth() {
+  return (
+    <svg width="104" viewBox="0 0 115 100" aria-hidden="true">
+      {/* chart panel */}
+      <rect x="8" y="14" width="88" height="70" rx="10" fill="#ECFDF5" stroke="#A7F3D0" strokeWidth="2.5" />
+      {/* rising bars */}
+      <rect x="20" y="58" width="12" height="18" rx="3" fill="#34D399" />
+      <rect x="38" y="48" width="12" height="28" rx="3" fill="#10B981" />
+      <rect x="56" y="38" width="12" height="38" rx="3" fill="#0B8A62" />
+      <rect x="74" y="28" width="12" height="48" rx="3" fill="#0B8A62" />
+      {/* trend arrow */}
+      <path d="M18 50 L42 38 L58 44 L88 18" stroke="#4F6BD8" strokeWidth="4" fill="none" strokeLinecap="round" strokeLinejoin="round" />
+      <path d="M76 17 L89 17 L88 30" stroke="#4F6BD8" strokeWidth="4" fill="none" strokeLinecap="round" strokeLinejoin="round" />
+      {/* coin stack */}
+      <ellipse cx="96" cy="88" rx="13" ry="5" fill="#E8A820" />
+      <rect x="83" y="78" width="26" height="10" fill="#FFC93D" />
+      <ellipse cx="96" cy="78" rx="13" ry="5" fill="#FFD966" />
+      <ellipse cx="96" cy="68" rx="13" ry="5" fill="#E8A820" />
+      <rect x="83" y="58" width="26" height="10" fill="#FFC93D" />
+      <ellipse cx="96" cy="58" rx="13" ry="5" fill="#FFD966" />
+    </svg>
+  );
+}
+
+function CryptoCoin() {
+  return (
+    <svg width="96" viewBox="0 0 105 105" aria-hidden="true">
+      {/* big coin */}
+      <circle cx="50" cy="54" r="40" fill="#E8703A" />
+      <circle cx="50" cy="54" r="32" fill="#FFC93D" />
+      <circle cx="50" cy="54" r="32" fill="none" stroke="#E8A820" strokeWidth="3" />
+      <text x="50" y="68" textAnchor="middle" fontSize="40" fontWeight="800" fill="#B97E10" fontFamily="system-ui, sans-serif">₿</text>
+      {/* shine */}
+      <path d="M28 40 C32 30 40 24 50 22" stroke="#FFF7ED" strokeWidth="4" fill="none" strokeLinecap="round" />
+      {/* sparkles */}
+      <path d="M92 12 C93 17 95 19 100 20 C95 21 93 23 92 28 C91 23 89 21 84 20 C89 19 91 17 92 12" fill="#FFD966" />
+      <path d="M10 82 C10.8 85 12 86.4 15 87 C12 87.6 10.8 89 10 92 C9.2 89 8 87.6 5 87 C8 86.4 9.2 85 10 82" fill="#FFD966" />
+    </svg>
+  );
+}
+
 const ART_BY_CATEGORY: Record<string, () => React.ReactNode> = {
+  investing: InvestGrowth,
   aiTraining: AiRobot,
   surveys: SurveyBoard,
   research: StudyBook,
@@ -482,6 +524,7 @@ const ART_BY_CATEGORY: Record<string, () => React.ReactNode> = {
 };
 
 const SECOND_ART_BY_CATEGORY: Record<string, () => React.ReactNode> = {
+  investing: CryptoCoin,
   aiTraining: AiRanking,
   surveys: RatingBubble,
   research: InterviewCall,

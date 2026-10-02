@@ -90,7 +90,7 @@
         "cashback": {
             "title": "Cashback en compras",
             "description": "Recupera un porcentaje de lo que ya gastas en tiendas online simplemente accediendo a ellas a través de estas plataformas. Sin cambiar tus hábitos de compra, sin códigos de descuento y sin coste alguno. El dinero vuelve a tu cuenta de forma automática después de cada compra confirmada.",
-            "tip": "Activa la extensión del navegador para que te avise automáticamente cada vez que entres en una tienda compatible. TopCashback tiene las comisiones más altas del mercado; iGraal destaca por su catálogo en tiendas europeas y españolas. Úsalas juntas para cubrir más tiendas."
+            "tip": "Activa la extensión del navegador para que te avise automáticamente cada vez que entres en una tienda compatible. TopCashback tiene las comisiones más altas del mercado; iGraal destaca por su catálogo en tiendas europeas y españolas. Úsalas juntas para cubrir más tiendas. Beruby suma cashback en viajes, moda y tecnología, y La Cuponera te devuelve dinero en la compra del súper subiendo el ticket."
         },
         "freelance": {
             "title": "Trabajo freelance",
@@ -111,6 +111,11 @@
             "title": "Tester web",
             "description": "Cobra por navegar webs y apps como un usuario real y dar tu opinión. Las empresas necesitan saber si sus productos son fáciles de usar antes de lanzarlos, y pagan bien por ese feedback. Sin conocimientos técnicos: solo necesitas un ordenador, auriculares y ser capaz de expresar lo que piensas mientras navegas.",
             "tip": "SerpClix es el mejor punto de entrada: te pagan por hacer clics en resultados de búsqueda de Google, sin conocimientos técnicos. UserTesting paga bastante más por test, pero antes hay que superar el test de práctica y esperar a que tu perfil encaje. Con las dos activas maximizas tus oportunidades."
+        },
+        "investing": {
+            "title": "Inversión en criptos",
+            "description": "Haz crecer tu dinero comprando y manteniendo criptomonedas desde plataformas reguladas y fáciles de usar. Puedes empezar con pequeñas cantidades, comprar con euros y, en algunos casos, generar rendimiento extra con staking. Es una opción a largo plazo, no un método de dinero rápido: el valor sube y baja. Contenido informativo, no es consejo de inversión.",
+            "tip": "Bit2Me es la mejor opción principal: buena atención al cliente, comisiones competitivas y herramientas para el inversor. Coinbase destaca por su interfaz sencilla y su amplio catálogo. Invierte solo lo que puedas permitirte perder y no pongas todo en una única criptomoneda."
         },
         "aiTraining": {
             "title": "Entrenamiento de IA",
@@ -198,6 +203,14 @@
             "bonus": "acceso inmediato para empezar a completar tareas y acumular ganancias desde el primer día.",
             "monthlyEarnings": "$20–$100/mes"
         },
+        "bit2me": {
+            "description": "Plataforma de compra, venta y custodia de criptomonedas con catálogo amplio y soporte 24/7. Puedes comprar desde la app, operar desde su versión Pro con comisiones más ajustadas, activar compras recurrentes y aprender con su academia. Una opción completa para dar tus primeros pasos invirtiendo.",
+            "bonus": "$5 al hacer tu primera compra de $100."
+        },
+        "coinbase": {
+            "description": "Uno de los mayores exchanges del mundo, cotizado en bolsa y conocido por su interfaz sencilla. Compras tu primera cripto en pocos pasos, accedes a un catálogo muy amplio y puedes activar staking en varias monedas. Muy buena puerta de entrada si quieres simplicidad y una marca consolidada.",
+            "bonus": "$20 en Bitcoin al registrarte y hacer tu primera operación de $20 o más."
+        },
         "preply": {
             "description": "Una de las plataformas de clases online más grandes del mundo con millones de alumnos activos. Tú defines tu tarifa por hora, tu disponibilidad y el idioma que enseñas. La plataforma te asigna alumnos directamente y gestiona los pagos, los recordatorios y la sala de clase virtual. Sin titulación obligatoria, aunque tenerla mejora tu posicionamiento.",
             "bonus": "70% de descuento en tu clase de prueba."
@@ -247,6 +260,14 @@
             "description": "Plataforma de cashback muy popular en España y Francia con más de 1.800 tiendas asociadas. Especialmente fuerte en moda, viajes y supermercados online. Tiene extensión de navegador que te avisa automáticamente cuando estás en una tienda con cashback disponible.",
             "bonus": "3,00 € de bienvenida automáticos en tu saldo tras verificar la cuenta.",
             "monthlyEarnings": "5€–25€/mes"
+        },
+        "beruby": {
+            "description": "Plataforma de cashback, cupones y códigos descuento con más de 1.000 tiendas asociadas, sobre todo de viajes, moda y tecnología. Ves el porcentaje de cashback de cada tienda antes de comprar y el dinero se retira como dinero real, por transferencia bancaria o PayPal, sin puntos ni vales. Tiene app para móvil y extensión de navegador.",
+            "bonus": "acceso directo al registro en beruby desde esta página."
+        },
+        "lacuponera": {
+            "description": "App de cashback para la compra del día a día en supermercado: eliges las ofertas dentro de la app, compras los productos en tu tienda de siempre y subes una foto del ticket para recibir el reembolso. Cuando acumulas el mínimo, te lo ingresan en tu cuenta bancaria. Pensada para productos de alimentación, higiene y hogar de grandes marcas, y disponible en España.",
+            "bonus": "$2 de regalo solo por registrarte."
         },
         "shutterstock": {
             "description": "Una de las mayores plataformas de stock del mundo, con millones de compradores activos. Gana una comisión cada vez que alguien descarga tu foto, vector o vídeo. Cuantos más archivos subas, mayor es tu ingreso pasivo acumulado mes a mes.",
