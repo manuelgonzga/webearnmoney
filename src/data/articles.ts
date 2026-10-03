@@ -5368,6 +5368,262 @@ export const articles: Article[] = [
       ],
     },
   },
+  {
+    slug: '7-apps-para-ganar-dinero-con-el-movil',
+    category: 'guias',
+    publishedAt: '2026-10-03',
+    updatedAt: '2026-10-03',
+    readingTimeMinutes: 10,
+    youtubeId: 'm3mHe5TE7i8',
+    es: {
+      title: '7 Apps para Ganar Dinero con el Móvil (De Peor a Mejor)',
+      metaTitle: 'Cuánto pagan de verdad las apps de ganar dinero con el móvil',
+      metaDescription: 'Comparamos 7 apps para ganar dinero con el móvil: cashback, encuestas, compartir internet, misiones en tiendas, recados, alquilar lo que no usas y entrenar IA. Cuál paga más y cuál menos.',
+      keywords: 'apps para ganar dinero con el móvil, ganar dinero con el móvil 2026, mejores apps para ganar dinero, apps de cashback, misiones en tiendas app, entrenar ia desde el móvil, alquilar plaza de garaje, apps de recados y trabajos sueltos',
+      excerpt: 'Siete formas de ganar dinero con el móvil, ordenadas de la que menos paga a la que más: cashback, encuestas, compartir internet, misiones en tiendas, recados, alquilar lo que no usas y entrenar IA.',
+      relatedArticleSlugs: ['mejores-plataformas-entrenar-ia', 'honeygain-tutorial-cuanto-se-gana', 'top-5-plataformas-de-encuestas', 'plataformas-ganar-dinero-sin-buscar-clientes'],
+      relatedAppSlugs: ['micro1', 'alignerr', 'dataannotation', 'honeygain', 'bytelixir', 'topcashback', 'beruby', 'la-cuponera', 'clickworker'],
+      sections: [
+        {
+          id: 'las-horas-de-scroll-que-si-te-pueden-pagar',
+          heading: 'Las horas de scroll que sí te pueden pagar',
+          content: 'Las horas que le echas al móvil cada día pasando el dedo por la pantalla no te las va a devolver nadie. Pero sí te las pueden pagar. De eso va esta guía: siete formas de ganar dinero con el móvil en el mismo rato en el que ahora mismo podrías estar haciendo scroll sin sentido.\n\nVan ordenadas de la que menos paga a la que más.',
+        },
+        {
+          id: 'puesto-7-cashback-y-escanear-tickets',
+          heading: 'Puesto 7 — Cashback y escanear tickets',
+          content: 'En el puesto siete está el cashback. Y está el último por una razón que hay que dejar clara desde el principio: esto no es ganar dinero, es gastar menos. No es lo mismo, y confundir las dos cosas es lo que hace que la gente se lleve un chasco.\n\nHay dos formas de hacerlo según la app que uses.',
+          subsections: [
+            {
+              heading: 'Por ticket: fotografía tu compra',
+              content: 'Compras un producto que está en la lista de ofertas de la aplicación, le haces una foto al ticket de la compra, y te devuelven una parte de lo que te costó ese producto. La que mejor funciona es Gelt, que trabaja con las cadenas de supermercado grandes, y <a href="https://www.lacuponera.es/" target="_blank" rel="noopener noreferrer" class="text-emerald-600 dark:text-emerald-400 font-semibold hover:underline">La Cuponera</a> va con el mismo sistema.',
+            },
+            {
+              heading: 'Por enlace: compras por internet',
+              content: 'Entras a la tienda online desde la app en lugar de entrar directamente, y por hacerlo así te devuelven un porcentaje de lo que gastes. Para esto tienes <a href="https://es.beruby.com/" target="_blank" rel="noopener noreferrer" class="text-emerald-600 dark:text-emerald-400 font-semibold hover:underline">beruby</a> y <a href="https://www.topcashback.es/ref/member5538219251" target="_blank" rel="noopener noreferrer sponsored" class="text-emerald-600 dark:text-emerald-400 font-semibold hover:underline">TopCashback</a>, que funcionan con cientos de tiendas.',
+            },
+            {
+              heading: 'La trampa de esta categoría',
+              content: 'Si la app te empuja a comprar algo que no ibas a comprar, habrás perdido dinero, no ganado. Esto solo tiene sentido con la compra que ibas a hacer de todas maneras.',
+            },
+          ],
+        },
+        {
+          id: 'puesto-6-encuestas-remuneradas',
+          heading: 'Puesto 6 — Encuestas remuneradas',
+          content: 'Las encuestas suben respecto al cashback porque aquí sí entra dinero nuevo en tu cuenta, no es una devolución de algo que ya habías gastado. Respondes estudios de mercado en los ratos sueltos y te pagan por cada uno que completas.\n\nEstán en el puesto seis porque pagan poco por hora, eso es así. Pero para los diez minutos que pasas en una cola o en el bus, ya es algo a lo que le estás sacando rentabilidad. Tienes el análisis de las mejores plataformas, una por una, con lo que paga cada una y cómo se cobra, en nuestro <a href="/es/blog/top-5-plataformas-de-encuestas" class="text-emerald-600 dark:text-emerald-400 font-semibold hover:underline">top 5 de mejores páginas de encuestas</a>.',
+        },
+        {
+          id: 'puesto-5-compartir-el-internet-que-no-usas',
+          heading: 'Puesto 5 — Compartir el internet que no usas',
+          content: 'Puesto cinco, y esta es la única de las siete que sigue funcionando mientras duermes: compartir el ancho de banda que te sobra.\n\nLa primera vez que uno lo oye suena raro, pero así funciona: tu conexión a internet casi nunca está usando toda su capacidad. Hay empresas que necesitan hacer comprobaciones desde distintas partes del mundo, como verificar que un anuncio se muestra bien en otro país o comprobar el precio de un producto en una web desde una ubicación concreta. Para eso necesitan pasar por conexiones reales de gente normal, y pagan por usar ese trozo de tu conexión que estaba desaprovechado. Instalas la app, activas el interruptor, y ya no tienes que hacer nada más.\n\nLas que mejor funcionan son <a href="https://join.honeygain.com/MANUEAD602" target="_blank" rel="noopener noreferrer sponsored" class="text-emerald-600 dark:text-emerald-400 font-semibold hover:underline">Honeygain</a> o <a href="https://bytelixir.com/r/VZLGVZMEDTSW" target="_blank" rel="noopener noreferrer sponsored" class="text-emerald-600 dark:text-emerald-400 font-semibold hover:underline">Bytelixir</a>.',
+          subsections: [
+            {
+              heading: 'El detalle que de verdad cambia el dinero que sacas',
+              content: 'No es cuál elijas, es cuántos dispositivos conectas, porque cada uno genera por su cuenta siempre que esté conectado a una red diferente. Ese móvil viejo que tienes muerto en un cajón genera exactamente lo mismo que el nuevo. Está en el puesto cinco y no más arriba por honestidad: hablamos de muy poco dinero al mes por dispositivo, y además varía según tu ubicación. Pero es la única de toda la lista que no te cuesta ni un minuto de tu tiempo después del día que la instalas. Tienes el tutorial completo en <a href="/es/blog/honeygain-tutorial-cuanto-se-gana" class="text-emerald-600 dark:text-emerald-400 font-semibold hover:underline">Honeygain: cómo funciona y cuánto se gana</a>.',
+            },
+          ],
+        },
+        {
+          id: 'puesto-4-misiones-en-tiendas',
+          heading: 'Puesto 4 — Misiones en tiendas',
+          content: 'Puesto cuatro, y esta es la que menos gente conoce de las siete: las misiones en tiendas.\n\nLa app te abre un mapa con tareas disponibles en comercios de tu zona, y son cosas pequeñas y muy concretas: entrar a un supermercado y fotografiar cómo está colocado un producto en la estantería, comprobar si el cartel de una promoción está puesto donde tenía que estar, verificar un precio.\n\n¿Por qué paga alguien por esto? Cuando una marca paga a una cadena de supermercados para que su producto esté a la altura de los ojos y con un cartel al lado, no tiene forma de comprobar que eso se cumpla de verdad en las dos mil tiendas de esa cadena. Mandar a un empleado a mirarlo le costaría una fortuna. Así que pagan unos pocos euros a alguien que ya estaba allí comprando: tú.\n\nLas que funcionan son Premise, la más internacional de todas y la que más países cubre, y también BeMyEye.',
+          subsections: [
+            {
+              heading: 'Lo que la hace realmente buena',
+              content: 'No haces un viaje para trabajar: cobras por un viaje que ya ibas a hacer. Si tienes que ir al supermercado de todas formas, abres la app antes de salir de casa, miras si hay alguna misión en ese mismo supermercado, y haces tu compra cobrando por haber ido.',
+            },
+            {
+              heading: 'Dos pegas',
+              content: 'La primera es que depende muchísimo más de tu ciudad que de cualquier otra cosa: en zonas urbanas grandes hay tareas constantemente, y en sitios pequeños puedes pasar semanas sin ver ni una. Lo primero que tienes que hacer al instalarla es abrir el mapa y mirar si hay algo cerca de tu casa, antes de ilusionarte. La segunda es que hay que hacer las misiones exactamente como las piden: si la foto no cumple lo que pedían, te la rechazan y no cobras nada por haber ido. Lee las instrucciones completas antes de entrar a la tienda, no dentro con el móvil en la mano y con prisa.',
+            },
+          ],
+        },
+        {
+          id: 'puesto-3-recados-y-trabajos-sueltos',
+          heading: 'Puesto 3 — Recados y trabajos sueltos',
+          content: 'Puesto tres para los recados y los trabajos sueltos: montar un mueble, echar una mano en una mudanza, una reparación pequeña, dar clases, cuidar un perro, repartir. Aquí la app no es el trabajo, es solo el escaparate que te pone delante de alguien que necesita algo que tú sabes hacer.\n\nLas que mejor funcionan son Cronoshare para servicios de cualquier tipo y Workana si lo que ofreces se puede hacer a distancia, que además paga en dólares. Y si tienes moto o bici, las apps de reparto de tu ciudad son la puerta de entrada más rápida que existe, porque son las que menos requisitos piden para empezar a facturar esta misma semana.',
+          subsections: [
+            {
+              heading: 'El consejo que de verdad cambia lo que ganas',
+              content: 'Lo que paga mal son los recados genéricos, esos que podría hacer cualquiera, porque ahí compites con todo el mundo. Lo que paga bien es lo que requiere una habilidad concreta. Si sabes montar muebles, arreglar bicicletas, manejar herramientas, editar vídeo o dar clase de algo, la competencia cae en seco y el precio sube solo. Elige una cosa y especialízate en ella en lugar de aceptar todo lo que vaya saliendo, porque aceptar todo es lo que te deja en el fondo de la lista con los peores precios.',
+            },
+            {
+              heading: 'La pega: el desplazamiento no se cobra',
+              content: 'Una tarea bien pagada a cuarenta minutos de tu casa puede ser peor negocio que una más modesta a cinco minutos, porque en la primera estás regalando casi hora y media de ida y vuelta. Haz siempre la cuenta con el viaje dentro.',
+            },
+          ],
+        },
+        {
+          id: 'puesto-2-alquilar-o-vender-lo-que-ya-tienes-parado',
+          heading: 'Puesto 2 — Alquilar o vender lo que ya tienes parado',
+          content: 'Puesto dos para alquilar o vender lo que ya tienes parado, y sube tan arriba por un motivo muy simple: es lo que más dinero puede dar sin que tengas que hacer nada después. Todo el esfuerzo está concentrado en el primer día, montándolo, y a partir de ahí se mantiene solo.',
+          subsections: [
+            {
+              heading: 'La versión más fácil: vender lo que no vas a volver a usar',
+              content: 'Esa consola de dos generaciones atrás, el móvil anterior, la bici que no sacas, la ropa que no te pones. En las apps de segunda mano eso es dinero en una tarde. No es un ingreso que se repita cada mes, pero es con muchísima diferencia lo que más dinero te va a dar el primer mes de toda esta lista, y encima no tienes que registrarte en nada nuevo ni aprender nada.',
+            },
+            {
+              heading: 'La versión de alquiler: la que mantiene el ingreso en el tiempo',
+              content: 'Si tienes plaza de garaje y durante el día tu coche está fuera, esa plaza se puede alquilar por horas o por meses a gente que necesita aparcar en tu zona. Si tienes un coche que se pasa días enteros parado en la calle, existen plataformas de alquiler entre particulares que lo ponen a trabajar. Y lo mismo con un trastero vacío o con herramientas buenas que usas dos veces al año.',
+            },
+            {
+              heading: 'Un aviso serio si alquilas el coche',
+              content: 'Lee bien las condiciones y la cobertura del seguro antes de meterte, y hazlo con calma delante del ordenador. Es la única categoría de toda esta lista en la que te puedes meter en un problema económico de verdad si algo sale mal, porque estás poniendo un bien de varios miles de euros en manos de un desconocido. Eso no se decide en cinco minutos desde el móvil.',
+            },
+          ],
+        },
+        {
+          id: 'puesto-1-entrenar-inteligencia-artificial',
+          heading: 'Puesto 1 — Entrenar inteligencia artificial',
+          content: 'Y llegamos al puesto uno, el mejor pagado de los siete sin discusión posible: entrenar modelos de inteligencia artificial.\n\nEl trabajo consiste en evaluar respuestas que da un modelo, corregirle razonamientos cuando se equivoca, y escribir ejemplos buenos para que aprenda. Básicamente eres el profesor, y lo que cobras es por tu criterio.\n\nEn el resto de esta lista hemos hablado de céntimos por tarea y de unos pocos euros al mes. Aquí se habla de decenas de dólares a la hora en las plataformas buenas. Por eso está la primera, y es la única de la lista que puede llegar a parecerse a un sueldo.',
+          subsections: [
+            {
+              heading: 'Lo más importante de todo este artículo',
+              content: 'Estas plataformas son internacionales y pagan en dólares, y no les importa desde dónde estés trabajando mientras lo hagas bien. Estás cobrando tarifas de mercado internacional mientras vives donde vives. Eso no lo tiene ninguna de las otras seis categorías.',
+            },
+            {
+              heading: 'Las que mejor funcionan',
+              content: 'Ahora mismo son <a href="https://refer.micro1.ai/referral/jobs?referralCode=99988a51-0054-42c1-ab1c-e0e3e126bab5&amp;utm_source=referral&amp;utm_medium=share&amp;utm_campaign=job_referral" target="_blank" rel="noopener noreferrer sponsored" class="text-emerald-600 dark:text-emerald-400 font-semibold hover:underline">micro1</a>, DataAnnotation y Alignerr. Y un escalón por debajo tienes alguna como <a href="https://www.clickworker.com/clickworker?customer=false&amp;utm_source=27688065&amp;utm_campaign=CW4CW&amp;utm_medium=email" target="_blank" rel="noopener noreferrer sponsored" class="text-emerald-600 dark:text-emerald-400 font-semibold hover:underline">Clickworker</a>, donde es más fácil empezar.',
+            },
+            {
+              heading: 'La pega: hay que prepararla, no se improvisa',
+              content: 'Casi todas tienen una prueba de acceso, y en varias solo tienes un único intento: si la suspendes no te dejan volver a presentarte, se cierra la puerta y no hay vuelta atrás. Por eso esta es la única de las siete que no debes tocar desde el móvil en un rato muerto: se prepara sentado, con tiempo y delante de un ordenador. Tienes la tier list comparando todas las plataformas en <a href="/es/blog/mejores-plataformas-entrenar-ia" class="text-emerald-600 dark:text-emerald-400 font-semibold hover:underline">mejores plataformas para entrenar IA</a>, y una comparativa más amplia en <a href="/es/blog/plataformas-ganar-dinero-sin-buscar-clientes" class="text-emerald-600 dark:text-emerald-400 font-semibold hover:underline">10 plataformas para ganar dinero sin buscar clientes</a>. Una vez dentro, es la mejor opción de todas.',
+            },
+          ],
+        },
+        {
+          id: 'resumen-de-la-que-menos-paga-a-la-que-mas',
+          heading: 'Resumen: de la que menos paga a la que más',
+          content: 'Resumen de la lista: puesto 7, cashback. Puesto 6, encuestas. Puesto 5, compartir internet. Puesto 4, misiones en tiendas. Puesto 3, recados y trabajos sueltos. Puesto 2, alquilar o vender lo que ya tienes parado. Y puesto 1, entrenar inteligencia artificial.\n\nNo hace falta elegir solo una: la mayoría se complementan bien porque ocupan momentos distintos del día. Tienes el análisis completo y gratuito de casi todas las plataformas mencionadas, con lo que paga cada una de verdad, cómo se cobra, el mínimo de retiro y sus pegas, en el <a href="/es" class="text-emerald-600 dark:text-emerald-400 font-semibold hover:underline">directorio completo</a>.',
+        },
+      ],
+    },
+    en: {
+      title: '7 Apps to Make Money With Your Phone (Worst to Best)',
+      metaTitle: 'How Much Money-Making Phone Apps Actually Pay (Ranked)',
+      metaDescription: "We compare 7 apps to make money with your phone: cashback, surveys, sharing bandwidth, store missions, errands, renting out what you don't use, and training AI. Which pays most and least.",
+      keywords: 'apps to make money with your phone, make money with your phone 2026, best money making apps, cashback apps, store missions app, train ai from your phone, rent out parking spot, gig apps for errands and odd jobs',
+      excerpt: "Seven ways to make money with your phone, ranked from lowest pay to highest: cashback, surveys, sharing bandwidth, store missions, errands, renting out what you don't use, and training AI.",
+      relatedArticleSlugs: ['mejores-plataformas-entrenar-ia', 'honeygain-tutorial-cuanto-se-gana', 'top-5-plataformas-de-encuestas', 'plataformas-ganar-dinero-sin-buscar-clientes'],
+      relatedAppSlugs: ['micro1', 'alignerr', 'dataannotation', 'honeygain', 'bytelixir', 'topcashback', 'beruby', 'la-cuponera', 'clickworker'],
+      sections: [
+        {
+          id: 'the-scrolling-hours-that-can-actually-pay-you',
+          heading: 'The scrolling hours that can actually pay you',
+          content: 'The hours you spend on your phone every day swiping through your screen are not coming back from anyone. But they can be paid for. That is what this guide is about: seven ways to make money with your phone in the exact same spare moment you could otherwise spend mindlessly scrolling.\n\nThey are ranked from lowest pay to highest.',
+        },
+        {
+          id: 'number-7-cashback-and-scanning-receipts',
+          heading: 'Number 7 — Cashback and scanning receipts',
+          content: 'In seventh place is cashback. And it is last for a reason worth stating upfront: this is not making money, it is spending less. It is not the same thing, and confusing the two is what leaves people disappointed.\n\nThere are two ways to do it depending on the app.',
+          subsections: [
+            {
+              heading: 'By receipt: photograph your purchase',
+              content: 'You buy a product that is on the app\'s offer list, take a photo of the receipt, and get back part of what that product cost. The best one is Gelt, which works with the big supermarket chains, and <a href="https://www.lacuponera.es/" target="_blank" rel="noopener noreferrer" class="text-emerald-600 dark:text-emerald-400 font-semibold hover:underline">La Cuponera</a> runs on the same system.',
+            },
+            {
+              heading: 'By link: online purchases',
+              content: 'You enter the online store through the app instead of going directly, and doing it that way gets you back a percentage of what you spend. For this there is <a href="https://es.beruby.com/" target="_blank" rel="noopener noreferrer" class="text-emerald-600 dark:text-emerald-400 font-semibold hover:underline">beruby</a> and <a href="https://www.topcashback.es/ref/member5538219251" target="_blank" rel="noopener noreferrer sponsored" class="text-emerald-600 dark:text-emerald-400 font-semibold hover:underline">TopCashback</a>, which work with hundreds of stores.',
+            },
+            {
+              heading: 'The trap in this category',
+              content: 'If the app pushes you to buy something you were not going to buy anyway, you have lost money, not made it. This only makes sense for the purchase you were going to make regardless.',
+            },
+          ],
+        },
+        {
+          id: 'number-6-paid-surveys',
+          heading: 'Number 6 — Paid surveys',
+          content: 'Surveys rank above cashback because here new money actually enters your account, it is not a refund on something you already spent. You answer market research studies in your spare moments and get paid for every one you complete.\n\nThey sit at number six because they pay little per hour, that is just the case. But for the ten minutes you spend in a line or on the bus, it is already something worth doing. You have the breakdown of the best platforms, one by one, with what each really pays and how to cash out, in our <a href="/en/blog/top-5-plataformas-de-encuestas" class="text-emerald-600 dark:text-emerald-400 font-semibold hover:underline">top 5 best paid survey sites</a>.',
+        },
+        {
+          id: 'number-5-sharing-the-internet-you-dont-use',
+          heading: "Number 5 — Sharing the internet you don't use",
+          content: "Number five, and this is the only one of the seven that keeps working while you sleep: sharing the bandwidth you have to spare.\n\nIt sounds odd the first time you hear it, but here is how it works: your internet connection is almost never using its full capacity. Some companies need to run checks from different parts of the world, like verifying that an ad displays correctly in another country or checking a product's price on a website from a specific location. For that they need to route through real connections from ordinary people, and they pay to use that unused slice of your connection. You install the app, flip the switch, and you never have to do anything else.\n\nThe best ones are <a href=\"https://join.honeygain.com/MANUEAD602\" target=\"_blank\" rel=\"noopener noreferrer sponsored\" class=\"text-emerald-600 dark:text-emerald-400 font-semibold hover:underline\">Honeygain</a> or <a href=\"https://bytelixir.com/r/VZLGVZMEDTSW\" target=\"_blank\" rel=\"noopener noreferrer sponsored\" class=\"text-emerald-600 dark:text-emerald-400 font-semibold hover:underline\">Bytelixir</a>.",
+          subsections: [
+            {
+              heading: 'The detail that genuinely changes how much you make',
+              content: "It is not which one you pick, it is how many devices you connect, because each one earns on its own as long as it is on a different network. That old phone dead in a drawer earns exactly the same as a new one. It sits at number five and not higher out of honesty: we are talking about very little money a month per device, and it also varies by location. But it is the only one on this whole list that costs you not a minute of your time after the day you install it. You have the full tutorial in <a href=\"/en/blog/honeygain-tutorial-cuanto-se-gana\" class=\"text-emerald-600 dark:text-emerald-400 font-semibold hover:underline\">Honeygain: how it works and how much you earn</a>.",
+            },
+          ],
+        },
+        {
+          id: 'number-4-store-missions',
+          heading: 'Number 4 — Store missions',
+          content: 'Number four, and this is the one fewest people know about of the seven: store missions.\n\nThe app opens a map with tasks available at stores in your area, and they are small, very specific things: walking into a supermarket and photographing how a product is placed on the shelf, checking whether a promotion sign is where it was supposed to be, verifying a price.\n\nWhy would anyone pay for this? When a brand pays a supermarket chain to have its product at eye level with a sign next to it, it has no way to check that this is actually happening across two thousand stores in that chain. Sending an employee to check would cost a fortune. So they pay a few euros to someone who was already there shopping: you.\n\nThe ones that work are Premise, the most international of all and the one covering the most countries, and also BeMyEye.',
+          subsections: [
+            {
+              heading: 'What makes this genuinely good',
+              content: 'You are not making a trip to work: you are getting paid for a trip you were already going to make. If you have to go to the supermarket anyway, open the app before leaving home, check if there is a mission at that same supermarket, and do your shopping while getting paid for having gone.',
+            },
+            {
+              heading: 'Two downsides',
+              content: 'The first is that it depends far more on your city than on anything else: in big urban areas there are tasks constantly, and in small towns you can go weeks without seeing a single one. The first thing to do after installing it is open the map and check whether there is anything near your home, before getting your hopes up. The second is that missions have to be done exactly as requested: if the photo does not meet what was asked, it gets rejected and you get paid nothing for having gone. Read the full instructions before walking into the store, not inside with your phone in hand and in a rush.',
+            },
+          ],
+        },
+        {
+          id: 'number-3-errands-and-odd-jobs',
+          heading: 'Number 3 — Errands and odd jobs',
+          content: 'Number three for errands and odd jobs: assembling furniture, helping with a move, a small repair, tutoring, dog sitting, delivery. Here the app is not the job, it is just the storefront that puts you in front of someone who needs something you know how to do.\n\nThe best ones are Cronoshare for any kind of service and Workana if what you offer can be done remotely, which also pays in dollars. And if you have a motorbike or bike, your city\'s delivery apps are the fastest entry point there is, because they ask for the fewest requirements to start billing this very week.',
+          subsections: [
+            {
+              heading: 'The tip that genuinely changes what you earn',
+              content: 'What pays poorly is generic errands, the kind anyone could do, because there you are competing with everyone. What pays well is anything that requires a specific skill. If you can assemble furniture, fix bikes, handle tools, edit video, or teach something, competition drops off a cliff and the price rises on its own. Pick one thing and specialize in it instead of accepting everything that comes up, because accepting everything is exactly what leaves you at the bottom of the list with the worst prices.',
+            },
+            {
+              heading: 'The catch: travel time is not paid',
+              content: 'A well-paid task forty minutes from your home can be a worse deal than a more modest one five minutes away, because on the first one you are giving away nearly an hour and a half of travel for free. Always factor the trip into the math.',
+            },
+          ],
+        },
+        {
+          id: 'number-2-renting-or-selling-what-you-already-have-sitting-idle',
+          heading: "Number 2 — Renting or selling what you already have sitting idle",
+          content: "Number two for renting or selling what you already have sitting idle, and it ranks this high for a very simple reason: it is what can earn the most money without you having to do anything afterward. All the effort is concentrated on day one, setting it up, and from there it keeps itself going.",
+          subsections: [
+            {
+              heading: "The easiest version: sell what you will never use again",
+              content: "That console from two generations ago, your previous phone, the bike you never take out, the clothes you never wear. On secondhand marketplace apps, that is money in one afternoon. It is not income that repeats every month, but by a wide margin it is what will earn you the most in the first month of this entire list, and on top of that you do not have to sign up for anything new or learn anything.",
+            },
+            {
+              heading: 'The rental version: the one that keeps the income going over time',
+              content: 'If you have a parking spot and your car is out during the day, that spot can be rented by the hour or by the month to people who need to park in your area. If you have a car that sits parked on the street for days at a time, there are peer-to-peer rental platforms that put it to work. The same goes for an empty storage room or good tools you only use twice a year.',
+            },
+            {
+              heading: 'A serious warning if you rent out your car',
+              content: 'Read the terms and the insurance coverage carefully before getting into this, and do it calmly in front of a computer. It is the only category on this whole list where you can get into a genuine financial problem if something goes wrong, because you are putting an asset worth several thousand euros in the hands of a stranger. That is not a decision to make in five minutes from your phone.',
+            },
+          ],
+        },
+        {
+          id: 'number-1-training-artificial-intelligence',
+          heading: 'Number 1 — Training artificial intelligence',
+          content: 'And we reach number one, the best paid of the seven without any possible argument: training AI models.\n\nThe work consists of evaluating a model\'s responses, correcting its reasoning when it gets things wrong, and writing good examples for it to learn from. You are basically the teacher, and you get paid for your judgment.\n\nEverywhere else on this list we have talked about cents per task and a few euros a month. Here people talk about tens of dollars an hour on the good platforms. That is why it is in first place, and it is the only one on the list that can start to resemble a salary.',
+          subsections: [
+            {
+              heading: 'The most important thing in this whole article',
+              content: 'These platforms are international and pay in dollars, and they do not care where you are working from as long as you do it well. You are earning international market rates while living wherever you live. None of the other six categories offer that.',
+            },
+            {
+              heading: 'The ones that work best right now',
+              content: 'Right now they are <a href="https://refer.micro1.ai/referral/jobs?referralCode=99988a51-0054-42c1-ab1c-e0e3e126bab5&amp;utm_source=referral&amp;utm_medium=share&amp;utm_campaign=job_referral" target="_blank" rel="noopener noreferrer sponsored" class="text-emerald-600 dark:text-emerald-400 font-semibold hover:underline">micro1</a>, DataAnnotation, and Alignerr. And a notch below you have options like <a href="https://www.clickworker.com/clickworker?customer=false&amp;utm_source=27688065&amp;utm_campaign=CW4CW&amp;utm_medium=email" target="_blank" rel="noopener noreferrer sponsored" class="text-emerald-600 dark:text-emerald-400 font-semibold hover:underline">Clickworker</a>, where it is easier to get started.',
+            },
+            {
+              heading: "The catch: it needs preparation, you can't improvise it",
+              content: 'Almost all of them have an entry test, and on several you only get one attempt: if you fail it, they do not let you try again, the door closes and there is no going back. That is why this is the only one of the seven you should not touch from your phone in a spare moment: it needs to be prepared sitting down, with time, in front of a computer. You have the tier list comparing every platform in <a href="/en/blog/mejores-plataformas-entrenar-ia" class="text-emerald-600 dark:text-emerald-400 font-semibold hover:underline">best platforms to train AI</a>, and a broader comparison in <a href="/en/blog/plataformas-ganar-dinero-sin-buscar-clientes" class="text-emerald-600 dark:text-emerald-400 font-semibold hover:underline">10 platforms to make money without finding clients</a>. Once you are in, it is the best option of all.',
+            },
+          ],
+        },
+        {
+          id: 'recap-lowest-pay-to-highest',
+          heading: 'Recap: from lowest pay to highest',
+          content: 'A recap of the list: number 7, cashback. Number 6, surveys. Number 5, sharing bandwidth. Number 4, store missions. Number 3, errands and odd jobs. Number 2, renting or selling what you have sitting idle. And number 1, training artificial intelligence.\n\nThere is no need to pick just one: most of them complement each other well because they fit different moments of the day. You have the full, free breakdown of almost every platform mentioned, with what each really pays, how to cash out, the withdrawal minimum, and the downsides, in the <a href="/en" class="text-emerald-600 dark:text-emerald-400 font-semibold hover:underline">complete directory</a>.',
+        },
+      ],
+    },
+  },
 ];
 
 export function getArticleBySlug(slug: string): Article | undefined {
