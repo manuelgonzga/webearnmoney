@@ -55,7 +55,7 @@
         "surveys": {
             "title": "Encuestas remuneradas",
             "description": "La forma más sencilla de empezar a ganar dinero online. Sin experiencia ni inversión: completa encuestas desde casa o desde el móvil y cobra por PayPal o gift cards. Con solo 20 o 30 minutos al día puedes construir un ingreso extra constante sin complicaciones.",
-            "tip": "Regístrate en las dos para tener siempre encuestas disponibles. Attapoll va perfecta para el móvil; Swagbucks te da más variedad de tareas. Con constancia el dinero se acumula antes de lo que crees."
+            "tip": "Regístrate en las dos para tener siempre encuestas disponibles. Attapoll va perfecta para el móvil; Prime Opinion te da puntos incluso cuando te descartan de una encuesta. Con constancia el dinero se acumula antes de lo que crees."
         },
         "research": {
             "title": "Estudios de investigación",
@@ -80,7 +80,7 @@
         "microtasks": {
             "title": "Microtareas online",
             "description": "Completa pequeñas tareas digitales desde cualquier dispositivo y cobra por cada una. Clasificar imágenes, transcribir audios, hacer búsquedas web o probar apps: cada tarea tarda entre uno y diez minutos y los pagos se acumulan con constancia. Sin experiencia previa, sin compromisos de horario.",
-            "tip": "Clickworker paga mejor y tiene tareas más variadas, pero requiere pasar una evaluación inicial. SproutGigs es más sencillo de empezar y tiene tareas para todos los niveles. Usar las dos te garantiza siempre algo disponible."
+            "tip": "Atlas Capture paga por grabar vídeos cortos con tu iPhone y es la más sencilla de empezar, pero de momento solo está disponible en iPhone. Clickworker tiene tareas más variadas y funciona en cualquier dispositivo, aunque requiere pasar una evaluación inicial. Usar las dos te garantiza siempre algo disponible."
         },
         "languages": {
             "title": "Clases particulares online",
@@ -126,7 +126,7 @@
     "apps": {
         "attapoll": {
             "description": "App de encuestas disponible en iOS, Android y escritorio. Interfaz sencilla e intuitiva, sin mínimos de retiro elevados y con pagos rápidos por PayPal. Una buena primera opción si nunca has hecho esto antes y una forma fiable de ir acumulando algo de ingreso pasivo cada mes.",
-            "bonus": "$0.50 iniciales gratis en tu saldo nada más empezar.",
+            "bonus": "$0.50 iniciales gratis en tu saldo nada más empezar. Mi código de referido: YKERM",
             "monthlyEarnings": "$25–$50/mes"
         },
         "swagbucks": {
@@ -136,7 +136,7 @@
         },
         "primeopinion": {
             "description": "Plataforma de encuestas con pagos rápidos por PayPal y cheque regalo Amazon, además de un mínimo de retiro bajo. Su sistema de puntos por participación (aunque te descarten) hace que casi nunca pierdas el tiempo del todo. Buena variedad de encuestas y encuestas en vídeo mejor pagadas que la media.",
-            "bonus": "un 10% extra en todo lo que ganes durante tus primeras 24 horas.",
+            "bonus": "un 10% extra en todo lo que ganes durante tus primeras 24 horas. Mi código de referido: GTOHM",
             "monthlyEarnings": "$20–$40/mes"
         },
         "topsurveys": {
@@ -192,6 +192,11 @@
             "description": "Comparte tu ancho de banda sobrante y gana dinero de forma automática cada mes. Pawns.app ofrece además encuestas opcionales para aumentar tus ingresos si lo deseas. Compatible con Windows, Mac, Linux, Android e iOS.",
             "bonus": "$3.00 de bienvenida gratis en tu saldo nada más registrarte.",
             "monthlyEarnings": "$5–$20/mes"
+        },
+        "atlascapture": {
+            "description": "App de microtareas en vídeo: grabas con tu iPhone clips cortos de actividades cotidianas (cocinar, limpiar, ordenar) que se usan para entrenar IA y visión por ordenador. Cada tarea muestra su pago antes de empezar y cobras por Wise o cripto cuando llegas al mínimo. Solo disponible para iPhone (iOS 16.4 o superior) y necesitas un soporte de cabeza. El código de referido es importante: aporta un muy buen bono, así que te recomiendo usar el mío, GAJGG9MR, o cualquier otro.",
+            "bonus": "hasta $160 de bonus. Mi código de referido: GAJGG9MR",
+            "monthlyEarnings": "$20–$100/mes"
         },
         "clickworker": {
             "description": "Plataforma de microtareas con más de 15 años de actividad y millones de encargos completados. Transcripciones, clasificación de datos, redacción corta, búsquedas web y evaluación de contenidos. Paga por transferencia bancaria o PayPal y tiene disponibilidad constante de tareas si apruebas la evaluación inicial.",

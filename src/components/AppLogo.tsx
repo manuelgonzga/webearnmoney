@@ -6,12 +6,14 @@ import { useImageReady } from '@/hooks/useImageReady';
 
 type Props = {
   domain: string;
+  /** Icono propio (p. ej. el de la app móvil); tiene prioridad sobre `domain`. */
+  iconUrl?: string;
   name: string;
   size?: number;
   className?: string;
 };
 
-export function AppLogo({ domain, name, size = 48, className = '' }: Props) {
+export function AppLogo({ domain, iconUrl, name, size = 48, className = '' }: Props) {
   const { loaded, failed, imgProps } = useImageReady();
 
   return (
@@ -32,7 +34,7 @@ export function AppLogo({ domain, name, size = 48, className = '' }: Props) {
             <div className="absolute inset-0 rounded-2xl bg-gray-200 dark:bg-gray-700 animate-pulse" />
           )}
           <Image
-            src={appIconUrl(domain)}
+            src={iconUrl ?? appIconUrl(domain)}
             alt={name}
             width={size}
             height={size}

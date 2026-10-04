@@ -3,7 +3,9 @@
 import { useState, useEffect } from 'react';
 import { useLocale } from 'next-intl';
 
-const ANSWERS_KEY = 'quiz_answers';
+import { QUIZ_ANSWERS_KEY } from '@/data/quiz';
+
+const ANSWERS_KEY = QUIZ_ANSWERS_KEY;
 
 export function QuizNavButton() {
   const locale = useLocale();

@@ -101,7 +101,7 @@ export default async function ComparisonPage({
           <div className="flex flex-col items-center gap-2">
             <TrackedAffiliateLink href={app1.url} appName={app1.name}
               className="w-16 h-16 rounded-2xl bg-white dark:bg-gray-800 border border-gray-200 dark:border-gray-700 flex items-center justify-center overflow-hidden hover:ring-2 hover:ring-emerald-400 transition-all">
-              <AppLogo domain={app1.iconDomain ?? app1.domain} name={app1.name} size={48} />
+              <AppLogo domain={app1.iconDomain ?? app1.domain} iconUrl={app1.iconUrl} name={app1.name} size={48} />
             </TrackedAffiliateLink>
             <span className="font-bold text-gray-900 dark:text-gray-100 text-sm">{app1.name}</span>
             <span className="text-xs px-2 py-0.5 rounded-full bg-emerald-100 dark:bg-emerald-900/40 text-emerald-700 dark:text-emerald-400 font-medium">
@@ -116,7 +116,7 @@ export default async function ComparisonPage({
           <div className="flex flex-col items-center gap-2">
             <TrackedAffiliateLink href={app2.url} appName={app2.name}
               className="w-16 h-16 rounded-2xl bg-white dark:bg-gray-800 border border-gray-200 dark:border-gray-700 flex items-center justify-center overflow-hidden hover:ring-2 hover:ring-emerald-400 transition-all">
-              <AppLogo domain={app2.iconDomain ?? app2.domain} name={app2.name} size={48} />
+              <AppLogo domain={app2.iconDomain ?? app2.domain} iconUrl={app2.iconUrl} name={app2.name} size={48} />
             </TrackedAffiliateLink>
             <span className="font-bold text-gray-900 dark:text-gray-100 text-sm">{app2.name}</span>
             <span className="text-xs px-2 py-0.5 rounded-full bg-emerald-100 dark:bg-emerald-900/40 text-emerald-700 dark:text-emerald-400 font-medium">
@@ -136,13 +136,13 @@ export default async function ComparisonPage({
             <div className="p-3 text-xs font-bold uppercase tracking-wider text-gray-500 dark:text-gray-400">{isEs ? 'Criterio' : 'Criterion'}</div>
             <div className="p-3 text-xs font-bold text-gray-900 dark:text-gray-100 border-l border-gray-200 dark:border-gray-800 flex items-center gap-2">
               <span className="w-5 h-5 rounded-md bg-white dark:bg-gray-800 border border-gray-200 dark:border-gray-700 flex items-center justify-center overflow-hidden shrink-0">
-                <AppLogo domain={app1.iconDomain ?? app1.domain} name={app1.name} size={16} />
+                <AppLogo domain={app1.iconDomain ?? app1.domain} iconUrl={app1.iconUrl} name={app1.name} size={16} />
               </span>
               {app1.name}
             </div>
             <div className="p-3 text-xs font-bold text-gray-900 dark:text-gray-100 border-l border-gray-200 dark:border-gray-800 flex items-center gap-2">
               <span className="w-5 h-5 rounded-md bg-white dark:bg-gray-800 border border-gray-200 dark:border-gray-700 flex items-center justify-center overflow-hidden shrink-0">
-                <AppLogo domain={app2.iconDomain ?? app2.domain} name={app2.name} size={16} />
+                <AppLogo domain={app2.iconDomain ?? app2.domain} iconUrl={app2.iconUrl} name={app2.name} size={16} />
               </span>
               {app2.name}
             </div>

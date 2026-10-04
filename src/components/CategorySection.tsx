@@ -247,13 +247,7 @@ export async function CategorySection({ category, index = 0, variant = 'preview'
         <div className="mb-6">
           <AppCarousel>
             {displayApps.map((app, index) => {
-              // Surveys: the pick alternates by device — Attapoll on mobile,
-              // Swagbucks on desktop — via AppCard's CSS-only 'mobile'/'desktop'
-              // badge, so every app stays visible in this full listing.
-              const pickSecond = category.id === 'surveys';
-              const recommended: boolean | 'mobile' | 'desktop' = pickSecond
-                ? (app.slug === 'attapoll' ? 'mobile' : app.slug === 'swagbucks' ? 'desktop' : false)
-                : index === 0;
+              const recommended: boolean | 'mobile' | 'desktop' = index === 0;
               return (
                 <AppCard
                   key={app.name}
@@ -266,35 +260,7 @@ export async function CategorySection({ category, index = 0, variant = 'preview'
             })}
           </AppCarousel>
         </div>
-      ) : category.id === 'surveys' ? (() => {
-        // Home preview only shows 2 slots: the device-picked recommendation on
-        // the left (Attapoll on mobile, Swagbucks on desktop) and Prime Opinion
-        // on the right, always. Both left candidates render in the DOM and swap
-        // visibility with CSS (md breakpoint) so there's no client JS/hydration
-        // mismatch — same trick AppCard already uses for its badge.
-        const attapoll = category.apps.find((a) => a.slug === 'attapoll');
-        const swagbucks = category.apps.find((a) => a.slug === 'swagbucks');
-        const primeOpinion = category.apps.find((a) => a.slug === 'prime-opinion');
-        const guideHref = (slug: string, name: string) =>
-          `/${locale}/blog?q=${encodeURIComponent(name)}&slug=${encodeURIComponent(slug)}`;
-        return (
-          <div className="grid grid-cols-1 sm:grid-cols-2 gap-4 mb-6">
-            {attapoll && (
-              <div className="md:hidden">
-                <AppCard {...attapoll} guideHref={guideHref(attapoll.slug, attapoll.name)} recommended />
-              </div>
-            )}
-            {swagbucks && (
-              <div className="hidden md:block">
-                <AppCard {...swagbucks} guideHref={guideHref(swagbucks.slug, swagbucks.name)} recommended />
-              </div>
-            )}
-            {primeOpinion && (
-              <AppCard {...primeOpinion} guideHref={guideHref(primeOpinion.slug, primeOpinion.name)} />
-            )}
-          </div>
-        );
-      })() : (
+      ) : (
         <div className="grid grid-cols-1 sm:grid-cols-2 gap-4 mb-6">
           {displayApps.map((app, index) => {
             const recommended: boolean | 'mobile' | 'desktop' = index === 0;
@@ -333,11 +299,11 @@ export async function CategorySection({ category, index = 0, variant = 'preview'
           >
             <div className="flex items-center gap-2 shrink-0">
               <span className="w-9 h-9 rounded-xl bg-gray-50 dark:bg-gray-800 border border-gray-200 dark:border-gray-700 flex items-center justify-center overflow-hidden">
-                <AppLogo domain={app1.iconDomain ?? app1.domain} name={app1.name} size={28} />
+                <AppLogo domain={app1.iconDomain ?? app1.domain} iconUrl={app1.iconUrl} name={app1.name} size={28} />
               </span>
               <span className="text-xs font-black text-gray-300 dark:text-gray-600">VS</span>
               <span className="w-9 h-9 rounded-xl bg-gray-50 dark:bg-gray-800 border border-gray-200 dark:border-gray-700 flex items-center justify-center overflow-hidden">
-                <AppLogo domain={app2.iconDomain ?? app2.domain} name={app2.name} size={28} />
+                <AppLogo domain={app2.iconDomain ?? app2.domain} iconUrl={app2.iconUrl} name={app2.name} size={28} />
               </span>
             </div>
             <div className="flex-1 min-w-0">

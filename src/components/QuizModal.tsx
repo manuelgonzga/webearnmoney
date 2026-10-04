@@ -2,10 +2,8 @@
 
 import { useState, useEffect, useCallback, useRef } from 'react';
 import { useLocale } from 'next-intl';
-import { usePathname } from 'next/navigation';
 import { AppLogo } from './AppLogo';
-import { quizQuestions, getRecommendations, type RecommendedApp } from '@/data/quiz';
-import { useFirstVisit } from '@/hooks/useFirstVisit';
+import { quizQuestions, getRecommendations, isCompleteAnswers, QUIZ_ANSWERS_KEY, type RecommendedApp } from '@/data/quiz';
 import { trackReferralClick } from '@/lib/analytics';
 import { canarina } from '@/lib/fonts';
 import { HighlightedText } from './HighlightedText';
@@ -13,22 +11,22 @@ import { HighlightedText } from './HighlightedText';
 type Lang = 'es' | 'en';
 type Screen = 'intro' | 'question' | 'results';
 
-const ANSWERS_KEY = 'quiz_answers';
 const TOTAL = quizQuestions.length;
 
 const UI = {
   es: {
     headline: '¿Y a ti cuándo te llega la primera?',
     headlineSub: 'Descubre las apps que mejor están pagando y que mejor encajan contigo',
-    subtitle: '6 preguntas · 30 segundos · sin registro',
+    subtitle: '9 preguntas · 1 minuto · sin registro',
     cta: 'Hacer el test',
     stepOf: (c: number, t: number) => `Pregunta ${c} de ${t}`,
-    hint_multi: 'Selecciona todas las que apliquen',
-    hint_multi2: 'Puedes elegir hasta 2 opciones',
-    continue: 'Continuar',
+        continue: 'Continuar',
     back: 'Atrás',
-    resultsTitle: 'Tu hoja de ruta personalizada',
-    resultsSubtitle: 'Las 4 mejores apps para tu perfil, ordenadas por prioridad',
+    resultsTitle: 'Tu top 3 para descargar hoy',
+    resultsSubtitle: 'Elegidas según tus respuestas, de más a menos encaje',
+    whyTitle: 'Por qué te encaja',
+    caveatTitle: 'Ten en cuenta',
+    noResults: 'Con tus respuestas no hay ninguna app que podamos recomendarte: necesitas al menos un móvil o un ordenador. Repite el test si ha sido un error.',
     visit: 'Acceder',
     startFirst: 'Empezar ahora →',
     close: 'Explorar todas las opciones',
@@ -38,15 +36,16 @@ const UI = {
   en: {
     headline: "So… when's yours coming?",
     headlineSub: 'Discover the apps that pay best and fit you best',
-    subtitle: '6 questions · 30 seconds · no sign-up',
+    subtitle: '9 questions · 1 minute · no sign-up',
     cta: 'Take the test',
     stepOf: (c: number, t: number) => `Question ${c} of ${t}`,
-    hint_multi: 'Select all that apply',
-    hint_multi2: 'You can choose up to 2 options',
     continue: 'Continue',
     back: 'Back',
-    resultsTitle: 'Your personalized roadmap',
-    resultsSubtitle: 'The 4 best apps for your profile, ranked by priority',
+    resultsTitle: 'Your top 3 to download today',
+    resultsSubtitle: 'Picked from your answers, best fit first',
+    whyTitle: 'Why it fits you',
+    caveatTitle: 'Keep in mind',
+    noResults: 'With your answers there is no app we can recommend: you need at least a phone or a computer. Retake the quiz if that was a mistake.',
     visit: 'Access now',
     startFirst: 'Start now →',
     close: 'Explore all options',
@@ -57,11 +56,6 @@ const UI = {
 
 const PANEL_SHADOW =
   '0 0 0 1px rgba(16,185,129,0.09), 0 32px 80px rgba(0,0,0,0.6), 0 0 120px -24px rgba(16,185,129,0.20)';
-
-const MOBILE_BREAKPOINT = 768;
-export function isMobileDevice(): boolean {
-  return typeof window !== 'undefined' && window.innerWidth < MOBILE_BREAKPOINT;
-}
 
 type NotifData = { app: string; amount: string; time: { es: string; en: string } };
 
@@ -107,9 +101,7 @@ function NotificationStack({ lang }: { lang: Lang }) {
 }
 
 export function QuizModal() {
-  const { isFirstVisit, dismiss } = useFirstVisit();
   const locale = useLocale();
-  const pathname = usePathname();
 
   const [lang, setLang] = useState<Lang>('en');
   const [screen, setScreen] = useState<Screen>('intro');
@@ -119,28 +111,13 @@ export function QuizModal() {
   const [animKey, setAnimKey] = useState(0);
   const [animating, setAnimating] = useState(false);
   const [recommendations, setRecommendations] = useState<RecommendedApp[]>([]);
+  const [mounted, setMounted] = useState(false);
   const [visible, setVisible] = useState(false);
   const [pendingSingleId, setPendingSingleId] = useState<string | null>(null);
   const panelRef = useRef<HTMLDivElement>(null);
   const [showClose, setShowClose] = useState(false);
 
   useEffect(() => { setLang(locale === 'es' ? 'es' : 'en'); }, [locale]);
-
-  // Auto-show on first visit — only on the home page, and after a short delay
-  // that starts when you land on home (rather than popping instantly). The
-  // navbar button can still open it manually anywhere via the quiz:open event.
-  useEffect(() => {
-    const isHome = pathname === `/${locale}`;
-    if (isFirstVisit && isHome) {
-      const timer = setTimeout(() => {
-        // Bump animKey so the intro (with its PayPal notification stagger)
-        // remounts and replays its entrance animation the moment it appears.
-        setAnimKey((k) => k + 1);
-        setVisible(true);
-      }, 3000);
-      return () => clearTimeout(timer);
-    }
-  }, [isFirstVisit, pathname, locale]);
 
   // Show the close button quickly — just after the entrance animation settles
   useEffect(() => {
@@ -152,7 +129,8 @@ export function QuizModal() {
     return () => clearTimeout(timer);
   }, [visible]);
 
-  // Listen for external open event (from navbar button)
+  // The quiz never opens by itself: only an explicit click (navbar, hero CTA,
+  // sections menu) dispatches quiz:open.
   useEffect(() => {
     function handleOpen(e: Event) {
       const detail = (e as CustomEvent).detail as { screen?: Screen } | undefined;
@@ -160,13 +138,14 @@ export function QuizModal() {
 
       if (targetScreen === 'results') {
         try {
-          const stored = localStorage.getItem(ANSWERS_KEY);
-          if (stored) {
-            const storedAnswers = JSON.parse(stored) as Record<string, string[]>;
+          const stored = localStorage.getItem(QUIZ_ANSWERS_KEY);
+          const storedAnswers: unknown = stored ? JSON.parse(stored) : null;
+          if (isCompleteAnswers(storedAnswers)) {
             setAnswers(storedAnswers);
-            setRecommendations(getRecommendations(storedAnswers, isMobileDevice()));
+            setRecommendations(getRecommendations(storedAnswers));
             setScreen('results');
             setAnimKey((k) => k + 1);
+            setMounted(true);
             setVisible(true);
             return;
           }
@@ -180,6 +159,7 @@ export function QuizModal() {
       setPendingSingleId(null);
       setScreen('intro');
       setAnimKey((k) => k + 1);
+      setMounted(true);
       setVisible(true);
     }
     window.addEventListener('quiz:open', handleOpen);
@@ -199,9 +179,9 @@ export function QuizModal() {
   }, [animating]);
 
   const finishQuiz = useCallback((finalAnswers: Record<string, string[]>) => {
-    const recs = getRecommendations(finalAnswers, isMobileDevice());
+    const recs = getRecommendations(finalAnswers);
     setRecommendations(recs);
-    try { localStorage.setItem(ANSWERS_KEY, JSON.stringify(finalAnswers)); } catch { /* ignore */ }
+    try { localStorage.setItem(QUIZ_ANSWERS_KEY, JSON.stringify(finalAnswers)); } catch { /* ignore */ }
     window.dispatchEvent(new CustomEvent('quiz:completed'));
     transition(() => {
       setScreen('results');
@@ -234,7 +214,7 @@ export function QuizModal() {
     if (pendingSingleId) return;
     const q_current = quizQuestions[currentQ];
     const isNone = optionId === 'none';
-    const maxSelect = q_current.id === 'values' ? 2 : Infinity;
+    const maxSelect = q_current.maxSelect ?? Infinity;
 
     setMultiSelected((prev) => {
       const next = new Set(prev);
@@ -283,8 +263,8 @@ export function QuizModal() {
 
   const handleClose = useCallback(() => {
     setVisible(false);
-    setTimeout(dismiss, 400);
-  }, [dismiss]);
+    setTimeout(() => setMounted(false), 400);
+  }, []);
 
   const handleRestart = useCallback(() => {
     setAnswers({});
@@ -294,7 +274,7 @@ export function QuizModal() {
     transition(() => { setScreen('intro'); setAnimKey((k) => k + 1); });
   }, [transition]);
 
-  if (!isFirstVisit && !visible) return null;
+  if (!mounted) return null;
 
   const progress =
     screen === 'intro' ? 0
@@ -544,11 +524,25 @@ export function QuizModal() {
                 </p>
               </div>
 
-              <div className="flex flex-col gap-2.5">
-                {recommendations.map((app, idx) => (
-                  <ResultCard key={app.slug} app={app} idx={idx} lang={lang} visitLabel={t.visit} />
-                ))}
-              </div>
+              {recommendations.length === 0 ? (
+                <p className="text-[12px] text-center text-gray-500 dark:text-white/40 leading-relaxed py-4">
+                  {t.noResults}
+                </p>
+              ) : (
+                <div className="flex flex-col gap-3">
+                  {recommendations.map((app, idx) => (
+                    <ResultCard
+                      key={app.slug}
+                      app={app}
+                      idx={idx}
+                      lang={lang}
+                      visitLabel={t.visit}
+                      whyTitle={t.whyTitle}
+                      caveatTitle={t.caveatTitle}
+                    />
+                  ))}
+                </div>
+              )}
 
               <div className="mt-5 flex flex-col gap-2">
                 <div className="flex gap-2">
@@ -596,14 +590,16 @@ export function QuizModal() {
 }
 
 function ResultCard({
-  app, idx, lang, visitLabel,
+  app, idx, lang, visitLabel, whyTitle, caveatTitle,
 }: {
   app: RecommendedApp;
   idx: number;
   lang: Lang;
   visitLabel: string;
+  whyTitle: string;
+  caveatTitle: string;
 }) {
-  const delay = ['', 'animation-delay-100', 'animation-delay-200', 'animation-delay-300', 'animation-delay-200', 'animation-delay-300'][idx] ?? '';
+  const delay = ['', 'animation-delay-100', 'animation-delay-200'][idx] ?? '';
   const resolvedDomain = app.iconDomain ?? app.domain;
 
   return (
@@ -629,11 +625,14 @@ function ResultCard({
         </span>
       )}
       <div className="flex-shrink-0 mt-0.5">
-        <AppLogo domain={resolvedDomain} name={app.name} size={34} />
+        <AppLogo domain={resolvedDomain} iconUrl={app.iconUrl} name={app.name} size={34} />
       </div>
       <div className="flex-1 min-w-0">
         <div className="flex items-center justify-between gap-2 mb-1">
-          <span className="font-bold text-[13px] text-gray-900 dark:text-white">{app.name}</span>
+          <span className="font-bold text-[13px] text-gray-900 dark:text-white">
+            <span className="text-emerald-600 dark:text-emerald-400 mr-1.5">{idx + 1}.</span>
+            {app.name}
+          </span>
           <a
             href={app.url}
             target="_blank"
@@ -656,9 +655,32 @@ function ResultCard({
             </svg>
           </a>
         </div>
-        <p className="text-[11px] text-gray-500 dark:text-white/33 leading-[1.6]">
-          {app.reason[lang]}
+        <p className="text-[11px] text-gray-500 dark:text-white/40 leading-[1.6]">
+          {app.pitch[lang]}
         </p>
+
+        {app.why.length > 0 && (
+          <div className="mt-2">
+            <p className="text-[9.5px] font-bold uppercase tracking-[0.12em] text-emerald-600 dark:text-emerald-400 mb-1">
+              {whyTitle}
+            </p>
+            <ul className="flex flex-col gap-0.5">
+              {app.why.map((w) => (
+                <li key={w.es} className="flex gap-1.5 text-[11px] text-gray-600 dark:text-white/55 leading-[1.5]">
+                  <span aria-hidden className="text-emerald-500">✓</span>
+                  <span>{w[lang]}</span>
+                </li>
+              ))}
+            </ul>
+          </div>
+        )}
+
+        {app.caveat && (
+          <p className="mt-2 text-[10.5px] text-amber-700 dark:text-amber-300/80 leading-[1.5]">
+            <span className="font-bold">{caveatTitle}: </span>
+            {app.caveat[lang]}
+          </p>
+        )}
       </div>
     </div>
   );

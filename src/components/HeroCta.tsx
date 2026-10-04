@@ -2,11 +2,17 @@
 
 import { useState, useEffect } from 'react';
 import { useTranslations } from 'next-intl';
-import { getRecommendations } from '@/data/quiz';
-import { isMobileDevice } from './QuizModal';
+import { getRecommendations, isCompleteAnswers, QUIZ_ANSWERS_KEY } from '@/data/quiz';
 import { trackReferralClick } from '@/lib/analytics';
 
-const ANSWERS_KEY = 'quiz_answers';
+function hasStoredResults(): boolean {
+  try {
+    const stored = localStorage.getItem(QUIZ_ANSWERS_KEY);
+    return !!stored && isCompleteAnswers(JSON.parse(stored));
+  } catch {
+    return false;
+  }
+}
 
 function ArrowRightIcon() {
   return (
@@ -34,7 +40,7 @@ export function HeroCta() {
   useEffect(() => {
     function checkResults() {
       try {
-        setHasResults(!!localStorage.getItem(ANSWERS_KEY));
+        setHasResults(hasStoredResults());
       } catch { /* ignore */ }
     }
     checkResults();
@@ -45,10 +51,10 @@ export function HeroCta() {
   function handleClick() {
     if (hasResults) {
       try {
-        const stored = localStorage.getItem(ANSWERS_KEY);
-        if (stored) {
-          const answers = JSON.parse(stored) as Record<string, string[]>;
-          const recs = getRecommendations(answers, isMobileDevice());
+        const stored = localStorage.getItem(QUIZ_ANSWERS_KEY);
+        const answers: unknown = stored ? JSON.parse(stored) : null;
+        if (isCompleteAnswers(answers)) {
+          const recs = getRecommendations(answers);
           if (recs[0]) {
             trackReferralClick(recs[0].name);
             window.open(recs[0].url, '_blank', 'noopener,noreferrer');

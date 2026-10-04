@@ -1,427 +1,510 @@
-export type QuizCategory =
-  | 'passive'
-  | 'surveys'
-  | 'research'
-  | 'aiTraining'
-  | 'gaming'
-  | 'microtasks'
-  | 'cashback'
-  | 'freelance'
-  | 'fintech'
-  | 'webTesting';
+import { categories, type App } from './methods';
 
-type ScoreMap = Record<QuizCategory, number>;
+/* ───────────────────────────────────────────────────────────────────────────
+ * Test rápido: perfil del usuario → top 3 apps para descargar hoy.
+ *
+ * Nada de resultados fijos. El flujo es:
+ *   1. Las respuestas se convierten en un perfil (dispositivos, tiempo, estilo,
+ *      objetivo, urgencia, habilidades, inglés, gustos y comodidades).
+ *   2. El catálogo candidato sale de `categories` (methods.ts): la app
+ *      recomendada —la primera— de cada categoría. Si la recomendada de una
+ *      categoría cambia en la web, el test la sigue sola.
+ *   3. Cada candidata tiene un perfil de rasgos (APP_TRAITS) y se puntúa
+ *      contra el perfil del usuario. Las razones que se enseñan se generan
+ *      de los factores que de verdad han sumado o restado puntos.
+ * ─────────────────────────────────────────────────────────────────────────── */
 
-export type QuizOption = {
-  id: string;
-  label: { es: string; en: string };
-  scores: Partial<ScoreMap>;
-};
+export const QUIZ_ANSWERS_KEY = 'quiz_answers_v2';
+
+type Bilingual = { es: string; en: string };
+
+/* ── Preguntas ───────────────────────────────────────────────────────────── */
+
+export type QuizOption = { id: string; label: Bilingual };
 
 export type QuizQuestion = {
   id: string;
   type: 'single' | 'multi';
-  question: { es: string; en: string };
-  hint?: { es: string; en: string };
-  options: QuizOption[]
+  question: Bilingual;
+  hint?: Bilingual;
+  /** Máximo de opciones elegibles en una pregunta multi. */
+  maxSelect?: number;
+  options: QuizOption[];
 };
 
 export const quizQuestions: QuizQuestion[] = [
-  // Q1 — Automatismo: distingue passive/fintech/cashback vs activos
   {
-    id: 'automation',
+    id: 'phone',
     type: 'single',
-    question: {
-      es: '¿Cómo prefieres ganar dinero extra?',
-      en: 'How do you prefer to earn extra money?',
-    },
+    question: { es: '¿Qué móvil usas?', en: 'What phone do you use?' },
     options: [
-      {
-        id: 'auto',
-        label: {
-          es: 'Que funcione solo en segundo plano, sin que yo haga nada',
-          en: 'Running automatically in the background with no effort from me',
-        },
-        scores: { passive: 7, fintech: 3, cashback: 2 },
-      },
-      {
-        id: 'moments',
-        label: {
-          es: 'Dedicarle unos minutos cuando me apetece',
-          en: 'Spending a few minutes on it whenever I feel like it',
-        },
-        scores: { surveys: 5, gaming: 5, fintech: 3, webTesting: 3 },
-      },
-      {
-        id: 'work',
-        label: {
-          es: 'Trabajar de verdad en ello si la recompensa es buena',
-          en: 'Really working at it if the reward is good enough',
-        },
-        scores: { freelance: 7, microtasks: 5, aiTraining: 5, research: 4 },
-      },
+      { id: 'iphone', label: { es: 'iPhone', en: 'iPhone' } },
+      { id: 'android', label: { es: 'Android', en: 'Android' } },
+      { id: 'none', label: { es: 'Prefiero no usar el móvil para esto', en: 'I would rather not use my phone for this' } },
     ],
   },
-
-  // Q2 — Compras online: discrimina cashback con mucha precisión
   {
-    id: 'shopping',
+    id: 'computer',
     type: 'single',
-    question: {
-      es: '¿Con qué frecuencia compras por internet?',
-      en: 'How often do you buy things online?',
-    },
+    question: { es: '¿Y ordenador?', en: 'And a computer?' },
     options: [
-      {
-        id: 'often',
-        label: {
-          es: 'Con bastante frecuencia, es algo habitual para mí',
-          en: 'Quite often, it is something I do regularly',
-        },
-        scores: { cashback: 9 },
-      },
-      {
-        id: 'sometimes',
-        label: {
-          es: 'Alguna vez, sin una frecuencia fija',
-          en: 'Sometimes, but not on a regular basis',
-        },
-        scores: { cashback: 3 },
-      },
-      {
-        id: 'rarely',
-        label: {
-          es: 'Casi nunca, prefiero las tiendas físicas',
-          en: 'Hardly ever, I prefer physical stores',
-        },
-        scores: { surveys: 1, gaming: 1 },
-      },
+      { id: 'always_on', label: { es: 'Sí, y suele estar encendido muchas horas', en: 'Yes, and it is usually on for many hours' } },
+      { id: 'sometimes', label: { es: 'Sí, pero lo uso solo a ratos', en: 'Yes, but I only use it now and then' } },
+      { id: 'none', label: { es: 'No tengo o no quiero usarlo', en: 'I do not have one or do not want to use it' } },
     ],
   },
-
-  // Q3 — Dispositivo/infraestructura: separa passive (PC encendido) de móvil-first
   {
-    id: 'device',
+    id: 'style',
     type: 'single',
-    question: {
-      es: '¿Qué tienes siempre disponible y encendido?',
-      en: 'What device do you always have available and switched on?',
-    },
+    question: { es: '¿Cómo prefieres ganar dinero extra?', en: 'How do you prefer to earn extra money?' },
     options: [
-      {
-        id: 'pc_on',
-        label: {
-          es: 'Un ordenador o portátil que está encendido muchas horas al día',
-          en: 'A computer or laptop that is on for many hours a day',
-        },
-        scores: { passive: 6, microtasks: 3, webTesting: 3, aiTraining: 3, freelance: 2, research: 3 },
-      },
-      {
-        id: 'mobile',
-        label: {
-          es: 'Mi móvil, que siempre llevo encima',
-          en: 'My phone, which I always carry with me',
-        },
-        scores: { surveys: 4, gaming: 4, fintech: 4, cashback: 1 },
-      },
-      {
-        id: 'both',
-        label: {
-          es: 'Los dos, móvil y ordenador todo el día',
-          en: 'Both, phone and computer all day long',
-        },
-        scores: { passive: 4, surveys: 3, fintech: 3, webTesting: 2, aiTraining: 2 },
-      },
+      { id: 'passive', label: { es: 'Que funcione solo, sin que yo haga nada', en: 'Running on its own with nothing from me' } },
+      { id: 'light', label: { es: 'Unos minutos sueltos cuando me apetezca', en: 'A few spare minutes whenever I feel like it' } },
+      { id: 'active', label: { es: 'Trabajarlo de verdad si compensa', en: 'Really working at it if it pays off' } },
     ],
   },
-
-  // Q4 — Gaming: señal directa para Gemsloot
   {
-    id: 'gaming',
+    id: 'time',
     type: 'single',
-    question: {
-      es: '¿Juegas a videojuegos o juegos en el móvil?',
-      en: 'Do you play video games or mobile games?',
-    },
+    question: { es: '¿Cuánto tiempo al día podrías dedicarle?', en: 'How much time a day could you give it?' },
     options: [
-      {
-        id: 'yes',
-        label: {
-          es: 'Sí, es algo que hago habitualmente',
-          en: 'Yes, it is something I do regularly',
-        },
-        scores: { gaming: 8 },
-      },
-      {
-        id: 'sometimes',
-        label: {
-          es: 'A veces, si el juego me engancha',
-          en: 'Sometimes, if the game hooks me',
-        },
-        scores: { gaming: 4, surveys: 1 },
-      },
-      {
-        id: 'no',
-        label: {
-          es: 'No, los juegos no son lo mío',
-          en: 'No, gaming is not really my thing',
-        },
-        scores: { surveys: 2, passive: 2, microtasks: 1 },
-      },
+      { id: 'tiny', label: { es: 'Casi nada, menos de 10 minutos', en: 'Almost none, under 10 minutes' } },
+      { id: 'short', label: { es: 'Unos 30 minutos', en: 'About 30 minutes' } },
+      { id: 'medium', label: { es: 'Una hora más o menos', en: 'Around an hour' } },
+      { id: 'long', label: { es: 'Dos horas o más', en: 'Two hours or more' } },
     ],
   },
-
-  // Q5 — Habilidades: señal muy clara para freelance (Fiverr) y microtasks (Clickworker)
+  {
+    id: 'goal',
+    type: 'single',
+    question: { es: '¿Qué esperas ganar al mes de forma realista?', en: 'What do you realistically expect to earn per month?' },
+    options: [
+      { id: 'symbolic', label: { es: 'Algo simbólico: un café, una suscripción', en: 'Something symbolic: a coffee, a subscription' } },
+      { id: 'supplement', label: { es: 'Un complemento real, de 50 € a 200 €', en: 'A real supplement, €50 to €200' } },
+      { id: 'serious', label: { es: 'Ingresos serios, más de 200 €', en: 'Serious income, over €200' } },
+    ],
+  },
+  {
+    id: 'urgency',
+    type: 'single',
+    question: { es: '¿Cuándo te gustaría ver tu primer cobro?', en: 'When would you like to see your first payout?' },
+    options: [
+      { id: 'asap', label: { es: 'Cuanto antes, esta semana si puede ser', en: 'As soon as possible, this week if I can' } },
+      { id: 'weeks', label: { es: 'En unas semanas me parece bien', en: 'A few weeks is fine' } },
+      { id: 'later', label: { es: 'Me da igual, pienso a largo plazo', en: 'I do not mind, I am thinking long term' } },
+    ],
+  },
   {
     id: 'skills',
     type: 'single',
-    question: {
-      es: '¿Tienes alguna habilidad que podrías ofrecer como servicio?',
-      en: 'Do you have any skills you could offer as a service?',
-    },
+    question: { es: '¿Tienes algún oficio o habilidad que vender?', en: 'Do you have a trade or skill you could sell?' },
     options: [
-      {
-        id: 'yes',
-        label: {
-          es: 'Sí: diseño, programación, redacción, marketing, vídeo u otras',
-          en: 'Yes: design, coding, writing, marketing, video, or similar',
-        },
-        scores: { freelance: 9, aiTraining: 7, research: 5, microtasks: 3 },
-      },
-      {
-        id: 'partial',
-        label: {
-          es: 'Algo de experiencia con tareas digitales básicas',
-          en: 'Some experience with basic digital tasks',
-        },
-        scores: { microtasks: 5, webTesting: 3, freelance: 2, aiTraining: 2 },
-      },
-      {
-        id: 'no',
-        label: {
-          es: 'No tengo nada especial, prefiero algo sin requisitos',
-          en: 'Nothing specific, I prefer something with no requirements',
-        },
-        scores: { surveys: 3, gaming: 3, passive: 3, fintech: 2 },
-      },
+      { id: 'pro', label: { es: 'Sí: diseño, programación, redacción, idiomas, marketing…', en: 'Yes: design, coding, writing, languages, marketing…' } },
+      { id: 'basic', label: { es: 'Solo manejo básico del ordenador y el móvil', en: 'Just basic computer and phone skills' } },
+      { id: 'none', label: { es: 'Nada especial, prefiero algo sin requisitos', en: 'Nothing special, I prefer no requirements' } },
     ],
   },
-
-  // Q6 — Objetivo económico: cierra bien la distinción entre ingresos simbólicos vs reales
   {
-    id: 'income_goal',
+    id: 'english',
     type: 'single',
-    question: {
-      es: '¿Qué esperas ganar de forma realista al mes?',
-      en: 'What do you realistically expect to earn per month?',
-    },
+    question: { es: '¿Qué tal tu inglés?', en: 'How is your English?' },
+    hint: { es: 'Muchas plataformas pagan más pero trabajan en inglés', en: 'Many platforms pay more but work in English' },
     options: [
-      {
-        id: 'symbolic',
-        label: {
-          es: 'Algo simbólico: café, una suscripción, algún capricho',
-          en: 'Something symbolic: a coffee, a subscription, a small treat',
-        },
-        scores: { surveys: 4, gaming: 4, passive: 3, fintech: 3, cashback: 3 },
-      },
-      {
-        id: 'supplement',
-        label: {
-          es: 'Un complemento real: entre 50€ y 200€ al mes',
-          en: 'A real supplement: between €50 and €200 a month',
-        },
-        scores: { microtasks: 5, webTesting: 4, passive: 3, surveys: 2, research: 4, aiTraining: 2 },
-      },
-      {
-        id: 'serious',
-        label: {
-          es: 'Ingresos serios: más de 200€, estoy dispuesto a trabajarlo',
-          en: 'Serious income: over €200, I am willing to work for it',
-        },
-        scores: { freelance: 8, aiTraining: 7, research: 4, microtasks: 3 },
-      },
+      { id: 'fluent', label: { es: 'Bueno, puedo trabajar en inglés', en: 'Good, I can work in English' } },
+      { id: 'basic', label: { es: 'Me defiendo con instrucciones sencillas', en: 'I can follow simple instructions' } },
+      { id: 'none', label: { es: 'Prefiero todo en mi idioma', en: 'I prefer everything in my own language' } },
+    ],
+  },
+  {
+    id: 'comfort',
+    type: 'multi',
+    question: { es: '¿Qué de esto te parecería bien?', en: 'Which of these would you be fine with?' },
+    hint: { es: 'Elige todas las que apliquen', en: 'Select all that apply' },
+    options: [
+      { id: 'bandwidth', label: { es: 'Compartir mi conexión a internet sobrante', en: 'Sharing my spare internet connection' } },
+      { id: 'film', label: { es: 'Grabarme con el móvil haciendo tareas del día a día', en: 'Filming myself on my phone doing everyday tasks' } },
+      { id: 'talk', label: { es: 'Hablar por videollamada con desconocidos', en: 'Talking on video calls with strangers' } },
+      { id: 'shop', label: { es: 'Comprar por internet lo que ya iba a comprar', en: 'Buying online what I was going to buy anyway' } },
+      { id: 'gaming', label: { es: 'Jugar a videojuegos o juegos del móvil', en: 'Playing video games or mobile games' } },
+      { id: 'crypto', label: { es: 'Meterme en criptomonedas', en: 'Getting into crypto' } },
+      { id: 'none', label: { es: 'Ninguna de estas', en: 'None of these' } },
     ],
   },
 ];
 
-export type Platform = 'mobile' | 'desktop';
+/* ── Perfil del usuario ──────────────────────────────────────────────────── */
+
+type Device = 'iphone' | 'android' | 'computer';
+type Comfort = 'bandwidth' | 'film' | 'talk' | 'shop' | 'gaming' | 'crypto';
+
+export type UserProfile = {
+  devices: Set<Device>;
+  /** 0 = automático · 1 = ratos sueltos · 2 = trabajo activo */
+  style: 0 | 1 | 2;
+  /** Minutos diarios disponibles */
+  minutes: number;
+  /** 0 = simbólico · 1 = complemento · 2 = serio */
+  ambition: 0 | 1 | 2;
+  /** 0 = largo plazo · 1 = semanas · 2 = cuanto antes */
+  urgency: 0 | 1 | 2;
+  /** 0 = sin habilidad · 1 = básicas · 2 = oficio */
+  skill: 0 | 1 | 2;
+  /** 0 = nada · 1 = básico · 2 = fluido */
+  english: 0 | 1 | 2;
+  comforts: Set<Comfort>;
+  /** El usuario no quiere móvil ni ordenador: no hay nada que recomendar. */
+  noDevice: boolean;
+};
+
+export function buildProfile(answers: Record<string, string[]>): UserProfile {
+  const one = (id: string) => answers[id]?.[0];
+
+  const devices = new Set<Device>();
+  if (one('phone') === 'iphone') devices.add('iphone');
+  if (one('phone') === 'android') devices.add('android');
+  if (one('computer') && one('computer') !== 'none') devices.add('computer');
+
+  const style = ({ passive: 0, light: 1, active: 2 } as const)[one('style') as 'passive'] ?? 1;
+  const minutes = ({ tiny: 8, short: 30, medium: 60, long: 120 } as const)[one('time') as 'tiny'] ?? 30;
+  const ambition = ({ symbolic: 0, supplement: 1, serious: 2 } as const)[one('goal') as 'symbolic'] ?? 1;
+  const urgency = ({ later: 0, weeks: 1, asap: 2 } as const)[one('urgency') as 'later'] ?? 1;
+  const skill = ({ none: 0, basic: 1, pro: 2 } as const)[one('skills') as 'none'] ?? 0;
+  const english = ({ none: 0, basic: 1, fluent: 2 } as const)[one('english') as 'none'] ?? 0;
+
+  const comforts = new Set<Comfort>(
+    (answers.comfort ?? []).filter((c): c is Comfort => c !== 'none'),
+  );
+
+  return { devices, style, minutes, ambition, urgency, skill, english, comforts, noDevice: devices.size === 0 };
+}
+
+/** Un conjunto de respuestas guardado solo vale si cubre todas las preguntas actuales. */
+export function isCompleteAnswers(answers: unknown): answers is Record<string, string[]> {
+  if (!answers || typeof answers !== 'object') return false;
+  const a = answers as Record<string, unknown>;
+  return quizQuestions.every((q) => {
+    const v = a[q.id];
+    return Array.isArray(v) && v.length > 0 && v.every((x) => q.options.some((o) => o.id === x));
+  });
+}
+
+/* ── Rasgos de cada app candidata ────────────────────────────────────────── */
+
+type Traits = {
+  /** Dispositivos donde funciona. */
+  devices: Device[];
+  /** 0 = automático · 1 = ratos sueltos · 2 = trabajo activo */
+  mode: 0 | 1 | 2;
+  /** Minutos diarios que pide para rendir. */
+  minutes: number;
+  /** Techo de ingresos: 0 simbólico · 1 complemento · 2 serio */
+  ceiling: 0 | 1 | 2;
+  /** Rapidez hasta el primer cobro: 0 lento · 1 normal · 2 rápido */
+  speed: 0 | 1 | 2;
+  /** Habilidad necesaria: 0 ninguna · 1 básica · 2 oficio */
+  skill: 0 | 1 | 2;
+  /** Inglés necesario: 0 ninguno · 1 básico · 2 fluido */
+  english: 0 | 1 | 2;
+  /** Cosas con las que el usuario debe sentirse cómodo para sacarle partido. */
+  requires: Comfort[];
+  pitch: Bilingual;
+  /** Aviso honesto que se muestra en la tarjeta si aplica. */
+  caveat?: Bilingual;
+};
+
+// Rasgos por id de categoría; la app concreta (la recomendada) sale de methods.ts.
+const CATEGORY_TRAITS: Record<string, Traits> = {
+  surveys: {
+    devices: ['iphone', 'android', 'computer'], mode: 1, minutes: 15, ceiling: 1, speed: 2, skill: 0, english: 0, requires: [],
+    pitch: {
+      es: 'Encuestas cortas con pago directo y retiro mínimo muy bajo.',
+      en: 'Short surveys with direct payment and a very low payout minimum.',
+    },
+  },
+  aiTraining: {
+    devices: ['computer'], mode: 2, minutes: 90, ceiling: 2, speed: 0, skill: 2, english: 2, requires: [],
+    pitch: {
+      es: 'Entrena y evalúa modelos de IA y cobra por hora trabajada.',
+      en: 'Train and evaluate AI models and get paid by the hour.',
+    },
+    caveat: {
+      es: 'Trabaja en inglés y empieza con una entrevista de selección.',
+      en: 'Works in English and starts with a screening interview.',
+    },
+  },
+  bandwidth: {
+    devices: ['iphone', 'android', 'computer'], mode: 0, minutes: 0, ceiling: 0, speed: 0, skill: 0, english: 0, requires: ['bandwidth'],
+    pitch: {
+      es: 'Comparte tu conexión sobrante y cobra cada mes sin hacer nada.',
+      en: 'Share your spare connection and get paid every month with nothing to do.',
+    },
+    caveat: {
+      es: 'Los ingresos son pequeños y tardas en llegar al mínimo de retiro.',
+      en: 'Earnings are small and it takes a while to reach the payout minimum.',
+    },
+  },
+  cashback: {
+    devices: ['iphone', 'android', 'computer'], mode: 0, minutes: 2, ceiling: 1, speed: 0, skill: 0, english: 0, requires: ['shop'],
+    pitch: {
+      es: 'Recupera dinero de las compras online que ya ibas a hacer.',
+      en: 'Get money back on the online purchases you were going to make anyway.',
+    },
+    caveat: {
+      es: 'Solo rinde si compras por internet con cierta frecuencia.',
+      en: 'It only pays off if you shop online fairly often.',
+    },
+  },
+  gaming: {
+    devices: ['computer'], mode: 1, minutes: 30, ceiling: 1, speed: 2, skill: 0, english: 1, requires: ['gaming'],
+    pitch: {
+      es: 'Completa misiones dentro de juegos y retira rápido a PayPal o cripto.',
+      en: 'Complete missions inside games and withdraw fast to PayPal or crypto.',
+    },
+  },
+  research: {
+    devices: ['iphone', 'android', 'computer'], mode: 2, minutes: 45, ceiling: 2, speed: 1, skill: 1, english: 2, requires: ['talk'],
+    pitch: {
+      es: 'Estudios y entrevistas de empresas reales con el mejor pago por hora del sector.',
+      en: 'Studies and interviews from real companies with the best hourly pay in the sector.',
+    },
+    caveat: {
+      es: 'Las entrevistas suelen ser en inglés y no hay estudios todos los días.',
+      en: 'Interviews are usually in English and there are not studies every day.',
+    },
+  },
+  fintech: {
+    devices: ['iphone', 'android'], mode: 0, minutes: 2, ceiling: 0, speed: 0, skill: 0, english: 0, requires: ['crypto'],
+    pitch: {
+      es: 'Acumula satoshis de Bitcoin con un toque al día desde el móvil.',
+      en: 'Stack Bitcoin satoshis with one tap a day from your phone.',
+    },
+    caveat: {
+      es: 'Es un extra simbólico; no esperes ingresos relevantes.',
+      en: 'It is a symbolic extra; do not expect meaningful income.',
+    },
+  },
+  microtasks: {
+    devices: ['iphone'], mode: 1, minutes: 30, ceiling: 1, speed: 2, skill: 0, english: 1, requires: ['film'],
+    pitch: {
+      es: 'Graba clips cortos con tu iPhone para entrenar IA, con el pago visible antes de empezar.',
+      en: 'Record short clips with your iPhone to train AI, with the pay shown before you start.',
+    },
+    caveat: {
+      es: 'Solo disponible para iPhone y necesitas un soporte de cabeza.',
+      en: 'iPhone only for now and you need a head mount.',
+    },
+  },
+  freelance: {
+    devices: ['iphone', 'android', 'computer'], mode: 2, minutes: 90, ceiling: 2, speed: 0, skill: 2, english: 1, requires: [],
+    pitch: {
+      es: 'Vende tu habilidad a clientes de todo el mundo desde cero.',
+      en: 'Sell your skill to clients all over the world from scratch.',
+    },
+    caveat: {
+      es: 'Los primeros encargos cuestan: toca construir perfil y reseñas.',
+      en: 'The first gigs take effort: you need to build a profile and reviews.',
+    },
+  },
+  languages: {
+    devices: ['iphone', 'android', 'computer'], mode: 2, minutes: 60, ceiling: 2, speed: 1, skill: 2, english: 0, requires: ['talk'],
+    pitch: {
+      es: 'Da clases online con tu propia tarifa y horario; la plataforma te trae alumnos.',
+      en: 'Teach online with your own rate and schedule; the platform brings you students.',
+    },
+  },
+  webTesting: {
+    devices: ['computer'], mode: 1, minutes: 15, ceiling: 1, speed: 2, skill: 0, english: 0, requires: [],
+    pitch: {
+      es: 'Cobra por hacer búsquedas en Google y clicar resultados, sin habilidades técnicas.',
+      en: 'Get paid to search on Google and click results, no technical skills needed.',
+    },
+  },
+  investing: {
+    devices: ['iphone', 'android', 'computer'], mode: 1, minutes: 15, ceiling: 0, speed: 1, skill: 0, english: 0, requires: ['crypto'],
+    pitch: {
+      es: 'Compra tu primera cripto de forma sencilla y llévate un bonus de bienvenida.',
+      en: 'Buy your first crypto the easy way and get a welcome bonus.',
+    },
+    caveat: {
+      es: 'Es inversión, no un ingreso: puedes perder dinero.',
+      en: 'This is investing, not income: you can lose money.',
+    },
+  },
+};
+
+/* ── Puntuación ──────────────────────────────────────────────────────────── */
+
+type Factor = {
+  key: string;
+  points: number;
+  /** Frase para el usuario si el factor suma y merece enseñarse. */
+  reason?: Bilingual;
+};
+
+function scoreApp(profile: UserProfile, t: Traits): { total: number; factors: Factor[] } | null {
+  // Dispositivo: sin dispositivo compatible no hay recomendación posible.
+  const usable = t.devices.filter((d) => profile.devices.has(d));
+  if (usable.length === 0) return null;
+
+  const factors: Factor[] = [];
+  const add = (key: string, points: number, reason?: Bilingual) => factors.push({ key, points, reason });
+
+  // Estilo: lo que pide la app contra lo que el usuario quiere hacer.
+  const styleGap = Math.abs(profile.style - t.mode);
+  if (styleGap === 0) {
+    add('style', 5, {
+      es: profile.style === 0 ? 'Funciona sola, justo como querías' : profile.style === 1 ? 'Se hace en ratos sueltos, como prefieres' : 'Es trabajo de verdad, y estás dispuesto a ello',
+      en: profile.style === 0 ? 'It runs on its own, just like you wanted' : profile.style === 1 ? 'It fits spare moments, as you prefer' : 'It is real work, and you are up for it',
+    });
+  } else {
+    add('style', -2.5 * styleGap);
+  }
+
+  // Tiempo: penaliza si pide más del que tiene; premia encajar con holgura.
+  if (t.minutes > profile.minutes) {
+    add('time', -Math.min(6, ((t.minutes - profile.minutes) / 30) * 2.5));
+  } else if (t.minutes > 0) {
+    add('time', 1.5, {
+      es: 'Te cabe en el tiempo que tienes al día',
+      en: 'It fits in the time you have each day',
+    });
+  }
+
+  // Objetivo económico contra el techo de la app.
+  const ambitionGap = profile.ambition - t.ceiling;
+  if (ambitionGap === 0) {
+    add('ceiling', 3, {
+      es: profile.ambition === 2 ? 'Tiene techo para los ingresos serios que buscas' : profile.ambition === 1 ? 'Apunta al complemento real que quieres' : 'Va bien para un extra sin grandes pretensiones',
+      en: profile.ambition === 2 ? 'It has the ceiling for the serious income you want' : profile.ambition === 1 ? 'It aims at the real supplement you want' : 'It suits a modest extra with no big expectations',
+    });
+  } else if (ambitionGap > 0) {
+    // El usuario quiere más de lo que la app puede dar.
+    add('ceiling', -2.5 * ambitionGap);
+  } else {
+    // La app da más de lo que el usuario pide: casi no penaliza.
+    add('ceiling', -0.5 * Math.abs(ambitionGap));
+  }
+
+  // Urgencia: solo cuenta si el usuario tiene prisa; si no, no se premia ni se castiga.
+  if (profile.urgency === 2) {
+    if (t.speed === 2) {
+      add('speed', 3, { es: 'Es de las que antes llegan al primer cobro', en: 'It is one of the quickest to a first payout' });
+    } else if (t.speed === 0) {
+      add('speed', -3);
+    }
+  } else if (profile.urgency === 0 && t.speed === 0) {
+    add('speed', 1);
+  }
+
+  // Habilidad.
+  if (t.skill > profile.skill) {
+    add('skill', -4 * (t.skill - profile.skill));
+  } else if (t.skill === 2 && profile.skill === 2) {
+    add('skill', 4, { es: 'Aprovecha la habilidad que ya tienes', en: 'It puts the skill you already have to work' });
+  }
+
+  // Inglés.
+  if (t.english > profile.english) {
+    add('english', -3.5 * (t.english - profile.english));
+  } else if (t.english === 2 && profile.english === 2) {
+    add('english', 1.5, { es: 'Tu inglés te abre sus mejores tareas', en: 'Your English opens up its best work' });
+  }
+
+  // Comodidades requeridas: cada una cubierta suma; cada una que falta resta fuerte.
+  for (const need of t.requires) {
+    if (profile.comforts.has(need)) {
+      add(`like:${need}`, 5, COMFORT_REASON[need]);
+    } else {
+      add(`miss:${need}`, -9);
+    }
+  }
+
+  // Dispositivo: el móvil primero si solo funciona en uno que el usuario tiene.
+  if (usable.length === 1 && t.devices.length === 1 && usable[0] === 'iphone') {
+    add('device', 1, { es: 'Funciona con tu iPhone', en: 'It works with your iPhone' });
+  }
+
+  return { total: factors.reduce((n, f) => n + f.points, 0), factors };
+}
+
+const COMFORT_REASON: Record<Comfort, Bilingual> = {
+  bandwidth: { es: 'Dijiste que no te importa compartir tu conexión', en: 'You said you are fine sharing your connection' },
+  film: { es: 'Dijiste que te parece bien grabarte haciendo tareas', en: 'You said you are fine filming yourself doing tasks' },
+  talk: { es: 'Dijiste que te parece bien hablar por videollamada', en: 'You said you are fine talking on video calls' },
+  shop: { es: 'Compras por internet, así que cobras por lo que ya haces', en: 'You shop online, so you get paid for what you already do' },
+  gaming: { es: 'Te gustan los juegos, así que cobras por jugar', en: 'You like games, so you get paid to play' },
+  crypto: { es: 'Dijiste que te interesan las criptomonedas', en: 'You said you are interested in crypto' },
+};
+
+/* ── Resultado ───────────────────────────────────────────────────────────── */
 
 export type RecommendedApp = {
   slug: string;
   name: string;
   domain: string;
   iconDomain?: string;
+  iconUrl?: string;
   url: string;
-  reason: { es: string; en: string };
-  platforms: Platform[];
+  /** Qué es la app, en una línea. */
+  pitch: Bilingual;
+  /** Por qué le encaja a ESTA persona, generado de sus respuestas. */
+  why: Bilingual[];
+  /** Aviso honesto (solo iPhone, inglés…), si hay uno que le afecte. */
+  caveat?: Bilingual;
 };
 
-// The surveys pick alternates by device: Attapoll on mobile, Swagbucks on
-// desktop. Kept separate from appPool.surveys (used below) since that record
-// only holds one app per category.
-const surveysPickMobile: RecommendedApp = {
-  slug: 'attapoll',
-  name: 'Attapoll',
-  domain: 'attapoll.com',
-  url: 'https://attapoll.app/join/ykerm',
-  reason: {
-    es: 'App de encuestas simple y rápida, pensada para el móvil. Pago directo en efectivo por cada encuesta, sin puntos ni conversiones, y mínimo de retiro muy bajo.',
-    en: 'A simple, fast survey app built for mobile. Direct cash payment for every survey, no points or conversions, and a very low withdrawal minimum.',
-  },
-  platforms: ['mobile', 'desktop'],
-};
+const MAX_RESULTS = 3;
+const MAX_REASONS = 3;
 
-const surveysPickDesktop: RecommendedApp = {
-  slug: 'swagbucks',
-  name: 'Swagbucks',
-  domain: 'swagbucks.com',
-  url: 'https://www.swagbucks.com/p/register?rb=234753090',
-  reason: {
-    es: 'Encuestas, vídeos, compras online y ofertas: muchas formas de sumar a la vez. Bono de bienvenida y pagos por PayPal o gift cards de más de 50 tiendas.',
-    en: 'Surveys, videos, online shopping, and offers: plenty of ways to add up at once. Welcome bonus and payouts via PayPal or gift cards from 50+ stores.',
-  },
-  platforms: ['mobile', 'desktop'],
-};
-
-// One app per category — the one with the most stars
-export const appPool: Record<QuizCategory, RecommendedApp> = {
-  surveys: surveysPickDesktop,
-  aiTraining: {
-    slug: 'micro1',
-    name: 'micro1',
-    domain: 'micro1.ai',
-    url: 'https://refer.micro1.ai/referral/jobs?referralCode=99988a51-0054-42c1-ab1c-e0e3e126bab5&utm_source=referral&utm_medium=share&utm_campaign=job_referral',
-    reason: {
-      es: 'Entrena y evalúa modelos de IA para los grandes laboratorios. Se cobra por hora trabajada y la criba inicial es una entrevista con su propia IA.',
-      en: 'Train and evaluate AI models for the major labs. You are paid by the hour and the initial screening is an interview with their own AI.',
-    },
-    platforms: ['desktop'],
-  },
-  research: {
-    slug: 'respondent',
-    name: 'Respondent',
-    domain: 'respondent.io',
-    url: 'https://app.respondent.io/r/manuelgonzalezgamito-09234ed27465',
-    reason: {
-      es: 'Entrevistas y estudios de empresas reales que pagan hasta $200 por sesión. El mejor pago por hora de todo el sector.',
-      en: 'Interviews and studies from real companies paying up to $200 per session. The best hourly rate in the sector.',
-    },
-    platforms: ['mobile', 'desktop'],
-  },
-  gaming: {
-    slug: 'gemsloot',
-    name: 'Gemsloot',
-    domain: 'gemsloot.com',
-    url: 'https://gemsloot.com/?aff=extra',
-    reason: {
-      es: 'Completa misiones en juegos y gana dinero real. Retiros rápidos por PayPal o criptomonedas.',
-      en: 'Complete in-game missions and earn real money. Fast withdrawals via PayPal or crypto.',
-    },
-    platforms: ['desktop'],
-  },
-  passive: {
-    slug: 'honeygain',
-    name: 'Honeygain',
-    domain: 'honeygain.com',
-    url: 'https://join.honeygain.com/MANUEAD602',
-    reason: {
-      es: 'Comparte tu ancho de banda sobrante y gana dinero de forma automática cada mes. Recibes $3 de bienvenida en tu saldo nada más registrarte, con pagos predecibles y sin nada que hacer.',
-      en: 'Share your spare bandwidth and earn money automatically every month. You get a $3 welcome bonus in your balance just for signing up, with predictable payouts and nothing to do.',
-    },
-    platforms: ['mobile', 'desktop'],
-  },
-  microtasks: {
-    slug: 'clickworker',
-    name: 'Clickworker',
-    domain: 'clickworker.com',
-    url: 'https://www.clickworker.com/clickworker?customer=false&utm_source=27688065&utm_campaign=CW4CW&utm_medium=email',
-    reason: {
-      es: 'Microtareas bien pagadas de empresas reales: transcripciones, redacción y clasificación de datos. Sin horario fijo.',
-      en: 'Well-paid microtasks from real companies: transcription, writing, and data categorisation. No fixed schedule.',
-    },
-    platforms: ['mobile', 'desktop'],
-  },
-  cashback: {
-    slug: 'topcashback',
-    name: 'TopCashback',
-    domain: 'topcashback.es',
-    url: 'https://www.topcashback.es/ref/member5538219251',
-    reason: {
-      es: 'Recupera dinero en cada compra online que ya harías de todas formas. Los porcentajes de cashback más altos del mercado.',
-      en: 'Get money back on every online purchase you would make anyway. The highest cashback rates on the market.',
-    },
-    platforms: ['mobile', 'desktop'],
-  },
-  freelance: {
-    slug: 'fiverr',
-    name: 'Fiverr',
-    domain: 'fiverr.com',
-    url: 'https://go.fiverr.com/visit/?bta=1169491&brand=fiverrmarketplace&landingPage=https%253A%252F%252Fwww.fiverr.com%252Fsellers%252Ffreelance-jobs',
-    reason: {
-      es: 'Vende cualquier habilidad digital desde cero. La mayor plataforma freelance del mundo con demanda constante.',
-      en: "Sell any digital skill from scratch. The world's largest freelance platform with constant demand.",
-    },
-    platforms: ['mobile', 'desktop'],
-  },
-  fintech: {
-    slug: 'ember',
-    name: 'Ember',
-    domain: 'emberfund.io',
-    url: 'https://emberfund.onelink.me/ljTI/g5epzm7y?mining_referrer_id=MNG75OAMVAI',
-    reason: {
-      es: 'App móvil gratuita para acumular satoshis de Bitcoin. Un toque al día, sin hardware ni conocimientos técnicos.',
-      en: 'Free mobile app to stack Bitcoin satoshis. One tap a day, no hardware or technical knowledge needed.',
-    },
-    platforms: ['mobile'],
-  },
-  webTesting: {
-    slug: 'serpclix',
-    name: 'SerpClix',
-    domain: 'serpclix.com',
-    url: 'https://serpclix.com/users/referrals/UGWN2CTTWXLK7551EIQGHJRXE',
-    reason: {
-      es: 'Cobra por hacer búsquedas en Google y clicar en resultados. Sin habilidades técnicas, desde cualquier ordenador.',
-      en: 'Get paid to search on Google and click on results. No technical skills needed, works from any computer.',
-    },
-    platforms: ['desktop'],
-  },
-};
-
-export function getRecommendations(answers: Record<string, string[]>, isMobile: boolean = true): RecommendedApp[] {
-  const scores: ScoreMap = {
-    passive: 0, surveys: 0, research: 0, gaming: 0, microtasks: 0, aiTraining: 0,
-    cashback: 0, freelance: 0, fintech: 0, webTesting: 0,
-  };
-
-  quizQuestions.forEach((q) => {
-    const selectedIds = answers[q.id] ?? [];
-    selectedIds.forEach((optionId) => {
-      const option = q.options.find((o) => o.id === optionId);
-      if (!option) return;
-      (Object.entries(option.scores) as [QuizCategory, number][]).forEach(([cat, score]) => {
-        scores[cat] += score;
-      });
-    });
-  });
-
-  const device: Platform = isMobile ? 'mobile' : 'desktop';
-  // Surveys is always the top recommendation, on any device — the pick itself
-  // alternates: Attapoll on mobile, Swagbucks on desktop.
-  const firstCat: QuizCategory = 'surveys';
-  const firstApp: RecommendedApp = isMobile ? surveysPickMobile : surveysPickDesktop;
-
-  // Only recommend apps that actually work on the visitor's device
-  const sortedCats = (Object.keys(scores) as QuizCategory[])
-    .filter((cat) => cat !== firstCat && appPool[cat].platforms.includes(device))
-    .sort((a, b) => scores[b] - scores[a]);
-
-  const results: RecommendedApp[] = [firstApp];
-
-  for (const cat of sortedCats) {
-    if (results.length >= 4) break;
-    if (scores[cat] === 0) continue;
-    results.push(appPool[cat]);
-  }
-
-  return results;
+/** Una app candidata por categoría: la recomendada, es decir, la primera. */
+function candidates(): { app: App; categoryId: string }[] {
+  return categories.flatMap((c) => (c.apps[0] && CATEGORY_TRAITS[c.id] ? [{ app: c.apps[0], categoryId: c.id }] : []));
 }
+
+export function getRecommendations(answers: Record<string, string[]>): RecommendedApp[] {
+  const profile = buildProfile(answers);
+  if (profile.noDevice) return [];
+
+  const scored = candidates()
+    .map(({ app, categoryId }) => {
+      const traits = CATEGORY_TRAITS[categoryId];
+      const result = scoreApp(profile, traits);
+      return result ? { app, traits, ...result } : null;
+    })
+    .filter((x): x is NonNullable<typeof x> => x !== null)
+    // Mayor puntuación primero; en empate, la de mejor valoración de la web.
+    .sort((a, b) => b.total - a.total || b.app.stars - a.app.stars);
+
+  return scored.slice(0, MAX_RESULTS).map(({ app, traits, factors }) => {
+    const why = factors
+      .filter((f) => f.points > 0 && f.reason)
+      .sort((a, b) => b.points - a.points)
+      .slice(0, MAX_REASONS)
+      .map((f) => f.reason as Bilingual);
+
+    // El aviso solo se enseña si le afecta a este usuario.
+    const hits = traits.caveat && affectsUser(profile, traits);
+
+    return {
+      slug: app.slug,
+      name: app.name,
+      domain: app.domain,
+      iconDomain: app.iconDomain,
+      iconUrl: app.iconUrl,
+      url: app.url,
+      pitch: traits.pitch,
+      why,
+      caveat: hits ? traits.caveat : undefined,
+    };
+  });
+}
+
+function affectsUser(profile: UserProfile, t: Traits): boolean {
+  return (
+    t.devices.length === 1 ||
+    t.english > profile.english ||
+    t.skill > profile.skill ||
+    t.ceiling < profile.ambition
+  );
+}
+

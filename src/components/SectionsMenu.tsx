@@ -4,7 +4,9 @@ import { useEffect, useRef, useState } from 'react';
 import { createPortal } from 'react-dom';
 import { usePathname } from 'next/navigation';
 
-const ANSWERS_KEY = 'quiz_answers';
+import { QUIZ_ANSWERS_KEY } from '@/data/quiz';
+
+const ANSWERS_KEY = QUIZ_ANSWERS_KEY;
 
 // `pinned` items (site sections like Blog and Tools) render together at the
 // bottom of the drawer, separated from the home categories above.

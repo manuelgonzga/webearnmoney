@@ -55,7 +55,7 @@
         "surveys": {
             "title": "Paid Surveys",
             "description": "The easiest way to start making money online. No experience needed, no money upfront. Fill out surveys from home or your phone and get paid through PayPal or gift cards. Twenty to thirty minutes a day is all it takes to build a small but steady extra income.",
-            "tip": "Sign up for both so you always have surveys available. Attapoll works great on your phone; Swagbucks gives you more variety. Stay consistent and the money adds up faster than you'd expect."
+            "tip": "Sign up for both so you always have surveys available. Attapoll works great on your phone; Prime Opinion pays you points even when you get screened out of a survey. Stay consistent and the money adds up faster than you'd expect."
         },
         "research": {
             "title": "Research Studies",
@@ -80,7 +80,7 @@
         "microtasks": {
             "title": "Online Microtasks",
             "description": "Complete small digital tasks from any device and get paid for each one. Sorting images, transcribing audio, doing web lookups, or testing apps — each task takes one to ten minutes and the earnings add up with consistency. No previous experience needed, no fixed schedule required.",
-            "tip": "Clickworker pays better and has more variety, but you need to pass an initial assessment first. SproutGigs is easier to jump into and has tasks for all levels. Using both means you will always find something available."
+            "tip": "Atlas Capture pays you to record short videos with your iPhone and is the easiest to start, but for now it is iPhone-only. Clickworker has more varied tasks and works on any device, though you need to pass an initial assessment first. Using both means you will always find something available."
         },
         "languages": {
             "title": "Online Private Tutoring",
@@ -126,7 +126,7 @@
     "apps": {
         "attapoll": {
             "description": "A survey app for iOS, Android, and desktop with a clean and easy interface. Fast PayPal payouts with no high withdrawal minimum. A solid first step if you have never done this before, and a reliable way to build up a bit of passive income each month.",
-            "bonus": "$0.50 added to your balance the moment you sign up.",
+            "bonus": "$0.50 added to your balance the moment you sign up. My referral code: YKERM",
             "monthlyEarnings": "$25–$50/month"
         },
         "swagbucks": {
@@ -136,7 +136,7 @@
         },
         "primeopinion": {
             "description": "A survey platform with fast PayPal and Amazon gift card payouts and a low withdrawal minimum. Its points-for-participation system, even when you get screened out, means you rarely waste your time completely. Good survey variety and video surveys that pay better than average.",
-            "bonus": "an extra 10% on everything you earn during your first 24 hours.",
+            "bonus": "an extra 10% on everything you earn during your first 24 hours. My referral code: GTOHM",
             "monthlyEarnings": "$20–$40/month"
         },
         "topsurveys": {
@@ -192,6 +192,11 @@
             "description": "Share your spare bandwidth and earn automatically every month. Pawns.app also offers optional surveys if you want to boost your earnings further. Works on Windows, Mac, Linux, Android, and iOS.",
             "bonus": "$3.00 welcome credit added to your balance the moment you sign up.",
             "monthlyEarnings": "$5–$20/month"
+        },
+        "atlascapture": {
+            "description": "A video microtask app: you record short clips of everyday activities (cooking, cleaning, tidying) with your iPhone, which are used to train AI and computer vision models. Every task shows its pay before you start, and you cash out via Wise or crypto once you reach the minimum. iPhone only for now (iOS 16.4 or later), head mount required. The referral code matters: it brings a very good bonus, so I recommend using mine, GAJGG9MR, or any other.",
+            "bonus": "up to a $160 bonus. My referral code: GAJGG9MR",
+            "monthlyEarnings": "$20–$100/month"
         },
         "clickworker": {
             "description": "A microtask platform with over 15 years of activity and millions of completed jobs. Tasks include transcription, data categorisation, short writing, web research, and content evaluation. Pays via bank transfer or PayPal and has a steady supply of work once you clear the initial assessment.",

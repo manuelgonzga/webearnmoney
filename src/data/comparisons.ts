@@ -24,6 +24,49 @@ export type Comparison = {
 
 export const comparisons: Comparison[] = [
 
+  /* ── SURVEYS: Attapoll (5★) vs Prime Opinion (4★) → Attapoll 4-3 empates 2 ── */
+  {
+    slug: 'attapoll-vs-prime-opinion',
+    app1Slug: 'attapoll',
+    app2Slug: 'prime-opinion',
+    es: {
+      title: 'Attapoll vs Prime Opinion: ¿qué app de encuestas conviene más?',
+      intro: 'Attapoll y Prime Opinion son dos plataformas de encuestas remuneradas con enfoques parecidos pero matices distintos. Attapoll destaca por su app móvil sencilla y muy bien valorada; Prime Opinion por su sistema de puntos que te recompensa incluso cuando te descartan y por sus encuestas en vídeo mejor pagadas. La diferencia entre ambas es pequeña, así que aquí te contamos en qué se separan.',
+      criteria: [
+        { label: 'Facilidad para empezar', app1: 'Muy sencillo. Descarga la app, crea cuenta y recibes encuestas desde el primer día.', app2: 'También sencillo, aunque con algo más de configuración de perfil al inicio.', winner: 'app1' },
+        { label: 'Experiencia móvil', app1: 'App nativa para iOS y Android, fluida y pensada para el móvil.', app2: 'Funciona bien, pero la experiencia está menos centrada en la app móvil.', winner: 'app1' },
+        { label: 'Ingresos mensuales', app1: 'Realista $25–$50/mes siendo constante.', app2: 'Realista $20–$40/mes siendo constante.', winner: 'app1' },
+        { label: 'Valoración pública', app1: '4,6 en Google Play con 344K valoraciones.', app2: '4,5 en Google Play (266K) y 4,7 en App Store (48K). Muy cerca, con quejas por cuentas bloqueadas.', winner: 'app1' },
+        { label: 'Tasa de descarte', app1: 'Si te descartan de una encuesta, normalmente no recibes nada por ese intento.', app2: 'Sistema de puntos por participación: casi nunca pierdes el tiempo del todo.', winner: 'app2' },
+        { label: 'Tipos de encuestas', app1: 'Encuestas estándar, rápidas y directas.', app2: 'Buena variedad y encuestas en vídeo mejor pagadas que la media.', winner: 'app2' },
+        { label: 'Bono de bienvenida', app1: '$0.50 acreditados al instante al registrarte, sin condiciones.', app2: 'Un 10% extra en todo lo que ganes durante tus primeras 24 horas: rinde más si empiezas con ganas.', winner: 'app2' },
+        { label: 'Métodos de pago', app1: 'PayPal y gift cards.', app2: 'PayPal y cheque regalo de Amazon.', winner: 'tie' },
+        { label: 'Mínimo de retiro', app1: 'Desde $2–$3. Uno de los más bajos del mercado.', app2: 'Mínimo de retiro bajo.', winner: 'tie' },
+      ],
+      verdict: 'Attapoll gana por muy poco: es más sencilla, tiene mejor experiencia móvil, mejor valoración pública y un potencial de ingresos algo mayor. Prime Opinion se defiende muy bien con su sistema de puntos al ser descartado, sus encuestas en vídeo y el 10% extra del primer día. Lo más rentable es registrarse en las dos y usarlas en paralelo para que casi nunca te quedes sin encuestas.',
+      bestFor1: 'Quien quiere la app de encuestas más simple y directa para usar en el móvil.',
+      bestFor2: 'Quien quiere que cada intento cuente, incluso cuando le descartan, y le interesan las encuestas en vídeo.',
+    },
+    en: {
+      title: 'Attapoll vs Prime Opinion: which survey app is better?',
+      intro: 'Attapoll and Prime Opinion are two paid survey platforms with similar approaches but different nuances. Attapoll stands out for its simple, highly rated mobile app; Prime Opinion for a points system that rewards you even when you get screened out and for better-paid video surveys. The gap between them is small, so here is where they differ.',
+      criteria: [
+        { label: 'Ease of getting started', app1: 'Very simple. Download the app, create an account, and surveys arrive from day one.', app2: 'Also simple, though with a bit more profile setup at the start.', winner: 'app1' },
+        { label: 'Mobile experience', app1: 'Native app for iOS and Android, smooth and built for mobile.', app2: 'Works well, but the experience is less centred on the mobile app.', winner: 'app1' },
+        { label: 'Monthly earnings', app1: 'Realistically $25–$50/mo being consistent.', app2: 'Realistically $20–$40/mo being consistent.', winner: 'app1' },
+        { label: 'Public rating', app1: '4.6 on Google Play with 344K ratings.', app2: '4.5 on Google Play (266K) and 4.7 on App Store (48K). Very close, with complaints about locked accounts.', winner: 'app1' },
+        { label: 'Disqualification rate', app1: 'If you are screened out of a survey, you normally get nothing for that attempt.', app2: 'Points for participation: you almost never waste your time completely.', winner: 'app2' },
+        { label: 'Survey types', app1: 'Standard surveys, quick and direct.', app2: 'Good variety and video surveys that pay better than average.', winner: 'app2' },
+        { label: 'Welcome bonus', app1: '$0.50 credited instantly when you sign up, no conditions attached.', app2: 'An extra 10% on everything you earn in your first 24 hours: worth more if you start with energy.', winner: 'app2' },
+        { label: 'Payment methods', app1: 'PayPal and gift cards.', app2: 'PayPal and Amazon gift card.', winner: 'tie' },
+        { label: 'Minimum withdrawal', app1: 'From $2–$3. One of the lowest thresholds in the market.', app2: 'Low minimum withdrawal.', winner: 'tie' },
+      ],
+      verdict: 'Attapoll wins by a small margin: it is simpler, has a better mobile experience, a better public rating and slightly higher earnings potential. Prime Opinion holds its own with its points when screened out, its video surveys and the 10% first-day boost. The most profitable approach is to sign up for both and use them in parallel so you almost never run out of surveys.',
+      bestFor1: 'Anyone who wants the simplest and most direct survey app for mobile use.',
+      bestFor2: 'Anyone who wants every attempt to count, even when screened out, and is interested in video surveys.',
+    },
+  },
+
   /* ── SURVEYS: Attapoll (5★) vs Swagbucks (4★) → Swagbucks 4-3 empates 2 ── */
   {
     slug: 'attapoll-vs-swagbucks',
@@ -327,6 +370,49 @@ export const comparisons: Comparison[] = [
       verdict: 'Pawns.app wins overall: the same welcome bonus as Honeygain but with a much lower withdrawal minimum, more payment methods, and the option to add income from surveys and games on top of bandwidth. Honeygain keeps its edge on reputation and pure simplicity. Even so, you can (and most people do) run both at once on the same devices, which is exactly what we recommend.',
       bestFor1: 'Anyone who wants the most established and simple bandwidth app with nothing else to configure.',
       bestFor2: 'Anyone who wants to maximise passive income by combining bandwidth sharing with surveys and games.',
+    },
+  },
+
+  /* ── MICROTASKS: Atlas Capture (5★) vs Clickworker (5★) → Atlas Capture 5-2 empates 2 ── */
+  {
+    slug: 'atlas-capture-vs-clickworker',
+    app1Slug: 'atlas-capture',
+    app2Slug: 'clickworker',
+    es: {
+      title: 'Atlas Capture vs Clickworker: ¿qué app de microtareas conviene más?',
+      intro: 'Atlas Capture y Clickworker son dos formas muy distintas de ganar dinero con microtareas. Atlas Capture te paga por grabar vídeos cortos con tu iPhone para entrenar IA, y de momento solo está disponible para iPhone. Clickworker es una plataforma veterana con tareas variadas que funciona en cualquier dispositivo. Aquí te explicamos cuál encaja mejor contigo.',
+      criteria: [
+        { label: 'Facilidad para empezar', app1: 'Descargas la app, te registras y grabas. Sin evaluación larga.', app2: 'Requiere pasar evaluaciones iniciales. Proceso de algunos días.', winner: 'app1' },
+        { label: 'Disponibilidad de dispositivos', app1: 'Solo iPhone (iOS 16.4 o superior) por ahora. Hace falta un soporte de cabeza.', app2: 'Funciona desde navegador y móvil, en iPhone, Android u ordenador.', winner: 'app2' },
+        { label: 'Transparencia del pago', app1: 'Cada tarea muestra cuánto paga antes de empezar.', app2: 'El pago varía por tipo de tarea y puntuación de calidad.', winner: 'app1' },
+        { label: 'Variedad de tareas', app1: 'Principalmente grabaciones de vídeo de actividades cotidianas.', app2: 'Transcripción, redacción, búsquedas, clasificación, voz y más.', winner: 'app2' },
+        { label: 'Tipo de trabajo', app1: 'Tareas sencillas y repetitivas: grabas lo que haces normalmente.', app2: 'Tareas más variadas que a veces exigen concentración o redacción.', winner: 'app1' },
+        { label: 'Métodos de pago', app1: 'Wise o cripto, con pagos quincenales a partir de $20.', app2: 'PayPal y transferencia bancaria SEPA. Pagos semanales automáticos.', winner: 'tie' },
+        { label: 'Potencial de ingresos', app1: 'Unos $6/hora de media según usuarios, más un bonus de hasta $160 al registrarte. Realista $20–$100/mes.', app2: 'Hasta $150/mes siendo constante, pero con ritmo irregular según la disponibilidad de tareas.', winner: 'app1' },
+        { label: 'Programa de referidos', app1: 'Hasta $160 de bonus al registrarte con un código de referido.', app2: 'Programa de referidos disponible, con menos protagonismo.', winner: 'app1' },
+        { label: 'Estabilidad y trayectoria', app1: 'Plataforma nueva (2025). Valoración de 4,7 en App Store, pero poco historial.', app2: 'Más de 15 años de actividad y millones de encargos completados.', winner: 'tie' },
+      ],
+      verdict: 'Atlas Capture gana por sencillez: empiezas rápido, ves el pago de cada tarea antes de grabar y tiene buena valoración entre los usuarios de iPhone. Clickworker gana en variedad y disponibilidad de dispositivos, y es la alternativa clara si no tienes iPhone. Si tienes iPhone, empieza por Atlas Capture; si no, Clickworker es tu opción.',
+      bestFor1: 'Quien tiene iPhone y quiere empezar rápido con tareas sencillas y pagos claros por adelantado.',
+      bestFor2: 'Quien quiere variedad de tareas, usa Android u ordenador y no le importa pasar una evaluación inicial.',
+    },
+    en: {
+      title: 'Atlas Capture vs Clickworker: which microtask app is better?',
+      intro: 'Atlas Capture and Clickworker are two very different ways to earn with microtasks. Atlas Capture pays you to record short videos with your iPhone to train AI, and for now it is iPhone-only. Clickworker is a veteran platform with varied tasks that works on any device. Here we explain which one fits you best.',
+      criteria: [
+        { label: 'Ease of getting started', app1: 'Download the app, sign up and record. No long assessment.', app2: 'Requires passing initial assessments. A process of a few days.', winner: 'app1' },
+        { label: 'Device availability', app1: 'iPhone only (iOS 16.4 or later) for now. A head mount is required.', app2: 'Works from browser and mobile, on iPhone, Android or computer.', winner: 'app2' },
+        { label: 'Pay transparency', app1: 'Every task shows what it pays before you start.', app2: 'Pay varies by task type and quality score.', winner: 'app1' },
+        { label: 'Task variety', app1: 'Mainly video recordings of everyday activities.', app2: 'Transcription, writing, web research, categorisation, voice and more.', winner: 'app2' },
+        { label: 'Type of work', app1: 'Simple, repetitive tasks: you record what you normally do.', app2: 'More varied tasks that sometimes require focus or writing.', winner: 'app1' },
+        { label: 'Payment methods', app1: 'Wise or crypto, with twice-monthly payouts from $20.', app2: 'PayPal and SEPA bank transfer. Automatic weekly payments.', winner: 'tie' },
+        { label: 'Earnings potential', app1: 'Around $6/hour on average per users, plus a bonus of up to $160 on sign-up. Realistically $20–$100/mo.', app2: 'Up to $150/mo being consistent, but with an irregular pace depending on task availability.', winner: 'app1' },
+        { label: 'Referral program', app1: 'Up to a $160 bonus when you sign up with a referral code.', app2: 'A referral program is available, with less emphasis.', winner: 'app1' },
+        { label: 'Stability and track record', app1: 'New platform (2025). 4.7 App Store rating, but little history.', app2: 'Over 15 years of activity and millions of completed jobs.', winner: 'tie' },
+      ],
+      verdict: 'Atlas Capture wins on simplicity: you start quickly, see each task\'s pay before recording, and it is well rated by iPhone users. Clickworker wins on variety and device availability, and is the clear alternative if you do not have an iPhone. If you have an iPhone, start with Atlas Capture; if not, Clickworker is your option.',
+      bestFor1: 'Anyone with an iPhone who wants to start fast with simple tasks and clear upfront pay.',
+      bestFor2: 'Anyone who wants task variety, uses Android or a computer, and does not mind an initial assessment.',
     },
   },
 
