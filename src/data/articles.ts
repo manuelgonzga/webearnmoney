@@ -5624,6 +5624,188 @@ export const articles: Article[] = [
       ],
     },
   },
+  {
+    slug: 'atlas-capture-opiniones-como-funciona',
+    category: 'guias',
+    publishedAt: '2026-10-06',
+    updatedAt: '2026-10-06',
+    readingTimeMinutes: 9,
+    youtubeId: '-SzS9P_F2cA',
+    es: {
+      title: 'ATLAS CAPTURE: te PAGAN por LIMPIAR tu CASA (Cómo funciona)',
+      metaTitle: 'Atlas Capture opiniones: cuánto se gana y cómo empezar',
+      metaDescription: 'Cómo funciona Atlas Capture, la app que paga 3$ por hora aprobada grabando tareas domésticas con un soporte de cabeza. Requisitos, normas, cuánto se gana de verdad y las pegas.',
+      keywords: 'atlas capture opiniones, atlas capture cuánto se gana, atlas capture es fiable, atlas capture código de referido, te pagan por limpiar la casa, grabar tareas domésticas pagado, atlas capture iphone, atlas capture requisitos',
+      excerpt: 'Atlas Capture te paga por grabar tareas de casa que ya ibas a hacer, con un soporte de cabeza para iPhone. Cómo funciona, los requisitos, cuánto se gana de verdad y lo que no te cuentan.',
+      relatedArticleSlugs: ['clickworker-opiniones-vale-la-pena', '7-apps-para-ganar-dinero-con-el-movil', 'formas-ganar-dinero-en-tu-ciudad', 'ganar-dinero-solo-con-el-movil'],
+      relatedAppSlugs: ['atlas-capture'],
+      sections: [
+        {
+          id: 'que-es-atlas-capture-y-por-que-pagan-por-esto',
+          heading: 'Qué es Atlas Capture y por qué una empresa paga por esto',
+          content: 'Si te pones un soporte de cabeza para iPhone mientras lavas los platos o recoges el armario, esta aplicación te paga solo por grabar tareas de casa que ibas a hacer igualmente. Se llama <strong>Atlas Capture</strong>, paga 3 dólares por cada hora aprobada, y en esta guía te la enseño entera: cómo funciona, cuánto se saca de verdad, y lo que tienes que saber antes de instalarla.\n\nPrimero, por qué hay una empresa dispuesta a pagarte por grabarte fregando. Ahora mismo hay muchísimas empresas intentando enseñar a robots y a sistemas de visión por ordenador a hacer tareas físicas en una casa: abrir un armario, coger un vaso, doblar una toalla. Y el problema que tienen es que no existe material grabado de eso. Hay millones de horas de vídeo de gente bailando o jugando, pero casi nada grabado desde los ojos de una persona haciendo las tareas normales de su casa, con las manos trabajando en primer plano. Eso es exactamente lo que compran: tu punto de vista mientras haces algo cotidiano.',
+        },
+        {
+          id: 'lo-que-necesitas-antes-de-empezar',
+          heading: 'Lo que necesitas antes de empezar: los 2 requisitos',
+          content: 'Dos requisitos para poder usar esta aplicación, antes de que pierdas el tiempo.',
+          subsections: [
+            {
+              heading: '1. Solo está disponible para iPhone',
+              content: 'Si tienes Android, ahora mismo no puedes entrar. Puedes quedarte a ver cómo funciona por si algún día está disponible o consigues otro móvil, pero hoy no te la vas a poder descargar.',
+            },
+            {
+              heading: '2. Un soporte para llevar el móvil en la cabeza',
+              content: 'Es obligatorio. No vale grabar con el móvil en la mano ni apoyado en un mueble, porque entonces la grabación no sirve para lo que necesitan y te la van a rechazar. Puedes conseguirlo desde la propia aplicación, cuesta poco, y lo tienes que tener antes de empezar a grabar nada.',
+            },
+          ],
+        },
+        {
+          id: 'registro-meta-de-ingresos-y-codigo',
+          heading: 'Registro, tu meta de ingresos y el código de referido',
+          content: 'El registro tiene el detalle que más me gustó de toda la aplicación.',
+          subsections: [
+            {
+              heading: 'Tu meta de ingresos',
+              content: 'Nada más entrar te pregunta cuál es tu meta de ingresos adicionales: cuánto quieres sacar al mes con esto. Puede parecer una tontería, pero es de las pocas aplicaciones de este tipo que te hace poner un número desde el principio, y eso cambia bastante cómo la usas después, porque todo lo que ves en la app está puesto en relación a esa meta en lugar de ser un saldo suelto sin contexto.\n\nLa interfaz en general está muy cuidada, y esto que parece secundario no lo es tanto: en este mundillo hay muchísimas aplicaciones que dan la sensación de estar hechas en una tarde, y eso te hace desconfiar desde el minuto uno. Esta no da esa sensación en ningún momento.',
+            },
+            {
+              heading: 'El código de referido',
+              content: 'En el registro hay una pantalla donde puedes poner un código de referido. Te recomiendo que pongas uno, ya que solo por ponerlo vas recibiendo dinero adicional, incluido un bono de hasta 160 dólares cuando completas las 50 horas trabajadas. Mi código es <strong>GAJGG9MR</strong>. Pongas el mío o el de quien sea, hazlo: es gratis y vas a salir ganando.',
+            },
+          ],
+        },
+        {
+          id: 'las-tareas-disponibles',
+          heading: 'La interfaz y las tareas disponibles cada día',
+          content: 'En la pantalla principal aparecen las tareas disponibles para hoy. Por ejemplo: lavar el coche, ordenar el armario, limpiar un cajón del baño. Son tareas de media hora cada una, y todas tienen algo en común: son cosas que hay que hacer igual en cualquier casa.\n\nAquí está el dato que de verdad importa: sumando todas las tareas disponibles en un día, la propia app puede decirte que hay trabajo como para sacarte 42 dólares en una sola jornada. Ojo con esto, porque hay que ser preciso: esa cifra es lo que hay disponible, no lo que vas a hacer, porque eso serían catorce horas seguidas de tareas de casa, y eso no lo hace nadie. Lo que importa de este número es que el problema de esta aplicación no es que falte trabajo. Trabajo hay. Lo que falta es tu tiempo, que es otra cosa muy distinta.',
+        },
+        {
+          id: 'como-se-hace-una-tarea-y-las-normas',
+          heading: 'Cómo se hace una tarea y las 2 normas que no puedes saltarte',
+          content: 'Cuando eliges una tarea, pasas a la cámara, con guías en pantalla para que sepas si estás encuadrando bien. Antes de darle a grabar hay dos normas que tienes que cumplir sí o sí, porque si no las cumples te rechazan el vídeo y no cobras esa hora.',
+          subsections: [
+            {
+              heading: '1. Las manos tienen que estar a la vista',
+              content: 'Es lo más importante de todo, y es justo lo que están comprando. Si grabas mirando al techo o con las manos fuera del encuadre la mitad del tiempo, ese vídeo no les sirve. Colócate el soporte y comprueba antes de empezar que al bajar la vista se ven las dos manos trabajando.',
+            },
+            {
+              heading: '2. No pueden aparecer menores de 18 años',
+              content: 'Ninguno. Si tienes niños en casa, graba en una habitación donde no estén o espera a que no haya nadie. Esto no es negociable y es motivo de rechazo directo.',
+            },
+          ],
+        },
+        {
+          id: 'cuanto-se-gana-de-verdad',
+          heading: 'Cuánto se gana de verdad con Atlas Capture',
+          content: 'Son 3 dólares por hora aprobada. Dicho así no suena a mucho. Pero el truco de esta aplicación no está en la tarifa, está en lo que estás haciendo mientras la cobras: esa hora no la sacas de tu tiempo libre, la sacas de limpiar la casa, recoger el coche o vaciar un cajón. Cosas que ibas a hacer igual y por las que no cobrabas nada. Es coger un trabajo que ya hacías gratis y ponerle un precio.',
+          subsections: [
+            {
+              heading: 'Las cuentas, hechas',
+              content: 'Si le dedicas una hora al día, son 21 dólares a la semana y unos 90 al mes. Si le dedicas dos horas al día, que ya es bastante faena de casa, son unos 180 al mes.\n\nY si fueras capaz de grabar 34 horas a la semana, serían 100 dólares semanales, 400 al mes, y 1.200 dólares en tres meses. Esta es la cifra que ves por ahí, y es verdad que las cuentas salen, pero hay que saber lo que significa: 34 horas a la semana son casi cinco horas de tareas de casa todos los días del año. Eso no lo hace prácticamente nadie, y si alguien te vende que vas a estar ganando esa cifra sin contarte esta parte, te está vendiendo humo.\n\nLo realista es la primera cuenta: una hora al día, unos 90 dólares al mes, haciendo lo que ya hacías. Y eso, siendo honestos, está bastante bien para algo que no te quita ni un minuto de tu tiempo libre.',
+            },
+          ],
+        },
+        {
+          id: 'la-parte-honesta',
+          heading: 'La parte honesta: reseñas, rechazos y disponibilidad por zona',
+          content: 'Si buscas opiniones de Atlas Capture por internet, te vas a encontrar reseñas bastante malas y te vas a asustar. Pero hay que leerlas con atención: la gran mayoría de esas quejas no son de esta aplicación, son de la otra parte de la empresa, una plataforma de etiquetado de datos por ordenador, y ahí sí hay muchísimas quejas de cuentas suspendidas y pagos retenidos. La app de grabar que te explico aquí tiene una valoración muy alta en la App Store, con cientos de valoraciones. Son dos cosas distintas de la misma empresa, así que no las mezcles.\n\nAun así, el riesgo que sí existe es el rechazo: tus grabaciones las revisan, y si no cumplen lo que piden no te las aprueban y no cobras ese tiempo. Por eso insisto tanto en lo de las manos a la vista.\n\nY por último, las tareas disponibles dependen de tu zona. Lo primero que tienes que hacer al instalarla es mirar cuántas tareas te aparecen a ti antes de comprar el soporte de cabeza.',
+        },
+        {
+          id: 'conclusion',
+          heading: 'Conclusión: ¿merece la pena?',
+          content: 'Para lo que es, sí: es coger tiempo que ya estabas regalando limpiando tu casa y ponerle precio, sin que te quite nada de tu tiempo libre. Puedes probarla <a href="https://apps.apple.com/app/id6755671397" target="_blank" rel="noopener noreferrer sponsored" class="text-emerald-600 dark:text-emerald-400 font-semibold hover:underline">desde la App Store</a> y usar un código de referido al registrarte, el mío es <strong>GAJGG9MR</strong>, para conseguir dinero adicional desde el principio.\n\nTienes el resto de plataformas de este estilo analizadas una por una, con lo que paga cada una de verdad y sus pegas, en <a href="/es/blog/7-apps-para-ganar-dinero-con-el-movil" class="text-emerald-600 dark:text-emerald-400 font-semibold hover:underline">7 apps para ganar dinero con el móvil</a> y en el <a href="/es" class="text-emerald-600 dark:text-emerald-400 font-semibold hover:underline">directorio completo</a>.',
+        },
+      ],
+    },
+    en: {
+      title: 'Atlas Capture: Get PAID to CLEAN Your HOUSE (How It Works)',
+      metaTitle: 'Atlas Capture Review: How Much You Earn and How to Get Started',
+      metaDescription: "How Atlas Capture works, the app that pays $3 per approved hour for recording household chores with a head mount. Requirements, rules, real earnings, and the downsides.",
+      keywords: 'atlas capture review, atlas capture how much you earn, is atlas capture legit, atlas capture referral code, get paid to clean your house, get paid to record chores, atlas capture iphone, atlas capture requirements',
+      excerpt: "Atlas Capture pays you to record chores you were already going to do, using a head mount for iPhone. How it works, the requirements, real earnings, and what they don't tell you.",
+      relatedArticleSlugs: ['clickworker-opiniones-vale-la-pena', '7-apps-para-ganar-dinero-con-el-movil', 'formas-ganar-dinero-en-tu-ciudad', 'ganar-dinero-solo-con-el-movil'],
+      relatedAppSlugs: ['atlas-capture'],
+      sections: [
+        {
+          id: 'what-is-atlas-capture-and-why-they-pay-for-this',
+          heading: 'What Atlas Capture is and why a company pays for this',
+          content: "If you put on a head mount for your iPhone while washing dishes or tidying the closet, this app pays you just for recording chores you were going to do anyway. It is called <strong>Atlas Capture</strong>, it pays 3 dollars per approved hour, and in this guide I walk through the whole thing: how it works, how much you really earn, and what you need to know before installing it.\n\nFirst, why a company is willing to pay you to film yourself doing the dishes. Right now a lot of companies are trying to teach robots and computer vision systems to perform physical tasks around a home: opening a cabinet, picking up a glass, folding a towel. And the problem they have is that this footage simply does not exist. There are millions of hours of video of people dancing or gaming, but almost nothing recorded from a person's own eyes doing normal chores around their house, with their hands working in the foreground. That is exactly what they are buying: your point of view while doing something everyday.",
+        },
+        {
+          id: 'what-you-need-before-you-start',
+          heading: 'What you need before you start: the 2 requirements',
+          content: 'Two requirements to use this app, before you waste any time on it.',
+          subsections: [
+            {
+              heading: '1. It is only available on iPhone',
+              content: 'If you have Android, you cannot get in right now. You can stick around to see how it works in case it ever becomes available or you get another phone, but today you will not be able to download it.',
+            },
+            {
+              heading: '2. A head mount to carry your phone',
+              content: 'This is mandatory. Recording with the phone in your hand or propped on furniture does not count, because then the footage is not what they need and it gets rejected. You can get one from inside the app itself, it is cheap, and you need to have it before you record anything.',
+            },
+          ],
+        },
+        {
+          id: 'signup-earnings-goal-and-referral-code',
+          heading: 'Signing up, your earnings goal, and the referral code',
+          content: 'Signup has the detail I liked most about the whole app.',
+          subsections: [
+            {
+              heading: 'Your earnings goal',
+              content: 'As soon as you open it, it asks what your extra-income goal is: how much you want to make a month with this. It may sound trivial, but it is one of the few apps of this kind that gets you to set a number from the start, and that changes quite a bit how you use it afterward, because everything you see in the app from then on is framed against that goal instead of being a loose balance with no context.\n\nThe interface overall is very polished, and that may sound secondary, but it is not: in this space there are a ton of apps that feel like they were built in an afternoon, and that makes you distrust them from minute one. This one never gives that feeling.',
+            },
+            {
+              heading: 'The referral code',
+              content: 'During signup there is a screen where you can enter a referral code. I recommend entering one, since just by doing so you get extra money as you go, including a bonus of up to 160 dollars once you complete your first 50 worked hours. Mine is <strong>GAJGG9MR</strong>. Whether you use mine or someone else\'s, do it: it is free and you come out ahead.',
+            },
+          ],
+        },
+        {
+          id: 'the-interface-and-daily-tasks',
+          heading: 'The interface and the tasks available each day',
+          content: "The main screen shows the tasks available for today. For example: washing the car, tidying the closet, cleaning out a bathroom drawer. Each one is about half an hour, and they all have something in common: they are things that need doing in any home anyway.\n\nHere is the number that actually matters: adding up every task available in a day, the app itself can tell you there is enough work to earn 42 dollars in a single day. Careful with this, because precision matters: that figure is what is available, not what you will actually do, because that would mean fourteen straight hours of chores, and nobody does that. What matters about this number is that this app's problem is not a lack of work. There is work. What is missing is your time, which is a very different thing.",
+        },
+        {
+          id: 'how-a-task-works-and-the-rules',
+          heading: "How a task works and the 2 rules you cannot break",
+          content: 'When you pick a task, you move to the camera, with on-screen guides so you know if you are framing it right. Before hitting record there are two rules you must follow without exception, because breaking them gets your video rejected and you do not get paid for that hour.',
+          subsections: [
+            {
+              heading: '1. Your hands have to be visible',
+              content: 'This is the single most important thing, and it is exactly what they are buying. If you film looking at the ceiling or with your hands out of frame half the time, that footage is useless to them. Put on the mount and check before you start that, looking down, both your hands are visible working.',
+            },
+            {
+              heading: '2. No one under 18 can appear',
+              content: 'None at all. If you have kids at home, record in a room where they are not, or wait until no one is around. This is non-negotiable and grounds for immediate rejection.',
+            },
+          ],
+        },
+        {
+          id: 'how-much-you-really-earn',
+          heading: 'How much you really earn with Atlas Capture',
+          content: 'It is 3 dollars per approved hour. Said like that, it does not sound like much. But the trick with this app is not the rate, it is what you are doing while you earn it: that hour is not coming out of your free time, it is coming out of cleaning the house, washing the car, or emptying a drawer. Things you were going to do anyway and for which you were not getting paid at all. It is taking work you already did for free and putting a price on it.',
+          subsections: [
+            {
+              heading: 'The math, worked out',
+              content: 'If you put in an hour a day, that is 21 dollars a week and about 90 a month. If you put in two hours a day, which is already quite a bit of housework, that is about 180 a month.\n\nAnd if you were able to record 34 hours a week, that would be 100 dollars a week, 400 a month, and 1,200 dollars over three months. That is the figure you see floating around, and yes, the math checks out, but you need to know what it actually means: 34 hours a week is almost five hours of chores every single day of the year. Practically nobody does that, and if someone sells you that figure without telling you this part, they are selling you smoke.\n\nThe realistic number is the first one: an hour a day, around 90 dollars a month, doing what you were already doing. And honestly, that is pretty good for something that does not cost you a single minute of your free time.',
+            },
+          ],
+        },
+        {
+          id: 'the-honest-part',
+          heading: 'The honest part: reviews, rejections, and availability by area',
+          content: "If you search for Atlas Capture reviews online, you will find some pretty bad ones and they will scare you. But read them carefully: the vast majority of those complaints are not about this app, they are about the other side of the company, a computer data-labeling platform, where there genuinely are a lot of complaints about suspended accounts and withheld payments. The recording app covered here has a very high rating on the App Store, with hundreds of ratings. They are two different things from the same company, so do not mix them up.\n\nStill, the risk that does exist is rejection: your recordings get reviewed, and if they do not meet what is asked, they are not approved and you do not get paid for that time. That is why I keep stressing the hands-visible rule.\n\nAnd lastly, available tasks depend on your area. The first thing to do after installing it is check how many tasks show up for you before buying the head mount.",
+        },
+        {
+          id: 'conclusion',
+          heading: 'Conclusion: is it worth it?',
+          content: 'For what it is, yes: it is taking time you were already giving away cleaning your house and putting a price on it, without costing you any of your free time. You can try it <a href="https://apps.apple.com/app/id6755671397" target="_blank" rel="noopener noreferrer sponsored" class="text-emerald-600 dark:text-emerald-400 font-semibold hover:underline">on the App Store</a> and use a referral code when you sign up, mine is <strong>GAJGG9MR</strong>, to get extra money from the start.\n\nYou have the rest of the platforms of this kind reviewed one by one, with what each really pays and their downsides, in <a href="/en/blog/7-apps-para-ganar-dinero-con-el-movil" class="text-emerald-600 dark:text-emerald-400 font-semibold hover:underline">7 apps to make money with your phone</a> and in the <a href="/en" class="text-emerald-600 dark:text-emerald-400 font-semibold hover:underline">complete directory</a>.',
+        },
+      ],
+    },
+  },
 ];
 
 export function getArticleBySlug(slug: string): Article | undefined {
