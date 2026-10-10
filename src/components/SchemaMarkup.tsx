@@ -182,7 +182,7 @@ export function SchemaMarkup({ locale }: Props) {
   const websiteSchema = {
     '@context': 'https://schema.org',
     '@type': 'WebSite',
-    name: isEs ? 'Ganar desde casa' : 'Earn from home',
+    name: 'Gami · ExtraEarnings',
     url: SITE_URL,
     description: isEs
       ? 'Métodos verificados para ganar dinero desde casa sin inversión ni engaños'

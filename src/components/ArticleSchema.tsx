@@ -28,17 +28,17 @@ export function ArticleSchema({ article, locale }: Props) {
     },
     author: {
       '@type': 'Organization',
-      name: isEs ? 'Ganar desde casa' : 'Earn from home',
+      name: 'Gami · ExtraEarnings',
       url: SITE_URL,
     },
     publisher: {
       '@type': 'Organization',
-      name: isEs ? 'Ganar desde casa' : 'Earn from home',
+      name: 'Gami · ExtraEarnings',
       url: SITE_URL,
     },
     isPartOf: {
       '@type': 'WebSite',
-      name: isEs ? 'Ganar desde casa' : 'Earn from home',
+      name: 'Gami · ExtraEarnings',
       url: SITE_URL,
     },
   };

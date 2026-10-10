@@ -45,7 +45,7 @@ export async function generateMetadata({
       url: pageUrl,
       title: content.metaTitle,
       description: content.metaDescription,
-      siteName: isEs ? 'Ganar desde casa' : 'Earn from home',
+      siteName: 'Gami · ExtraEarnings',
       locale: isEs ? 'es_ES' : 'en_US',
       publishedTime: article.publishedAt,
       modifiedTime: article.updatedAt,

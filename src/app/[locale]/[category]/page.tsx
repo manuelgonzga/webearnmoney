@@ -51,7 +51,7 @@ export async function generateMetadata({
       url: pageUrl,
       title: seoTitle,
       description,
-      siteName: isEs ? 'Ganar desde casa' : 'Earn from home',
+      siteName: 'Gami · ExtraEarnings',
       locale: isEs ? 'es_ES' : 'en_US',
     },
     twitter: {
@@ -87,7 +87,7 @@ export default async function CategoryPage({
       {
         '@type': 'ListItem',
         position: 1,
-        name: isEs ? 'Ganar desde casa' : 'Earn from home',
+        name: isEs ? 'Inicio' : 'Home',
         item: `${SITE_URL}/${locale}`,
       },
       {
