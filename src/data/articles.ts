@@ -5806,6 +5806,206 @@ export const articles: Article[] = [
       ],
     },
   },
+  {
+    slug: 'mejor-hora-para-hacer-encuestas-pagadas',
+    category: 'guias',
+    publishedAt: '2026-10-10',
+    updatedAt: '2026-10-10',
+    readingTimeMinutes: 9,
+    youtubeId: 'P0S8VviHo_0',
+    es: {
+      title: 'La mejor HORA para hacer Encuestas Pagadas (y por qué te descalifican)',
+      metaTitle: 'Calendario de las encuestas: mejor y peor hora, día y mes',
+      metaDescription: 'El calendario completo para ganar más con encuestas pagadas: la mejor y peor hora del día, el mejor y peor día de la semana, y la mejor y peor época del año, con el motivo de cada una.',
+      keywords: 'mejor hora para hacer encuestas, por qué me descalifican de las encuestas, mejor día para encuestas pagadas, cuándo hay más encuestas disponibles, mejor época del año para encuestas, calendario encuestas remuneradas, notificaciones apps de encuestas',
+      excerpt: 'La mejor y la peor hora del día, el mejor y el peor día de la semana, y la mejor y la peor época del año para hacer encuestas pagadas, con el motivo de cada una.',
+      relatedArticleSlugs: ['top-5-plataformas-de-encuestas', 'como-recibir-mas-encuestas-pagadas', 'que-hacen-con-tus-datos-encuestas', 'por-que-bloquean-tu-cuenta-al-retirar'],
+      relatedAppSlugs: [],
+      sections: [
+        {
+          id: 'no-todas-las-horas-valen-lo-mismo',
+          heading: 'No todas las horas valen lo mismo haciendo encuestas',
+          content: 'Al hacer encuestas no todas las horas valen lo mismo, ni todos los días, ni todos los meses. Hay franjas llenas de estudios bien pagados y otras en las que lo único que queda son las sobras, esas en las que te descalifican a la tercera pregunta.\n\nAquí tienes el calendario completo: la mejor y la peor hora del día, el mejor y el peor día de la semana, y la mejor y la peor época del año. Con el motivo de cada cosa, porque cuando entiendes el porqué ya no se te olvida.',
+        },
+        {
+          id: 'por-que-existen-horas-buenas-y-malas',
+          heading: 'Por qué existen horas buenas y malas',
+          content: 'Antes de nada tienes que saber que no trabajas para la app de encuestas. La app es un intermediario. Quien paga de verdad es una empresa que quiere saber algo: por ejemplo, una marca de refrescos que va a sacar un sabor nuevo y necesita preguntarle a dos mil personas si les encaja. Esa empresa le encarga el estudio a una consultora, y la consultora lo reparte entre las apps como la que tienes instalada.\n\nDe ahí salen las dos cosas que explican todo este artículo. La primera es que los estudios se lanzan cuando la gente que los encarga está trabajando, o sea en horario de oficina, no a las cuatro de la madrugada. Y la segunda, que es la más importante, es que cada estudio tiene un cupo cerrado: si necesitan dos mil respuestas, cuando llegan las dos mil se acabó, y el que entra después se queda fuera aunque encajara perfectamente en el perfil.\n\nEsto funciona como las rebajas. No es que no haya tallas, es que las buenas vuelan y quien llega tarde se queda con lo que nadie quería. Tu objetivo es ser de los que llegan pronto.',
+        },
+        {
+          id: 'la-mejor-y-peor-hora-del-dia',
+          heading: 'La mejor y la peor hora del día',
+          content: 'Vamos con la hora del día, que es lo que más diferencia marca. Hay dos franjas buenas y no son las que la gente se imagina.',
+          subsections: [
+            {
+              heading: 'Primer pico: media mañana (9h-11h)',
+              content: 'Las empresas que encargan estos estudios están repartidas por todo el mundo, así que su horario de oficina no es el mismo que el tuyo. Esta franja es cuando se sientan en la oficina los equipos que comparten horario contigo y lanzan los estudios del día. Es cuando más estudios nuevos aparecen de golpe, y además suele traer los mejor pagados, porque los estudios largos y serios se lanzan a primera hora para tener todo el día por delante y llenar el cupo.',
+            },
+            {
+              heading: 'Segundo pico: tarde-noche (19h-22h)',
+              content: 'Aquí los que acaban de empezar su jornada son los equipos de otra zona horaria a la tuya. Esta franja no suele dar los mejor pagados, pero sí la mayor cantidad, así que si lo que quieres es completar muchas, esta es la tuya.',
+            },
+            {
+              heading: 'La peor franja: de madrugada',
+              content: 'A partir de medianoche, lo que queda son estudios que llevan todo el día abiertos y que no han conseguido llenar su cupo, por una razón: buscan un perfil muy concreto que no aparece. Entras, inviertes cinco minutos y te descalifican, porque esos estudios son precisamente los más difíciles de encajar. Si te has frustrado haciendo encuestas de madrugada, no era mala suerte, era matemática.',
+            },
+            {
+              heading: 'La hora muerta: la comida (14h-16h)',
+              content: 'No porque pase nada raro, sino porque es cuando todo el mundo mira el móvil a la vez. Los cupos de los estudios buenos de la mañana se terminan de llenar justo ahí, así que llegas tarde a lo bueno y pronto para lo siguiente.',
+            },
+          ],
+        },
+        {
+          id: 'el-mejor-y-peor-dia-de-la-semana',
+          heading: 'El mejor y el peor día de la semana',
+          content: 'Ahora vamos con el día de la semana. Y aquí la diferencia es bestial.',
+          subsections: [
+            {
+              heading: 'Los mejores: lunes y martes',
+              content: 'Los estudios se lanzan al principio de la semana para tener los cinco días laborables por delante y llenarse. Nadie que trabaje en investigación lanza un estudio grande un viernes por la tarde, porque sabe que el fin de semana se le va a quedar parado. El lunes por la mañana es, con diferencia, el mejor momento de toda la semana: es cuando más estudios nuevos hay, los cupos están recién abiertos y vacíos, y tú eres de los primeros en entrar. El jueves también funciona bien, porque es cuando se lanza la segunda tanda, la de los estudios que quieren tener cerrados antes del fin de semana.',
+            },
+            {
+              heading: 'El peor: el viernes por la tarde',
+              content: 'Ahí ya no entra nada nuevo y lo que queda son los restos de la semana, los cupos que no se han llenado, que como ya hemos visto son los más difíciles.',
+            },
+            {
+              heading: 'El fin de semana tiene truco',
+              content: 'No entran estudios nuevos, eso es cierto, pero tampoco hay tanta competencia porque mucha gente desconecta del móvil. El sábado por la mañana es una franja decente para rascar lo que quedó del jueves y el viernes. No esperes novedades ni cosas espectaculares, pero te puede sorprender.',
+            },
+          ],
+        },
+        {
+          id: 'la-mejor-y-peor-epoca-del-ano',
+          heading: 'La mejor y la peor época del año',
+          content: 'Y ahora la mejor época del año. Porque esto va por temporadas igual que cualquier otro negocio.',
+          subsections: [
+            {
+              heading: 'La mejor: de septiembre a noviembre',
+              content: 'Es con diferencia la más fuerte del año. Las marcas no improvisan la campaña de Navidad en diciembre, la van investigando mucho antes. En septiembre, octubre y noviembre es cuando preguntan qué vas a comprar, cuánto piensas gastar, qué anuncio te llama más la atención y qué regalo tienes en mente. Todo eso son estudios, y son muchísimos. Si solo vas a hacer encuestas en serio una parte del año, hazlas aquí.',
+            },
+            {
+              heading: 'El primer desierto: agosto',
+              content: 'No es que la gente deje de consumir en agosto, es que la mayoría de las empresas que encargan y gestionan estos estudios tienen ahí su parón de vacaciones. No hay nadie en la oficina lanzando nada, así que lo que queda son estudios viejos arrastrándose. Agosto es el peor mes del año y por mucho.',
+            },
+            {
+              heading: 'El segundo desierto: la quincena de Navidad',
+              content: 'Desde más o menos el 20 de diciembre hasta la primera semana de enero. Mismo motivo: todo el mundo de vacaciones. Y aquí hay un detalle que te puede ahorrar bastante frustración: ese es justo el momento en el que mucha gente se descarga apps de encuestas, porque son fechas de gastar y de buscar un dinero extra. Se junta la mayor cantidad de gente buscando encuestas con la menor cantidad de encuestas disponibles del año. Si te registras en Navidad y te parece que la app está vacía y que no sirve para nada, no es la app, son las fechas. Dale otra oportunidad en enero.',
+            },
+            {
+              heading: 'Enero, un mes bueno',
+              content: 'De los mejores del primer semestre, por dos motivos: los presupuestos de las empresas se renuevan y hay dinero nuevo para estudios, y además todas las marcas quieren saber cómo les fue la Navidad y qué compró la gente, así que se lanzan estudios para analizar lo que acaba de pasar.\n\nResumiendo el año: de septiembre a noviembre, a tope. Enero, bien. La primavera, normal. Y agosto y la quincena de Navidad, poca cosa.',
+            },
+          ],
+        },
+        {
+          id: 'el-truco-de-las-notificaciones',
+          heading: 'El truco que vale más que todo lo anterior: las notificaciones',
+          content: 'Y ahora algo que hace que medio artículo te dé igual, y te lo digo porque es la verdad.\n\nTodo lo anterior sirve para saber cuándo merece la pena abrir la app por tu cuenta. Pero hay algo que funciona mejor que cualquier horario: activar las notificaciones y dejar que sea la app la que te avise a ti. Porque el objetivo real de todo esto no es estar en una franja concreta, es entrar a un estudio en los primeros minutos desde que se abre, cuando el cupo está vacío y todavía caben todos los perfiles.\n\nUn aviso en el momento en que se lanza un estudio te pone por delante de toda la gente que lo va a abrir una hora después. Y eso es exactamente lo que separa a quien completa encuestas de quien se pasa la tarde coleccionando descalificaciones.\n\nLa combinación ganadora es tener las notificaciones activadas para no perderte los lanzamientos, y además saber que si vas a sentarte a dedicarle un rato de verdad, el lunes por la mañana vale cuatro veces más que un viernes por la noche.',
+        },
+        {
+          id: 'la-parte-honesta',
+          heading: 'La parte honesta',
+          content: 'Y lo que sería injusto no decirte: todo esto optimiza los márgenes. Si una app te da poco, elegir bien la hora te va a dar un poco más, pero no la va a convertir en otra cosa. Las encuestas siguen siendo lo que son, un dinero pequeño para ratos sueltos, y cualquiera que te diga que con un truco de horarios se vive de esto te está mintiendo.\n\nSi quieres saber qué apps de encuestas merecen la pena de verdad, antes de preocuparte por la hora, las tienes todas analizadas una por una en nuestro <a href="/es/blog/top-5-plataformas-de-encuestas" class="text-emerald-600 dark:text-emerald-400 font-semibold hover:underline">top 5 de mejores páginas de encuestas</a>, con más trucos en <a href="/es/blog/como-recibir-mas-encuestas-pagadas" class="text-emerald-600 dark:text-emerald-400 font-semibold hover:underline">cómo recibir más encuestas pagadas</a>, y el resto de plataformas en el <a href="/es" class="text-emerald-600 dark:text-emerald-400 font-semibold hover:underline">directorio completo</a>.',
+        },
+      ],
+    },
+    en: {
+      title: 'The Best TIME to Do Paid Surveys (and Why You Get Screened Out)',
+      metaTitle: 'Paid Survey Calendar: Best and Worst Hour, Day, and Month',
+      metaDescription: 'The full calendar for earning more from paid surveys: the best and worst hour of the day, the best and worst day of the week, and the best and worst time of year, with the reason behind each.',
+      keywords: 'best time to do paid surveys, why do surveys disqualify me, best day for paid surveys, when are more surveys available, best time of year for surveys, paid survey calendar, survey app notifications',
+      excerpt: 'The best and worst hour of the day, the best and worst day of the week, and the best and worst time of year to do paid surveys, with the reason behind each one.',
+      relatedArticleSlugs: ['top-5-plataformas-de-encuestas', 'como-recibir-mas-encuestas-pagadas', 'que-hacen-con-tus-datos-encuestas', 'por-que-bloquean-tu-cuenta-al-retirar'],
+      relatedAppSlugs: [],
+      sections: [
+        {
+          id: 'not-every-hour-is-worth-the-same',
+          heading: 'Not every hour is worth the same when doing surveys',
+          content: 'Not every hour is worth the same when doing paid surveys, and neither is every day or every month. There are windows packed with well-paid studies, and others where all that is left are the leftovers, the ones where you get screened out on the third question.\n\nHere is the full calendar: the best and worst hour of the day, the best and worst day of the week, and the best and worst time of year. With the reason behind each one, because once you understand the why, it sticks.',
+        },
+        {
+          id: 'why-good-and-bad-hours-exist',
+          heading: 'Why good and bad hours exist',
+          content: "First of all, you need to know you do not work for the survey app. The app is a middleman. The one actually paying is a company that wants to know something: for example, a soda brand about to launch a new flavor that needs to ask two thousand people if it works for them. That company hires a research firm for the study, and the research firm distributes it across apps like the one you have installed.\n\nThat is where the two facts that explain this whole article come from. First, studies launch when the people commissioning them are at work, that is, during office hours, not at four in the morning. Second, and more important: every study has a closed quota. If they need two thousand responses, once two thousand come in, that is it, and whoever arrives after that is left out even if they would have fit the profile perfectly.\n\nThis works like a sale. It is not that there are no sizes left, it is that the good ones fly off the shelves and whoever arrives late gets what nobody wanted. Your goal is to be one of the ones who arrive early.",
+        },
+        {
+          id: 'the-best-and-worst-hour-of-the-day',
+          heading: 'The best and worst hour of the day',
+          content: 'Let us go with the time of day, which makes the biggest difference. There are two good windows, and they are not the ones people imagine.',
+          subsections: [
+            {
+              heading: 'First peak: mid-morning (9am-11am)',
+              content: "The companies commissioning these studies are spread across the world, so their office hours are not the same as yours. This window is when teams that share your time zone sit down at the office and launch the day's studies. It is when the most new studies appear all at once, and it also tends to bring the best-paid ones, because long, serious studies launch early to have a full day ahead to fill their quota.",
+            },
+            {
+              heading: 'Second peak: evening (7pm-10pm)',
+              content: 'Here, the ones just starting their workday are teams in a different time zone from yours. This window does not usually bring the best-paid studies, but it does bring the highest volume, so if you want to complete a lot of them, this is yours.',
+            },
+            {
+              heading: 'The worst window: overnight',
+              content: 'From midnight onward, what is left are studies that have been open all day and have not filled their quota, for one reason: they are looking for a very specific profile that is not showing up. You go in, spend five minutes, and get screened out, because those studies are precisely the hardest to match. If you have gotten frustrated doing surveys at 3am, it was not bad luck, it was math.',
+            },
+            {
+              heading: 'The dead hour: lunchtime (2pm-4pm)',
+              content: 'Not because anything strange happens, but because that is when everyone checks their phone at once. The quotas for the morning\'s good studies finish filling right there, so you arrive late for the good stuff and early for what comes next.',
+            },
+          ],
+        },
+        {
+          id: 'the-best-and-worst-day-of-the-week',
+          heading: 'The best and worst day of the week',
+          content: 'Now the day of the week. And here the difference is massive.',
+          subsections: [
+            {
+              heading: 'The best: Monday and Tuesday',
+              content: 'Studies launch at the start of the week to have all five business days ahead to fill up. Nobody working in research launches a big study on a Friday afternoon, knowing the weekend will leave it stalled. Monday morning is, by a wide margin, the best moment of the whole week: it is when the most new studies exist, quotas are freshly opened and empty, and you are among the first in. Thursday works well too, because that is when the second batch launches, the studies that want to be closed before the weekend.',
+            },
+            {
+              heading: 'The worst: Friday afternoon',
+              content: 'Nothing new comes in from there on, and what is left are the week\'s leftovers, the quotas that have not filled, which as we have seen are the hardest ones.',
+            },
+            {
+              heading: 'The weekend has a trick to it',
+              content: 'No new studies come in, that is true, but there is also less competition because a lot of people disconnect from their phone. Saturday morning is a decent window to scrape up what was left over from Thursday and Friday. Do not expect anything new or spectacular, but it can surprise you.',
+            },
+          ],
+        },
+        {
+          id: 'the-best-and-worst-time-of-year',
+          heading: 'The best and worst time of year',
+          content: 'And now the best time of year. Because this runs in seasons just like any other business.',
+          subsections: [
+            {
+              heading: 'The best: September through November',
+              content: 'By far the strongest stretch of the year. Brands do not improvise their Christmas campaign in December, they have been researching it for a long time before. In September, October, and November is when they ask what you are going to buy, how much you plan to spend, which ad catches your attention most, and what gift you have in mind. All of that means studies, and a lot of them. If you are only going to take surveys seriously for part of the year, do it here.',
+            },
+            {
+              heading: 'The first desert: August',
+              content: 'It is not that people stop consuming in August, it is that most of the companies that commission and manage these studies take their vacation break then. There is nobody in the office launching anything, so what is left are old studies dragging on. August is the worst month of the year, by far.',
+            },
+            {
+              heading: 'The second desert: the Christmas fortnight',
+              content: 'From roughly December 20 to the first week of January. Same reason: everyone is on vacation. And there is a detail here that can save you some frustration: that is exactly the moment when a lot of people download survey apps, because it is a time for spending and looking for extra money. You get the largest number of people looking for surveys combined with the smallest number of surveys available all year. If you sign up at Christmas and the app feels empty and useless, it is not the app, it is the dates. Give it another chance in January.',
+            },
+            {
+              heading: 'January, a good month',
+              content: 'One of the best in the first half of the year, for two reasons: company budgets renew and there is fresh money for studies, and every brand wants to know how their Christmas went and what people bought, so studies launch to analyze what just happened.\n\nTo sum up the year: September through November, full throttle. January, good. Spring, normal. And August plus the Christmas fortnight, slim pickings.',
+            },
+          ],
+        },
+        {
+          id: 'the-notification-trick',
+          heading: 'The trick worth more than everything above: notifications',
+          content: 'And now something that makes half this article not matter so much, and I am telling you because it is true.\n\nEverything above tells you when it is worth opening the app on your own. But there is something that works better than any schedule: turning on notifications and letting the app alert you instead. Because the real goal here is not being in a specific window, it is entering a study within the first few minutes of it opening, while the quota is empty and every profile still fits.\n\nAn alert the moment a study launches puts you ahead of everyone who is going to open the app an hour later. And that is exactly what separates people who complete surveys from people who spend the afternoon collecting screen-outs.\n\nThe winning combination is having notifications on so you do not miss launches, plus knowing that if you are going to sit down and really dedicate time to it, Monday morning is worth four times what Friday night is.',
+        },
+        {
+          id: 'the-honest-part',
+          heading: 'The honest part',
+          content: 'And what would be unfair not to tell you: all of this optimizes the margins. If an app pays you little, picking the right hour will get you a bit more, but it will not turn it into something else. Surveys are still what they are, small money for spare moments, and anyone telling you a scheduling trick lets you live off this is lying to you.\n\nIf you want to know which survey apps are genuinely worth it, before worrying about timing, you have them all reviewed one by one in our <a href="/en/blog/top-5-plataformas-de-encuestas" class="text-emerald-600 dark:text-emerald-400 font-semibold hover:underline">top 5 best paid survey sites</a>, more tricks in <a href="/en/blog/como-recibir-mas-encuestas-pagadas" class="text-emerald-600 dark:text-emerald-400 font-semibold hover:underline">how to get more paid surveys</a>, and the rest of the platforms in the <a href="/en" class="text-emerald-600 dark:text-emerald-400 font-semibold hover:underline">complete directory</a>.',
+        },
+      ],
+    },
+  },
 ];
 
 export function getArticleBySlug(slug: string): Article | undefined {
