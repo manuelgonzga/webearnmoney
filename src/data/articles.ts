@@ -6006,6 +6006,244 @@ export const articles: Article[] = [
       ],
     },
   },
+  {
+    slug: 'empresas-para-trabajar-desde-casa-sin-experiencia',
+    category: 'guias',
+    publishedAt: '2026-10-11',
+    updatedAt: '2026-10-11',
+    readingTimeMinutes: 11,
+    youtubeId: 'D3yDsPTr22E',
+    es: {
+      title: '6 Empresas para Trabajar Desde Casa: De CERO Experiencia a Sueldo Internacional',
+      metaTitle: 'Empresas que contratan para trabajar desde casa en 2026',
+      metaDescription: 'Seis empresas que contratan todos los días para trabajar 100% remoto, sin carrera ni experiencia previa en la mayoría de puestos: de atención al cliente a entrenamiento de IA y desarrollo de software, con sueldos internacionales.',
+      keywords: 'empresas que contratan para trabajar desde casa, trabajo remoto sin experiencia, empleo 100% remoto, trabajar desde casa atención al cliente, automattic trabajo remoto, gitlab trabajo remoto, bairesdev opiniones, sueldo internacional remoto',
+      excerpt: 'Seis empresas que contratan todos los días para trabajar desde casa, ordenadas de la que menos pide a la que mejor paga, con sus requisitos reales y sus pegas.',
+      relatedArticleSlugs: ['mejores-webs-trabajo-remoto', 'universia-buscar-empleo-sin-experiencia', 'micro1-entrevista-con-zara-y-tarifas', 'studentjob-trabajo-para-estudiantes'],
+      relatedAppSlugs: ['bairesdev'],
+      sections: [
+        {
+          id: 'empresas-que-contratan-para-trabajar-desde-casa',
+          heading: 'Empresas que contratan para trabajar desde casa todos los días',
+          content: 'Media industria lleva dos años obligando a su gente a volver a la oficina. Y mientras pasa eso, estas seis empresas siguen contratando todos los días para trabajar desde casa, y además buscan perfiles que no necesitan ni carrera ni experiencia previa.\n\nVan ordenadas de la que menos te pide a la que mejor paga. Y sobre la número uno te aviso ya de una cosa: tiene una norma de sueldos que no tiene casi nadie y que te va a sorprender.',
+        },
+        {
+          id: 'puesto-6-foundever',
+          heading: 'Puesto 6 — Foundever: la puerta de entrada más fácil',
+          content: 'Es la puerta de entrada más fácil de las seis con diferencia.\n\nSon una de las empresas más grandes del mundo en atención al cliente. Muchas marcas que conoces no tienen su propio servicio de atención al cliente: se lo encargan a empresas como esta. Y tienen una sección de empleo dedicada solo a puestos para trabajar desde casa, con página propia para 38 países.\n\nLo que piden para entrar es muy poco: en la mayoría de puestos no hace falta ni titulación ni experiencia, porque la formación la dan ellos y encima es pagada.',
+          subsections: [
+            {
+              heading: 'Dos requisitos que pillan por sorpresa',
+              content: 'Te van a pedir dos cosas muy concretas que conviene saber antes. La primera es que tengas una habitación cerrada y privada para trabajar, porque vas a manejar datos de clientes y tienen que cumplir con la confidencialidad. La segunda es que te van a comprobar la velocidad de internet antes de contratarte.',
+            },
+            {
+              heading: 'La pega',
+              content: 'Tiene el sueldo más bajo de las seis de esta lista.',
+            },
+          ],
+        },
+        {
+          id: 'puesto-5-concentrix',
+          heading: 'Puesto 5 — Concentrix: la variedad que abre otra puerta',
+          content: 'Sube respecto a la anterior por una cosa muy concreta: la variedad.\n\nMucha gente piensa que estas empresas solo contratan para coger el teléfono, y eso era verdad hace años, pero ya no. Si filtras por remoto, salen puestos de gestión de proyectos, desarrollo de software, análisis de negocio y marketing, además de los de atención al cliente de siempre.',
+          subsections: [
+            {
+              heading: 'La puerta que vale muchísimo',
+              content: 'Puedes entrar por abajo, en un puesto sin experiencia, y moverte a uno técnico sin cambiar de empresa. El salto más difícil que existe es el de un puesto sin experiencia a uno cualificado, y desde dentro de una empresa, con alguien que ya sabe cómo trabajas, es infinitamente más fácil que mandando currículums desde fuera.',
+            },
+            {
+              heading: 'La pega',
+              content: 'Vale también para Foundever: trabajar en atención al cliente cansa mucho más de lo que parece. Te pasas el día resolviendo problemas de gente que llama enfadada, con objetivos de tiempo por llamada y con el ordenador monitorizado. Que sea desde casa no lo hace relajado, y mejor saberlo antes de firmar que después.',
+            },
+          ],
+        },
+        {
+          id: 'puesto-4-telus-digital',
+          heading: 'Puesto 4 — TELUS Digital: la puerta trasera al entrenamiento de IA',
+          content: 'Su portal de empleo está dividido en tres áreas: una de atención al cliente, parecida a las dos anteriores; otra de soluciones digitales, con ingenieros, diseñadores y científicos de datos; y la tercera es una comunidad dedicada entera a inteligencia artificial, con puestos de entrenador de IA y de anotador de datos.',
+          subsections: [
+            {
+              heading: 'Por qué esto es importante',
+              content: 'Ese trabajo, el de evaluar respuestas de modelos y etiquetar datos, es del que hablamos en la comparativa de <a href="/es/blog/mejores-plataformas-entrenar-ia" class="text-emerald-600 dark:text-emerald-400 font-semibold hover:underline">mejores plataformas para entrenar IA</a>, y normalmente se hace como trabajador independiente, cogiendo tareas sueltas y sin ninguna garantía de que mañana haya más. Aquí es lo mismo, pero dentro de una empresa grande y con un contrato detrás. Para quien quiera entrar a ese mundo pero no se fíe de las plataformas, esta es la forma.',
+            },
+            {
+              heading: 'La pega',
+              content: 'Las vacantes de la parte de inteligencia artificial son las que más se mueven de todo su portal, porque dependen de los proyectos que tengan firmados en cada momento. No sirve mirar un solo día: activa las alertas de su portal para que te avisen cuando salga algo de lo tuyo.',
+            },
+          ],
+        },
+        {
+          id: 'puesto-3-bairesdev',
+          heading: 'Puesto 3 — BairesDev: tarifas internacionales sin moverte de casa',
+          content: 'Aquí cambiamos de liga completamente.\n\nSu modelo es distinto a todo lo anterior: no tienen un producto propio. Lo que hacen es contratar a programadores y asignarlos a proyectos de empresas de otros mercados, sobre todo estadounidenses. Firmas con <a href="https://applicants.bairesdev.com/register?referrer=zwy4jLaDEJT5" target="_blank" rel="noopener noreferrer sponsored" class="text-emerald-600 dark:text-emerald-400 font-semibold hover:underline">BairesDev</a> y ellos te colocan en el proyecto de un cliente suyo.',
+          subsections: [
+            {
+              heading: 'Dónde está la gracia',
+              content: 'En el dinero. Como la factura final la paga una empresa de otro mercado, los sueldos están muy por encima de la media del sitio donde vives. Es de las formas más directas que existen de cobrar tarifas internacionales sin moverte de casa.',
+            },
+            {
+              heading: 'La parte honesta',
+              content: 'Es la empresa más discutida de las seis, y no te lo voy a esconder. Su proceso de selección tiene fama de durísimo, con varias pruebas técnicas y entrevistas, y rechazan a la gran mayoría de la gente que se presenta. Si buscas opiniones de quien ha trabajado ahí, vas a encontrar de todo: hay más de mil valoraciones publicadas, partidas por la mitad, desde gente que dice que fue la mejor decisión que tomó hasta gente que avisa de que el ritmo y el control son muy exigentes. Si te decides a presentarte, ve con las pruebas técnicas preparadas en serio, porque esto no se improvisa.',
+            },
+          ],
+        },
+        {
+          id: 'puesto-2-gitlab',
+          heading: 'Puesto 2 — GitLab: el único manual de contratación público del mundo',
+          content: 'Esta empresa tiene algo que no tiene absolutamente ninguna otra.\n\nGitLab no tiene ninguna oficina en ningún sitio del mundo. Desde el que acaba de entrar hasta la dirección, todos trabajan en remoto, con gente repartida en más de 60 países. No es una empresa que permite el teletrabajo: es que no sabe funcionar de otra manera.',
+          subsections: [
+            {
+              heading: 'Su manual está publicado entero en internet',
+              content: 'Todo su manual interno está publicado para que lo lea quien quiera: cómo contratan, qué buscan en cada entrevista, cómo evalúan a su gente, cómo se deciden los ascensos, cómo se resuelven los desacuerdos.\n\nPiensa lo que eso significa si te quieres presentar: puedes leer literalmente cómo te van a evaluar antes de que te evalúen. Qué preguntan, qué puntúan, qué valoran. No conocemos ninguna otra empresa grande del mundo donde puedas hacer eso. Si te presentas a GitLab sin haberte leído su manual, estás tirando a la basura la mayor ventaja que te va a dar nunca un proceso de selección.',
+            },
+            {
+              heading: 'La pega',
+              content: 'Ajustan el sueldo según dónde vivas. Se cobra bien, que quede claro, pero el mismo puesto no cobra lo mismo en todas partes. Y eso enlaza justo con el puesto número uno.',
+            },
+          ],
+        },
+        {
+          id: 'puesto-1-automattic',
+          heading: 'Puesto 1 — Automattic: pagan según tus habilidades, no según dónde vives',
+          content: 'Son la empresa que está detrás de WordPress, es decir, detrás de una parte enorme de todas las páginas web que existen hoy. Llevan siendo totalmente remotos desde mucho antes de que esto se pusiera de moda, y tienen gente en 83 países.\n\nEstán primeros por una norma que casi nadie tiene, y que es la frase más importante de todo este artículo: pagan según tus habilidades, no según dónde vives.',
+          subsections: [
+            {
+              heading: 'Por qué esto es más gordo de lo que parece',
+              content: 'En casi todas las empresas, incluida la del puesto dos, si haces exactamente el mismo trabajo desde una ciudad cara o desde un pueblo pequeño, te pagan distinto. Aquí no. El mismo puesto cobra lo mismo estés donde estés. Si vives en un sitio con un coste de vida bajo, eso no es una diferencia pequeña: cambia por completo lo que ese sueldo significa en tu vida.',
+            },
+            {
+              heading: 'Un proceso de selección distinto a todo lo demás',
+              content: 'La primera entrevista es por escrito, por chat, no por videollamada. Y después, en lugar de meterte más entrevistas, te ponen a hacer una prueba de trabajo real de hasta veinte horas.\n\nEsto es buenísimo para dos tipos de persona: para quien se pone nervioso en las entrevistas y se queda en blanco aunque sepa hacer el trabajo perfectamente, y para quien no tiene un currículum brillante pero sí sabe hacer las cosas, porque aquí lo que juzgan es tu trabajo de verdad, no lo bien que sepas venderte en media hora de llamada.',
+            },
+            {
+              heading: 'La pega',
+              content: 'Precisamente porque pagan igual en todo el mundo y porque el proceso es tan abierto, les llegan candidaturas de los 83 países donde están. Es la más difícil de las seis por competencia pura. Pero también es la única en la que el sitio donde vives no juega en tu contra, y por eso está la primera.',
+            },
+          ],
+        },
+        {
+          id: 'conclusion',
+          heading: 'Un último apunte antes de presentarte',
+          content: 'Las vacantes de estas empresas cambian cada semana, así que ve siempre a su portal oficial a mirar lo que hay hoy.\n\nY si lo que buscas es ganar dinero por tu cuenta en lugar de con un contrato, tienes todas las plataformas analizadas una por una en el <a href="/es" class="text-emerald-600 dark:text-emerald-400 font-semibold hover:underline">directorio completo</a>, con lo que paga cada una de verdad, cómo se cobra y sus pegas. Si además te interesa seguir explorando el trabajo remoto sin experiencia, tienes más opciones en <a href="/es/blog/mejores-webs-trabajo-remoto" class="text-emerald-600 dark:text-emerald-400 font-semibold hover:underline">mejores webs de trabajo remoto</a> y en <a href="/es/blog/universia-buscar-empleo-sin-experiencia" class="text-emerald-600 dark:text-emerald-400 font-semibold hover:underline">cómo buscar empleo sin experiencia</a>.',
+        },
+      ],
+    },
+    en: {
+      title: '6 Companies to Work From Home: From ZERO Experience to an International Salary',
+      metaTitle: 'Companies Hiring for Remote Work in 2026',
+      metaDescription: 'Six companies hiring every day for fully remote jobs, most requiring no degree or prior experience: from customer service to AI training and software development, with international-level pay.',
+      keywords: 'companies hiring for remote work, remote jobs no experience, fully remote jobs, work from home customer service, automattic remote jobs, gitlab remote jobs, bairesdev review, international remote salary',
+      excerpt: 'Six companies that hire every day for remote work, ranked from the one asking least to the one paying best, with their real requirements and downsides.',
+      relatedArticleSlugs: ['mejores-webs-trabajo-remoto', 'universia-buscar-empleo-sin-experiencia', 'micro1-entrevista-con-zara-y-tarifas', 'studentjob-trabajo-para-estudiantes'],
+      relatedAppSlugs: ['bairesdev'],
+      sections: [
+        {
+          id: 'companies-hiring-for-remote-work',
+          heading: 'Companies hiring for remote work every day',
+          content: 'Half the industry has spent two years forcing people back to the office. And while that happens, these six companies keep hiring every day for remote work, and on top of that they look for profiles that need neither a degree nor prior experience.\n\nThey are ranked from the one asking least to the one paying best. And about number one, I will warn you now: it has a pay rule almost nobody else has, and it is going to surprise you.',
+        },
+        {
+          id: 'number-6-foundever',
+          heading: 'Number 6 — Foundever: the easiest way in',
+          content: 'It is by far the easiest entry point of the six.\n\nThey are one of the biggest customer service companies in the world. A lot of brands you know do not run their own customer service, they outsource it to companies like this one. And they have a hiring section dedicated entirely to work-from-home roles, with its own page for 38 countries.\n\nWhat they ask to get in is very little: most roles need neither a degree nor experience, because they provide the training themselves, and it is paid.',
+          subsections: [
+            {
+              heading: 'Two requirements that catch people off guard',
+              content: "They will ask for two very specific things worth knowing beforehand. The first is that you have a closed, private room to work in, because you will be handling customer data and they have to comply with confidentiality rules. The second is that they will test your internet speed before hiring you.",
+            },
+            {
+              heading: 'The catch',
+              content: 'It has the lowest pay of the six on this list.',
+            },
+          ],
+        },
+        {
+          id: 'number-5-concentrix',
+          heading: 'Number 5 — Concentrix: the variety that opens another door',
+          content: 'It ranks above the previous one for one very specific reason: variety.\n\nA lot of people think these companies only hire for phone support, and that was true years ago, but not anymore. If you filter by remote, you get project management, software development, business analysis, and marketing roles, on top of the usual customer service ones.',
+          subsections: [
+            {
+              heading: 'The door that is worth a lot',
+              content: 'You can start at the bottom, in an entry-level role with no experience, and move into a technical one without changing companies. The hardest jump that exists is going from a no-experience role to a qualified one, and from inside a company, with someone who already knows how you work, it is infinitely easier than sending résumés from the outside.',
+            },
+            {
+              heading: 'The catch',
+              content: 'This applies to Foundever too: working in customer service is far more tiring than it sounds. You spend the day solving problems for people calling in angry, with per-call time targets and your computer monitored. Being remote does not make it relaxed, and it is better to know that before signing than after.',
+            },
+          ],
+        },
+        {
+          id: 'number-4-telus-digital',
+          heading: 'Number 4 — TELUS Digital: the back door into AI training',
+          content: 'Its careers portal is split into three areas: one for customer service, similar to the previous two; another for digital solutions, with engineers, designers, and data scientists; and the third is a community dedicated entirely to artificial intelligence, with AI trainer and data annotator roles.',
+          subsections: [
+            {
+              heading: 'Why this matters',
+              content: 'That work, evaluating model responses and labeling data, is what we cover in the <a href="/en/blog/mejores-plataformas-entrenar-ia" class="text-emerald-600 dark:text-emerald-400 font-semibold hover:underline">best platforms to train AI</a> comparison, and it is usually done as an independent worker, picking up loose tasks with no guarantee there will be more tomorrow. Here it is the same work, but inside a large company and with a contract behind it. For anyone who wants into that world but does not trust the platforms, this is the way.',
+            },
+            {
+              heading: 'The catch',
+              content: 'The AI openings are the ones that move the most across their whole portal, because they depend on whatever projects they have signed at any given moment. Checking once is not enough: turn on alerts on their portal so they notify you when something in your field opens up.',
+            },
+          ],
+        },
+        {
+          id: 'number-3-bairesdev',
+          heading: 'Number 3 — BairesDev: international rates without leaving home',
+          content: 'Here we change leagues completely.\n\nIts model is different from everything above: it does not have its own product. What it does is hire developers and assign them to projects for companies in other markets, mostly American ones. You sign with <a href="https://applicants.bairesdev.com/register?referrer=zwy4jLaDEJT5" target="_blank" rel="noopener noreferrer sponsored" class="text-emerald-600 dark:text-emerald-400 font-semibold hover:underline">BairesDev</a> and they place you on one of their client\'s projects.',
+          subsections: [
+            {
+              heading: 'Where the upside is',
+              content: 'In the money. Since the final invoice is paid by a company in another market, salaries sit well above the average where you live. It is one of the most direct ways there is to earn international rates without leaving home.',
+            },
+            {
+              heading: 'The honest part',
+              content: 'It is the most debated company of the six, and I am not going to hide that. Its selection process has a reputation for being brutal, with several technical tests and interviews, and it rejects the vast majority of people who apply. If you look up reviews from people who have worked there, you will find all kinds: more than a thousand published ratings, split right down the middle, from people who say it was the best decision they ever made to people warning that the pace and oversight are very demanding. If you decide to apply, go in with the technical tests seriously prepared, because this is not something you improvise.',
+            },
+          ],
+        },
+        {
+          id: 'number-2-gitlab',
+          heading: "Number 2 — GitLab: the only public hiring handbook in the world",
+          content: 'This company has something no other one has at all.\n\nGitLab has no office anywhere in the world. From the newest hire to the leadership, everyone works remotely, with people spread across more than 60 countries. It is not a company that allows remote work, it simply does not know how to function any other way.',
+          subsections: [
+            {
+              heading: 'Its entire handbook is published online',
+              content: 'Its whole internal handbook is published for anyone to read: how they hire, what they look for in each interview, how they evaluate their people, how promotions are decided, how disagreements get resolved.\n\nStop and think about what that means if you want to apply: you can literally read how you are going to be evaluated before you get evaluated. What they ask, what they score, what they value. We do not know of any other large company in the world where you can do that. If you apply to GitLab without having read their handbook, you are throwing away the biggest edge a hiring process will ever give you.',
+            },
+            {
+              heading: 'The catch',
+              content: 'They adjust pay based on where you live. To be clear, it pays well, but the same role does not pay the same everywhere. And that leads directly into the number one spot.',
+            },
+          ],
+        },
+        {
+          id: 'number-1-automattic',
+          heading: 'Number 1 — Automattic: they pay based on your skills, not where you live',
+          content: 'They are the company behind WordPress, meaning behind a huge share of all the websites that exist today. They have been fully remote since long before it became trendy, and they have people in 83 countries.\n\nThey are in first place because of a rule almost nobody else has, and it is the single most important sentence in this whole article: they pay based on your skills, not based on where you live.',
+          subsections: [
+            {
+              heading: 'Why this is a bigger deal than it sounds',
+              content: 'At almost every company, including the one in second place, if you do the exact same job from an expensive city or from a small town, you get paid differently. Not here. The same role pays the same no matter where you are. If you live somewhere with a low cost of living, that is not a small difference: it completely changes what that salary means for your life.',
+            },
+            {
+              heading: 'A hiring process unlike anything else on this list',
+              content: 'The first interview is written, over chat, not a video call. And afterward, instead of piling on more interviews, they have you do a real paid work trial of up to twenty hours.\n\nThis is great for two kinds of people: for anyone who gets nervous in interviews and freezes up even when they know the job perfectly well, and for anyone without a shiny résumé who genuinely knows how to do the work, because here what gets judged is your actual work, not how well you can sell yourself in a thirty-minute call.',
+            },
+            {
+              heading: 'The catch',
+              content: 'Precisely because they pay the same worldwide and the process is so open, they get applications from all 83 countries they operate in. It is the hardest of the six purely due to competition. But it is also the only one where where you live does not work against you, which is why it is in first place.',
+            },
+          ],
+        },
+        {
+          id: 'conclusion',
+          heading: 'One last note before you apply',
+          content: 'Openings at these companies change every week, so always check their official careers page for what is available today.\n\nAnd if what you are after is earning money on your own instead of under a contract, you have every platform we test and verify in the <a href="/en" class="text-emerald-600 dark:text-emerald-400 font-semibold hover:underline">complete directory</a>, with what each really pays, how to cash out, and the downsides. If you also want to keep exploring remote work with no experience, you have more options in <a href="/en/blog/mejores-webs-trabajo-remoto" class="text-emerald-600 dark:text-emerald-400 font-semibold hover:underline">best remote work sites</a> and in <a href="/en/blog/universia-buscar-empleo-sin-experiencia" class="text-emerald-600 dark:text-emerald-400 font-semibold hover:underline">how to job hunt with no experience</a>.',
+        },
+      ],
+    },
+  },
 ];
 
 export function getArticleBySlug(slug: string): Article | undefined {

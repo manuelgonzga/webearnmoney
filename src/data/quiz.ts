@@ -232,6 +232,17 @@ const CATEGORY_TRAITS: Record<string, Traits> = {
       en: 'Works in English and starts with a screening interview.',
     },
   },
+  remoteJobs: {
+    devices: ['computer'], mode: 2, minutes: 90, ceiling: 2, speed: 0, skill: 2, english: 2, requires: [],
+    pitch: {
+      es: 'Trabaja en remoto por horas para empresas de todo el mundo y cobra cada semana.',
+      en: 'Work remotely by the hour for companies around the world and get paid every week.',
+    },
+    caveat: {
+      es: 'Pide un perfil profesional e inglés fluido, y la disponibilidad depende de tu país.',
+      en: 'It calls for a professional profile and fluent English, and availability depends on your country.',
+    },
+  },
   bandwidth: {
     devices: ['iphone', 'android', 'computer'], mode: 0, minutes: 0, ceiling: 0, speed: 0, skill: 0, english: 0, requires: ['bandwidth'],
     pitch: {

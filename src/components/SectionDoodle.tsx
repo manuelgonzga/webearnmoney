@@ -508,7 +508,46 @@ function CryptoCoin() {
   );
 }
 
+function RemoteLaptop() {
+  return (
+    <svg width="108" viewBox="0 0 120 95" aria-hidden="true">
+      {/* screen */}
+      <rect x="18" y="8" width="84" height="55" rx="8" fill="#ECFDF5" stroke="#0B8A62" strokeWidth="4" />
+      {/* globe */}
+      <circle cx="60" cy="36" r="17" fill="#34D399" />
+      <ellipse cx="60" cy="36" rx="7" ry="17" fill="none" stroke="#0B8A62" strokeWidth="2.5" />
+      <path d="M43 36 H77 M46 27 H74 M46 45 H74" stroke="#0B8A62" strokeWidth="2.5" fill="none" strokeLinecap="round" />
+      {/* base */}
+      <path d="M6 72 H114 L106 84 H14 Z" fill="#10B981" />
+      <rect x="48" y="72" width="24" height="5" rx="2.5" fill="#0B8A62" />
+      {/* floating coin */}
+      <circle cx="104" cy="16" r="11" fill="#FFC93D" stroke="#E8A820" strokeWidth="2.5" />
+      <text x="104" y="21" textAnchor="middle" fontSize="14" fontWeight="800" fill="#B97E10" fontFamily="system-ui, sans-serif">$</text>
+    </svg>
+  );
+}
+
+function HourlyClock() {
+  return (
+    <svg width="96" viewBox="0 0 105 105" aria-hidden="true">
+      {/* clock */}
+      <circle cx="48" cy="54" r="38" fill="#4F6BD8" />
+      <circle cx="48" cy="54" r="30" fill="#FFFFFF" />
+      <path d="M48 54 V34 M48 54 L62 62" stroke="#0B8A62" strokeWidth="5" fill="none" strokeLinecap="round" />
+      <circle cx="48" cy="54" r="4" fill="#0B8A62" />
+      {/* pay tag */}
+      <g transform="rotate(10 84 22)">
+        <rect x="64" y="10" width="36" height="24" rx="8" fill="#FFC93D" />
+        <text x="82" y="28" textAnchor="middle" fontSize="15" fontWeight="800" fill="#B97E10" fontFamily="system-ui, sans-serif">/h</text>
+      </g>
+      {/* sparkle */}
+      <path d="M12 16 C12.8 19 14 20.4 17 21 C14 21.6 12.8 23 12 26 C11.2 23 10 21.6 7 21 C10 20.4 11.2 19 12 16" fill="#FFD966" />
+    </svg>
+  );
+}
+
 const ART_BY_CATEGORY: Record<string, () => React.ReactNode> = {
+  remoteJobs: RemoteLaptop,
   investing: InvestGrowth,
   aiTraining: AiRobot,
   surveys: SurveyBoard,
@@ -524,6 +563,7 @@ const ART_BY_CATEGORY: Record<string, () => React.ReactNode> = {
 };
 
 const SECOND_ART_BY_CATEGORY: Record<string, () => React.ReactNode> = {
+  remoteJobs: HourlyClock,
   investing: CryptoCoin,
   aiTraining: AiRanking,
   surveys: RatingBubble,

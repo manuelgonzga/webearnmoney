@@ -38,16 +38,22 @@ export async function Navbar() {
           className="flex items-center gap-3 group"
         >
           {/* Logo image */}
-          <div className="relative shrink-0 w-10 h-10 rounded-2xl overflow-hidden shadow-md shadow-emerald-500/25 group-hover:shadow-lg group-hover:shadow-emerald-500/40 group-hover:scale-105 transition-all duration-300">
-            <Image src="/logo.png" alt="Logo" width={40} height={40} className="object-cover w-full h-full" priority />
+          <div className="relative shrink-0 w-10 h-10 rounded-2xl overflow-hidden bg-emerald-50 dark:bg-emerald-100 shadow-md shadow-emerald-500/25 group-hover:shadow-lg group-hover:shadow-emerald-500/40 group-hover:scale-105 transition-all duration-300">
+            <Image src="/avatarmarca.png" alt="Gami · ExtraEarnings" width={40} height={40} className="object-cover w-full h-full" priority />
           </div>
 
           {/* Brand name — hidden on mobile so Artículos/Herramientas have room to
               sit directly in the header instead of behind the drawer. */}
           <span className="hidden sm:flex flex-col items-start leading-none gap-[3px]">
-            <span className="text-[8.5px] font-black tracking-[0.38em] text-emerald-500 dark:text-emerald-400 leading-none uppercase">
-              extra
+            <span className="flex items-center gap-1.5 leading-none" aria-hidden="true">
+              <span className="px-1 py-[2px] rounded-[4px] bg-gradient-to-r from-emerald-500 to-teal-500 text-white text-[7.5px] font-black tracking-[0.16em] leading-none uppercase shadow-sm shadow-emerald-500/30 group-hover:from-emerald-400 group-hover:to-cyan-500 transition-colors duration-300">
+                Gami
+              </span>
+              <span className="text-[8.5px] font-black tracking-[0.38em] text-emerald-500 dark:text-emerald-400 leading-none uppercase">
+                extra
+              </span>
             </span>
+            <span className="sr-only">Gami · ExtraEarnings</span>
             <span className="text-[17px] font-black tracking-[-0.03em] leading-none gradient-text dark:hidden pr-0.5">
               EARNINGS
             </span>

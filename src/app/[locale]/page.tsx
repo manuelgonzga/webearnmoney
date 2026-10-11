@@ -18,8 +18,8 @@ export async function generateMetadata({
   const pageUrl = `${SITE_URL}/${locale}`;
 
   const title = isEs
-    ? 'Ganar desde casa · Más de 20 apps verificadas para ganar dinero online en 2026'
-    : 'Earn from home · 20+ verified apps to make money online in 2026';
+    ? 'Gami · ExtraEarnings | Apps verificadas para ganar dinero desde casa'
+    : 'Gami · ExtraEarnings | Verified apps to earn money from home';
 
   const description = isEs
     ? 'Descubre más de 20 apps verificadas para ganar dinero desde casa: encuestas pagadas, juegos, ancho de banda compartido, cashback, microtareas y más. Sin inversión, sin engaños. Actualizado 2026.'

@@ -117,6 +117,11 @@
             "description": "Grow your money by buying and holding crypto on regulated, easy-to-use platforms. You can start with small amounts, buy with euros, and in some cases earn extra yield through staking. This is a long-term option, not a get-rich-quick method: the value goes up and down. Informational content, not investment advice.",
             "tip": "Bit2Me is the best main option: good customer support, competitive fees, and investor tools. Coinbase stands out for its simple interface and wide catalogue. Only invest what you can afford to lose and do not put everything in a single coin."
         },
+        "remoteJobs": {
+            "title": "Remote jobs",
+            "description": "Remote jobs and contracts with companies around the world, paid in dollars and without leaving home. There are no microtasks here: these are real jobs, with a selection process, hours and projects that can turn into a salary. They call for a professional profile, mostly technical, and a good level of English.",
+            "tip": "Mercor is the best way in: screening starts with a roughly 20-minute video interview, it takes everyone from generalists to specialists and pays by the hour every week. BairesDev is a different league: stable long-term positions for tech profiles, with a longer and more demanding selection process. Before applying, check on each listing whether your country is eligible."
+        },
         "aiTraining": {
             "title": "AI Training Jobs",
             "description": "The major AI companies pay by the hour for people to review, correct, and improve the answers their models give. You work remotely and at your own pace within each project's deadlines, and you are paid for the time you log. That said, it does require proving real knowledge in some field: coding, maths, writing, medicine, law, or any specialised trade.",
@@ -161,10 +166,6 @@
             "description": "Help train AI models for companies like Google, Meta, and OpenAI. You need real skills such as writing, coding, or logical reasoning, but the hourly rate is significantly higher than any standard survey platform.",
             "bonus": "direct access to the official sign-up form."
         },
-        "mercor": {
-            "description": "A premium remote work platform built for tech professionals. The selection process involves interviews and is fairly rigorous, but the projects are with real companies and the pay is fully market-competitive.",
-            "bonus": "quick and secure access to start the selection process."
-        },
         "gemsloot": {
             "description": "A gaming rewards platform that mixes mobile games with short task offers. Earn points and cash them out via PayPal, crypto, or gift cards. No requirements to get started, works on Android and iOS, and you can withdraw from small amounts.",
             "bonus": "a free Mystery Reward Box on sign-up with prizes up to $250.",
@@ -207,6 +208,14 @@
             "description": "A microtask marketplace where businesses and individuals post small jobs: following accounts, leaving reviews, testing apps, filling out forms, or taking screenshots. No prior assessment needed, tasks are always available, and you can withdraw via PayPal, Payoneer, or crypto.",
             "bonus": "immediate access to start completing tasks and stacking earnings from day one.",
             "monthlyEarnings": "$20–$100/month"
+        },
+        "mercor": {
+            "description": "A platform that connects professionals with companies around the world for remote hourly contract work, depending on your specialty: programming, writing, finance, law, medicine and more. You start with a roughly 20-minute video interview, verify your identity and, once you are assigned a project, get paid every week. Rates run from about $16 an hour for generalist profiles up to $200 for senior specialists, and availability depends on your country.",
+            "bonus": "direct access to sign-up and the screening interview."
+        },
+        "bairesdev": {
+            "description": "A software development company that hires tech professionals to join international clients' teams remotely. This is not one-off hourly work: it is a stable, long-term position. Selection is demanding (technical tests, interviews and an English assessment) and openings are usually limited to certain countries, mainly in Latin America, so check the requirements of each role.",
+            "bonus": "direct access to their careers portal to see open positions."
         },
         "bit2me": {
             "description": "Platform for buying, selling, and holding crypto with a broad catalogue and 24/7 support. You can buy from the app, trade on its Pro version with tighter fees, set up recurring purchases, and learn with its academy. A full-featured option for your first steps in investing.",

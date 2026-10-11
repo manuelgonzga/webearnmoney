@@ -117,6 +117,11 @@
             "description": "Haz crecer tu dinero comprando y manteniendo criptomonedas desde plataformas reguladas y fáciles de usar. Puedes empezar con pequeñas cantidades, comprar con euros y, en algunos casos, generar rendimiento extra con staking. Es una opción a largo plazo, no un método de dinero rápido: el valor sube y baja. Contenido informativo, no es consejo de inversión.",
             "tip": "Bit2Me es la mejor opción principal: buena atención al cliente, comisiones competitivas y herramientas para el inversor. Coinbase destaca por su interfaz sencilla y su amplio catálogo. Invierte solo lo que puedas permitirte perder y no pongas todo en una única criptomoneda."
         },
+        "remoteJobs": {
+            "title": "Trabajos remotos",
+            "description": "Empleos y contratos en remoto con empresas de todo el mundo, cobrando en dólares y sin moverte de casa. Aquí no hay microtareas: son trabajos de verdad, con proceso de selección, horas y proyectos que pueden convertirse en un sueldo. Exigen un perfil profesional, sobre todo técnico, y un buen nivel de inglés.",
+            "tip": "Mercor es la mejor puerta de entrada: la selección empieza con una entrevista en vídeo de unos 20 minutos, admite desde perfiles generalistas hasta especialistas y paga por horas cada semana. BairesDev es otra liga: puestos estables a largo plazo para perfiles tecnológicos, con un proceso de selección más largo y exigente. Antes de aplicar, revisa en cada oferta si tu país está entre los admitidos."
+        },
         "aiTraining": {
             "title": "Entrenamiento de IA",
             "description": "Las grandes empresas de IA pagan por horas a personas que evalúan y mejoran las respuestas de sus modelos, en remoto y a tu ritmo. Eso sí, exige conocimientos reales en algún campo: programación, matemáticas, redacción, medicina, derecho u otro oficio especializado.",
@@ -161,10 +166,6 @@
             "description": "Evalúa y entrena modelos de IA para empresas como Google, Meta u OpenAI. Requiere habilidades concretas como redacción, programación o razonamiento lógico, pero la remuneración por hora es bastante superior a cualquier encuesta convencional.",
             "bonus": "acceso directo al formulario oficial de registro."
         },
-        "mercor": {
-            "description": "Plataforma de trabajo remoto premium enfocada en perfiles tecnológicos. El proceso de selección es riguroso e incluye entrevistas, pero los proyectos son con empresas reales y los salarios son totalmente competitivos con el mercado.",
-            "bonus": "acceso rápido y seguro al proceso de selección."
-        },
         "gemsloot": {
             "description": "Plataforma de gaming rewards que combina juegos móviles y ofertas por completar tareas sencillas. Acumula puntos y canjéalos por dinero real vía PayPal, criptomonedas o gift cards. Sin requisitos previos, compatible con Android e iOS y con retiros desde cantidades mínimas.",
             "bonus": "una Caja de Recompensas (Mystery Box) gratuita al registrarte, con premios de hasta $250.",
@@ -207,6 +208,14 @@
             "description": "Marketplace de microtareas donde empresas y particulares publican pequeños encargos: seguir cuentas, dejar reseñas, probar aplicaciones, rellenar formularios o hacer capturas de pantalla. Sin evaluación previa, con tareas siempre disponibles y retiro por PayPal, Payoneer o criptomonedas.",
             "bonus": "acceso inmediato para empezar a completar tareas y acumular ganancias desde el primer día.",
             "monthlyEarnings": "$20–$100/mes"
+        },
+        "mercor": {
+            "description": "Plataforma que conecta a profesionales con empresas de todo el mundo para trabajar por horas en remoto como contratistas, según tu especialidad: programación, redacción, finanzas, derecho, medicina y más. Empiezas con una entrevista en vídeo de unos 20 minutos, verificas tu identidad y, cuando te asignan un proyecto, cobras cada semana. Las tarifas van desde unos $16 por hora en perfiles generalistas hasta $200 en especialistas senior, y la disponibilidad depende de tu país.",
+            "bonus": "acceso directo al registro y a la entrevista de selección."
+        },
+        "bairesdev": {
+            "description": "Empresa de desarrollo de software que contrata a profesionales tecnológicos para integrarlos en remoto en equipos de clientes internacionales. No es trabajo suelto por horas: es un puesto estable y a largo plazo. La selección es exigente (pruebas técnicas, entrevistas y evaluación de inglés) y las ofertas suelen limitarse a ciertos países, sobre todo de Latinoamérica, así que revisa los requisitos de cada puesto.",
+            "bonus": "acceso directo a su portal de empleo para ver los puestos abiertos."
         },
         "bit2me": {
             "description": "Plataforma de compra, venta y custodia de criptomonedas con catálogo amplio y soporte 24/7. Puedes comprar desde la app, operar desde su versión Pro con comisiones más ajustadas, activar compras recurrentes y aprender con su academia. Una opción completa para dar tus primeros pasos invirtiendo.",
