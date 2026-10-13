@@ -24,7 +24,6 @@ const copy = {
     doneTitle: '¡Revisa tu correo!',
     doneBody: 'Te he enviado un mensaje. Pulsa el botón de confirmación para terminar. Si no lo ves, mira en spam.',
     doneClose: 'Entendido',
-    guide: 'Ir a la guía paso a paso →',
   },
   en: {
     open: 'Open newsletter signup',
@@ -37,7 +36,6 @@ const copy = {
     doneTitle: 'Check your inbox!',
     doneBody: "I've sent you a message. Click the confirmation button to finish. If you don't see it, check spam.",
     doneClose: 'Got it',
-    guide: 'Go to the step-by-step guide →',
   },
 } as const;
 
@@ -169,16 +167,10 @@ export function NewsletterBubble() {
                 </span>
                 <h2 className="text-2xl font-extrabold leading-tight text-gray-900 dark:text-white mb-2">{t.doneTitle}</h2>
                 <p className="text-sm leading-relaxed text-gray-600 dark:text-gray-400 mb-6">{t.doneBody}</p>
-                <a
-                  href={`/${locale}/empezar`}
-                  className="rounded-xl border border-emerald-400 px-8 py-3 text-base font-bold text-emerald-600 transition-all duration-200 hover:border-transparent hover:bg-emerald-500 hover:text-white dark:border-emerald-500 dark:text-emerald-400 dark:hover:bg-emerald-500 dark:hover:text-white"
-                >
-                  {t.guide}
-                </a>
                 <button
                   type="button"
                   onClick={close}
-                  className="mt-3 text-sm font-medium text-gray-500 transition hover:text-gray-700 dark:text-gray-400 dark:hover:text-gray-200"
+                  className="rounded-xl border border-emerald-400 px-8 py-3 text-base font-bold text-emerald-600 transition-all duration-200 hover:border-transparent hover:bg-emerald-500 hover:text-white dark:border-emerald-500 dark:text-emerald-400 dark:hover:bg-emerald-500 dark:hover:text-white"
                 >
                   {t.doneClose}
                 </button>
