@@ -86,6 +86,8 @@ export default function sitemap(): MetadataRoute.Sitemap {
   const staticPages: MetadataRoute.Sitemap = [
     { url: `${SITE_URL}/es/about`, lastModified: CONTENT_REVISED, changeFrequency: 'yearly' as const, priority: 0.4 },
     { url: `${SITE_URL}/en/about`, lastModified: CONTENT_REVISED, changeFrequency: 'yearly' as const, priority: 0.4 },
+    { url: `${SITE_URL}/es/contact`, lastModified: CONTENT_REVISED, changeFrequency: 'yearly' as const, priority: 0.3 },
+    { url: `${SITE_URL}/en/contact`, lastModified: CONTENT_REVISED, changeFrequency: 'yearly' as const, priority: 0.3 },
     { url: `${SITE_URL}/es/privacy`, lastModified: CONTENT_REVISED, changeFrequency: 'yearly' as const, priority: 0.3 },
     { url: `${SITE_URL}/en/privacy`, lastModified: CONTENT_REVISED, changeFrequency: 'yearly' as const, priority: 0.3 },
   ];

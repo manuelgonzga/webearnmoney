@@ -4,8 +4,8 @@ import { notFound } from 'next/navigation';
 import { ThemeProvider } from 'next-themes';
 import { Inter } from 'next/font/google';
 import { Navbar } from '@/components/Navbar';
-import { ReferralNudge } from '@/components/ReferralNudge';
 import { QuizModal } from '@/components/QuizModal';
+import { NewsletterBubble } from '@/components/NewsletterBubble';
 import { SparkleEffect } from '@/components/SparkleEffect';
 import { ScrollIllustrations } from '@/components/ScrollIllustrations';
 import { HeroOrb } from '@/components/HeroOrb';
@@ -95,7 +95,7 @@ gtag('config', 'G-ZET0QTRY44');`,
             <QuizModal />
             <SparkleEffect />
             {children}
-            <ReferralNudge />
+            <NewsletterBubble />
           </NextIntlClientProvider>
         </ThemeProvider>
       </body>

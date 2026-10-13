@@ -48,21 +48,28 @@ function PrivacyEs() {
   return (
     <div className="prose prose-gray dark:prose-invert max-w-none">
       <h1 className="text-3xl font-bold text-gray-900 dark:text-gray-100 mb-2">Política de Privacidad</h1>
-      <p className="text-sm text-gray-500 dark:text-gray-400 mb-8">Última actualización: mayo 2026</p>
+      <p className="text-sm text-gray-500 dark:text-gray-400 mb-8">Última actualización: octubre 2026</p>
 
       <Section title="1. Responsable del sitio">
         <p>Este sitio web, <strong>ExtraEarnings.co</strong>, es operado de forma independiente. Para cualquier consulta relacionada con privacidad puedes contactar a través del formulario de contacto del sitio.</p>
       </Section>
 
       <Section title="2. Datos que recopilamos">
-        <p>No recopilamos datos personales de forma directa. Sin embargo, los terceros mencionados a continuación pueden recopilar datos automáticamente cuando visitas el sitio:</p>
+        <p>Solo recopilamos datos personales cuando tú nos los das voluntariamente (boletín y formulario de contacto, ver apartado 3). Además, los terceros mencionados a continuación pueden recopilar datos automáticamente cuando visitas el sitio:</p>
         <ul>
           <li><strong>Google Analytics:</strong> recopila datos de uso anónimos como páginas visitadas, tiempo de sesión y dispositivo.</li>
           <li><strong>CookieYes:</strong> gestiona el aviso de consentimiento y guarda tu elección sobre las cookies.</li>
         </ul>
       </Section>
 
-      <Section title="3. Uso de cookies">
+      <Section title="3. Boletín y formulario de contacto">
+        <p><strong>Boletín por email.</strong> Si te suscribes, guardamos tu dirección de correo electrónico para enviarte novedades del sitio (plataformas nuevas, guías y avisos). La base legal es tu consentimiento: usamos doble confirmación, es decir, tu email solo se guarda cuando pulsas el enlace del correo de confirmación. Conservamos tu email hasta que te des de baja.</p>
+        <p><strong>Baja.</strong> Cada correo incluye un enlace para darte de baja con un clic. También puedes pedirlo a través del formulario de contacto.</p>
+        <p><strong>Formulario de contacto.</strong> Si nos escribes, usamos tu nombre, tu email y tu mensaje únicamente para responderte.</p>
+        <p><strong>Proveedor.</strong> Enviamos y almacenamos estos correos con <a href="https://resend.com/legal/privacy-policy" target="_blank" rel="noopener noreferrer" className="text-emerald-600 dark:text-emerald-400">Resend</a>, que actúa como encargado del tratamiento. Usamos su región de la Unión Europea (Irlanda). No vendemos ni cedemos tus datos a terceros.</p>
+      </Section>
+
+      <Section title="4. Uso de cookies">
         <p>Utilizamos cookies propias y de terceros para:</p>
         <ul>
           <li>Recordar tus preferencias (idioma, tema claro/oscuro).</li>
@@ -71,20 +78,20 @@ function PrivacyEs() {
         <p>Puedes gestionar o rechazar las cookies desde la configuración de tu navegador. Los usuarios del Espacio Económico Europeo verán un aviso de consentimiento al entrar al sitio.</p>
       </Section>
 
-      <Section title="4. Publicidad">
+      <Section title="5. Publicidad">
         <p>Este sitio <strong>no muestra publicidad</strong> ni utiliza redes de anuncios, y no ejecuta scripts de terceros con fines publicitarios. Se sostiene únicamente con los enlaces de afiliado descritos en el apartado siguiente.</p>
         <p>Para más información sobre cómo Google usa los datos de analítica, consulta la <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer" className="text-emerald-600 dark:text-emerald-400">Política de Privacidad de Google</a>.</p>
       </Section>
 
-      <Section title="5. Links de afiliados">
+      <Section title="6. Links de afiliados">
         <p>Algunos enlaces de este sitio son links de referido o afiliados. Si te registras o realizas una compra a través de ellos, podemos recibir una comisión sin coste adicional para ti. Esto no influye en nuestra valoración de los servicios.</p>
       </Section>
 
-      <Section title="6. Tus derechos (RGPD)">
+      <Section title="7. Tus derechos (RGPD)">
         <p>Si resides en la Unión Europea, tienes derecho a acceder, rectificar, suprimir y portar tus datos personales. Para ejercer estos derechos, contáctanos a través del sitio.</p>
       </Section>
 
-      <Section title="7. Cambios en esta política">
+      <Section title="8. Cambios en esta política">
         <p>Podemos actualizar esta política ocasionalmente. La fecha de última actualización aparece al inicio de esta página.</p>
       </Section>
     </div>
@@ -95,21 +102,28 @@ function PrivacyEn() {
   return (
     <div className="prose prose-gray dark:prose-invert max-w-none">
       <h1 className="text-3xl font-bold text-gray-900 dark:text-gray-100 mb-2">Privacy Policy</h1>
-      <p className="text-sm text-gray-500 dark:text-gray-400 mb-8">Last updated: May 2026</p>
+      <p className="text-sm text-gray-500 dark:text-gray-400 mb-8">Last updated: October 2026</p>
 
       <Section title="1. Site operator">
         <p>This website, <strong>ExtraEarnings.co</strong>, is independently operated. For any privacy-related inquiries, please use the contact form on the site.</p>
       </Section>
 
       <Section title="2. Data we collect">
-        <p>We do not directly collect personal data. However, the third parties listed below may automatically collect data when you visit the site:</p>
+        <p>We only collect personal data that you voluntarily give us (newsletter and contact form, see section 3). In addition, the third parties listed below may automatically collect data when you visit the site:</p>
         <ul>
           <li><strong>Google Analytics:</strong> collects anonymous usage data such as pages visited, session duration, and device type.</li>
           <li><strong>CookieYes:</strong> powers the consent notice and stores your cookie choice.</li>
         </ul>
       </Section>
 
-      <Section title="3. Use of cookies">
+      <Section title="3. Newsletter and contact form">
+        <p><strong>Email newsletter.</strong> If you subscribe, we store your email address to send you site updates (new platforms, guides, and alerts). The legal basis is your consent: we use double opt-in, meaning your email is only stored when you click the link in the confirmation email. We keep your email until you unsubscribe.</p>
+        <p><strong>Unsubscribing.</strong> Every email includes a one-click unsubscribe link. You can also ask us through the contact form.</p>
+        <p><strong>Contact form.</strong> If you write to us, we use your name, email, and message only to reply to you.</p>
+        <p><strong>Provider.</strong> We send and store these emails with <a href="https://resend.com/legal/privacy-policy" target="_blank" rel="noopener noreferrer" className="text-emerald-600 dark:text-emerald-400">Resend</a>, which acts as a data processor. We use its European Union region (Ireland). We do not sell or share your data with third parties.</p>
+      </Section>
+
+      <Section title="4. Use of cookies">
         <p>We use first-party and third-party cookies to:</p>
         <ul>
           <li>Remember your preferences (language, light/dark theme).</li>
@@ -118,20 +132,20 @@ function PrivacyEn() {
         <p>You can manage or reject cookies through your browser settings. Users in the European Economic Area will see a consent notice upon entering the site.</p>
       </Section>
 
-      <Section title="4. Advertising">
+      <Section title="5. Advertising">
         <p>This site <strong>does not display advertising</strong>, does not use ad networks, and runs no third-party scripts for advertising purposes. It is supported solely by the affiliate links described in the next section.</p>
         <p>For more information on how Google uses analytics data, see the <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer" className="text-emerald-600 dark:text-emerald-400">Google Privacy Policy</a>.</p>
       </Section>
 
-      <Section title="5. Affiliate links">
+      <Section title="6. Affiliate links">
         <p>Some links on this site are referral or affiliate links. If you sign up or make a purchase through them, we may earn a commission at no additional cost to you. This does not influence our evaluation of the services.</p>
       </Section>
 
-      <Section title="6. Your rights (GDPR)">
+      <Section title="7. Your rights (GDPR)">
         <p>If you reside in the European Union, you have the right to access, rectify, erase, and port your personal data. To exercise these rights, please contact us through the site.</p>
       </Section>
 
-      <Section title="7. Changes to this policy">
+      <Section title="8. Changes to this policy">
         <p>We may update this policy occasionally. The last updated date appears at the top of this page.</p>
       </Section>
     </div>

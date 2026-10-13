@@ -51,7 +51,7 @@ export default async function AboutPage() {
           </Link>
 
           <h1 className={`${canarina.className} text-3xl text-gray-900 dark:text-gray-100 mb-2`}>Sobre esta web</h1>
-          <p className="text-sm text-emerald-600 dark:text-emerald-400 font-medium mb-10">ExtraEarnings.co · Manu G.</p>
+          <p className="text-sm text-emerald-600 dark:text-emerald-400 font-medium mb-10">ExtraEarnings.co · Gami</p>
 
           <section className="mb-10">
             <h2 className="text-lg font-bold text-gray-900 dark:text-gray-100 mb-3">Quién soy</h2>
@@ -101,6 +101,11 @@ export default async function AboutPage() {
               </svg>
               contactomglezg@gmail.com
             </a>
+            <p className="mt-3 text-sm">
+              <Link href={`/${locale}/contact`} className="font-semibold text-emerald-600 dark:text-emerald-400 hover:underline">
+                O usa el formulario de contacto →
+              </Link>
+            </p>
           </section>
         </main>
         <Footer />
@@ -122,7 +127,7 @@ export default async function AboutPage() {
         </Link>
 
         <h1 className={`${canarina.className} text-3xl text-gray-900 dark:text-gray-100 mb-2`}>About this site</h1>
-        <p className="text-sm text-emerald-600 dark:text-emerald-400 font-medium mb-10">ExtraEarnings.co · Manu G.</p>
+        <p className="text-sm text-emerald-600 dark:text-emerald-400 font-medium mb-10">ExtraEarnings.co · Gami</p>
 
         <section className="mb-10">
           <h2 className="text-lg font-bold text-gray-900 dark:text-gray-100 mb-3">Who I am</h2>
@@ -172,6 +177,11 @@ export default async function AboutPage() {
             </svg>
             contactomglezg@gmail.com
           </a>
+          <p className="mt-3 text-sm">
+            <Link href={`/${locale}/contact`} className="font-semibold text-emerald-600 dark:text-emerald-400 hover:underline">
+              Or use the contact form →
+            </Link>
+          </p>
         </section>
       </main>
       <Footer />
