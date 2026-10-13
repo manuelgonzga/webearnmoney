@@ -3,10 +3,12 @@
 import { trackReferralClick } from '@/lib/analytics';
 import { categories } from '@/data/methods';
 import { tools } from '@/data/tools';
+import { businesses } from '@/data/businesses';
 
 const knownApps = [
   ...categories.flatMap((c) => c.apps.map((a) => ({ name: a.name, domain: a.domain }))),
   ...tools.map((t) => ({ name: t.name, domain: t.domain })),
+  ...businesses.flatMap((b) => b.tools.map((t) => ({ name: t.name, domain: t.domain }))),
 ];
 
 function appNameForHref(href: string): string | null {

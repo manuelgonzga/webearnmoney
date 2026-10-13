@@ -1,6 +1,6 @@
 import { Footer } from '@/components/Footer';
-import { ToolCard } from '@/components/ToolCard';
-import { tools } from '@/data/tools';
+import { BusinessCard } from '@/components/BusinessCard';
+import { businesses } from '@/data/businesses';
 import type { Metadata } from 'next';
 import { jsonLd } from '@/lib/jsonLd';
 import { canarina } from '@/lib/fonts';
@@ -22,16 +22,16 @@ export async function generateMetadata({
   const pageUrl = `${SITE_URL}/${locale}/herramientas`;
 
   const title = isEs
-    ? 'Herramientas · Las mejores apps de IA para ganar dinero en 2026'
-    : 'Tools · The best AI apps to make money in 2026';
+    ? 'Negocios online · Las herramientas que necesitas para cada uno en 2026'
+    : 'Online businesses · The tools you need for each one in 2026';
 
   const description = isEs
-    ? 'Herramientas verificadas generar ingresos online: voces con IA, edición, automatización y más. Con cómo se gana dinero con cada una.'
-    : 'Verified tools to generate income online: AI voices, editing, automation, and more. Including how you actually earn money with each one.';
+    ? 'Negocios online con las herramientas necesarias para montar cada uno: dropshipping, YouTube faceless y más.'
+    : 'Online businesses with the tools you need to start each one: dropshipping, faceless YouTube, and more.';
 
   const keywords = isEs
-    ? 'herramientas para ganar dinero, herramientas ia, apps para crear contenido, elevenlabs, voces con ia, herramientas contenido faceless'
-    : 'tools to make money, ai tools, content creation apps, elevenlabs, ai voices, faceless content tools';
+    ? 'negocios online, herramientas para dropshipping, shopify, elevenlabs, youtube faceless, herramientas para ganar dinero'
+    : 'online businesses, dropshipping tools, shopify, elevenlabs, faceless youtube, tools to make money';
 
   return {
     title,
@@ -85,17 +85,17 @@ export default async function ToolsPage({
     '@type': 'BreadcrumbList',
     itemListElement: [
       { '@type': 'ListItem', position: 1, name: isEs ? 'Inicio' : 'Home', item: `${SITE_URL}/${locale}` },
-      { '@type': 'ListItem', position: 2, name: isEs ? 'Herramientas' : 'Tools', item: `${SITE_URL}/${locale}/herramientas` },
+      { '@type': 'ListItem', position: 2, name: isEs ? 'Negocios' : 'Businesses', item: `${SITE_URL}/${locale}/herramientas` },
     ],
   };
 
   const collectionSchema = {
     '@context': 'https://schema.org',
     '@type': 'CollectionPage',
-    name: isEs ? 'Herramientas para ganar dinero online' : 'Tools to earn money online',
+    name: isEs ? 'Negocios online y sus herramientas' : 'Online businesses and their tools',
     description: isEs
-      ? 'Herramientas verificadas para generar ingresos online.'
-      : 'Verified tools to generate income online.',
+      ? 'Negocios online con las herramientas necesarias para montar cada uno.'
+      : 'Online businesses with the tools you need to start each one.',
     url: `${SITE_URL}/${locale}/herramientas`,
     inLanguage: locale,
     isPartOf: {
@@ -103,21 +103,15 @@ export default async function ToolsPage({
       name: 'Gami · ExtraEarnings',
       url: SITE_URL,
     },
-    ...(tools.length > 0
-      ? {
-          mainEntity: {
-            '@type': 'ItemList',
-            numberOfItems: tools.length,
-            // No `url` here on purpose: tool.url is an affiliate redirect and
-            // does not belong in structured data.
-            itemListElement: tools.map((tool, index) => ({
-              '@type': 'ListItem',
-              position: index + 1,
-              name: tool.name,
-            })),
-          },
-        }
-      : {}),
+    mainEntity: {
+      '@type': 'ItemList',
+      numberOfItems: businesses.length,
+      itemListElement: businesses.map((b, index) => ({
+        '@type': 'ListItem',
+        position: index + 1,
+        name: isEs ? b.es.title : b.en.title,
+      })),
+    },
   };
 
   return (
@@ -140,7 +134,7 @@ export default async function ToolsPage({
                 <polyline points="9 18 15 12 9 6" />
               </svg>
             </li>
-            <li className="font-medium text-gray-600 dark:text-gray-300">{isEs ? 'Herramientas' : 'Tools'}</li>
+            <li className="font-medium text-gray-600 dark:text-gray-300">{isEs ? 'Negocios' : 'Businesses'}</li>
           </ol>
         </nav>
 
@@ -148,22 +142,22 @@ export default async function ToolsPage({
         <header className="mb-8">
           <h1 className={`${canarina.className} text-3xl md:text-4xl text-gray-900 dark:text-gray-100 leading-tight mb-3`}>
             <HighlightedText
-              text={isEs ? 'Herramientas para ganar dinero online' : 'Tools to earn money online'}
-              keywords={isEs ? ['dinero'] : ['money']}
+              text={isEs ? 'Negocios online y sus herramientas' : 'Online businesses and their tools'}
+              keywords={isEs ? ['negocios'] : ['businesses']}
             />
           </h1>
           <p className="text-gray-600 dark:text-gray-400 leading-relaxed max-w-2xl">
             {isEs
-              ? 'Una selección de herramientas que uso y verifico personalmente para generar ingresos por internet. De cada una te cuento qué hace y, sobre todo, cómo se gana dinero con ella. La lista irá creciendo.'
-              : 'A selection of tools I personally use and verify to generate income online. For each one I explain what it does and, above all, how you actually earn money with it. The list will keep growing.'}
+              ? 'Cada negocio con las herramientas que necesitas para montarlo. La lista irá creciendo.'
+              : 'Each business with the tools you need to start it. The list will keep growing.'}
           </p>
         </header>
 
-        {/* Tools list */}
-        {tools.length > 0 ? (
-          <section className="grid grid-cols-1 md:grid-cols-2 gap-6 items-start">
-            {tools.map((tool) => (
-              <ToolCard key={tool.slug} tool={tool} locale={locale} />
+        {/* Businesses list — one full-width row each */}
+        {businesses.length > 0 ? (
+          <section className="flex flex-col gap-6">
+            {businesses.map((business) => (
+              <BusinessCard key={business.slug} business={business} locale={locale} />
             ))}
           </section>
         ) : (

@@ -6244,6 +6244,162 @@ export const articles: Article[] = [
       ],
     },
   },
+  {
+    slug: 'guia-completa-dropshipping-ia-y-proveedores',
+    category: 'guias',
+    publishedAt: '2026-10-13',
+    updatedAt: '2026-10-13',
+    readingTimeMinutes: 12,
+    youtubeId: 'Pyz4I4qsDNs',
+    es: {
+      title: 'La trampa del Dropshipping: Guía completa (IA y Proveedores)',
+      metaTitle: 'Cómo montar una tienda online en 2026: Shopify, proveedores y ventas',
+      metaDescription: 'Guía completa para montar una tienda de dropshipping: Shopify, proveedores con entrega rápida (BigBuy, Printful, Dropi), cómo conseguir visitas con IA y la trampa de los envíos lentos que hunde la mayoría de tiendas.',
+      keywords: 'cómo montar una tienda online, dropshipping 2026, dropshipping españa, contra entrega latinoamérica, dropi opiniones, bigbuy opiniones, shopify para principiantes, creatify anuncios ia, ganar dinero con dropshipping',
+      excerpt: 'El proceso completo para montar una tienda online en tres fases: la tienda, los proveedores (y la trampa de los envíos lentos) y cómo conseguir las primeras ventas, con las herramientas concretas para cada paso.',
+      relatedArticleSlugs: ['creatify-crear-anuncios-con-ia', 'negocios-con-ia-que-realmente-pagan'],
+      relatedAppSlugs: ['creatify'],
+      sections: [
+        {
+          id: 'la-trampa-que-hunde-la-mayoria-de-tiendas',
+          heading: 'La trampa que hunde a la mayoría de tiendas nuevas',
+          content: 'Montar una tienda online entera, con su diseño, sus productos, sus fotos, sus descripciones y sus precios, se puede hacer en una semana y sin saber nada de programación. Eso que antes costaba meses ahora lo hacen un par de herramientas por ti.\n\nPero hay un aviso importante desde el principio, porque es la razón por la que la mayoría de la gente que lo intenta lo deja a los dos meses: lo difícil nunca fue montar la tienda. Lo difícil son otras cosas de las que casi nadie habla, y de eso va esta guía.\n\nAquí tienes el proceso completo en tres fases, con las herramientas concretas que vas a necesitar, y en cada punto te digo dónde está la trampa.',
+        },
+        {
+          id: 'fase-1-la-tienda',
+          heading: 'Fase 1: la tienda',
+          content: 'Y aquí la decisión es sencilla porque hay un estándar claro: <strong><a href="https://shopify.pxf.io/OYJZ3G" target="_blank" rel="noopener noreferrer sponsored" class="text-emerald-600 dark:text-emerald-400 font-semibold hover:underline">Shopify</a></strong>. No porque sea la más barata, que no lo es, sino porque se conecta con todo lo demás que vas a necesitar, y eso te ahorra muchísimos problemas más adelante.\n\nTiene una prueba gratuita para que la pruebes sin pagar nada, y después arranca muy barato los primeros meses, así que para probar si esto es lo tuyo no necesitas una inversión grande.\n\nCuando abres la herramienta por primera vez tienes una lista de tareas de puesta en marcha que te va marcando qué falta por configurar: añadir tu primer producto, elegir el diseño de tu tienda, revisar los pagos, poner un dominio propio y revisar las tarifas de envío. Si no sabes por dónde empezar, sigue esa lista de arriba abajo; no es nada complicado y te lleva de la mano todo el rato.',
+          subsections: [
+            {
+              heading: 'El primer detalle que hay que mirar: cómo te van a pagar',
+              content: 'Shopify tiene su propio sistema de cobro integrado, que es lo más cómodo, pero no está disponible en todos los países. Si estás en España lo tienes sin problema. Pero si estás en Latinoamérica, depende del país, y en varios no está disponible, así que vas a tener que conectar una pasarela local como <strong>Mercado Pago</strong> para poder cobrar.\n\nAsí que el primer paso de verdad, antes de elegir productos ni nada, es entrar a la configuración de pagos y comprobar qué opciones te salen a ti.',
+            },
+          ],
+        },
+        {
+          id: 'fase-2-los-productos-y-la-trampa',
+          heading: 'Fase 2: los productos (y la gran trampa)',
+          content: 'Y aquí es donde esta guía se separa de la mayoría de lo que vas a encontrar, porque esta es la decisión que de verdad decide si tu tienda funciona o no.\n\nLo normal que te van a contar es que conectes tu tienda a un catálogo enorme de productos baratos y que importes los que mejor pinta tengan con un clic. Y eso funciona técnicamente: puedes tener cincuenta productos en tu tienda en media hora, con fotos, precios y reseñas, y además una IA te reescribe los títulos y las descripciones para que suenen bien y posicionen.',
+          subsections: [
+            {
+              heading: 'La trampa: los plazos de entrega',
+              content: 'Esos catálogos baratos envían desde el otro lado del mundo, y el plazo de entrega real está entre dos y seis semanas.\n\nPiensa lo que significa eso. Alguien te compra hoy un producto de veinte euros y le llega dentro de mes y medio. Para entonces ya se ha arrepentido, ya te ha escrito tres veces preguntando dónde está su pedido, y muy probablemente ha pedido la devolución. Y lo peor no es perder esa venta: es que ese cliente no vuelve nunca y encima habla mal de tu tienda. No se puede construir nada encima de eso.',
+            },
+            {
+              heading: 'La solución en Europa: proveedores con almacén cerca',
+              content: 'Si vendes en España o en Europa, lo que quieres es un proveedor con almacén europeo. El más conocido es <strong><a href="https://www.bigbuy.eu" target="_blank" rel="noopener noreferrer sponsored" class="text-emerald-600 dark:text-emerald-400 font-semibold hover:underline">BigBuy</a></strong>, que tiene stock propio en Europa y entrega en plazos de entre uno y siete días. La pega es que funciona por suscripción mensual y no es barata, así que no es para empezar probando, es para cuando ya sepas que tu producto se vende. Y la alternativa sin coste fijo es la impresión bajo demanda con <strong><a href="https://www.printful.com/a/15710564:0afcac148a02fbf34578179ba79e0786" target="_blank" rel="noopener noreferrer sponsored" class="text-emerald-600 dark:text-emerald-400 font-semibold hover:underline">Printful</a></strong>, donde tú diseñas y ellos fabrican y envían cuando alguien compra, con plazos de entre tres y siete días.',
+            },
+            {
+              heading: 'La solución en Latinoamérica: contra entrega',
+              content: 'Si vendes en Latinoamérica, el modelo que domina es completamente distinto y mucho más interesante: se llama <strong>contra entrega</strong>. El cliente no paga por internet, paga en efectivo al repartidor cuando recibe el paquete en su casa. Eso resuelve de golpe el mayor problema que hay en la región, que es que muchísima gente no se fía de meter su tarjeta en una tienda que no conoce.\n\nLa plataforma más usada para esto es <strong><a href="https://app.dropi.co/auth/register?afl=1026097" target="_blank" rel="noopener noreferrer sponsored" class="text-emerald-600 dark:text-emerald-400 font-semibold hover:underline">Dropi</a></strong>, que funciona en una docena de países de la región. Los proveedores son locales y tienen el stock allí mismo, así que despachan en uno o dos días en lugar de en seis semanas, se conecta con tu tienda, y cuando se confirma la entrega tu margen entra en tu monedero y lo pasas a tu banco.',
+            },
+            {
+              heading: 'El dato honesto que nadie te cuenta',
+              content: 'En el modelo contra entrega, la tasa de devoluciones se mueve entre el 20% y el 35%. Es decir, de cada diez paquetes que mandas, dos o tres vuelven porque el cliente no estaba en casa, cambió de opinión o directamente no lo quiso pagar.\n\nNo te lo digo para desanimarte, te lo digo porque es parte estructural del modelo y tienes que meterlo en tus cuentas desde el principio. Si calculas tu margen pensando que vas a cobrar las diez ventas, vas a perder dinero sin entender por qué. Si lo calculas contando con que tres se caen, el negocio sigue saliendo y además duermes tranquilo.',
+            },
+          ],
+        },
+        {
+          id: 'fase-3-las-ventas',
+          heading: 'Fase 3: las ventas',
+          content: 'Y es la fase que la gente se salta y por la que fracasa. Porque puedes tener la tienda más bonita del mundo con los mejores productos, que si no entra nadie a verla no vas a vender absolutamente nada. Una tienda sin visitas es un escaparate en mitad del desierto.\n\nAquí tienes las tres formas de traer gente, dos de ellas gratis.',
+          subsections: [
+            {
+              heading: '1. Las páginas temáticas',
+              content: 'La que harías si estuvieras empezando desde cero y sin dinero. En lugar de abrir una cuenta de tu tienda, que a nadie le interesa, abres una cuenta sobre tu nicho. Si vendes productos para perros, abres una cuenta de vídeos graciosos de perros, o de consejos para educarlos, o de datos curiosos. Contenido que la gente quiere ver y compartir.\n\nCuando ya tienes unos cuantos miles de seguidores que son exactamente tu público objetivo, empiezas a meter tus productos de vez en cuando. No estás interrumpiendo a nadie, le estás enseñando algo que encaja con lo que ya le gusta. Es lento, pero es gratis y lo que construyes es tuyo para siempre.\n\nY para no tener que grabarte ni salir en cámara, aquí entra la inteligencia artificial: <a href="https://app.creatify.ai/?via=gami" target="_blank" rel="noopener noreferrer sponsored" class="text-emerald-600 dark:text-emerald-400 font-semibold hover:underline">Creatify</a> te deja meter el enlace de tu producto, elegir un avatar y una voz, y genera el vídeo promocional entero con locución y subtítulos en un par de minutos. Puedes sacar diez variaciones distintas del mismo producto en el tiempo que tardarías en grabar una sola, y eso importa más de lo que parece: en redes nunca sabes qué vídeo va a funcionar, así que lo que marca la diferencia no es hacer un vídeo perfecto, es poder hacer muchos y quedarte con el que tire. Tienes la guía completa en <a href="/es/blog/creatify-crear-anuncios-con-ia" class="text-emerald-600 dark:text-emerald-400 font-semibold hover:underline">Creatify: crear anuncios con IA</a>.',
+            },
+            {
+              heading: '2. Los anuncios pagados',
+              content: 'Sí, funcionan, y son la forma más rápida de conseguir visitas. Pero si no has hecho esto nunca, puedes fundirte doscientos euros en tres días sin una sola venta y sin entender qué ha pasado. Los anuncios no son un botón mágico, son una habilidad que se aprende equivocándose, y cada equivocación la pagas tú.\n\nMi consejo es que no toques esto hasta que ya hayas vendido algo por las otras dos vías, porque entonces ya sabes qué producto le interesa a la gente y qué mensaje les convence, y los anuncios sirven para echarle gasolina a algo que ya funciona. Si los usas antes, lo que estás haciendo es pagar por descubrir cosas que podías haber descubierto gratis.',
+            },
+            {
+              heading: '3. Los microinfluencers',
+              content: 'La que menos gente usa y la mejor relación entre esfuerzo y resultado. No hables con los grandes, que no te van a contestar y te pedirían más de lo que tienes. Busca cuentas pequeñas de tu nicho, de esas con unos pocos miles de seguidores muy fieles. Les escribes, les ofreces un código de descuento propio con una comisión por cada venta que traigan, y ese código lo creas tú desde el apartado de descuentos de Shopify en dos minutos.\n\nLa gracia de esto es que no te cuesta absolutamente nada por adelantado. Solo pagas si ellos venden. Puedes tener a veinte personas promocionando tus productos sin haber soltado un euro, y si ninguno vende, no has perdido nada más que el rato de escribirles. Es la única forma de publicidad de esta guía donde el riesgo es literalmente cero.',
+            },
+          ],
+        },
+        {
+          id: 'para-quien-es-esto-de-verdad',
+          heading: 'Para quién es esto de verdad',
+          content: 'Y ahora lo que hay que decir aunque no sea lo que quieres oír.\n\nEsto no es dinero rápido y no está garantizado. Hay muchísimo contenido por ahí enseñando capturas de pantalla con ventas enormes de la primera semana, y eso no es lo normal. Lo normal es montar la tienda, no vender nada en quince días, cambiar de producto, probar otro, y empezar a entender qué funciona al cabo de unos meses.\n\nEntonces, ¿para quién es esto? Para alguien que quiera aprender cómo funciona de verdad vender por internet. Fíjate en lo que has aprendido solo con esta guía: cómo se monta una tienda, cómo se eligen productos, cómo funciona la logística, cómo se consigue que alguien entre a tu web y cómo se calcula un margen de verdad. Son habilidades que valen dinero por sí solas y que no se pierden aunque esta tienda concreta no funcione.\n\nUna cosa práctica para terminar: si esto empieza a venderte de verdad, dejas de ser alguien probando algo en internet y pasas a ser un negocio, y eso tiene sus obligaciones fiscales en cualquier país. Infórmate de lo que toca en el tuyo antes de que el problema te busque a ti.\n\nTodas las herramientas de esta guía, juntas, las tienes en la pestaña <a href="/es/herramientas" class="text-emerald-600 dark:text-emerald-400 font-semibold hover:underline">Negocios</a>.\n\nTienes el resto de formas de ganar dinero por internet que analizamos, una por una, con lo que paga cada una de verdad y sus pegas, en el <a href="/es" class="text-emerald-600 dark:text-emerald-400 font-semibold hover:underline">directorio completo</a>, y más modelos de negocio con IA en <a href="/es/blog/negocios-con-ia-que-realmente-pagan" class="text-emerald-600 dark:text-emerald-400 font-semibold hover:underline">6 negocios con IA que realmente pagan</a>.',
+        },
+      ],
+    },
+    en: {
+      title: 'The Dropshipping Trap: Complete Guide (AI and Suppliers)',
+      metaTitle: 'How to Start an Online Store in 2026: Shopify, Suppliers, and Sales',
+      metaDescription: 'A complete guide to launching a dropshipping store: Shopify, fast-shipping suppliers (BigBuy, Printful, Dropi), getting traffic with AI, and the slow-shipping trap that sinks most new stores.',
+      keywords: 'how to start an online store, dropshipping 2026, dropshipping shipping times, cash on delivery dropshipping, dropi review, bigbuy review, shopify for beginners, creatify ai ads, make money with dropshipping',
+      excerpt: 'The complete process to launch an online store in three phases: the store, the suppliers (and the slow-shipping trap), and how to get your first sales, with the specific tools for each step.',
+      relatedArticleSlugs: ['creatify-crear-anuncios-con-ia', 'negocios-con-ia-que-realmente-pagan'],
+      relatedAppSlugs: ['creatify'],
+      sections: [
+        {
+          id: 'the-trap-that-sinks-most-new-stores',
+          heading: 'The trap that sinks most new stores',
+          content: 'Setting up an entire online store — the design, the products, the photos, the descriptions, the prices — can be done in a week with zero coding knowledge. What used to take months now gets done by a couple of tools for you.\n\nBut there is an important warning right from the start, because it is the reason most people who try this quit after two months: the hard part was never setting up the store. The hard part is a few other things almost nobody talks about, and that is what this guide covers.\n\nHere is the full process in three phases, with the specific tools you will need, and at every point I will tell you where the trap is.',
+        },
+        {
+          id: 'phase-1-the-store',
+          heading: 'Phase 1: the store',
+          content: 'The decision here is simple because there is a clear standard: <strong><a href="https://shopify.pxf.io/OYJZ3G" target="_blank" rel="noopener noreferrer sponsored" class="text-emerald-600 dark:text-emerald-400 font-semibold hover:underline">Shopify</a></strong>. Not because it is the cheapest, because it is not, but because it connects with everything else you are going to need, which saves you a ton of headaches down the line.\n\nIt has a free trial so you can try it without paying anything, and afterward it starts very cheap for the first few months, so testing whether this is for you does not require a big investment.\n\nWhen you open the tool for the first time, you get a setup checklist telling you what is left to configure: adding your first product, choosing your store design, checking payments, setting up your own domain, and reviewing shipping rates. If you do not know where to start, follow that list top to bottom; it is not complicated at all and it walks you through everything.',
+          subsections: [
+            {
+              heading: 'The first thing to check: how customers will pay you',
+              content: "Shopify has its own built-in payment system, which is the most convenient option, but it is not available in every country. If you are in Spain, you have it with no issues. But if you are in Latin America, it depends on the country, and in several it is not available, so you will need to connect a local gateway like <strong>Mercado Pago</strong> to be able to charge customers.\n\nSo the real first step, before picking products or anything else, is to go into payment settings and check what options show up for you.",
+            },
+          ],
+        },
+        {
+          id: 'phase-2-products-and-the-trap',
+          heading: 'Phase 2: products (and the big trap)',
+          content: 'This is where this guide departs from most of what you will find out there, because this is the decision that really determines whether your store works or not.\n\nWhat you will usually be told is to connect your store to a huge catalog of cheap products and import whichever ones look promising with one click. And that works technically: you can have fifty products in your store in half an hour, with photos, prices, and reviews, and on top of that an AI rewrites the titles and descriptions so they sound good and rank well.',
+          subsections: [
+            {
+              heading: 'The trap: shipping times',
+              content: 'Those cheap catalogs ship from the other side of the world, and the real delivery time is between two and six weeks.\n\nThink about what that means. Someone buys a twenty-euro product from you today and it arrives a month and a half later. By then they have already had second thoughts, already messaged you three times asking where their order is, and most likely requested a refund. And the worst part is not losing that sale: it is that the customer never comes back, and on top of that talks badly about your store. You cannot build anything on top of that.',
+            },
+            {
+              heading: 'The fix in Europe: suppliers with nearby warehouses',
+              content: 'If you sell in Spain or Europe, what you want is a supplier with a European warehouse. The best known is <strong><a href="https://www.bigbuy.eu" target="_blank" rel="noopener noreferrer sponsored" class="text-emerald-600 dark:text-emerald-400 font-semibold hover:underline">BigBuy</a></strong>, which holds its own stock in Europe and delivers in one to seven days. The catch is it runs on a monthly subscription and is not cheap, so it is not for getting started while testing, it is for once you already know your product sells. The alternative with no fixed cost is print-on-demand with <strong><a href="https://www.printful.com/a/15710564:0afcac148a02fbf34578179ba79e0786" target="_blank" rel="noopener noreferrer sponsored" class="text-emerald-600 dark:text-emerald-400 font-semibold hover:underline">Printful</a></strong>, where you design and they manufacture and ship when someone buys, in three to seven days.',
+            },
+            {
+              heading: 'The fix in Latin America: cash on delivery',
+              content: 'If you sell in Latin America, the dominant model is completely different, and much more interesting: it is called <strong>cash on delivery</strong>. The customer does not pay online, they pay in cash to the courier when the package arrives at their home. That instantly solves the biggest problem in the region: a huge number of people do not trust entering their card details on a store they do not know.\n\nThe most used platform for this is <strong><a href="https://app.dropi.co/auth/register?afl=1026097" target="_blank" rel="noopener noreferrer sponsored" class="text-emerald-600 dark:text-emerald-400 font-semibold hover:underline">Dropi</a></strong>, which operates in a dozen countries across the region. Suppliers are local and hold stock right there, so they ship in one or two days instead of six weeks, it connects with your store, and once delivery is confirmed your margin lands in your wallet and you move it to your bank.',
+            },
+            {
+              heading: 'The honest number nobody tells you',
+              content: 'With the cash-on-delivery model, the return rate runs between 20% and 35%. That means out of every ten packages you send, two or three come back because the customer was not home, changed their mind, or simply refused to pay.\n\nI am not telling you this to discourage you, I am telling you because it is a structural part of the model and you need to build it into your numbers from day one. If you calculate your margin assuming you will collect on all ten sales, you will lose money without understanding why. If you calculate it assuming three fall through, the business still works out, and you sleep easier too.',
+            },
+          ],
+        },
+        {
+          id: 'phase-3-sales',
+          heading: 'Phase 3: sales',
+          content: 'This is the phase people skip, and the reason they fail. You can have the prettiest store in the world with the best products, but if nobody walks in to see it, you will not sell a single thing. A store with no visitors is a shop window in the middle of the desert.\n\nHere are the three ways to bring people in, two of them free.',
+          subsections: [
+            {
+              heading: '1. Niche theme pages',
+              content: 'The one I would do if starting from zero with no money. Instead of opening an account for your store, which nobody cares about, you open an account about your niche. If you sell dog products, you start an account of funny dog videos, or training tips, or fun facts. Content people actually want to watch and share.\n\nOnce you have a few thousand followers who are exactly your target audience, you start slipping in your products now and then. You are not interrupting anyone, you are showing them something that fits what they already like. It is slow, no doubt about it, but it is free, and what you build is yours forever.\n\nAnd so you do not have to film yourself or appear on camera, this is where AI comes in: <a href="https://app.creatify.ai/?via=gami" target="_blank" rel="noopener noreferrer sponsored" class="text-emerald-600 dark:text-emerald-400 font-semibold hover:underline">Creatify</a> lets you paste your product link, pick an avatar and a voice, and it generates the entire promotional video with narration and subtitles in a couple of minutes. You can put out ten different variations of the same product in the time it would take you to film just one, and that matters more than it sounds: on social media you never know which video is going to take off, so what makes the difference is not making one perfect video, it is being able to make many and keep the one that pulls. Full guide in <a href="/en/blog/creatify-crear-anuncios-con-ia" class="text-emerald-600 dark:text-emerald-400 font-semibold hover:underline">Creatify: creating ads with AI</a>.',
+            },
+            {
+              heading: '2. Paid ads',
+              content: 'Yes, they work, and they are the fastest way to get visitors. But if you have never done this before, you can burn through two hundred euros in three days without a single sale and without understanding what happened. Ads are not a magic button, they are a skill learned by making mistakes, and every mistake comes out of your pocket.\n\nMy advice is not to touch this until you have already sold something through the other two channels, because by then you already know which product people want and which message convinces them, and ads work to pour fuel on something that already works. Use them before that, and what you are really doing is paying to discover things you could have discovered for free.',
+            },
+            {
+              heading: '3. Micro-influencers',
+              content: 'The one fewest people use, and the best effort-to-result ratio of the three. Do not reach out to the big ones, they will not answer you and would ask for more than you have. Look for small accounts in your niche, the kind with a few thousand very loyal followers. Message them, offer them their own discount code with a commission on every sale it brings in, and you create that code yourself from Shopify\'s discounts section in two minutes.\n\nThe beauty of this is that it costs you absolutely nothing upfront. You only pay if they actually sell. You can have twenty people promoting your products without spending a single euro, and if none of them sell anything, you have lost nothing but the time it took to message them. It is the only form of advertising in this guide where the risk is literally zero.',
+            },
+          ],
+        },
+        {
+          id: 'who-this-is-really-for',
+          heading: 'Who this is really for',
+          content: 'And now the part that needs saying even if it is not what you want to hear.\n\nThis is not fast money and it is not guaranteed. There is a ton of content out there showing screenshots of huge first-week sales, and that is not the norm. The norm is setting up the store, selling nothing for fifteen days, switching products, trying another one, and starting to understand what works after a few months.\n\nSo who is this for? For someone who wants to genuinely learn how selling online works. Look at what you have picked up just from this guide: how to set up a store, how to choose products, how logistics work, how to get someone to visit your site, and how to calculate a real margin. Those are skills worth money on their own, and they do not disappear even if this specific store does not work out.\n\nOne practical note to close: if this starts actually selling for you, you stop being someone trying something online and become a business, and that comes with tax obligations in any country. Find out what applies in yours before the problem comes looking for you.\n\nAll the tools from this guide, together, are in the <a href="/en/herramientas" class="text-emerald-600 dark:text-emerald-400 font-semibold hover:underline">Businesses</a> tab.\n\nYou have the rest of the ways to make money online we test, one by one, with what each really pays and its downsides, in the <a href="/en" class="text-emerald-600 dark:text-emerald-400 font-semibold hover:underline">complete directory</a>, and more AI business models in <a href="/en/blog/negocios-con-ia-que-realmente-pagan" class="text-emerald-600 dark:text-emerald-400 font-semibold hover:underline">6 AI businesses that actually pay</a>.',
+        },
+      ],
+    },
+  },
 ];
 
 export function getArticleBySlug(slug: string): Article | undefined {

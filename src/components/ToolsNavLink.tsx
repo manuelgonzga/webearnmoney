@@ -19,8 +19,8 @@ export function ToolsNavLink({ locale, className }: Props) {
           ? 'Inicio'
           : 'Home'
         : locale === 'es'
-          ? 'Herramientas'
-          : 'Tools'}
+          ? 'Negocios'
+          : 'Businesses'}
     </Link>
   );
 }
