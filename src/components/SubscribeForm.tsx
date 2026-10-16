@@ -2,6 +2,9 @@
 
 import { useId, useRef, useState } from 'react';
 
+/** Marca en el navegador: ya pidió la suscripción, así que no se le vuelve a abrir el popup. */
+export const NEWSLETTER_FLAG_KEY = 'newsletter_requested';
+
 type Status = 'idle' | 'sending' | 'sent' | 'error' | 'rate_limited';
 
 const copy = {
@@ -64,6 +67,9 @@ export function SubscribeForm({
       if (res.ok) {
         setStatus('sent');
         form.reset();
+        try {
+          localStorage.setItem(NEWSLETTER_FLAG_KEY, '1');
+        } catch {}
         onSuccess?.();
       } else {
         setStatus(res.status === 429 ? 'rate_limited' : 'error');

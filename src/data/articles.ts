@@ -1026,7 +1026,7 @@ export const articles: Article[] = [
       metaDescription: 'Tutorial completo de Prolific, la plataforma de encuestas mejor pagada: cómo funciona pestaña por pestaña, cuánto se gana de verdad, cómo cobrar por PayPal y los trucos para exprimirla.',
       keywords: 'prolific, prolific opiniones, prolific paga, prolific encuestas, prolific tutorial español, ganar dinero con prolific, prolific cuánto se gana, estudios remunerados, prolific trucos',
       excerpt: 'La plataforma de encuestas que mejor paga por hora, explicada pestaña por pestaña: cuánto se gana de verdad, cómo cobrar por PayPal y los trucos de veterano para exprimirla.',
-      relatedArticleSlugs: ['por-que-bloquean-tu-cuenta-al-retirar', 'attapoll-como-funciona-y-cuanto-paga', 'ganar-dinero-solo-con-el-movil', 'mejores-herramientas-ia-crear-shorts', 'que-hacen-con-tus-datos-encuestas', 'mejores-plataformas-entrenar-ia', 'top-5-plataformas-de-encuestas', 'ganar-dinero-con-elevenlabs', 'usertesting-como-aprobar-el-examen'],
+      relatedArticleSlugs: ['por-que-bloquean-tu-cuenta-al-retirar', 'attapoll-como-funciona-y-cuanto-paga', 'ganar-dinero-solo-con-el-movil', 'mejores-herramientas-ia-crear-shorts', 'que-hacen-con-tus-datos-encuestas', 'mejores-plataformas-entrenar-ia', 'top-5-plataformas-de-encuestas', 'ganar-dinero-con-elevenlabs', 'usertesting-como-aprobar-el-examen', 'usertesting-un-mes-entero-cuanto-se-gana'],
       relatedAppSlugs: ['prolific', 'respondent'],
       sections: [
         {
@@ -1130,7 +1130,7 @@ export const articles: Article[] = [
       metaDescription: 'A complete Prolific tutorial, the best-paid survey platform: how it works tab by tab, how much you really earn, how to cash out via PayPal, and the tricks to get the most out of it.',
       keywords: 'prolific, prolific review, does prolific pay, prolific surveys, prolific tutorial, earn money with prolific, prolific how much you earn, paid research studies, prolific tips',
       excerpt: 'The best-paying survey site per hour, explained tab by tab: how much you really earn, how to cash out via PayPal, and the veteran tricks to get the most out of it.',
-      relatedArticleSlugs: ['por-que-bloquean-tu-cuenta-al-retirar', 'attapoll-como-funciona-y-cuanto-paga', 'ganar-dinero-solo-con-el-movil', 'mejores-herramientas-ia-crear-shorts', 'que-hacen-con-tus-datos-encuestas', 'mejores-plataformas-entrenar-ia', 'top-5-plataformas-de-encuestas', 'ganar-dinero-con-elevenlabs', 'usertesting-como-aprobar-el-examen'],
+      relatedArticleSlugs: ['por-que-bloquean-tu-cuenta-al-retirar', 'attapoll-como-funciona-y-cuanto-paga', 'ganar-dinero-solo-con-el-movil', 'mejores-herramientas-ia-crear-shorts', 'que-hacen-con-tus-datos-encuestas', 'mejores-plataformas-entrenar-ia', 'top-5-plataformas-de-encuestas', 'ganar-dinero-con-elevenlabs', 'usertesting-como-aprobar-el-examen', 'usertesting-un-mes-entero-cuanto-se-gana'],
       relatedAppSlugs: ['prolific', 'respondent'],
       sections: [
         {
@@ -2128,7 +2128,7 @@ export const articles: Article[] = [
       metaDescription: 'Guía completa de UserTesting: cómo aprobar el examen de entrada, el sistema de estrellas, las sesiones en directo de 30-60$ y cuánto se gana realmente al mes.',
       keywords: 'usertesting, usertesting opiniones, usertesting español, usertesting examen, cómo aprobar usertesting, ganar dinero probando apps, pruebas de usabilidad remuneradas, usertesting cuánto se gana, usertesting paypal',
       excerpt: 'Cómo aprobar el examen de entrada de UserTesting, cómo funciona el sistema de estrellas y cuánto se gana de verdad probando webs y aplicaciones.',
-      relatedArticleSlugs: ['clickworker-opiniones-vale-la-pena', 'prolific-opiniones-y-trucos', 'por-que-bloquean-tu-cuenta-al-retirar', 'dataannotation-como-aprobar-la-prueba'],
+      relatedArticleSlugs: ['clickworker-opiniones-vale-la-pena', 'prolific-opiniones-y-trucos', 'por-que-bloquean-tu-cuenta-al-retirar', 'usertesting-un-mes-entero-cuanto-se-gana'],
       relatedAppSlugs: ['usertesting'],
       sections: [
         {
@@ -2213,7 +2213,7 @@ export const articles: Article[] = [
       metaDescription: 'A complete UserTesting guide: how to pass the entry exam, how the star system works, the $30-60 live sessions, and how much you really earn per month.',
       keywords: 'usertesting, usertesting review, usertesting practice test, how to pass usertesting, get paid to test apps, paid usability testing, usertesting how much you earn, usertesting paypal',
       excerpt: 'How to pass the UserTesting entry exam, how the star rating system works, and how much you really earn testing websites and apps.',
-      relatedArticleSlugs: ['clickworker-opiniones-vale-la-pena', 'prolific-opiniones-y-trucos', 'por-que-bloquean-tu-cuenta-al-retirar', 'dataannotation-como-aprobar-la-prueba'],
+      relatedArticleSlugs: ['clickworker-opiniones-vale-la-pena', 'prolific-opiniones-y-trucos', 'por-que-bloquean-tu-cuenta-al-retirar', 'usertesting-un-mes-entero-cuanto-se-gana'],
       relatedAppSlugs: ['usertesting'],
       sections: [
         {
@@ -6396,6 +6396,258 @@ export const articles: Article[] = [
           id: 'who-this-is-really-for',
           heading: 'Who this is really for',
           content: 'And now the part that needs saying even if it is not what you want to hear.\n\nThis is not fast money and it is not guaranteed. There is a ton of content out there showing screenshots of huge first-week sales, and that is not the norm. The norm is setting up the store, selling nothing for fifteen days, switching products, trying another one, and starting to understand what works after a few months.\n\nSo who is this for? For someone who wants to genuinely learn how selling online works. Look at what you have picked up just from this guide: how to set up a store, how to choose products, how logistics work, how to get someone to visit your site, and how to calculate a real margin. Those are skills worth money on their own, and they do not disappear even if this specific store does not work out.\n\nOne practical note to close: if this starts actually selling for you, you stop being someone trying something online and become a business, and that comes with tax obligations in any country. Find out what applies in yours before the problem comes looking for you.\n\nAll the tools from this guide, together, are in the <a href="/en/herramientas" class="text-emerald-600 dark:text-emerald-400 font-semibold hover:underline">Businesses</a> tab.\n\nYou have the rest of the ways to make money online we test, one by one, with what each really pays and its downsides, in the <a href="/en" class="text-emerald-600 dark:text-emerald-400 font-semibold hover:underline">complete directory</a>, and more AI business models in <a href="/en/blog/negocios-con-ia-que-realmente-pagan" class="text-emerald-600 dark:text-emerald-400 font-semibold hover:underline">6 AI businesses that actually pay</a>.',
+        },
+      ],
+    },
+  },
+  {
+    slug: 'usertesting-un-mes-entero-cuanto-se-gana',
+    category: 'guias',
+    publishedAt: '2026-10-16',
+    updatedAt: '2026-10-16',
+    readingTimeMinutes: 9,
+    youtubeId: 'JMr3Inr59mE',
+    es: {
+      title: 'UserTesting un mes entero: cuánto gané de verdad (14 tests, 80 $)',
+      metaTitle: 'UserTesting: cuánto se gana en un mes (14 tests, 80 $)',
+      metaDescription: 'Probé UserTesting un mes entero con solo 2 horas al día: 14 tests, 80 $ y los 3 errores que cometí. Cuánto se gana de verdad por hora trabajada y por hora disponible.',
+      keywords: 'usertesting cuánto se gana, usertesting opiniones, usertesting un mes, ganar dinero con usertesting, usertesting vale la pena, usertesting experiencia real, usertesting errores, usertesting notificaciones, pruebas de usabilidad remuneradas, usertesting 2026',
+      excerpt: 'Un mes entero con UserTesting abierta: 14 tests, 80 dólares, los 3 errores que cometí y las dos formas de calcular cuánto se gana de verdad (11 $/h trabajada o 1,5 $/h disponible).',
+      relatedArticleSlugs: ['usertesting-como-aprobar-el-examen', 'prolific-opiniones-y-trucos', 'mejor-hora-para-hacer-encuestas-pagadas', 'top-5-plataformas-de-encuestas'],
+      relatedAppSlugs: ['usertesting'],
+      sections: [
+        {
+          id: 'resultado-un-mes-usertesting',
+          heading: 'Cuánto gané con UserTesting en un mes entero: resumen rápido',
+          content: 'Tuve UserTesting abierta <strong>un mes natural entero</strong> para ver cuánto se saca de verdad, y este es el resultado: <strong>14 tests completados y 80 dólares</strong> en mi cuenta.\n\nLo importante es cómo se interpreta ese número. Si lo divides entre el tiempo que trabajé de verdad, salen <strong>unos 11 dólares la hora</strong>. Si lo divides entre las horas que tuve la plataforma abierta esperando, salen <strong>dólar y medio la hora</strong>. El mismo mes y el mismo dinero, con dos conclusiones opuestas, y entender esa diferencia es entender lo que es <a href="https://www.usertesting.com/get-paid-to-test" target="_blank" rel="noopener noreferrer sponsored" class="text-emerald-600 dark:text-emerald-400 font-semibold hover:underline">UserTesting</a>.\n\nUna aclaración antes de seguir: yo no me dedico a esto ocho horas al día. Trabajo, tengo mis cosas, y como mucho la tuve abierta un par de horas diarias. Lo que te cuento no es el techo de la plataforma, es <strong>lo que saca alguien con el día ocupado</strong>, que probablemente es tu caso también.',
+        },
+        {
+          id: 'reglas-del-experimento',
+          heading: 'El experimento: las reglas que seguí durante el mes',
+          content: 'Para que el resultado sirva de algo, me puse unas reglas claras y las cumplí todo el mes:',
+          subsections: [
+            {
+              heading: 'Las reglas, una a una',
+              content: '<strong>Un mes natural completo.</strong> Sin saltarme semanas.\n\n<strong>La plataforma abierta, como mucho, dos horas al día</strong> y no todos los días.\n\n<strong>Notificaciones activadas.</strong> Si sonaba el aviso y estaba libre, cogía el test. Si estaba ocupado, se perdía, y ya te adelanto que se perdieron unos cuantos.',
+            },
+            {
+              heading: 'Una advertencia honesta',
+              content: 'Si tú puedes tenerla abierta ocho horas al día, tu resultado va a ser mejor que el mío, eso está claro. Lo que viene en este artículo es lo que saca una persona con la agenda llena, no el máximo posible.',
+            },
+          ],
+        },
+        {
+          id: 'primera-semana-usertesting',
+          heading: 'La primera semana: donde abandona casi todo el mundo',
+          content: 'La primera semana fue la más frustrante con diferencia, y estoy convencido de que es justo donde la mayoría de la gente lo deja, sin llegar a completar ni un solo test.\n\nLo que yo esperaba era entrar, ver una lista de tests, elegir uno y hacerlo. No funciona así ni de lejos. Lo que hay es una <strong>cola de oportunidades</strong>, y cada una empieza con unas <strong>preguntas de filtro</strong> que deciden si encajas en el perfil que esa empresa busca.',
+          subsections: [
+            {
+              heading: 'Primer palo: las preguntas de filtro no se pagan',
+              content: 'Te metes, dedicas tres o cuatro minutos a contestarlas y, la mayoría de las veces, te sale un mensaje diciendo que no encajas con lo que buscaban. Y a otra cosa, <strong>sin cobrar nada</strong>.',
+            },
+            {
+              heading: 'Segundo palo: la velocidad',
+              content: 'Los tests buenos vuelan. Si te llega la notificación y tardas diez minutos en abrirla, <strong>ya está cogido</strong>. No es que no te hayan querido: es que llegaste tarde. Y esa es exactamente la diferencia entre mi resultado y el de alguien que vive delante del ordenador.',
+            },
+            {
+              heading: 'Cómo fue mi primera semana',
+              content: 'Abrir, filtrar, que me rechacen, abrir otro, que ya esté cogido. Estuve a punto de dejarlo, y creo que mucha gente abandona aquí, en los primeros siete días. Si te pasa, no es que UserTesting no sea para ti: es la fase normal de entrada.',
+            },
+          ],
+        },
+        {
+          id: 'catorce-tests-como-son',
+          heading: 'De la segunda semana en adelante: 14 tests y cómo son por dentro',
+          content: 'A partir de la segunda semana la cosa se estabilizó y empecé a entender cómo funciona. Acabé el mes con <strong>catorce tests completados</strong>, algo más de tres por semana de media.\n\nPara que te hagas una idea del embudo: para conseguir esos catorce me descartaron en <strong>setenta o más</strong>. O sea que, de cada cinco veces que lo intenté, entré una.',
+          subsections: [
+            {
+              heading: 'Cómo es un test de UserTesting por dentro',
+              content: 'Son unos <strong>veinte minutos de media</strong> en los que entras a una página o a una app, intentas hacer algo concreto y vas <strong>diciendo en voz alta lo que piensas</strong>: qué no encuentras, qué te confunde, qué esperabas que pasara y no pasó. Te graban la pantalla y la voz.\n\nNo hay que preparar nada ni saber de nada. Y lo mejor: <strong>no tienes que acertar</strong>. De hecho, es al revés: cuanto más te atascas, más útil le resultas a la empresa, porque justo eso es lo que ha pagado por descubrir. Si quieres la guía completa para aprobar el test de entrada, la tienes en <a href="/es/blog/usertesting-como-aprobar-el-examen" class="text-emerald-600 dark:text-emerald-400 font-semibold hover:underline">UserTesting: cómo aprobar el examen</a>.',
+            },
+            {
+              heading: 'El cobro: limpio y sin sorpresas',
+              content: 'Completas el test, te lo revisan, te lo aprueban y el dinero aparece en tu saldo. Sin letra pequeña rara, sin mínimos imposibles y sin perseguir a nadie. En eso, la plataforma cumple.',
+            },
+          ],
+        },
+        {
+          id: 'tres-errores-usertesting',
+          heading: 'Los 3 errores que cometí con UserTesting (y que puedes evitar)',
+          content: 'Antes de darte el número, los tres errores que cometí. Si los evitas, tu resultado va a ser mejor que el mío desde el primer día.',
+          subsections: [
+            {
+              heading: 'Error 1: no rellenar el perfil',
+              content: 'El perfil es exactamente lo que usa el sistema para decidir a quién le manda cada test. Cuanto más completo, <strong>en más estudios encajas de entrada</strong> y menos filtros te tumban. Dedícale media hora bien aprovechada el primer día: se recupera sola.',
+            },
+            {
+              heading: 'Error 2: no activar las notificaciones en el móvil',
+              content: 'Yo las tenía solo en el ordenador y, si estaba haciendo otra cosa, no me enteraba. Y ya has visto que aquí llegar diez minutos tarde es llegar tarde del todo. <strong>Ponlas en la app del móvil</strong>, que es lo que llevas encima todo el rato.',
+            },
+            {
+              heading: 'Error 3: usarla sola',
+              content: 'Este es el más importante. Si vas a tener la plataforma abierta esperando de todas formas, lo lógico es <strong>tener dos o tres plataformas de este tipo abiertas a la vez</strong>: el tiempo de espera es el mismo, pero las oportunidades se multiplican. Una combinación que funciona muy bien es UserTesting junto a <a href="/es/blog/prolific-opiniones-y-trucos" class="text-emerald-600 dark:text-emerald-400 font-semibold hover:underline">Prolific</a>, y tienes más opciones en la categoría de <a href="/es/pruebas-de-usabilidad" class="text-emerald-600 dark:text-emerald-400 font-semibold hover:underline">pruebas de usabilidad</a>.',
+            },
+          ],
+        },
+        {
+          id: 'el-numero-80-dolares',
+          heading: 'El número: 80 dólares y las dos formas de dividirlo',
+          content: 'Un mes entero, catorce tests completados y esto es lo que hay en mi cuenta: <strong>80 dólares</strong>.\n\nSé lo que estás pensando: que esperabas algo más. Y es verdad, no es mucho. Pero aquí viene la parte que de verdad importa y que casi nadie explica: ese número se puede dividir de dos maneras completamente distintas, y las dos son ciertas a la vez.',
+          subsections: [
+            {
+              heading: 'Por hora trabajada: unos 11 dólares',
+              content: 'Catorce tests de unos veinte minutos son unas cuatro horas y media. Súmale los setenta filtros que no pasé, a tres o cuatro minutos cada uno, que son otras tres horas más o menos. En total, <strong>unas siete horas y media de trabajo real</strong> en todo el mes.\n\nOchenta dólares entre siete horas y media son <strong>unos once dólares la hora</strong>. Y para un trabajo que no pide experiencia, ni titulación, ni preparación de ningún tipo, es una tarifa muy buena.',
+            },
+            {
+              heading: 'Por hora disponible: dólar y medio',
+              content: 'Ahora la otra cuenta: dividirlo entre las horas que tuve la plataforma abierta esperando, que fueron, por lo bajo, <strong>unas cincuenta</strong> en el mes. Ochenta entre cincuenta es <strong>dólar y medio la hora</strong>. Una miseria.',
+            },
+            {
+              heading: 'Qué significa esa diferencia',
+              content: 'Once dólares la hora trabajada y dólar y medio la hora disponible: el mismo mes, el mismo dinero, dos conclusiones opuestas. Y entenderlo es entender lo que es UserTesting de verdad: <strong>no es un trabajo, es una lotería que tienes abierta en una pestaña</strong>. Cuando sale, paga muy bien. Pero la mayor parte del tiempo no sale.',
+            },
+          ],
+        },
+        {
+          id: 'merece-la-pena-usertesting',
+          heading: '¿Merece la pena UserTesting? Mi conclusión',
+          content: 'La respuesta no es la misma para todo el mundo, así que la doy partida en dos.',
+          subsections: [
+            {
+              heading: 'Si buscas un ingreso con el que contar cada mes: no',
+              content: 'No puedes saber cuántos tests te van a salir, ni cuándo, ni si el mes que viene habrá el doble o la mitad. Eso no se planifica ni se presupuesta.',
+            },
+            {
+              heading: 'Si buscas algo que de vez en cuando te suelte un trabajo bien pagado: sí',
+              content: 'El coste para ti es cero: no te pide nada y no hay que mantener nada. Simplemente está, y cuando salta, cobras muy bien por veinte minutos de decir en voz alta lo que piensas de una página web. Y mis 80 dólares parecen un mal resultado y no lo son: las estimaciones sobre esta plataforma sitúan a la mayoría de usuarios <strong>entre 50 y 200 dólares al mes</strong>, así que estaba dentro de la media con la plataforma abierta solo un par de horas al día.',
+            },
+            {
+              heading: 'Qué hacer ahora',
+              content: 'Si quieres probarla, puedes registrarte directamente en <a href="https://www.usertesting.com/get-paid-to-test" target="_blank" rel="noopener noreferrer sponsored" class="text-emerald-600 dark:text-emerald-400 font-semibold hover:underline">UserTesting</a>. Y si quieres comparar con otras plataformas de pago por tiempo, en el <a href="/es" class="text-emerald-600 dark:text-emerald-400 font-semibold hover:underline">directorio completo</a> tienes lo que paga cada una de verdad, cómo se cobra, el mínimo de retirada y sus pegas.\n\nSi la has usado, cuéntame en los comentarios del vídeo cuánto sacaste, pero dime también cuánto tiempo la tenías abierta al día: es el dato que da sentido a todos los demás.',
+            },
+          ],
+        },
+      ],
+    },
+    en: {
+      title: 'UserTesting for a Full Month: What I Really Earned (14 Tests, $80)',
+      metaTitle: 'UserTesting: How Much You Earn in a Month (14 Tests, $80)',
+      metaDescription: 'I tried UserTesting for a full month with just 2 hours a day: 14 tests, $80 and the 3 mistakes I made. What you really earn per hour worked and per hour available.',
+      keywords: 'how much does usertesting pay, usertesting review, usertesting one month, make money with usertesting, is usertesting worth it, usertesting real experience, usertesting mistakes, usertesting notifications, paid usability testing, usertesting 2026',
+      excerpt: 'A full month with UserTesting open: 14 tests, $80, the 3 mistakes I made and the two ways to work out what you really earn ($11/h worked or $1.50/h available).',
+      relatedArticleSlugs: ['usertesting-como-aprobar-el-examen', 'prolific-opiniones-y-trucos', 'mejor-hora-para-hacer-encuestas-pagadas', 'top-5-plataformas-de-encuestas'],
+      relatedAppSlugs: ['usertesting'],
+      sections: [
+        {
+          id: 'usertesting-one-month-result',
+          heading: 'What I earned with UserTesting in a full month: quick summary',
+          content: 'I kept UserTesting open for <strong>a full calendar month</strong> to see how much you really make, and here is the result: <strong>14 completed tests and 80 dollars</strong> in my account.\n\nWhat matters is how you read that number. Divide it by the time I actually worked and you get <strong>about 11 dollars an hour</strong>. Divide it by the hours I had the platform open waiting and you get <strong>a dollar fifty an hour</strong>. Same month, same money, two opposite conclusions, and understanding that difference is understanding what <a href="https://www.usertesting.com/get-paid-to-test" target="_blank" rel="noopener noreferrer sponsored" class="text-emerald-600 dark:text-emerald-400 font-semibold hover:underline">UserTesting</a> really is.\n\nOne clarification before going on: I do not do this eight hours a day. I work, I have my own things going on, and at most I had it open a couple of hours a day. What I am sharing is not the ceiling of the platform, it is <strong>what someone with a busy day can earn</strong>, which is probably your case too.',
+        },
+        {
+          id: 'experiment-rules',
+          heading: 'The experiment: the rules I followed all month',
+          content: 'For the result to be useful, I set clear rules and stuck to them the whole month:',
+          subsections: [
+            {
+              heading: 'The rules, one by one',
+              content: '<strong>One full calendar month.</strong> No skipped weeks.\n\n<strong>The platform open for two hours a day at most</strong> and not every day.\n\n<strong>Notifications on.</strong> If the alert sounded and I was free, I took the test. If I was busy, it was lost, and I will tell you now that quite a few were lost.',
+            },
+            {
+              heading: 'An honest warning',
+              content: 'If you can keep it open eight hours a day, your result will be better than mine, that much is clear. What follows in this article is what a person with a full schedule earns, not the maximum possible.',
+            },
+          ],
+        },
+        {
+          id: 'first-week-usertesting',
+          heading: 'The first week: where almost everyone gives up',
+          content: 'The first week was by far the most frustrating, and I am convinced it is exactly where most people quit, without ever completing a single test.\n\nWhat I expected was to log in, see a list of tests, pick one and do it. It does not work like that at all. What you get is an <strong>opportunity queue</strong>, and each one starts with <strong>screener questions</strong> that decide whether you fit the profile that company is looking for.',
+          subsections: [
+            {
+              heading: 'First blow: screener questions are unpaid',
+              content: 'You go in, spend three or four minutes answering them and, most of the time, you get a message saying you do not fit what they were looking for. And on to the next one, <strong>with nothing paid</strong>.',
+            },
+            {
+              heading: 'Second blow: speed',
+              content: 'Good tests fly. If the notification arrives and you take ten minutes to open it, <strong>it is already taken</strong>. It is not that they did not want you: you were too late. And that is exactly the difference between my result and that of someone who lives in front of the computer.',
+            },
+            {
+              heading: 'What my first week was like',
+              content: 'Open, screen, get rejected, open another, find it already taken. I nearly quit, and I think many people give up here, in the first seven days. If that happens to you, it does not mean UserTesting is not for you: it is the normal entry phase.',
+            },
+          ],
+        },
+        {
+          id: 'fourteen-tests-inside',
+          heading: 'From week two onwards: 14 tests and what they are like inside',
+          content: 'From the second week things stabilised and I started to understand how it works. I finished the month with <strong>fourteen completed tests</strong>, a little over three a week on average.\n\nTo give you an idea of the funnel: to get those fourteen I was screened out of <strong>seventy or more</strong>. In other words, out of every five attempts, I got in once.',
+          subsections: [
+            {
+              heading: 'What a UserTesting test is like inside',
+              content: 'They run about <strong>twenty minutes on average</strong>: you go to a website or an app, try to do something specific, and <strong>say out loud what you are thinking</strong>: what you cannot find, what confuses you, what you expected to happen and did not. Your screen and your voice are recorded.\n\nThere is nothing to prepare and nothing you need to know. And the best part: <strong>you do not have to get it right</strong>. It is actually the opposite: the more you get stuck, the more useful you are to the company, because that is exactly what it paid to find out. If you want the full guide to passing the entry test, it is in <a href="/en/blog/usertesting-como-aprobar-el-examen" class="text-emerald-600 dark:text-emerald-400 font-semibold hover:underline">UserTesting: how to pass the exam</a>.',
+            },
+            {
+              heading: 'Getting paid: clean, no surprises',
+              content: 'You complete the test, they review it, they approve it and the money shows up in your balance. No strange fine print, no impossible minimums and no chasing anyone. On that front, the platform delivers.',
+            },
+          ],
+        },
+        {
+          id: 'three-usertesting-mistakes',
+          heading: 'The 3 mistakes I made with UserTesting (and you can avoid)',
+          content: 'Before giving you the number, the three mistakes I made. If you avoid them, your result will be better than mine from day one.',
+          subsections: [
+            {
+              heading: 'Mistake 1: not filling in the profile',
+              content: 'The profile is exactly what the system uses to decide who gets each test. The more complete it is, <strong>the more studies you fit from the start</strong> and the fewer screeners knock you out. Spend a well-used half hour on it on day one: it pays for itself.',
+            },
+            {
+              heading: 'Mistake 2: not turning on phone notifications',
+              content: 'I had them only on the computer and, if I was doing something else, I did not find out. And you have seen that here arriving ten minutes late means arriving too late. <strong>Turn them on in the phone app</strong>, since that is what you carry with you all the time.',
+            },
+            {
+              heading: 'Mistake 3: using it on its own',
+              content: 'This is the most important one. If you are going to keep the platform open waiting anyway, the logical thing is to <strong>keep two or three platforms of this kind open at once</strong>: the waiting time is the same, but the opportunities multiply. A combination that works very well is UserTesting alongside <a href="/en/blog/prolific-opiniones-y-trucos" class="text-emerald-600 dark:text-emerald-400 font-semibold hover:underline">Prolific</a>, and you have more options in the <a href="/en/usability-testing" class="text-emerald-600 dark:text-emerald-400 font-semibold hover:underline">usability testing</a> category.',
+            },
+          ],
+        },
+        {
+          id: 'the-number-80-dollars',
+          heading: 'The number: 80 dollars and the two ways to divide it',
+          content: 'A full month, fourteen completed tests, and this is what is in my account: <strong>80 dollars</strong>.\n\nI know what you are thinking: that you expected more. And it is true, it is not much. But here comes the part that really matters and that almost nobody explains: that number can be divided in two completely different ways, and both are true at once.',
+          subsections: [
+            {
+              heading: 'Per hour worked: about 11 dollars',
+              content: 'Fourteen tests of about twenty minutes each are roughly four and a half hours. Add the seventy screeners I did not pass, at three or four minutes each, which is about another three hours. In total, <strong>about seven and a half hours of real work</strong> in the whole month.\n\nEighty dollars over seven and a half hours is <strong>about eleven dollars an hour</strong>. And for a job that asks for no experience, no degree and no preparation of any kind, that is a very good rate.',
+            },
+            {
+              heading: 'Per hour available: a dollar fifty',
+              content: 'Now the other calculation: dividing it by the hours I had the platform open waiting, which were, at a conservative estimate, <strong>about fifty</strong> in the month. Eighty divided by fifty is <strong>a dollar fifty an hour</strong>. Peanuts.',
+            },
+            {
+              heading: 'What that difference means',
+              content: 'Eleven dollars an hour worked and a dollar fifty an hour available: same month, same money, two opposite conclusions. And understanding it is understanding what UserTesting really is: <strong>it is not a job, it is a lottery you keep open in a browser tab</strong>. When it comes up, it pays very well. But most of the time it does not.',
+            },
+          ],
+        },
+        {
+          id: 'is-usertesting-worth-it',
+          heading: 'Is UserTesting worth it? My conclusion',
+          content: 'The answer is not the same for everyone, so I split it in two.',
+          subsections: [
+            {
+              heading: 'If you want an income you can count on every month: no',
+              content: 'You cannot know how many tests will come up, or when, or whether next month will bring double or half. That cannot be planned or budgeted.',
+            },
+            {
+              heading: 'If you want something that now and then drops a well-paid job on you: yes',
+              content: 'The cost to you is zero: it asks nothing of you and there is nothing to maintain. It is simply there, and when it comes up, you get paid well for twenty minutes of saying out loud what you think about a website. And my 80 dollars look like a bad result but are not: estimates for this platform put most users <strong>between 50 and 200 dollars a month</strong>, so I was within the average with the platform open only a couple of hours a day.',
+            },
+            {
+              heading: 'What to do now',
+              content: 'If you want to try it, you can sign up directly at <a href="https://www.usertesting.com/get-paid-to-test" target="_blank" rel="noopener noreferrer sponsored" class="text-emerald-600 dark:text-emerald-400 font-semibold hover:underline">UserTesting</a>. And if you want to compare with other time-for-money platforms, the <a href="/en" class="text-emerald-600 dark:text-emerald-400 font-semibold hover:underline">complete directory</a> shows what each one really pays, how you get paid, the withdrawal minimum and the downsides.\n\nIf you have used it, tell me in the video comments how much you made, but also how long you kept it open each day: it is the figure that gives all the others meaning.',
+            },
+          ],
         },
       ],
     },

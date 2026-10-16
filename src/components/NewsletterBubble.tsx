@@ -3,11 +3,10 @@
 import Image from 'next/image';
 import { useEffect, useState } from 'react';
 import { useLocale } from 'next-intl';
-import { SubscribeForm } from './SubscribeForm';
+import { NEWSLETTER_FLAG_KEY, SubscribeForm } from './SubscribeForm';
 import { canarina } from '@/lib/fonts';
 import { HighlightedText } from './HighlightedText';
 
-const SUBSCRIBED_KEY = 'newsletter_requested';
 const SESSION_START_KEY = 'newsletter_session_start';
 const AUTO_SHOWN_KEY = 'newsletter_auto_shown';
 const AUTO_OPEN_MS = 30_000;
@@ -41,7 +40,7 @@ const copy = {
 
 function readFlag(): boolean {
   try {
-    return !!localStorage.getItem(SUBSCRIBED_KEY);
+    return !!localStorage.getItem(NEWSLETTER_FLAG_KEY);
   } catch {
     return false;
   }
@@ -72,6 +71,7 @@ export function NewsletterBubble() {
     const delay = autoOpenDelay();
     if (delay === null) return;
     const timer = setTimeout(() => {
+      if (readFlag()) return;
       try {
         sessionStorage.setItem(AUTO_SHOWN_KEY, '1');
       } catch {}
@@ -93,9 +93,6 @@ export function NewsletterBubble() {
   }, [open]);
 
   function onSuccess() {
-    try {
-      localStorage.setItem(SUBSCRIBED_KEY, '1');
-    } catch {}
     setDone(true);
   }
 
