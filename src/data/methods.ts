@@ -169,6 +169,18 @@ export const categories: Category[] = [
         bonusKey: 'apps.dataannotation.bonus',
         publicRating: { score: 4.4, count: '1.5K', source: 'Trustpilot' },
       },
+      {
+        name: 'Meridial',
+        slug: 'meridial',
+        domain: 'meridial.ai',
+        // TODO: sustituir por el enlace de referido propio.
+        url: 'https://www.meridial.ai/',
+        descriptionKey: 'apps.meridial.description',
+        tagKeys: [],
+        stars: 3,
+        bonusKey: 'apps.meridial.bonus',
+        publicRating: { score: 3.7, count: '49', source: 'Glassdoor' },
+      },
     ],
   },
   {

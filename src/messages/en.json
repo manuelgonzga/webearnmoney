@@ -329,6 +329,10 @@
         "dataannotation": {
             "description": "One of the longest-running data annotation platforms, with projects covering writing, code review, and evaluating AI responses. Sign-up is quick and requires no prior experience, though the volume of available work depends on the assessments you pass inside the platform.",
             "bonus": "direct access to sign-up and the initial assessment."
+        },
+        "meridial": {
+            "description": "A marketplace run by Invisible Technologies that connects experts from any field (medicine, law, programming, languages) with AI labs that need their judgment to train models. The application process is one of the longest in the sector, with a one-shot English assessment and strict identity verification, but every project lists its rate upfront and pays every two weeks.",
+            "bonus": "direct access to the application form."
         }
     },
     "tags": {

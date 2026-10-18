@@ -6652,6 +6652,178 @@ export const articles: Article[] = [
       ],
     },
   },
+  {
+    slug: 'meridial-ai-opiniones-cuanto-paga',
+    category: 'guias',
+    publishedAt: '2026-10-18',
+    updatedAt: '2026-10-18',
+    readingTimeMinutes: 11,
+    youtubeId: 'ZAiXNDq5zHY',
+    es: {
+      title: 'Meridial AI (Invisible Technologies): La VERDAD antes de aplicar',
+      metaTitle: 'Meridial: cómo entrar, qué paga y por qué tu especialidad importa',
+      metaDescription: 'Analizamos Meridial AI (Invisible Technologies): por qué paga más por tu especialidad que por saber de IA, cómo superar las 6 puertas de entrada, qué proyectos hay y la verdad detrás de sus malas reseñas.',
+      keywords: 'meridial opiniones, meridial ai cuánto paga, invisible technologies opiniones, meridial proceso de entrada, meridial evaluación de inglés, entrenar ia por especialidad, meridial es fiable, plataformas entrenar ia 2026',
+      excerpt: 'Lo que de verdad decide cuánto cobras en Meridial no es lo que sepas de IA, es tu especialidad. Cómo funciona, las 6 puertas de entrada, qué paga y la verdad detrás de sus malas reseñas.',
+      relatedArticleSlugs: ['mejores-plataformas-entrenar-ia', 'micro1-entrevista-con-zara-y-tarifas', 'dataannotation-como-aprobar-la-prueba', 'plataformas-ganar-dinero-sin-buscar-clientes'],
+      relatedAppSlugs: ['meridial'],
+      sections: [
+        {
+          id: 'lo-que-decide-cuanto-cobras',
+          heading: 'Lo que de verdad decide cuánto cobras entrenando IA',
+          content: 'Hay una cosa que no se cuenta sobre entrenar inteligencia artificial: lo que de verdad decide cuánto cobras no es lo que sepas de IA. Es lo que sepas de lo tuyo. De programación, de medicina, de derecho, de finanzas, de un oficio técnico, de un idioma concreto.\n\nEsto tiene un motivo muy lógico que explico en el siguiente apartado, pero quédate con la idea: si tienes una especialidad de cualquier tipo, aunque te parezca que no tiene nada que ver con esto, probablemente valgas bastante más de lo que crees.\n\nEn esta guía te cuento cómo funciona <strong>Meridial</strong>, algunos trucos y consejos, y cuánto paga de verdad.',
+        },
+        {
+          id: 'que-es-meridial-y-por-que-paga-lo-que-paga',
+          heading: 'Qué es Meridial y por qué paga lo que paga',
+          content: 'Meridial no es una empresa salida de la nada. Detrás está <strong>Invisible Technologies</strong>, una compañía que lleva años trabajando con laboratorios de inteligencia artificial, y Meridial es el mercado donde reparten a gente de fuera los proyectos que esos laboratorios les encargan.\n\nEl trabajo es el habitual en este sector: escribir preguntas y respuestas de ejemplo, evaluar y ordenar lo que responde el modelo, corregirle el razonamiento cuando se equivoca, y buscarle las cosquillas a propósito para ver por dónde falla.\n\nY aquí está la clave que hay que entender: un modelo de inteligencia artificial hoy escribe bien de casi todo. El problema es que también dice tonterías con la misma seguridad con la que dice verdades. Para arreglar eso necesitan a alguien que sepa de ese tema en concreto y lo pille: alguien que sepa de medicina y detecte que lo que acaba de decir sobre un medicamento está mal, alguien que sepa de derecho y vea que esa cláusula no se redacta así, o alguien que programe y se dé cuenta de que ese código parece correcto pero no compila.\n\nPor eso lo que te coloca en la parte alta de las tarifas es tu campo, sea el que sea. Y por eso el consejo más rentable de esta guía es que no te presentes como alguien a quien le interesa la inteligencia artificial, porque eso lo dice todo el mundo y te mete en el montón de los generalistas, que es donde están las tarifas bajas. Preséntate por lo que sabes hacer.',
+        },
+        {
+          id: 'como-se-entra-las-6-puertas',
+          heading: 'Cómo se entra: las 6 puertas (y la del intento único)',
+          content: 'El proceso de entrada es largo, y conviene saberlo antes de empezar. Son básicamente seis puertas: la solicitud con tu currículum, una prueba inicial de aptitudes, una evaluación de inglés, la prueba concreta del proyecto al que te presentes, la verificación de identidad y domicilio, y por último la firma del documento de trabajo. Algunas de esas pruebas son supervisadas, con la cámara y el micrófono encendidos y compartiendo pantalla. Que no te pille por sorpresa.',
+          subsections: [
+            {
+              heading: 'La evaluación de inglés: solo tienes un intento',
+              content: 'Esto no es un mero trámite: el nivel que saques ahí determina a qué proyectos te van a aceptar y a cuáles no. Hay gente que al sacar un nivel intermedio bajo se ha encontrado con que no le admitía ninguno, y lo peor de todo, no te deja repetirlo.\n\nAsí que escucha esto bien: ese examen no es algo que hagas un martes por la noche mientras cenas. Es la puerta que decide todo lo que viene después y solo tienes una oportunidad. Hazlo descansado, con tiempo y en un sitio tranquilo.\n\nY si tu inglés ahora mismo es regular, la recomendación sincera es que no lo hagas todavía. Mejóralo unos meses y entra después, porque entrar con un nivel bajo te deja marcado con ese nivel y sin poder cambiarlo.',
+            },
+            {
+              heading: 'Dónde se atasca todo el mundo: identidad y domicilio',
+              content: 'La otra puerta donde se cae muchísima gente es la quinta, la de verificar identidad y domicilio. Estos son los tres fallos que más se repiten.\n\n<strong>Primero, el más gordo:</strong> la dirección que pones en el formulario tiene que coincidir exactamente con la que aparece en tu extracto bancario. Exactamente, con las mismas abreviaturas y el mismo formato, y es importante porque después no se puede editar. Abre el extracto, cópiala tal cual, y revísala antes de enviar.\n\n<strong>Segundo:</strong> el justificante de domicilio tiene que ser un extracto del banco o una factura de un suministro a tu nombre. El documento de identidad no vale como justificante de domicilio, y hay gente que lo ha mandado y se lo han rechazado.\n\n<strong>Tercero:</strong> fotografía los documentos bien, en plano, con luz de día y que se vean las cuatro esquinas. Parece una tontería y es de los motivos de rechazo más comunes que hay.',
+            },
+          ],
+        },
+        {
+          id: 'los-proyectos-y-lo-que-pagan',
+          heading: 'Los proyectos que hay y lo que pagan',
+          content: 'Hay cientos de proyectos abiertos a la vez, repartidos en una docena de áreas: idiomas y lingüística, ciencias, negocios, ingeniería, programación, medicina, finanzas y matemáticas, y creatividad.\n\nFíjate en algo que conecta con lo que decíamos al principio: el área más grande de todas, con diferencia, es la de idiomas. De cada cinco proyectos, casi dos son de idiomas y lingüística. Eso significa que hablar bien un idioma que no sea inglés es una especialidad que aquí te va a valer mucho la pena.\n\nLo bueno de esta plataforma es que no hay que adivinar nada: cada proyecto lleva publicada su tarifa y el país o la región desde la que se puede trabajar.',
+          subsections: [
+            {
+              heading: 'Dos consejos con las tarifas publicadas',
+              content: '<strong>Primero:</strong> la tarifa es un rango, no una promesa. Que ponga una cifra alta significa que alguien en ese proyecto cobra eso, no que te lo vayan a pagar a ti. La tuya concreta te la dirán en la invitación cuando ya te hayas clasificado, antes de firmar nada, y la puedes rechazar si quieres.\n\n<strong>Segundo:</strong> mira siempre qué requisitos piden antes de meterte en el proceso. Puedes pasarte una tarde preparando una solicitud para un proyecto que no admite gente de donde estás, y eso no lo arregla ni el mejor currículum del mundo.',
+            },
+          ],
+        },
+        {
+          id: 'las-3-cosas-que-deciden-tu-tarifa',
+          heading: 'Las 3 cosas que deciden tu tarifa',
+          content: 'Qué decide que a uno le paguen la punta de abajo del rango y a otro la de arriba. Son tres cosas, de menos a más incómoda.',
+          subsections: [
+            {
+              heading: '1. Tu experiencia',
+              content: 'Normal, es lo que esperarías. Más años y más demostrables, tarifa más alta.',
+            },
+            {
+              heading: '2. Tu especialidad',
+              content: 'Esta es la que de verdad mueve la aguja. Por raro que te parezca tu campo, aquí vale, porque cuanto más específico sea, menos gente hay que sepa de eso. Y la escasez es lo que sube el precio.',
+            },
+            {
+              heading: '3. Tu ubicación',
+              content: 'Esta es la incómoda, y por eso se dice clara. La propia plataforma dice que la tarifa depende de la localización, y hay testimonios de gente a la que le han ofrecido cantidades muy distintas por el mismo proyecto según desde dónde trabajaba. Eso es así, no se maquilla.\n\nAsí que que no te pille por sorpresa cuando llegue tu oferta. Y especialízate aún más en tu campo, porque de las tres palancas, la especialidad es la única que puedes mover tú.',
+            },
+          ],
+        },
+        {
+          id: 'la-parte-honesta',
+          heading: 'La parte honesta: por qué tiene tan mala nota',
+          content: 'Si buscas opiniones de Meridial por internet vas a encontrar una nota malísima, de las peores que existen entre plataformas de este tipo. Y antes de pensar que es una estafa y cerrar la pestaña, hay que leer esas reseñas con atención.\n\nLa inmensa mayoría de esas quejas son de gente que nunca llegó a trabajar. Son quejas del proceso de entrada: que si es larguísimo, que si se quedaron atascados en la verificación, que si llevan semanas esperando y nadie les dice nada, que si abrieron un ticket y se cerró solo sin que les contestara una persona.\n\nTodas esas quejas son reales y legítimas, que quede claro. El proceso de entrada de esta plataforma es un infierno, por eso le hemos dedicado un bloque entero. Pero son quejas de alguien intentando entrar, no de alguien al que no le han pagado. Y esas dos cosas son muy distintas; la gente las mezcla constantemente.\n\nLa lectura honesta es esta: el riesgo aquí no es que trabajes y no cobres. El riesgo es que inviertas un montón de tiempo en el proceso de entrada y no llegues a entrar nunca. Y eso hay que saberlo antes de empezar, porque ese tiempo no te lo paga nadie.',
+          subsections: [
+            {
+              heading: 'Tres cosas más que casi nadie dice',
+              content: '<strong>Entrar en la red no garantiza que te den trabajo.</strong> Lo dice la propia plataforma. Tu perfil se queda ahí y te avisan si encajas en algo, y ese algo puede tardar semanas o incluso no llegar.\n\n<strong>Los proyectos se acaban.</strong> Esto no es un empleo, es un encargo con fecha, y cuando termina vuelves a buscar otro.\n\n<strong>Y la buena, que casi nadie menciona:</strong> una vez estás dentro de un proyecto, el tiempo que pasas leyendo las instrucciones, viendo las formaciones grabadas y en las reuniones de incorporación cuenta como tiempo pagado. Y eso en este mundillo no es nada habitual; normalmente toda esa parte te la comes gratis.',
+            },
+          ],
+        },
+        {
+          id: 'para-quien-si-y-para-quien-no',
+          heading: 'Para quién sí y para quién no',
+          content: 'Entonces, ¿para quién es esto? Te lo digo separado, que es lo justo.\n\nSi estás empezando de cero, sin ninguna especialidad y con un inglés regular, esta no es tu plataforma. No te lo digo para desanimarte, te lo digo para que no pierdas tres semanas en un proceso de entrada que probablemente no vas a pasar. Para ese punto de partida hay plataformas mucho más accesibles, con sus análisis en la <a href="/es/blog/mejores-plataformas-entrenar-ia" class="text-emerald-600 dark:text-emerald-400 font-semibold hover:underline">comparativa de mejores plataformas para entrenar IA</a>.\n\nPero si tienes una especialidad de verdad, da igual cuál, y además te defiendes bien en inglés, entonces esto es de lo mejor que hay ahora mismo. Estás cobrando por saber lo que ya sabes, con un documento firmado delante que dice la tarifa, y con pagos cada dos semanas.\n\nEl consejo final, el que de verdad cambia el resultado: que tu especialidad sea lo primero que se lee en tu perfil, y no tu interés por la inteligencia artificial, que ya te digo que da un poco igual.\n\nSi quieres comparar con otras plataformas del mismo sector, tienes <a href="/es/blog/micro1-entrevista-con-zara-y-tarifas" class="text-emerald-600 dark:text-emerald-400 font-semibold hover:underline">micro1</a> y <a href="/es/blog/dataannotation-como-aprobar-la-prueba" class="text-emerald-600 dark:text-emerald-400 font-semibold hover:underline">DataAnnotation</a> analizadas a fondo, y el resto de plataformas sin tener que buscar clientes en <a href="/es/blog/plataformas-ganar-dinero-sin-buscar-clientes" class="text-emerald-600 dark:text-emerald-400 font-semibold hover:underline">10 plataformas para ganar dinero sin buscar clientes</a>.',
+        },
+      ],
+    },
+    en: {
+      title: 'Meridial AI (Invisible Technologies): The TRUTH Before You Apply',
+      metaTitle: 'Meridial Review: How to Get In, What It Pays, and Why Your Specialty Matters',
+      metaDescription: 'A review of Meridial AI (Invisible Technologies): why your specialty pays more than knowing AI, how to clear the 6 entry gates, what projects are available, and the truth behind its bad reviews.',
+      keywords: 'meridial review, meridial ai how much it pays, invisible technologies review, meridial application process, meridial english test, get paid for your specialty ai training, is meridial legit, ai training platforms 2026',
+      excerpt: 'What really decides your rate on Meridial is not what you know about AI, it is your specialty. How it works, the 6 entry gates, what it pays, and the truth behind its bad reviews.',
+      relatedArticleSlugs: ['mejores-plataformas-entrenar-ia', 'micro1-entrevista-con-zara-y-tarifas', 'dataannotation-como-aprobar-la-prueba', 'plataformas-ganar-dinero-sin-buscar-clientes'],
+      relatedAppSlugs: ['meridial'],
+      sections: [
+        {
+          id: 'what-really-decides-your-rate',
+          heading: 'What really decides how much you get paid to train AI',
+          content: "There is something nobody tells you about AI training work: what really decides how much you get paid is not what you know about AI. It is what you know about your own field. Programming, medicine, law, finance, a technical trade, a specific language.\n\nThere is a very logical reason for this, which I explain in the next section, but hold onto the idea: if you have a specialty of any kind, even if it seems to have nothing to do with this, you are probably worth a lot more than you think.\n\nIn this guide I cover how <strong>Meridial</strong> works, some tips and tricks, and what it really pays.",
+        },
+        {
+          id: 'what-is-meridial-and-why-it-pays-what-it-pays',
+          heading: 'What Meridial is and why it pays what it pays',
+          content: "Meridial did not come out of nowhere. Behind it is <strong>Invisible Technologies</strong>, a company that has spent years working with AI labs, and Meridial is the marketplace where they distribute the projects those labs commission out to outside people.\n\nThe work is the usual kind in this sector: writing example questions and answers, evaluating and ranking what the model responds, correcting its reasoning when it gets things wrong, and deliberately poking at it to find where it fails.\n\nAnd here is the key thing to understand: an AI model today writes well about almost everything. The problem is it also says nonsense with the exact same confidence it says the truth. To fix that, they need someone who actually knows that specific subject and can catch it: someone who knows medicine and spots that what it just said about a drug is wrong, someone who knows law and sees that a clause is not drafted that way, or someone who codes and notices that piece of code looks right but does not compile.\n\nThat is why what puts you at the top of the pay range is your field, whatever it is. And that is why the single most profitable piece of advice in this guide is: do not present yourself as someone interested in AI, because everyone says that and it lumps you in with the generalists, which is exactly where the low rates live. Present yourself by what you actually know how to do.",
+        },
+        {
+          id: 'how-to-get-in-the-6-gates',
+          heading: 'How to get in: the 6 gates (and the one-shot one)',
+          content: 'The application process is long, and it is worth knowing that before you start. There are basically six gates: the application with your résumé, an initial aptitude test, an English assessment, the specific test for the project you apply to, identity and address verification, and finally signing the work agreement. Some of these tests are proctored, with your camera and microphone on and your screen shared. Do not let it catch you off guard.',
+          subsections: [
+            {
+              heading: 'The English assessment: you only get one shot',
+              content: "This is not just a formality: the level you score there determines which projects you get accepted into and which ones you do not. Some people who scored a lower-intermediate level ended up not qualifying for a single one, and worse still, you cannot retake it.\n\nSo listen carefully to this: that test is not something you do on a Tuesday night while eating dinner. It is the gate that decides everything that comes after, and you only get one shot. Do it rested, with time to spare, somewhere quiet.\n\nAnd if your English is just so-so right now, the honest recommendation is: do not take it yet. Spend a few months improving it and apply afterward, because going in at a low level locks you in at that level with no way to change it.",
+            },
+            {
+              heading: 'Where everyone gets stuck: identity and address',
+              content: "The other gate where a huge number of people fall is the fifth one, verifying identity and address. These are the three most common mistakes.\n\n<strong>First, the biggest one:</strong> the address you enter on the form has to match exactly what appears on your bank statement. Exactly, with the same abbreviations and the same format, and it matters because it cannot be edited afterward. Open your statement, copy it as-is, and double-check it before submitting.\n\n<strong>Second:</strong> your proof of address has to be a bank statement or a utility bill in your name. An ID document does not count as proof of address, and plenty of people have sent one and gotten rejected.\n\n<strong>Third:</strong> photograph your documents properly: flat, in daylight, with all four corners visible. It sounds trivial and it is one of the most common rejection reasons there is.",
+            },
+          ],
+        },
+        {
+          id: 'projects-available-and-what-they-pay',
+          heading: 'The projects available and what they pay',
+          content: "There are hundreds of projects open at once, spread across about a dozen areas: languages and linguistics, sciences, business, engineering, programming, medicine, finance and math, and creative work.\n\nNotice something that ties back to what we said at the start: the biggest area by far is languages. Out of every five projects, almost two are languages and linguistics. That means speaking a language other than English well is a specialty that pays off handsomely here.\n\nThe good thing about this platform is that you do not have to guess anything: every project lists its rate and the country or region you can work from.",
+          subsections: [
+            {
+              heading: 'Two tips about the published rates',
+              content: "<strong>First:</strong> the rate is a range, not a promise. A high figure listed means someone on that project earns that much, not that you will be paid that. Your specific rate gets confirmed in the invitation once you have been matched, before you sign anything, and you can turn it down if you want.\n\n<strong>Second:</strong> always check what requirements a project asks for before getting into the process. You can spend an entire afternoon preparing an application for a project that does not accept people from where you live, and not even the best résumé in the world fixes that.",
+            },
+          ],
+        },
+        {
+          id: 'the-3-things-that-decide-your-rate',
+          heading: 'The 3 things that decide your rate',
+          content: 'What decides whether someone gets paid the bottom of the range or the top. Three things, from least to most uncomfortable.',
+          subsections: [
+            {
+              heading: '1. Your experience',
+              content: 'The expected one. More years, more demonstrable experience, higher rate.',
+            },
+            {
+              heading: '2. Your specialty',
+              content: 'This is the one that really moves the needle. However unusual your field seems, it counts here, because the more specific it is, the fewer people know it. And scarcity is what drives the price up.',
+            },
+            {
+              heading: '3. Your location',
+              content: "This is the uncomfortable one, which is exactly why it is stated plainly. The platform itself says the rate depends on location, and there are accounts of people being offered very different amounts for the same project depending on where they worked from. That is just how it is, no sugarcoating it.\n\nSo do not let it catch you off guard when your offer arrives. And specialize even further in your field, because of the three levers, specialty is the only one you can actually move yourself.",
+            },
+          ],
+        },
+        {
+          id: 'the-honest-part',
+          heading: 'The honest part: why it has such a bad rating',
+          content: "If you search for Meridial reviews online, you will find a terrible rating, one of the worst among platforms of this kind. And before you decide it is a scam and close the tab, those reviews need a careful read.\n\nThe vast majority of those complaints come from people who never actually got to work. They are complaints about the application process: that it takes forever, that they got stuck in verification, that they have been waiting weeks with no word, that they opened a ticket and it got closed automatically with no human ever responding.\n\nAll of those complaints are real and legitimate, to be clear. The application process on this platform is brutal, which is why we gave it an entire section. But those are complaints from someone trying to get in, not from someone who did not get paid. And those are two very different things that people constantly mix up.\n\nThe honest read is this: the risk here is not that you work and do not get paid. The risk is that you sink a lot of time into the application process and never actually get in. And you need to know that before you start, because nobody pays you for that time.",
+          subsections: [
+            {
+              heading: 'Three more things almost nobody mentions',
+              content: "<strong>Getting into the network does not guarantee you work.</strong> The platform says this itself. Your profile just sits there and you get notified if you match something, and that match can take weeks or never arrive.\n\n<strong>Projects run out.</strong> This is not a job, it is a dated assignment, and once it ends you go back to looking for another one.\n\n<strong>And the good one, which almost nobody mentions:</strong> once you are inside a project, the time you spend reading instructions, watching recorded training, and in onboarding meetings counts as paid time. That is not at all common in this space; normally all of that part comes out of your own unpaid time.",
+            },
+          ],
+        },
+        {
+          id: 'who-its-for-and-who-its-not',
+          heading: "Who it is for, and who it is not",
+          content: 'So who is this for? I will split it fairly, because that is the honest way to do it.\n\nIf you are starting completely from scratch, with no specialty and so-so English, this is not your platform. I am not saying that to discourage you, I am saying it so you do not waste three weeks on an application process you will probably not pass. For that starting point there are much more accessible platforms, covered in the <a href="/en/blog/mejores-plataformas-entrenar-ia" class="text-emerald-600 dark:text-emerald-400 font-semibold hover:underline">best platforms to train AI comparison</a>.\n\nBut if you have a genuine specialty, whatever it is, and you can hold your own in English, then this is one of the best options out there right now. You get paid for knowing what you already know, with a signed document in front of you stating the rate, and payments every two weeks.\n\nThe final piece of advice, the one that actually changes the outcome: make your specialty the first thing anyone reads on your profile, not your interest in artificial intelligence, which honestly matters very little here.\n\nIf you want to compare with other platforms in the same space, you have <a href="/en/blog/micro1-entrevista-con-zara-y-tarifas" class="text-emerald-600 dark:text-emerald-400 font-semibold hover:underline">micro1</a> and <a href="/en/blog/dataannotation-como-aprobar-la-prueba" class="text-emerald-600 dark:text-emerald-400 font-semibold hover:underline">DataAnnotation</a> covered in depth, and the rest of the no-client-hunting platforms in <a href="/en/blog/plataformas-ganar-dinero-sin-buscar-clientes" class="text-emerald-600 dark:text-emerald-400 font-semibold hover:underline">10 platforms to make money without finding clients</a>.',
+        },
+      ],
+    },
+  },
 ];
 
 export function getArticleBySlug(slug: string): Article | undefined {

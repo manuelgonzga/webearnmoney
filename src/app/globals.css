@@ -36,11 +36,11 @@ html {
 .cky-consent-container,
 .cky-consent-bar {
   z-index: 9990 !important;
-  animation: cky-delayed-in 0.4s ease-out 6s both;
+  animation: cky-delayed-in 0.4s ease-out 2s both;
 }
 .cky-overlay {
   z-index: 9989 !important;
-  animation: cky-delayed-in 0.4s ease-out 6s both;
+  animation: cky-delayed-in 0.4s ease-out 2s both;
 }
 
 @keyframes star-burst {

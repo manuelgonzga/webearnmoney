@@ -329,6 +329,10 @@
         "dataannotation": {
             "description": "Una de las plataformas de anotación de datos más veteranas del sector, con proyectos de redacción, revisión de código y evaluación de respuestas de IA. El registro es rápido y no exige experiencia previa, aunque el volumen de trabajo disponible depende de las evaluaciones que vas superando dentro de la plataforma.",
             "bonus": "acceso directo al registro y a la evaluación inicial."
+        },
+        "meridial": {
+            "description": "Mercado de Invisible Technologies que conecta a expertos de cualquier campo (medicina, derecho, programación, idiomas) con laboratorios de IA que necesitan su criterio para entrenar modelos. El proceso de entrada es de los más largos del sector, con evaluación de inglés de un solo intento y verificación de identidad estricta, pero cada proyecto publica su tarifa por adelantado y paga cada dos semanas.",
+            "bonus": "acceso directo al formulario de solicitud."
         }
     },
     "tags": {
