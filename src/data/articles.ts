@@ -6824,6 +6824,196 @@ export const articles: Article[] = [
       ],
     },
   },
+  {
+    slug: 'portales-trabajo-remoto-atencion-al-cliente',
+    category: 'guias',
+    publishedAt: '2026-10-21',
+    updatedAt: '2026-10-21',
+    readingTimeMinutes: 11,
+    youtubeId: '2ZmW3oZRUXg',
+    es: {
+      title: 'Trabajo Remoto de Atención al Cliente (Sin Experiencia): 6 Portales Ocultos',
+      metaTitle: 'Dónde buscar trabajo remoto de atención al cliente en 2026',
+      metaDescription: 'Los 6 portales donde de verdad se publican ofertas de atención al cliente 100% remoto, sin experiencia: We Work Remotely, Himalayas, Remote OK, Get on Board, WeRemoto y cómo usar bien LinkedIn.',
+      keywords: 'trabajo remoto atención al cliente, atención al cliente sin experiencia, portales de empleo remoto, we work remotely español, himalayas trabajo remoto, remote ok atención al cliente, spanish support remoto, customer support remoto',
+      excerpt: 'La atención al cliente remota es la puerta de entrada más realista al trabajo en remoto, pero las ofertas no están donde la mayoría busca. Los 6 portales donde sí están, uno por uno.',
+      relatedArticleSlugs: ['mejores-webs-trabajo-remoto', 'empresas-para-trabajar-desde-casa-sin-experiencia', 'universia-buscar-empleo-sin-experiencia', 'studentjob-trabajo-para-estudiantes'],
+      relatedAppSlugs: [],
+      sections: [
+        {
+          id: 'la-puerta-de-entrada-mas-realista',
+          heading: 'La puerta de entrada más realista al trabajo remoto',
+          content: 'La atención al cliente remota es la puerta de entrada más realista que hay al trabajo en remoto. No piden carrera, muchas ofertas no piden ni experiencia, y hay empresas contratando todas las semanas del año.\n\nEl problema no es que no haya ofertas. El problema es que no están donde la gente las busca. Por eso hay tanta gente convencida de que esto no existe, cuando lo que pasa es que está mirando en el escaparate equivocado.\n\nEn esta guía tienes los seis sitios donde están publicadas, uno por uno, con lo que hay que hacer dentro de cada uno. Y antes, dos minutos para que decidas si este trabajo te interesa o no.',
+        },
+        {
+          id: 'lo-bueno-y-lo-malo-en-dos-minutos',
+          heading: 'Lo bueno y lo malo de este trabajo, en dos minutos',
+          content: 'Esto es lo que te vas a encontrar en este trabajo. Tu día va a ser una bandeja de mensajes de gente con un problema. Entra uno, lo lees, averiguas qué le pasa, se lo resuelves y al siguiente.',
+          subsections: [
+            {
+              heading: 'Lo bueno',
+              content: 'Entrar es más fácil que en cualquier otro trabajo remoto, porque lo que piden es que respondas bien y que no pierdas los nervios. Si además el puesto es solo escrito, no te juzgan por el acento ni por cómo suene tu voz, y tienes tiempo de pensar la respuesta antes de darla. Muchas de estas empresas contratan sin importar dónde vivas, así que puedes estar cobrando un salario de otro país viviendo donde sea. Y lo mejor de todo: este puesto lleva a otros con más responsabilidad y más salario, porque de soporte se pasa a escribir la documentación del producto o a llevar cuentas más grandes, ya que quien lee mil quejas al mes es quien mejor sabe qué está roto.',
+            },
+            {
+              heading: 'Lo malo',
+              content: 'Los turnos son rotativos y llevan noches y fines de semana, porque los clientes no duermen. A soporte no le escribe la gente contenta, así que vas a atender a gente enfadada todo el día, y eso cansa mucho. Además te van a medir todo, incluida la nota que te pone el cliente al acabar la conversación, que a veces es mala porque no le gustaba la respuesta y no porque la hayas dado mal. Y el primer nivel de soporte tiene un techo de sueldo más bien bajo, así que hay que entrar con un plan para moverse.',
+            },
+          ],
+        },
+        {
+          id: 'los-2-errores-que-hacen-que-no-encuentres-ofertas',
+          heading: 'Los 2 errores que hacen que no encuentres ofertas',
+          content: 'Dos errores que hacen que mucha gente no encuentre nada, para que no los cometas tú.',
+          subsections: [
+            {
+              heading: 'Error 1: buscar en el portal equivocado',
+              content: 'Si buscas esto en los portales de empleo de toda la vida, lo que sale son ofertas de empresas que necesitan a alguien al teléfono, porque son esas las que publican ahí. Si quieres puestos escritos y remotos, los publican empresas de producto y de software, y esas publican en portales de trabajo remoto, que son otros.',
+            },
+            {
+              heading: 'Error 2: buscar en tu idioma',
+              content: 'Busca en inglés aunque el puesto sea para atender en español, porque la oferta la escribe la empresa y la empresa la escribe en inglés. Esto es lo que más resultados te va a cambiar de toda esta guía.',
+            },
+            {
+              heading: 'Las palabras que tienes que buscar',
+              content: '<strong>Customer support</strong> para los puestos generales, <strong>chat support</strong> y <strong>email support</strong> para los puestos escritos, y <strong>technical support</strong> si quieres el nivel de arriba, que es el que paga más.\n\nPero la que pondría primera de todas es <strong>spanish support</strong>. Esa búsqueda saca las ofertas donde hablar español no es algo que tengas que compensar con un inglés perfecto: es literalmente el requisito del puesto. Ahí dejas de competir con medio mundo y compites solo con gente que habla lo mismo que tú. Prueba también <strong>bilingual support</strong>, que saca otras distintas.',
+            },
+          ],
+        },
+        {
+          id: 'sitio-1-we-work-remotely',
+          heading: 'Sitio 1 — We Work Remotely',
+          content: 'Es el que abriría antes que ninguno. Es un portal solo de trabajo remoto, o sea que todo lo que ves ahí ya es remoto y no hay que filtrar nada para quitar lo presencial.\n\nLo que haces al entrar son dos clics: la categoría de atención al cliente, que la tiene aparte en el menú de la izquierda, y ya está, ahí tienes solo este tipo de puesto.\n\nLo que hace muy bueno a este portal es que cada oferta lleva la ubicación escrita en la propia tarjeta, sin tener que abrirla. De las sesenta ofertas que había en esa categoría al revisarlo, cuarenta y seis decían "anywhere in the world" (desde cualquier parte del mundo). O sea que siete u ocho de cada diez te pueden contratar vivas donde vivas.\n\nEso es buenísimo, porque el peor momento de buscar trabajo remoto es abrir veinte ofertas y descubrir que diecinueve solo contratan en una zona concreta. Aquí lo ves antes de abrir nada.\n\nLo recomendable es repasar esa categoría entera una vez por semana: son unas sesenta ofertas, se ven en diez minutos, y van rotando. Puedes entrar directamente en <a href="https://weworkremotely.com/" target="_blank" rel="noopener noreferrer" class="text-emerald-600 dark:text-emerald-400 font-semibold hover:underline">We Work Remotely</a>.',
+        },
+        {
+          id: 'sitio-2-himalayas',
+          heading: 'Sitio 2 — Himalayas',
+          content: 'Aquí cada oferta lleva escrito en la tarjeta exactamente a qué sitios está limitada: pone cosas como un país concreto, o directamente una lista de países. Vas bajando y en un segundo por oferta sabes si va contigo.\n\nY esto que parece una pega enorme, porque la mayoría están limitadas, es en realidad la mejor función del portal: tienes la información que necesitas sin abrir ni una pestaña. En un rato repasas cien ofertas y te quedas solo con las tuyas.\n\nTiene un volumen bestial, con cientos de páginas de resultados. Así que aquí la clave no es mirarlo todo, es bajar rápido buscando con el ojo las etiquetas que te incluyan.\n\nUn detalle útil: aquí aparecen bastantes ofertas pidiendo idiomas concretos, y entre ellas varias pidiendo español. Es el mejor sitio para usar la búsqueda de <strong>spanish support</strong> que comentábamos antes. Puedes verlo en <a href="https://himalayas.app/" target="_blank" rel="noopener noreferrer" class="text-emerald-600 dark:text-emerald-400 font-semibold hover:underline">Himalayas</a>.',
+        },
+        {
+          id: 'sitio-3-remote-ok',
+          heading: 'Sitio 3 — Remote OK',
+          content: 'Es el del volumen bruto: con la etiqueta de atención al cliente puesta, llegan a aparecer más de mil resultados, muchísimos más que en los otros.\n\nPero miles de ofertas sin filtrar no sirven de nada, así que aquí lo importante son dos filtros.\n\nEl primero es el filtro por países: marcas el tuyo y de golpe esas miles de ofertas se convierten en una cantidad que se puede mirar de verdad.\n\nY el segundo es el de sueldo mínimo, que no tienen los demás portales y es la mejor función de este. Pones tu mínimo y las ofertas de tarifa baja desaparecen solas, sin que tengas que abrirlas una por una para descubrir lo que pagan.\n\nEste portal se usa distinto a los dos anteriores: los otros son para repasar tranquilamente, este es para buscar algo concreto. Entras, filtras, miras y sales. Está en <a href="https://remoteok.com/" target="_blank" rel="noopener noreferrer" class="text-emerald-600 dark:text-emerald-400 font-semibold hover:underline">Remote OK</a>.',
+        },
+        {
+          id: 'sitio-4-get-on-board',
+          heading: 'Sitio 4 — Get on Board',
+          content: 'Es el único que está en español.\n\nTiene mucho menos volumen que los otros (unas 35 ofertas en atención al cliente), pero tiene dos cosas que no tiene ninguno de los anteriores.\n\nLa primera, y esto es oro puro, es que muchísimas ofertas llevan el sueldo publicado en dólares al mes, ahí mismo en la tarjeta. Sabes lo que paga antes de postularte, sin entrevistas y sin tener que preguntarlo. Y eso, en los portales en inglés, casi nunca pasa.\n\nLa segunda es el tipo de empresa que publica aquí: empresas de producto y de software que normalmente necesitan atender a sus clientes en español. Así que aquí tu idioma es el motivo por el que te quieren, no algo que tengas que compensar. Está en <a href="https://www.getonbrd.com/" target="_blank" rel="noopener noreferrer" class="text-emerald-600 dark:text-emerald-400 font-semibold hover:underline">Get on Board</a>.',
+        },
+        {
+          id: 'sitio-5-weremoto',
+          heading: 'Sitio 5 — WeRemoto',
+          content: 'También está en español, y te lo doy con la pega por delante porque prefiero decirte la verdad.\n\nEn su categoría de atención al cliente, la mayoría de lo que hay son puestos con llamadas, que normalmente son más estresantes: concertación de citas, asesores telefónicos y puestos comerciales. Hay ofertas que piden entre 80 y 100 llamadas al día.\n\nAun así merece la pena mirarlo, porque aquí publican empresas pequeñas que no están en ninguno de los portales en inglés. Es el sitio de rebuscar: hay menos oro, pero el que hay no lo tiene nadie más. Está en <a href="https://www.weremoto.com/" target="_blank" rel="noopener noreferrer" class="text-emerald-600 dark:text-emerald-400 font-semibold hover:underline">WeRemoto</a>.',
+        },
+        {
+          id: 'sitio-6-linkedin-bien-usado',
+          heading: 'Sitio 6 — LinkedIn, usado bien',
+          content: 'Lo tienes ya instalado y seguramente lo estás usando mal.\n\nLa mayoría de la gente entra, escribe "atención al cliente", le salen cuarenta ofertas presenciales de su ciudad, y concluye que no hay nada. Y claro que no sale nada, porque le ha preguntado al buscador otra cosa.\n\nAsí que haz dos cosas. La primera, pon el filtro de modalidad en remoto, que está ahí y casi nadie lo toca. La segunda, escribe la búsqueda en inglés, igual que en todos los demás portales. Prueba y compara con lo que te salía antes, porque es otro mundo.',
+          subsections: [
+            {
+              heading: 'El paso que no hay que olvidar: guardar la búsqueda',
+              content: 'Lo que de verdad hace que LinkedIn valga la pena para esto es este paso. Cuando tengas la búsqueda montada con sus filtros, dale a guardar y activa la alerta. A partir de ahí te avisa de las ofertas nuevas que encajan sin que tengas que entrar a buscar.\n\nEse es el cambio importante: buscar trabajo a mano todos los días no se sostiene, te quemas en dos semanas y lo dejas. Lo que se sostiene es montar las búsquedas una vez y que las ofertas vengan solas.',
+            },
+          ],
+        },
+        {
+          id: 'que-piden-y-como-escribir-la-solicitud',
+          heading: 'Qué piden y cómo escribir la solicitud',
+          content: 'Para terminar, qué te vas a encontrar que piden y qué es lo que de verdad decide que te cojan.\n\nLo que más se repite es inglés escrito de buen nivel, incluso en las ofertas para atender en español, porque el equipo por dentro funciona en inglés. Luego, manejar las herramientas del sector, las que más salen son <strong>Zendesk</strong> e <strong>Intercom</strong>. Y uno curioso: velocidad escribiendo, 50 palabras por minuto o más. Ese requisito dice todo lo que hay que saber de este trabajo.\n\nPero lo que decide si te cogen es otra cosa. Tu solicitud no es un trámite antes de la entrevista, tu solicitud es la prueba. Estás pidiendo un puesto que consiste en escribir claro, así que lo primero que van a mirar es si tú escribes claro. Si mandas un mensaje con faltas o copiado de una plantilla, ya has contestado a la única pregunta que les importaba. Así que pocas líneas, bien ordenadas, y contando un problema concreto que hayas resuelto explicándoselo a alguien que no lo entendía. Eso pesa más que el currículum entero.\n\nTienes el resto de opciones de trabajo remoto que analizamos en <a href="/es/blog/mejores-webs-trabajo-remoto" class="text-emerald-600 dark:text-emerald-400 font-semibold hover:underline">mejores webs de trabajo remoto</a> y en <a href="/es/blog/empresas-para-trabajar-desde-casa-sin-experiencia" class="text-emerald-600 dark:text-emerald-400 font-semibold hover:underline">6 empresas para trabajar desde casa</a>, y el resto de formas de ganar dinero online en el <a href="/es" class="text-emerald-600 dark:text-emerald-400 font-semibold hover:underline">directorio completo</a>.',
+        },
+      ],
+    },
+    en: {
+      title: 'Remote Customer Support Jobs (No Experience): 6 Hidden Job Boards',
+      metaTitle: 'Where to Find Remote Customer Support Jobs in 2026',
+      metaDescription: 'The 6 job boards where fully remote customer support roles with no experience required actually get posted: We Work Remotely, Himalayas, Remote OK, Get on Board, WeRemoto, and how to use LinkedIn properly.',
+      keywords: 'remote customer support jobs, customer support no experience, remote job boards, we work remotely customer support, himalayas remote jobs, remote ok customer support, spanish support remote job, bilingual support remote',
+      excerpt: 'Remote customer support is the most realistic entry point into remote work, but the listings are not where most people look. The 6 job boards where they actually are, one by one.',
+      relatedArticleSlugs: ['mejores-webs-trabajo-remoto', 'empresas-para-trabajar-desde-casa-sin-experiencia', 'universia-buscar-empleo-sin-experiencia', 'studentjob-trabajo-para-estudiantes'],
+      relatedAppSlugs: [],
+      sections: [
+        {
+          id: 'the-most-realistic-entry-point',
+          heading: 'The most realistic entry point into remote work',
+          content: 'Remote customer support is the most realistic entry point there is into remote work. It does not require a degree, a lot of listings do not even require experience, and companies are hiring for it every week of the year.\n\nThe problem is not that there are no listings. The problem is that they are not where people look for them. That is why so many people are convinced this does not exist, when what is actually happening is they are looking in the wrong shop window.\n\nIn this guide you have the six places where they are actually posted, one by one, with what to do inside each. And first, two minutes to decide whether this job is for you at all.',
+        },
+        {
+          id: 'the-good-and-the-bad-in-two-minutes',
+          heading: 'The good and the bad of this job, in two minutes',
+          content: 'Here is what you will actually find in this job. Your day will be an inbox of messages from people with a problem. One comes in, you read it, figure out what is wrong, solve it, and move to the next one.',
+          subsections: [
+            {
+              heading: 'The good',
+              content: 'Getting in is easier than in any other remote job, because what they ask is that you respond well and keep your cool. If the role is text-only on top of that, you are not judged on your accent or how your voice sounds, and you have time to think through your answer before giving it. Many of these companies hire regardless of where you live, so you can be earning a salary from another country while living wherever you are. And best of all: this role leads to others with more responsibility and higher pay, because from support you move into writing product documentation or handling bigger accounts, since whoever reads a thousand complaints a month knows best what is actually broken.',
+            },
+            {
+              heading: 'The bad',
+              content: 'Shifts rotate and include nights and weekends, because customers never sleep. Happy people do not write to support, so you will be dealing with upset people all day, and that takes a real toll. On top of that, everything gets measured, including the rating the customer gives at the end of the conversation, which is sometimes bad simply because they did not like the answer, not because you handled it poorly. And first-level support has a fairly low pay ceiling, so you need to go in with a plan to move up.',
+            },
+          ],
+        },
+        {
+          id: 'the-2-mistakes-that-keep-you-from-finding-listings',
+          heading: 'The 2 mistakes that keep you from finding listings',
+          content: 'Two mistakes that leave a lot of people empty-handed, so you do not make them.',
+          subsections: [
+            {
+              heading: 'Mistake 1: searching on the wrong job board',
+              content: 'If you search for this on traditional job boards, what comes up are listings from companies that need someone on the phone, because those are the ones posting there. If you want remote, text-based roles, those get posted by product and software companies, and they post on remote-work job boards, which are different ones.',
+            },
+            {
+              heading: 'Mistake 2: searching in your own language',
+              content: 'Search in English even if the role is to support customers in Spanish, because the company writes the listing, and the company writes it in English. This is the single biggest thing that will change your results in this whole guide.',
+            },
+            {
+              heading: 'The terms you need to search',
+              content: '<strong>Customer support</strong> for general roles, <strong>chat support</strong> and <strong>email support</strong> for text-based roles, and <strong>technical support</strong> if you want the higher tier, which pays more.\n\nBut the one I would put first of all is <strong>spanish support</strong>. That search surfaces listings where speaking Spanish is not something you have to make up for with perfect English: it is literally the job requirement. There, you stop competing with half the world and only compete with people who speak the same language as you. Also try <strong>bilingual support</strong>, which pulls up a different set.',
+            },
+          ],
+        },
+        {
+          id: 'site-1-we-work-remotely',
+          heading: 'Site 1 — We Work Remotely',
+          content: 'This is the one I would open before any other. It is a job board exclusively for remote work, meaning everything on it is already remote and there is nothing to filter out.\n\nGetting to the listings takes two clicks: the customer support category, which has its own spot in the left-hand menu, and that is it — you only see this type of role from there.\n\nWhat makes this job board really good is that every listing has its location written right on the card, with no need to open it. Out of the sixty listings in that category when I checked, forty-six said "anywhere in the world." That means seven or eight out of ten can hire you no matter where you live.\n\nThat is excellent, because the worst part of a remote job search is opening twenty listings and discovering nineteen only hire from one specific region. Here you see that before opening anything.\n\nThe smart move is to go through that whole category once a week: it is around sixty listings, you can scan it in ten minutes, and it keeps rotating. You can go straight to <a href="https://weworkremotely.com/" target="_blank" rel="noopener noreferrer" class="text-emerald-600 dark:text-emerald-400 font-semibold hover:underline">We Work Remotely</a>.',
+        },
+        {
+          id: 'site-2-himalayas',
+          heading: 'Site 2 — Himalayas',
+          content: 'Here every listing has written right on the card exactly which locations it is restricted to: it will say a specific country, or list several. You scroll down and in a second per listing you know whether it applies to you.\n\nWhat looks like a huge downside, since most are restricted, is actually the board\'s best feature: you get the information you need without opening a single tab. In a short while you can go through a hundred listings and keep only the ones that are yours.\n\nIt has a massive volume, with hundreds of pages of results. So the key here is not to look at everything, it is to scroll fast scanning for the tags that include you.\n\nOne useful detail: a lot of listings here ask for specific languages, and several of them ask for Spanish. It is the best place to use the <strong>spanish support</strong> search mentioned earlier. You can check it out at <a href="https://himalayas.app/" target="_blank" rel="noopener noreferrer" class="text-emerald-600 dark:text-emerald-400 font-semibold hover:underline">Himalayas</a>.',
+        },
+        {
+          id: 'site-3-remote-ok',
+          heading: 'Site 3 — Remote OK',
+          content: 'This is the sheer-volume one: with the customer support tag applied, it can show over a thousand results, far more than the others.\n\nBut thousands of unfiltered listings are useless, so here what matters is two filters.\n\nThe first is the country filter: select yours and suddenly those thousands of listings become a number you can actually go through.\n\nThe second is the minimum salary filter, which none of the other boards have, and it is this one\'s best feature. Set your minimum and the low-paying listings disappear on their own, without you having to open each one to find out what it pays.\n\nThis board gets used differently from the previous two: those are for casually browsing, this one is for searching for something specific. You go in, filter, look, and leave. It is at <a href="https://remoteok.com/" target="_blank" rel="noopener noreferrer" class="text-emerald-600 dark:text-emerald-400 font-semibold hover:underline">Remote OK</a>.',
+        },
+        {
+          id: 'site-4-get-on-board',
+          heading: 'Site 4 — Get on Board',
+          content: 'This is the only one in Spanish.\n\nIt has far less volume than the others (around 35 customer support listings when I checked), but it has two things none of the previous ones have.\n\nThe first, and this is pure gold, is that a huge number of listings have the monthly salary in dollars published right on the card. You know what it pays before applying, no interviews and no need to ask. And on English-language boards, that almost never happens.\n\nThe second is the type of company that posts here: product and software companies that typically need to support their customers in Spanish. So here your language is the reason they want you, not something you have to make up for. It is at <a href="https://www.getonbrd.com/" target="_blank" rel="noopener noreferrer" class="text-emerald-600 dark:text-emerald-400 font-semibold hover:underline">Get on Board</a>.',
+        },
+        {
+          id: 'site-5-weremoto',
+          heading: 'Site 5 — WeRemoto',
+          content: 'Also in Spanish, and I will give you the downside upfront because I would rather tell you the truth.\n\nIn its customer support category, most of what is there are call-based roles, which tend to be more stressful: appointment setting, phone advisors, and sales roles. There are listings asking for 80 to 100 calls a day.\n\nStill, it is worth a look, because small companies that are not on any of the English-language boards post here. It is the dig-through-the-pile site: there is less gold, but what is there, nobody else has. It is at <a href="https://www.weremoto.com/" target="_blank" rel="noopener noreferrer" class="text-emerald-600 dark:text-emerald-400 font-semibold hover:underline">WeRemoto</a>.',
+        },
+        {
+          id: 'site-6-linkedin-used-right',
+          heading: 'Site 6 — LinkedIn, used right',
+          content: 'You already have this one installed, and you are probably using it wrong.\n\nMost people go in, type "customer support," get forty on-site listings from their own city, and conclude there is nothing out there. And of course nothing comes up, because they asked the search engine something else entirely.\n\nSo do two things. First, set the work mode filter to remote, which is right there and almost nobody touches. Second, write the search in English, just like on every other board. Try it and compare it with what you were getting before, because it is a different world.',
+          subsections: [
+            {
+              heading: 'The step not to forget: save the search',
+              content: 'What really makes LinkedIn worth it for this is this step. Once you have your search set up with its filters, hit save and turn on the alert. From then on, it notifies you of new matching listings without you having to go search for them.\n\nThat is the real shift to take from this guide: searching for a job by hand every day is not sustainable, you burn out in two weeks and quit. What is sustainable is setting up the searches once and letting the listings come to you.',
+            },
+          ],
+        },
+        {
+          id: 'what-they-ask-for-and-how-to-write-your-application',
+          heading: 'What they ask for and how to write your application',
+          content: 'To close, what you will find they ask for, and what actually decides whether you get hired.\n\nThe most common requirement is a good level of written English, even on listings to support customers in Spanish, because the internal team runs on English. Next, knowing the tools of the trade, and the ones that come up most are <strong>Zendesk</strong> and <strong>Intercom</strong>. And a funny one: typing speed, 50 words per minute or more. That requirement tells you everything you need to know about this job.\n\nBut what actually decides whether you get hired is something else. Your application is not paperwork before the interview, your application is the test. You are applying for a role that consists of writing clearly, so the first thing they will look at is whether you write clearly. If you send a message with typos or copied from a template, you have already answered the only question that mattered to them. So keep it to a few well-organized lines, telling about a specific problem you solved by explaining it to someone who did not understand it. That carries more weight than your entire résumé.\n\nYou have the rest of the remote work options we cover in <a href="/en/blog/mejores-webs-trabajo-remoto" class="text-emerald-600 dark:text-emerald-400 font-semibold hover:underline">best remote work sites</a> and in <a href="/en/blog/empresas-para-trabajar-desde-casa-sin-experiencia" class="text-emerald-600 dark:text-emerald-400 font-semibold hover:underline">6 companies to work from home</a>, and the rest of the ways to make money online in the <a href="/en" class="text-emerald-600 dark:text-emerald-400 font-semibold hover:underline">complete directory</a>.',
+        },
+      ],
+    },
+  },
 ];
 
 export function getArticleBySlug(slug: string): Article | undefined {
