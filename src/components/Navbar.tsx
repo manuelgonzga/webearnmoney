@@ -5,6 +5,7 @@ import { ThemeToggle } from './ThemeToggle';
 import { SectionsMenu } from './SectionsMenu';
 import { QuizNavButton } from './QuizNavButton';
 import { ArticlesNavLink } from './ArticlesNavLink';
+import { FindUsNavMenu } from './FindUsNavMenu';
 import { ToolsNavLink } from './ToolsNavLink';
 import { LocaleSwitchLink } from './LocaleSwitchLink';
 import { categories } from '@/data/methods';
@@ -76,6 +77,7 @@ export async function Navbar() {
           <div className="hidden sm:block">
             <QuizNavButton />
           </div>
+          <FindUsNavMenu locale={locale} />
           <LocaleSwitchLink
             locale={locale}
             otherLocale={otherLocale}
