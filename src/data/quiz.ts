@@ -243,6 +243,17 @@ const CATEGORY_TRAITS: Record<string, Traits> = {
       en: 'It calls for a professional profile and fluent English, and availability depends on your country.',
     },
   },
+  mysteryShopping: {
+    devices: ['iphone', 'android'], mode: 1, minutes: 20, ceiling: 1, speed: 1, skill: 0, english: 0, requires: [],
+    pitch: {
+      es: 'Haz misiones sencillas en tiendas de tu zona y cobra por cada una.',
+      en: 'Complete simple missions at stores near you and get paid for each one.',
+    },
+    caveat: {
+      es: 'La cantidad de misiones depende mucho de tu ciudad y de las tiendas cercanas.',
+      en: 'How many missions you get depends a lot on your city and nearby stores.',
+    },
+  },
   bandwidth: {
     devices: ['iphone', 'android', 'computer'], mode: 0, minutes: 0, ceiling: 0, speed: 0, skill: 0, english: 0, requires: ['bandwidth'],
     pitch: {

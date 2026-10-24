@@ -7014,6 +7014,216 @@ export const articles: Article[] = [
       ],
     },
   },
+  {
+    slug: 'cliente-misterioso-apps-que-funcionan-en-espanol',
+    category: 'guias',
+    publishedAt: '2026-10-24',
+    updatedAt: '2026-10-24',
+    readingTimeMinutes: 11,
+    youtubeId: 'QXIvMWB_XbQ',
+    es: {
+      title: 'CLIENTE MISTERIOSO: Las 3 apps que SÍ funcionan en español',
+      metaTitle: 'Cliente misterioso: cuánto se paga y cómo evitar las estafas',
+      metaDescription: 'Las 3 apps de cliente misterioso que sí funcionan en español (BeMyEye, Roamler, Premise), cuánto pagan de verdad, la agencia que paga más (Auditor Service) y las 3 señales para detectar las estafas del sector.',
+      keywords: 'cliente misterioso app, mystery shopper español, bemyeye opiniones, roamler opiniones, premise opiniones, auditor service cliente misterioso, estafas cliente misterioso, cómo ser mystery shopper',
+      excerpt: 'Las 3 apps de cliente misterioso que de verdad funcionan en español, cuánto pagan, una agencia que paga bastante más que las apps y las 3 señales para detectar las estafas de este sector.',
+      relatedArticleSlugs: ['formas-ganar-dinero-en-tu-ciudad', '7-apps-para-ganar-dinero-con-el-movil'],
+      relatedAppSlugs: ['bemyeye', 'roamler', 'premise'],
+      sections: [
+        {
+          id: 'que-es-esto-y-cuanto-se-paga-de-verdad',
+          heading: 'Qué es el cliente misterioso y cuánto se paga de verdad',
+          content: 'Hay empresas que pagan por entrar en una tienda, hacer un par de fotos, responder cuatro preguntas y salir. Se llama <strong>cliente misterioso</strong>, lleva existiendo décadas, y ahora se hace desde el móvil en diez minutos.\n\nPero un aviso de entrada: nos hemos pasado un buen rato comprobando las apps que recomiendan en todos los vídeos y artículos sobre esto, y la mayoría no funcionan para el público hispanohablante. Así que esto no es una lista copiada, es lo que de verdad puedes usar.\n\nAquí tienes cuánto se paga realmente, las tres apps que sí funcionan, una vía que paga bastante más que las apps y que casi nadie menciona, y las estafas de este mundillo, que son de las más gordas que existen.',
+          subsections: [
+            {
+              heading: 'Dos cosas distintas bajo el mismo nombre',
+              content: 'Una es la <strong>misión rápida de tienda</strong>: entras en un supermercado, fotografías lo que te pidan, compruebas si un producto está en su sitio o anotas un precio, y te vas. Son cinco o diez minutos y lo paga una app directamente.\n\nY la otra es el <strong>cliente misterioso de verdad</strong>: vas a un sitio haciéndote pasar por un cliente normal, tienes que fijarte en cosas concretas, a veces consumir algo que luego te reembolsan, y después rellenar un informe bastante más largo. Eso lo encargan agencias, no apps, y se paga bastante mejor.',
+            },
+            {
+              heading: 'Cuánto se paga de verdad',
+              content: 'La app que mejor funciona de las que vas a ver aquí dice en su propia ficha que lo normal son unos 5 euros por una misión de diez minutos, y que algunas llegan a 25. Está bien, pero teniendo en cuenta que no siempre hay tareas disponibles, está claro que no es un sueldo. Esto es dinero de complemento y de rellenar huecos, no de vivir.',
+            },
+          ],
+        },
+        {
+          id: 'por-que-las-listas-que-vas-a-encontrar-no-sirven',
+          heading: 'Por qué las listas que vas a encontrar no te sirven',
+          content: 'Si buscas esto, te vas a encontrar siempre la misma lista de diez o doce apps repetida en todas partes. Las hemos comprobado una por una, y el resultado es que la mayoría no te van a servir: varias solo aceptan gente de un país concreto, y otras ni siquiera llegan a nuestro idioma. Esas listas están copiadas de sitios donde el público no es hispanohablante, y nadie se ha molestado en comprobar si funcionan para nosotros.',
+          subsections: [
+            {
+              heading: 'La trampa más sutil: disponible no es lo mismo que activa',
+              content: 'Que una app se pueda descargar donde estás no significa que tenga misiones donde estás. Hay apps enormes, disponibles en medio mundo, que en algunas zonas llevan meses sin publicar una sola tarea. Y eso en la ficha de la tienda de aplicaciones no lo pone en ningún sitio.\n\nAsí que la primera regla de todo esto es que la única forma de saberlo es instalarla, abrir el mapa y mirar si hay algo cerca. Dos minutos, y te ahorras el registro entero si está vacío.',
+            },
+          ],
+        },
+        {
+          id: 'app-1-bemyeye',
+          heading: 'App 1 — BeMyEye',
+          content: 'Es la que usaría primero porque es la que mejor cubre nuestro idioma. Es una empresa europea, lleva más de un millón de descargas y la última actualización es reciente, o sea que está viva, que ya es más de lo que se puede decir de la mitad de las apps de este tipo.\n\nAquí haces misiones de tienda: fotografiar algo, comprobar si una promoción está puesta, mirar un precio, y en algunas también hacer de cliente misterioso de verdad. También hay encuestas que se hacen desde casa, sin moverte.\n\nLo que paga lo dice la propia app: una media de unos 5 euros por una misión de diez minutos, y las mejores llegan a 25. Se cobra por PayPal o por transferencia al banco, y hay que ser mayor de edad. Puedes registrarte <a href="https://invitation.bemyeye.com/invitation/5z6p63k?lc=en_GB" target="_blank" rel="noopener noreferrer sponsored" class="text-emerald-600 dark:text-emerald-400 font-semibold hover:underline">desde este enlace</a>.',
+          subsections: [
+            {
+              heading: 'La parte honesta',
+              content: 'Tiene una nota decente, por encima del 4, pero en los comentarios recientes se repiten dos quejas que conviene conocer. La primera es que el pago por PayPal puede tardar: hay gente que estuvo tres semanas en "procesando" antes de que llegara. Llegó, pero tardó. Y la segunda es más molesta: una misión que anuncia hasta casi 3 euros te la pueden validar por 20 céntimos si consideran que la foto no cumple del todo.\n\nY eso nos lleva a la regla más importante de todo este mundillo: lo que dice que paga la misión es lo máximo, no lo seguro. Lo que cobras depende de que hagas exactamente lo que pide el enunciado.',
+            },
+          ],
+        },
+        {
+          id: 'app-2-roamler',
+          heading: 'App 2 — Roamler',
+          content: 'Es bastante distinta porque funciona con un sistema de niveles. Empiezas con las tareas más sencillas y peor pagadas, y según las vas haciendo bien vas subiendo de nivel y se te desbloquean tareas mejores. Aquí la paciencia se premia, al revés que en otras donde todo el mundo compite por lo mismo desde el primer día.\n\nLas tareas son del mismo estilo: auditorías en puntos de venta, comprobaciones de producto y fotos de lineales, y trabajan con marcas bastante conocidas.\n\nTiene una cosa muy útil que no tienen las demás: la misma cuenta te sirve en todos los países donde la app está activa. Así que si te mueves, no tienes que empezar de cero en ningún sitio. Puedes verla en <a href="https://www.roamler.com/" target="_blank" rel="noopener noreferrer" class="text-emerald-600 dark:text-emerald-400 font-semibold hover:underline">Roamler</a>.',
+          subsections: [
+            {
+              heading: 'La pega',
+              content: 'Esta app no está en todas partes: está en una lista concreta de países, y además ha funcionado por invitación en algunos sitios. Así que es de las que hay que abrir y comprobar antes de ilusionarse. Si te sale, muy bien; si no, pasa a la siguiente sin perder la tarde.',
+            },
+          ],
+        },
+        {
+          id: 'app-3-premise',
+          heading: 'App 3 — Premise',
+          content: 'Es la que llega a más sitios con diferencia. Está traducida a decenas de idiomas y se puede descargar en muchísimos países, así que si las dos anteriores no te funcionan, esta es la que más probabilidades tiene.\n\nAquí las tareas son un poco distintas. Además de las de tienda, te pagan por recoger información de tu propia ciudad: fotografiar un sitio, confirmar que un negocio sigue abierto, anotar precios de productos básicos, o responder encuestas sobre lo que pasa donde vives. Puedes verla en <a href="https://www.premise.com/" target="_blank" rel="noopener noreferrer" class="text-emerald-600 dark:text-emerald-400 font-semibold hover:underline">Premise</a>.',
+          subsections: [
+            {
+              heading: 'La parte más honesta de las tres',
+              content: 'Esta es la app donde más se nota lo que decíamos antes. Está disponible prácticamente en todas partes, pero las tareas van por zonas y por campañas. Hay gente que entra, tiene el mapa lleno y saca un dinero decente, y hay gente que lleva meses con el mapa vacío.\n\nEsta no es una app que se juzgue por las opiniones de internet, es una app que se juzga abriendo el mapa. Si tienes tareas cerca, es muy buena. Si no, da igual lo bien que hablen de ella.',
+            },
+          ],
+        },
+        {
+          id: 'la-via-que-paga-mas-auditor-service',
+          heading: 'La vía que paga más y no es una app: Auditor Service',
+          content: 'Las tres apps que has visto son microtareas: una foto, 5 euros y fuera. Pero el cliente misterioso de verdad no se contrata por una app, lo contratan agencias. Aquí tienes una concreta en la que te puedes registrar hoy mismo, <strong>Auditor Service</strong>, porque es la que mejor cubre nuestro idioma con diferencia.\n\nAsí funciona exactamente, para que no te pierdas. Primero rellenas el registro con tus datos reales y tu código postal, que es lo que usan para mandarte cosas cerca de donde vives. Al registrarte te llegan las claves por correo.\n\nUna vez registrado no buscas trabajos tú: te llegan invitaciones por correo cuando haya algo cerca. Contestas a ese correo diciendo que te interesa, y luego la aceptas dentro de tu cuenta.\n\nDespués tienes que hacer una pequeña formación online, unos vídeos y un manual explicando exactamente qué tienes que mirar. Cuando lo tengas hecho, vas al sitio, haces la visita como un cliente normal, y subes el informe con las pruebas a la plataforma.\n\nLo que pagan lo dicen ellos: entre 2 y 30 dólares por evaluación según lo que lleve, más el reembolso de lo que te hayas gastado allí, que va aparte. Cuando te aprueban el informe pides el pago y lo tienes en unos quince días. Puedes registrarte en <a href="https://auditorservice.com/registro-de-shopper-es" target="_blank" rel="noopener noreferrer" class="text-emerald-600 dark:text-emerald-400 font-semibold hover:underline">Auditor Service</a>.',
+          subsections: [
+            {
+              heading: 'La pega',
+              content: 'Aquí no entras y empiezas a trabajar. Te quedas en su base de datos y te llegan invitaciones cuando hay algo que encaje con tu perfil y tu zona. Esto puede tardar, por eso lo suyo es registrarte aquí y mientras tanto ir haciendo misiones de las apps.',
+            },
+            {
+              heading: 'Una segunda opción: El Cliente Indiscreto',
+              content: 'Si quieres estar en dos agencias a la vez, también existe <a href="https://clienteindiscreto.com/" target="_blank" rel="noopener noreferrer" class="text-emerald-600 dark:text-emerald-400 font-semibold hover:underline">El Cliente Indiscreto</a>. Funciona igual: formulario, base de datos, y te avisan cuando hay algo cerca. Lo único es que no está disponible en tantos lugares como Auditor Service, así que abre el formulario y mira si te admite antes de rellenarlo entero.',
+            },
+          ],
+        },
+        {
+          id: 'las-estafas-de-este-sector',
+          heading: 'Las estafas de este sector (y cómo detectarlas)',
+          content: 'Y por último, por qué el cliente misterioso es uno de los sectores con más estafas que hay. La estafa clásica es tan buena que ha caído muchísima gente, así que te la explico tal cual funciona.\n\nTe llega una oferta que no has pedido, por correo, por mensaje o por redes, ofreciéndote trabajo de cliente misterioso muy bien pagado. Te mandan un cheque o un ingreso por una cantidad bastante grande, y te dicen que es para cubrir tu pago y las compras que vas a hacer. Y entonces viene la parte clave: te piden que ingreses ese dinero y que devuelvas una parte por transferencia o en tarjetas regalo, para impuestos o gastos de gestión.\n\nY tú lo haces, porque el dinero ya está en tu cuenta y lo estás viendo. El problema es que ese cheque es falso, y el banco puede tardar días o semanas en detectarlo. Cuando lo detecta, te retira ese dinero de la cuenta, pero la parte que tú devolviste ya se la ha quedado el estafador. O sea que acabas debiendo ese dinero tú.',
+          subsections: [
+            {
+              heading: 'Las 3 reglas para no caer',
+              content: '<strong>1. Una empresa legítima no te cobra nunca</strong> por formarte, por certificarte ni por darte acceso a una lista de trabajos. Si te piden dinero para empezar, es una estafa y no hay excepciones.\n\n<strong>2. Una empresa legítima no te manda dinero por adelantado</strong> para que devuelvas una parte. Esto jamás. Si aparece un cheque o un ingreso y te piden devolver algo, cierra y bloquea.\n\n<strong>3. Desconfía de todo lo que te llegue sin haberlo buscado tú.</strong> Las empresas de verdad no van persiguiendo gente por mensaje privado prometiendo sueldos. Tú vas a ellas, entrando en su web y rellenando su formulario. Y ojo, que los estafadores se hacen pasar por marcas conocidas y por agencias que existen de verdad, así que que te suene el nombre no significa absolutamente nada. Lo que vale es que hayas llegado tú a esa web y no que ellos hayan llegado a ti.',
+            },
+          ],
+        },
+        {
+          id: 'el-plan',
+          heading: 'El plan: cómo combinarlo todo',
+          content: 'Instala las tres apps, abre el mapa y mira si hay algo donde estás, que son dos minutos. Y en paralelo, regístrate en la agencia, que es lo que a medio plazo paga mejor, y déjala trabajando de fondo mientras te llegan invitaciones.\n\nTienes el resto de formas de sacarte un extra cerca de casa en <a href="/es/blog/formas-ganar-dinero-en-tu-ciudad" class="text-emerald-600 dark:text-emerald-400 font-semibold hover:underline">formas de ganar dinero en tu ciudad</a> y en <a href="/es/blog/7-apps-para-ganar-dinero-con-el-movil" class="text-emerald-600 dark:text-emerald-400 font-semibold hover:underline">7 apps para ganar dinero con el móvil</a>, y todas las plataformas que analizamos, una por una, en el <a href="/es" class="text-emerald-600 dark:text-emerald-400 font-semibold hover:underline">directorio completo</a>.',
+        },
+      ],
+    },
+    en: {
+      title: 'MYSTERY SHOPPER: The 3 Apps That ACTUALLY Work in Spanish',
+      metaTitle: 'Mystery Shopping: What It Really Pays and How to Avoid Scams',
+      metaDescription: 'The 3 mystery shopper apps that actually work for Spanish speakers (BeMyEye, Roamler, Premise), what they really pay, the agency that pays more than any app, and the 3 red flags of this sector\'s scams.',
+      keywords: 'mystery shopper app, mystery shopping spanish speakers, bemyeye review, roamler review, premise review, auditor service mystery shopper, mystery shopping scams, how to become a mystery shopper',
+      excerpt: 'The 3 mystery shopper apps that genuinely work for Spanish speakers, what they really pay, an agency that pays noticeably more than any app, and the 3 red flags that reveal this sector\'s scams.',
+      relatedArticleSlugs: ['formas-ganar-dinero-en-tu-ciudad', '7-apps-para-ganar-dinero-con-el-movil'],
+      relatedAppSlugs: ['bemyeye', 'roamler', 'premise'],
+      sections: [
+        {
+          id: 'what-this-is-and-what-it-really-pays',
+          heading: 'What mystery shopping is and what it really pays',
+          content: 'There are companies that pay you to walk into a store, take a couple of photos, answer four questions, and leave. It is called <strong>mystery shopping</strong>, it has existed for decades, and now it is done from your phone in ten minutes.\n\nBut a heads-up right away: we spent a good while checking the apps recommended in every video and article about this, and most of them do not work for a Spanish-speaking audience. So this is not a copied list, it is what you can genuinely use.\n\nHere is what it really pays, the three apps that actually work, a route that pays noticeably more than any app and that almost nobody mentions, and the scams in this space, which are some of the worst out there.',
+          subsections: [
+            {
+              heading: 'Two different things under the same name',
+              content: 'One is the <strong>quick in-store mission</strong>: you walk into a supermarket, photograph whatever they ask, check whether a product is in its spot or note down a price, and leave. That is five or ten minutes and an app pays you directly.\n\nAnd the other is <strong>real mystery shopping</strong>: you go somewhere posing as a regular customer, you have to pay attention to specific things, sometimes consume something that gets reimbursed afterward, and then fill out a much longer report. That is commissioned by agencies, not apps, and it pays considerably better.',
+            },
+            {
+              heading: 'What it really pays',
+              content: 'The best-performing app you will see here states on its own listing that the usual rate is around 5 euros for a ten-minute mission, with some reaching 25. That is decent, but given that there is not always work available, it is clearly not a salary. This is supplementary money to fill in gaps, not to live off.',
+            },
+          ],
+        },
+        {
+          id: 'why-the-lists-youll-find-dont-work',
+          heading: 'Why the lists you will find online do not work',
+          content: 'If you search for this, you will always find the same list of ten or twelve apps repeated everywhere. We checked them one by one, and the result is that most of them will not work for you: several only accept people from one specific country, and others are not even available in Spanish. Those lists are copied from sites whose audience is not Spanish-speaking, and nobody bothered to check whether they work for us.',
+          subsections: [
+            {
+              heading: 'The subtler trap: available is not the same as active',
+              content: 'Just because an app can be downloaded where you live does not mean it has missions where you live. There are huge apps, available across half the world, that in some areas have not posted a single task in months. And nothing on the app store listing tells you that.\n\nSo the first rule here is that the only way to know is to install it, open the map, and check if there is anything nearby. Two minutes, and you save yourself the entire sign-up if it is empty.',
+            },
+          ],
+        },
+        {
+          id: 'app-1-bemyeye',
+          heading: 'App 1 — BeMyEye',
+          content: 'This is the one to use first because it best covers Spanish. It is a European company, has over a million downloads, and its last update is recent, meaning it is alive, which is already more than can be said for half the apps of this kind.\n\nHere you do in-store missions: photographing something, checking whether a promotion is set up, checking a price, and on some, also real mystery shopping. There are also surveys you can do from home without moving.\n\nWhat it pays is stated by the app itself: an average of about 5 euros for a ten-minute mission, with the best reaching 25. You get paid via PayPal or bank transfer, and you need to be of legal age. You can sign up <a href="https://invitation.bemyeye.com/invitation/5z6p63k?lc=en_GB" target="_blank" rel="noopener noreferrer sponsored" class="text-emerald-600 dark:text-emerald-400 font-semibold hover:underline">through this link</a>.',
+          subsections: [
+            {
+              heading: 'The honest part',
+              content: 'It has a decent rating, above 4, but recent comments repeat two complaints worth knowing. The first is that PayPal payment can take a while: some people were stuck "processing" for three weeks before it arrived. It arrived, but it took a while. The second is more annoying: a mission advertising up to nearly 3 euros can get validated at 20 cents if they decide the photo does not fully meet the brief.\n\nAnd that brings us to the single most important rule in this whole space: what a mission says it pays is the maximum, not a guarantee. What you actually earn depends on doing exactly what the brief asks for.',
+            },
+          ],
+        },
+        {
+          id: 'app-2-roamler',
+          heading: 'App 2 — Roamler',
+          content: 'This one is quite different because it runs on a level system. You start with the simplest, worst-paid tasks, and as you do them well you level up and unlock better ones. Patience gets rewarded here, unlike other apps where everyone competes for the same thing from day one.\n\nThe tasks are the same style: point-of-sale audits, product checks, and shelf photos, and it works with fairly well-known brands.\n\nIt has one very useful thing the others do not: the same account works in every country where the app is active. So if you move, you do not have to start from zero anywhere. You can check it out at <a href="https://www.roamler.com/" target="_blank" rel="noopener noreferrer" class="text-emerald-600 dark:text-emerald-400 font-semibold hover:underline">Roamler</a>.',
+          subsections: [
+            {
+              heading: 'The catch',
+              content: 'This app is not everywhere: it is available in a specific list of countries, and in some places it has worked by invitation only. So it is one you need to open and check before getting your hopes up. If it works for you, great; if not, move on to the next one without wasting the afternoon.',
+            },
+          ],
+        },
+        {
+          id: 'app-3-premise',
+          heading: 'App 3 — Premise',
+          content: 'This is the one that reaches the most places by far. It is translated into dozens of languages and can be downloaded in a huge number of countries, so if the previous two do not work for you, this is the one most likely to.\n\nHere the tasks are a bit different. On top of the in-store ones, you get paid to collect information about your own city: photographing a location, confirming a business is still open, noting the prices of basic products, or answering surveys about what is happening where you live. You can check it out at <a href="https://www.premise.com/" target="_blank" rel="noopener noreferrer" class="text-emerald-600 dark:text-emerald-400 font-semibold hover:underline">Premise</a>.',
+          subsections: [
+            {
+              heading: 'The most honest part of the three',
+              content: 'This is the app where what we said earlier shows the most. It is available practically everywhere, but tasks run by area and by campaign. Some people log in, find the map full, and pull in decent money, while others go months with an empty map.\n\nThis is not an app you should judge by online reviews, it is an app you judge by opening the map. If you have tasks nearby, it is excellent. If not, it does not matter how well people speak of it.',
+            },
+          ],
+        },
+        {
+          id: 'the-route-that-pays-more-auditor-service',
+          heading: 'The route that pays more and is not an app: Auditor Service',
+          content: 'The three apps above are microtasks: a photo, 5 euros, done. But real mystery shopping is not hired through an app, it is commissioned by agencies. Here is one specific one you can sign up for today, <strong>Auditor Service</strong>, because it covers Spanish far better than any other.\n\nHere is exactly how it works, so you do not get lost. First you fill out the sign-up with your real details and your postal code, which is what they use to send you things near where you live. Once registered, your login details arrive by email.\n\nOnce registered, you do not search for jobs yourself: invitations arrive by email when something is nearby. You reply to that email saying you are interested, and then accept it inside your account.\n\nAfter that you need to complete a short online training, some videos and a manual explaining exactly what you need to look at. Once that is done, you go to the location, make the visit like a regular customer, and upload the report with the evidence to the platform.\n\nWhat it pays is stated by them: between 2 and 30 dollars per evaluation depending on what it involves, plus reimbursement for whatever you spent there, which is separate. Once your report is approved, you request payment and get it in about fifteen days. You can sign up at <a href="https://auditorservice.com/registro-de-shopper-es" target="_blank" rel="noopener noreferrer" class="text-emerald-600 dark:text-emerald-400 font-semibold hover:underline">Auditor Service</a>.',
+          subsections: [
+            {
+              heading: 'The catch',
+              content: 'You do not sign up and start working right away. You stay in their database and invitations arrive when something matches your profile and area. This can take a while, which is why it is worth registering here and doing app missions in the meantime.',
+            },
+            {
+              heading: 'A second option: El Cliente Indiscreto',
+              content: 'If you want to be in two agencies at once, there is also <a href="https://clienteindiscreto.com/" target="_blank" rel="noopener noreferrer" class="text-emerald-600 dark:text-emerald-400 font-semibold hover:underline">El Cliente Indiscreto</a>. It works the same way: a form, a database, and they notify you when something is nearby. The only difference is it is not available in as many places as Auditor Service, so open the form and check whether it accepts you before filling it out in full.',
+            },
+          ],
+        },
+        {
+          id: 'the-scams-in-this-sector',
+          heading: 'The scams in this sector (and how to spot them)',
+          content: 'And lastly, why mystery shopping is one of the sectors with the most scams out there. The classic scam is so well put together that a huge number of people have fallen for it, so here is exactly how it works.\n\nYou receive an unsolicited offer, by email, message, or social media, offering well-paid mystery shopping work. They send you a check or a deposit for a fairly large amount, and tell you it is to cover your pay and the purchases you are going to make. And then comes the key part: they ask you to deposit that money and send back part of it by transfer or gift cards, supposedly for taxes or handling fees.\n\nAnd you do it, because the money is already sitting in your account and you can see it. The problem is that check is fake, and the bank can take days or weeks to detect it. Once it does, it pulls that money back out of your account, but the part you sent back is already gone, kept by the scammer. So you end up owing that money yourself.',
+          subsections: [
+            {
+              heading: 'The 3 rules to avoid getting caught',
+              content: '<strong>1. A legitimate company never charges you</strong> to train you, certify you, or give you access to a list of jobs. If they ask for money to get started, it is a scam, no exceptions.\n\n<strong>2. A legitimate company never sends you money upfront</strong> for you to send part of it back. Never. If a check or deposit shows up and they ask you to return something, close it and block them.\n\n<strong>3. Be suspicious of anything that reaches you without you having looked for it.</strong> Real companies do not chase people down with private messages promising salaries. You go to them, by visiting their site and filling out their form. And watch out: scammers impersonate well-known brands and agencies that genuinely exist, so a familiar name means absolutely nothing. What matters is that you came to that site, not that they came to you.',
+            },
+          ],
+        },
+        {
+          id: 'the-plan',
+          heading: 'The plan: how to combine it all',
+          content: 'Install the three apps, open the map, and check whether there is anything where you are — that is two minutes. And in parallel, sign up with the agency, since that is what pays better in the medium term, and let it work in the background while invitations come in.\n\nYou have the rest of the ways to earn extra close to home in <a href="/en/blog/formas-ganar-dinero-en-tu-ciudad" class="text-emerald-600 dark:text-emerald-400 font-semibold hover:underline">ways to earn money in your city</a> and in <a href="/en/blog/7-apps-para-ganar-dinero-con-el-movil" class="text-emerald-600 dark:text-emerald-400 font-semibold hover:underline">7 apps to make money with your phone</a>, and every platform we test, one by one, in the <a href="/en" class="text-emerald-600 dark:text-emerald-400 font-semibold hover:underline">complete directory</a>.',
+        },
+      ],
+    },
+  },
 ];
 
 export function getArticleBySlug(slug: string): Article | undefined {

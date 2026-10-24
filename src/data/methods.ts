@@ -215,6 +215,52 @@ export const categories: Category[] = [
     ],
   },
   {
+    id: 'mysteryShopping',
+    titleKey: 'categories.mysteryShopping.title',
+    descriptionKey: 'categories.mysteryShopping.description',
+    tipKey: 'categories.mysteryShopping.tip',
+    slugs: { es: 'cliente-misterioso', en: 'mystery-shopper' },
+    apps: [
+      {
+        name: 'BeMyEye',
+        slug: 'bemyeye',
+        domain: 'bemyeye.com',
+        // El favicon del dominio es un marcador genérico de Google, no el logo real: usamos el icono de su ficha en la App Store.
+        iconUrl: '/app-icons/bemyeye.jpg',
+        url: 'https://invitation.bemyeye.com/invitation/5z6p63k?lc=en_GB',
+        descriptionKey: 'apps.bemyeye.description',
+        tagKeys: [],
+        stars: 4,
+        bonusKey: 'apps.bemyeye.bonus',
+        publicRating: { score: 4.4, count: '1.9K', source: 'App Store' },
+      },
+      {
+        name: 'Roamler',
+        slug: 'roamler',
+        domain: 'roamler.com',
+        // TODO: sustituir por el enlace de referido propio.
+        url: 'https://www.roamler.com/',
+        descriptionKey: 'apps.roamler.description',
+        tagKeys: [],
+        stars: 4,
+        bonusKey: 'apps.roamler.bonus',
+        publicRating: { score: 4.2, count: '1.8K', source: 'Trustpilot' },
+      },
+      {
+        name: 'Premise',
+        slug: 'premise',
+        domain: 'premise.com',
+        // TODO: sustituir por el enlace de referido propio.
+        url: 'https://www.premise.com/',
+        descriptionKey: 'apps.premise.description',
+        tagKeys: [],
+        stars: 4,
+        bonusKey: 'apps.premise.bonus',
+        publicRating: { score: 4.5, count: '8.9K', source: 'App Store' },
+      },
+    ],
+  },
+  {
     id: 'bandwidth',
     titleKey: 'categories.bandwidth.title',
     descriptionKey: 'categories.bandwidth.description',

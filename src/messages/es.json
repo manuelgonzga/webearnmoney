@@ -122,6 +122,11 @@
             "description": "Empleos y contratos en remoto con empresas de todo el mundo, cobrando en dólares y sin moverte de casa. Aquí no hay microtareas: son trabajos de verdad, con proceso de selección, horas y proyectos que pueden convertirse en un sueldo. Exigen un perfil profesional, sobre todo técnico, y un buen nivel de inglés.",
             "tip": "Mercor es la mejor puerta de entrada: la selección empieza con una entrevista en vídeo de unos 20 minutos, admite desde perfiles generalistas hasta especialistas y paga por horas cada semana. BairesDev es otra liga: puestos estables a largo plazo para perfiles tecnológicos, con un proceso de selección más largo y exigente. Antes de aplicar, revisa en cada oferta si tu país está entre los admitidos."
         },
+        "mysteryShopping": {
+            "title": "Cliente misterioso",
+            "description": "Cobra por hacer tareas sencillas en tiendas y comercios de tu ciudad: comprobar precios, verificar que un producto está bien colocado o que una promoción se cumple, y mandar una foto como prueba. No necesitas experiencia ni ir expresamente: aprovechas recados que ya ibas a hacer y cobras por el camino.",
+            "tip": "BeMyEye es la mejor puerta de entrada: tiene la mayor variedad de misiones y paga directo por PayPal, aunque sus tarifas más bajas exigen volumen. Roamler destaca por misiones mejor pagadas y más estructuradas en retail, aunque la disponibilidad depende mucho de tu zona. Activa las dos y comprueba el mapa de tu ciudad antes de ilusionarte con ninguna."
+        },
         "aiTraining": {
             "title": "Entrenamiento de IA",
             "description": "Las grandes empresas de IA pagan por horas a personas que evalúan y mejoran las respuestas de sus modelos, en remoto y a tu ritmo. Eso sí, exige conocimientos reales en algún campo: programación, matemáticas, redacción, medicina, derecho u otro oficio especializado.",
@@ -216,6 +221,18 @@
         "bairesdev": {
             "description": "Empresa de desarrollo de software que contrata a profesionales tecnológicos para integrarlos en remoto en equipos de clientes internacionales. No es trabajo suelto por horas: es un puesto estable y a largo plazo. La selección es exigente (pruebas técnicas, entrevistas y evaluación de inglés) y las ofertas suelen limitarse a ciertos países, sobre todo de Latinoamérica, así que revisa los requisitos de cada puesto.",
             "bonus": "acceso directo a su portal de empleo para ver los puestos abiertos."
+        },
+        "bemyeye": {
+            "description": "La app de cliente misterioso más conocida en España y Latinoamérica: fotografía estanterías, comprueba precios y verifica promociones en comercios de tu zona. Tiene el mayor volumen de misiones de las tres, aunque las tarifas individuales suelen ser bajas y conviene acumular varias en la misma visita.",
+            "bonus": "1$ de regalo al completar tu primera misión."
+        },
+        "roamler": {
+            "description": "Plataforma de origen holandés con misiones de retail mejor pagadas y más estructuradas que la media: controles de estanterías, auditorías de precios y verificación de publicidad en punto de venta. El proceso de aceptación de cada misión es algo más exigente, pero a cambio paga mejor por tarea.",
+            "bonus": "acceso directo al registro y a las misiones disponibles en tu ciudad."
+        },
+        "premise": {
+            "description": "Combina encuestas rápidas con misiones de cliente misterioso muy específicas: encontrar un producto concreto en una tienda, fotografiar su precio o confirmar que está en stock. Paga por tarea completada y es internacional, aunque la disponibilidad de misiones varía mucho según tu ciudad.",
+            "bonus": "acceso directo al registro y a las tareas disponibles en tu zona."
         },
         "bit2me": {
             "description": "Plataforma de compra, venta y custodia de criptomonedas con catálogo amplio y soporte 24/7. Puedes comprar desde la app, operar desde su versión Pro con comisiones más ajustadas, activar compras recurrentes y aprender con su academia. Una opción completa para dar tus primeros pasos invirtiendo.",

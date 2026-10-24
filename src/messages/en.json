@@ -122,6 +122,11 @@
             "description": "Remote jobs and contracts with companies around the world, paid in dollars and without leaving home. There are no microtasks here: these are real jobs, with a selection process, hours and projects that can turn into a salary. They call for a professional profile, mostly technical, and a good level of English.",
             "tip": "Mercor is the best way in: screening starts with a roughly 20-minute video interview, it takes everyone from generalists to specialists and pays by the hour every week. BairesDev is a different league: stable long-term positions for tech profiles, with a longer and more demanding selection process. Before applying, check on each listing whether your country is eligible."
         },
+        "mysteryShopping": {
+            "title": "Mystery Shopping",
+            "description": "Get paid for simple tasks in stores near you: checking prices, verifying a product is displayed correctly or a promotion is actually up, and sending a photo as proof. No experience needed and no special trips: you piggyback on errands you were already running and get paid along the way.",
+            "tip": "BeMyEye is the best entry point: it has the widest variety of missions and pays straight to PayPal, though its lower-paying tasks require volume. Roamler stands out for better-paid, more structured retail missions, though availability depends heavily on your area. Turn both on and check your city's map before getting your hopes up about either."
+        },
         "aiTraining": {
             "title": "AI Training Jobs",
             "description": "The major AI companies pay by the hour for people to review, correct, and improve the answers their models give. You work remotely and at your own pace within each project's deadlines, and you are paid for the time you log. That said, it does require proving real knowledge in some field: coding, maths, writing, medicine, law, or any specialised trade.",
@@ -216,6 +221,18 @@
         "bairesdev": {
             "description": "A software development company that hires tech professionals to join international clients' teams remotely. This is not one-off hourly work: it is a stable, long-term position. Selection is demanding (technical tests, interviews and an English assessment) and openings are usually limited to certain countries, mainly in Latin America, so check the requirements of each role.",
             "bonus": "direct access to their careers portal to see open positions."
+        },
+        "bemyeye": {
+            "description": "The best-known mystery shopper app in Spain and Latin America: photograph shelves, check prices, and verify promotions at stores near you. It has the largest volume of missions of the three, though individual rates tend to be low and it pays to stack several on the same visit.",
+            "bonus": "a $1 bonus after completing your first mission."
+        },
+        "roamler": {
+            "description": "A Dutch-born platform with better-paid, more structured retail missions than average: shelf checks, price audits, and point-of-sale advertising verification. Getting accepted into each mission is a bit more demanding, but it pays better per task in return.",
+            "bonus": "direct access to sign-up and the missions available in your city."
+        },
+        "premise": {
+            "description": "Combines quick surveys with very specific mystery-shopper missions: finding a particular product in a store, photographing its price, or confirming it is in stock. It pays per completed task and operates internationally, though mission availability varies a lot by city.",
+            "bonus": "direct access to sign-up and the tasks available in your area."
         },
         "bit2me": {
             "description": "Platform for buying, selling, and holding crypto with a broad catalogue and 24/7 support. You can buy from the app, trade on its Pro version with tighter fees, set up recurring purchases, and learn with its academy. A full-featured option for your first steps in investing.",

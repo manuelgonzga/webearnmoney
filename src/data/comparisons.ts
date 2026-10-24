@@ -844,6 +844,47 @@ export const comparisons: Comparison[] = [
     },
   },
 
+  /* ── MYSTERY SHOPPING: BeMyEye (4★) vs Roamler (4★) → BeMyEye 5-2 empates 1 ── */
+  {
+    slug: 'bemyeye-vs-roamler',
+    app1Slug: 'bemyeye',
+    app2Slug: 'roamler',
+    es: {
+      title: 'BeMyEye vs Roamler: ¿qué app de cliente misterioso conviene más?',
+      intro: 'BeMyEye y Roamler son las dos apps de cliente misterioso más usadas para hacer misiones en tiendas de tu zona: comprobar precios, fotografiar estanterías o verificar promociones. BeMyEye destaca por su volumen y por estar muy extendida en España y Latinoamérica; Roamler paga mejor por misión pero tiene menos volumen y está más centrada en Europa. Aquí te contamos en qué se separan.',
+      criteria: [
+        { label: 'Facilidad para empezar', app1: 'Registro simple, acepta prácticamente cualquier perfil desde el primer día.', app2: 'Registro algo más guiado, con un perfil más detallado que rellenar al inicio.', winner: 'app1' },
+        { label: 'Volumen de misiones', app1: 'Mayor volumen y presencia en más ciudades y comercios.', app2: 'Menos volumen, con misiones más puntuales según la zona.', winner: 'app1' },
+        { label: 'Pago por misión', app1: 'Tarifas más bajas por misión individual, conviene acumular varias en la misma visita.', app2: 'Tarifas más altas por misión, aunque hay que ser aceptado para cada una.', winner: 'app2' },
+        { label: 'Tipo de misiones', app1: 'Fotografiar estanterías, comprobar precios y verificar promociones.', app2: 'Auditorías de retail más estructuradas y verificación de publicidad en punto de venta.', winner: 'tie' },
+        { label: 'Valoración pública', app1: '4,4 en App Store (1,9K), aunque hay quejas de pagos retenidos en otras fuentes.', app2: '4,2 en Trustpilot (1,8K), mejor percepción general sobre los pagos.', winner: 'app2' },
+        { label: 'Métodos de pago', app1: 'PayPal directo.', app2: 'PayPal y transferencia bancaria según el país.', winner: 'tie' },
+        { label: 'Disponibilidad geográfica', app1: 'Fuerte presencia en España y Latinoamérica.', app2: 'Más centrada en Europa; menos presencia en Latinoamérica.', winner: 'app1' },
+        { label: 'Curva de entrada', app1: 'Acepta a casi cualquiera desde el primer día.', app2: 'Algunas misiones piden aprobación previa o historial de misiones completadas.', winner: 'app1' },
+      ],
+      verdict: 'BeMyEye gana por volumen y facilidad de entrada: tiene más misiones disponibles y en más países, sobre todo en Latinoamérica, y acepta a cualquiera desde el primer día. Roamler paga mejor por misión individual y tiene mejor reputación sobre los pagos, pero con menos volumen y más centrada en Europa. Lo más rentable es tener las dos activas: BeMyEye como base por su volumen, y Roamler para las misiones puntuales mejor pagadas que vayan apareciendo en tu zona.',
+      bestFor1: 'Quien quiere el mayor volumen de misiones posible y vive en España o Latinoamérica.',
+      bestFor2: 'Quien prefiere menos misiones pero mejor pagadas, y no le importa un proceso de aceptación algo más exigente.',
+    },
+    en: {
+      title: 'BeMyEye vs Roamler: which mystery shopper app is better?',
+      intro: 'BeMyEye and Roamler are the two most used mystery shopper apps for completing missions at stores near you: checking prices, photographing shelves, or verifying promotions. BeMyEye stands out for its volume and strong presence in Spain and Latin America; Roamler pays better per mission but has less volume and is more focused on Europe. Here is where they differ.',
+      criteria: [
+        { label: 'Ease of getting started', app1: 'Simple sign-up, accepts practically any profile from day one.', app2: 'A somewhat more guided sign-up, with a more detailed profile to fill in at the start.', winner: 'app1' },
+        { label: 'Volume of missions', app1: 'Higher volume and presence in more cities and stores.', app2: 'Less volume, with more occasional missions depending on the area.', winner: 'app1' },
+        { label: 'Pay per mission', app1: 'Lower rates per individual mission; it pays to stack several on the same visit.', app2: 'Higher rates per mission, though you need to be accepted for each one.', winner: 'app2' },
+        { label: 'Type of missions', app1: 'Photographing shelves, checking prices, and verifying promotions.', app2: 'More structured retail audits and point-of-sale advertising verification.', winner: 'tie' },
+        { label: 'Public rating', app1: '4.4 on the App Store (1.9K), though other sources report complaints about withheld payments.', app2: '4.2 on Trustpilot (1.8K), with a better overall perception around payments.', winner: 'app2' },
+        { label: 'Payment methods', app1: 'Direct PayPal.', app2: 'PayPal and bank transfer depending on the country.', winner: 'tie' },
+        { label: 'Geographic availability', app1: 'Strong presence in Spain and Latin America.', app2: 'More focused on Europe; less presence in Latin America.', winner: 'app1' },
+        { label: 'Entry curve', app1: 'Accepts almost anyone from day one.', app2: 'Some missions require prior approval or a track record of completed missions.', winner: 'app1' },
+      ],
+      verdict: 'BeMyEye wins on volume and ease of entry: it has more missions available, in more countries, especially across Latin America, and accepts anyone from day one. Roamler pays better per individual mission and has a better reputation around payments, but with less volume and a stronger focus on Europe. The most profitable approach is to keep both running: BeMyEye as your base for volume, and Roamler for the better-paid occasional missions that pop up in your area.',
+      bestFor1: 'Anyone who wants the highest possible volume of missions and lives in Spain or Latin America.',
+      bestFor2: 'Anyone who prefers fewer but better-paid missions and does not mind a slightly more demanding acceptance process.',
+    },
+  },
+
 ];
 
 export function getComparison(slug: string): Comparison | undefined {

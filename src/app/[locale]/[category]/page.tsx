@@ -151,6 +151,7 @@ export default async function CategoryPage({
                   {other.id === 'fintech' && (isEs ? 'Criptomonedas' : 'Crypto')}
                   {other.id === 'webTesting' && (isEs ? 'Tester web' : 'Web Testing')}
                   {other.id === 'remoteJobs' && (isEs ? 'Trabajos remotos' : 'Remote Jobs')}
+                  {other.id === 'mysteryShopping' && (isEs ? 'Cliente misterioso' : 'Mystery Shopping')}
                   {other.id === 'investing' && (isEs ? 'Inversión' : 'Investing')}
                 </a>
               );

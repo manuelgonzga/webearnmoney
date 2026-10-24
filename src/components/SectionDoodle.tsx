@@ -546,8 +546,52 @@ function HourlyClock() {
   );
 }
 
+function StorefrontCheck() {
+  return (
+    <svg width="104" viewBox="0 0 115 95" aria-hidden="true">
+      {/* awning */}
+      <path d="M8 30 L15 8 H100 L107 30 Z" fill="#10B981" />
+      <path d="M8 30 H107 V38 H8 Z" fill="#ECFDF5" stroke="#0B8A62" strokeWidth="3" />
+      {/* storefront body */}
+      <rect x="14" y="38" width="87" height="48" rx="4" fill="#ECFDF5" stroke="#0B8A62" strokeWidth="4" />
+      {/* window */}
+      <rect x="24" y="46" width="30" height="26" rx="3" fill="#FFFFFF" stroke="#0B8A62" strokeWidth="2.5" />
+      {/* shelf lines inside window */}
+      <path d="M24 55 H54 M24 63 H54" stroke="#34D399" strokeWidth="2.5" />
+      {/* door */}
+      <rect x="64" y="52" width="22" height="34" rx="2" fill="#FFFFFF" stroke="#0B8A62" strokeWidth="2.5" />
+      <circle cx="80" cy="69" r="1.6" fill="#0B8A62" />
+      {/* checkmark badge */}
+      <circle cx="96" cy="20" r="14" fill="#FFC93D" stroke="#E8A820" strokeWidth="2.5" />
+      <path d="M90 20 L95 25 L103 15" stroke="#B97E10" strokeWidth="3" fill="none" strokeLinecap="round" strokeLinejoin="round" />
+    </svg>
+  );
+}
+
+function PhoneSnapshot() {
+  return (
+    <svg width="90" viewBox="0 0 100 105" aria-hidden="true">
+      {/* phone */}
+      <rect x="22" y="6" width="56" height="92" rx="12" fill="#4F6BD8" />
+      <rect x="29" y="16" width="42" height="68" rx="4" fill="#FFFFFF" />
+      {/* viewfinder corners */}
+      <path d="M35 24 h8 M35 24 v8" stroke="#0B8A62" strokeWidth="2.5" fill="none" strokeLinecap="round" />
+      <path d="M65 24 h-8 M65 24 v8" stroke="#0B8A62" strokeWidth="2.5" fill="none" strokeLinecap="round" />
+      <path d="M35 76 h8 M35 76 v-8" stroke="#0B8A62" strokeWidth="2.5" fill="none" strokeLinecap="round" />
+      <path d="M65 76 h-8 M65 76 v-8" stroke="#0B8A62" strokeWidth="2.5" fill="none" strokeLinecap="round" />
+      {/* price tag inside frame */}
+      <rect x="40" y="42" width="20" height="14" rx="3" fill="#FFC93D" />
+      <text x="50" y="52" textAnchor="middle" fontSize="9" fontWeight="800" fill="#B97E10" fontFamily="system-ui, sans-serif">$</text>
+      <circle cx="50" cy="91" r="4" fill="#0B8A62" />
+      {/* sparkle */}
+      <path d="M14 14 C14.8 17 16 18.4 19 19 C16 19.6 14.8 21 14 24 C13.2 21 12 19.6 9 19 C12 18.4 13.2 17 14 14" fill="#FFD966" />
+    </svg>
+  );
+}
+
 const ART_BY_CATEGORY: Record<string, () => React.ReactNode> = {
   remoteJobs: RemoteLaptop,
+  mysteryShopping: StorefrontCheck,
   investing: InvestGrowth,
   aiTraining: AiRobot,
   surveys: SurveyBoard,
@@ -564,6 +608,7 @@ const ART_BY_CATEGORY: Record<string, () => React.ReactNode> = {
 
 const SECOND_ART_BY_CATEGORY: Record<string, () => React.ReactNode> = {
   remoteJobs: HourlyClock,
+  mysteryShopping: PhoneSnapshot,
   investing: CryptoCoin,
   aiTraining: AiRanking,
   surveys: RatingBubble,
