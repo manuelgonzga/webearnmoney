@@ -50,18 +50,6 @@ export const categories: Category[] = [
     slugs: { es: 'encuestas-remuneradas', en: 'paid-surveys' },
     apps: [
       {
-        name: 'Attapoll',
-        slug: 'attapoll',
-        domain: 'attapoll.com',
-        url: 'https://attapoll.app/join/ykerm',
-        descriptionKey: 'apps.attapoll.description',
-        tagKeys: [],
-        stars: 5,
-        bonusKey: 'apps.attapoll.bonus',
-        publicRating: { score: 4.6, count: '344K', source: 'Google Play' },
-        monthlyEarningsKey: 'apps.attapoll.monthlyEarnings',
-      },
-      {
         name: 'Prime Opinion',
         slug: 'prime-opinion',
         domain: 'primeopinion.com',
@@ -72,6 +60,18 @@ export const categories: Category[] = [
         bonusKey: 'apps.primeopinion.bonus',
         publicRating: { score: 4.7, count: '48K', source: 'App Store' },
         monthlyEarningsKey: 'apps.primeopinion.monthlyEarnings',
+      },
+      {
+        name: 'Attapoll',
+        slug: 'attapoll',
+        domain: 'attapoll.com',
+        url: 'https://attapoll.app/join/ykerm',
+        descriptionKey: 'apps.attapoll.description',
+        tagKeys: [],
+        stars: 5,
+        bonusKey: 'apps.attapoll.bonus',
+        publicRating: { score: 4.6, count: '344K', source: 'Google Play' },
+        monthlyEarningsKey: 'apps.attapoll.monthlyEarnings',
       },
       {
         name: 'Swagbucks',

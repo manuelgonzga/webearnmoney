@@ -24,7 +24,7 @@ export type Comparison = {
 
 export const comparisons: Comparison[] = [
 
-  /* ── SURVEYS: Attapoll (5★) vs Prime Opinion (4★) → Attapoll 4-3 empates 2 ── */
+  /* ── SURVEYS: Attapoll (5★) vs Prime Opinion (4★) → Prime Opinion 4-3 empates 2 ── */
   {
     slug: 'attapoll-vs-prime-opinion',
     app1Slug: 'attapoll',
@@ -36,16 +36,16 @@ export const comparisons: Comparison[] = [
         { label: 'Facilidad para empezar', app1: 'Muy sencillo. Descarga la app, crea cuenta y recibes encuestas desde el primer día.', app2: 'También sencillo, aunque con algo más de configuración de perfil al inicio.', winner: 'app1' },
         { label: 'Experiencia móvil', app1: 'App nativa para iOS y Android, fluida y pensada para el móvil.', app2: 'Funciona bien, pero la experiencia está menos centrada en la app móvil.', winner: 'app1' },
         { label: 'Ingresos mensuales', app1: 'Realista $25–$50/mes siendo constante.', app2: 'Realista $20–$40/mes siendo constante.', winner: 'app1' },
-        { label: 'Valoración pública', app1: '4,6 en Google Play con 344K valoraciones.', app2: '4,5 en Google Play (266K) y 4,7 en App Store (48K). Muy cerca, con quejas por cuentas bloqueadas.', winner: 'app1' },
+        { label: 'Valoración pública', app1: '4,6 en Google Play con 344K valoraciones.', app2: '4,7 en App Store (48K) y 4,5 en Google Play (266K): ligeramente mejor valorada.', winner: 'app2' },
         { label: 'Tasa de descarte', app1: 'Si te descartan de una encuesta, normalmente no recibes nada por ese intento.', app2: 'Sistema de puntos por participación: casi nunca pierdes el tiempo del todo.', winner: 'app2' },
         { label: 'Tipos de encuestas', app1: 'Encuestas estándar, rápidas y directas.', app2: 'Buena variedad y encuestas en vídeo mejor pagadas que la media.', winner: 'app2' },
         { label: 'Bono de bienvenida', app1: '$0.50 acreditados al instante al registrarte, sin condiciones.', app2: 'Un 10% extra en todo lo que ganes durante tus primeras 24 horas: rinde más si empiezas con ganas.', winner: 'app2' },
         { label: 'Métodos de pago', app1: 'PayPal y gift cards.', app2: 'PayPal y cheque regalo de Amazon.', winner: 'tie' },
         { label: 'Mínimo de retiro', app1: 'Desde $2–$3. Uno de los más bajos del mercado.', app2: 'Mínimo de retiro bajo.', winner: 'tie' },
       ],
-      verdict: 'Attapoll gana por muy poco: es más sencilla, tiene mejor experiencia móvil, mejor valoración pública y un potencial de ingresos algo mayor. Prime Opinion se defiende muy bien con su sistema de puntos al ser descartado, sus encuestas en vídeo y el 10% extra del primer día. Lo más rentable es registrarse en las dos y usarlas en paralelo para que casi nunca te quedes sin encuestas.',
+      verdict: 'Prime Opinion gana por muy poco: tiene mejor valoración pública, compensa con puntos incluso cuando te descartan, tiene más variedad de encuestas (incluidas las de vídeo, mejor pagadas) y un bono de bienvenida que rinde más si empiezas con ganas. Attapoll se defiende muy bien con su app más sencilla, mejor experiencia móvil y un potencial de ingresos algo mayor. Lo más rentable es registrarse en las dos y usarlas en paralelo para que casi nunca te quedes sin encuestas.',
       bestFor1: 'Quien quiere la app de encuestas más simple y directa para usar en el móvil.',
-      bestFor2: 'Quien quiere que cada intento cuente, incluso cuando le descartan, y le interesan las encuestas en vídeo.',
+      bestFor2: 'Quien quiere que cada intento cuente, incluso cuando le descartan, y le interesan las encuestas en vídeo y una app mejor valorada.',
     },
     en: {
       title: 'Attapoll vs Prime Opinion: which survey app is better?',
@@ -54,16 +54,16 @@ export const comparisons: Comparison[] = [
         { label: 'Ease of getting started', app1: 'Very simple. Download the app, create an account, and surveys arrive from day one.', app2: 'Also simple, though with a bit more profile setup at the start.', winner: 'app1' },
         { label: 'Mobile experience', app1: 'Native app for iOS and Android, smooth and built for mobile.', app2: 'Works well, but the experience is less centred on the mobile app.', winner: 'app1' },
         { label: 'Monthly earnings', app1: 'Realistically $25–$50/mo being consistent.', app2: 'Realistically $20–$40/mo being consistent.', winner: 'app1' },
-        { label: 'Public rating', app1: '4.6 on Google Play with 344K ratings.', app2: '4.5 on Google Play (266K) and 4.7 on App Store (48K). Very close, with complaints about locked accounts.', winner: 'app1' },
+        { label: 'Public rating', app1: '4.6 on Google Play with 344K ratings.', app2: '4.7 on the App Store (48K) and 4.5 on Google Play (266K): rated slightly higher.', winner: 'app2' },
         { label: 'Disqualification rate', app1: 'If you are screened out of a survey, you normally get nothing for that attempt.', app2: 'Points for participation: you almost never waste your time completely.', winner: 'app2' },
         { label: 'Survey types', app1: 'Standard surveys, quick and direct.', app2: 'Good variety and video surveys that pay better than average.', winner: 'app2' },
         { label: 'Welcome bonus', app1: '$0.50 credited instantly when you sign up, no conditions attached.', app2: 'An extra 10% on everything you earn in your first 24 hours: worth more if you start with energy.', winner: 'app2' },
         { label: 'Payment methods', app1: 'PayPal and gift cards.', app2: 'PayPal and Amazon gift card.', winner: 'tie' },
         { label: 'Minimum withdrawal', app1: 'From $2–$3. One of the lowest thresholds in the market.', app2: 'Low minimum withdrawal.', winner: 'tie' },
       ],
-      verdict: 'Attapoll wins by a small margin: it is simpler, has a better mobile experience, a better public rating and slightly higher earnings potential. Prime Opinion holds its own with its points when screened out, its video surveys and the 10% first-day boost. The most profitable approach is to sign up for both and use them in parallel so you almost never run out of surveys.',
+      verdict: 'Prime Opinion wins by a small margin: it has a better public rating, compensates with points even when you are screened out, offers more survey variety (including better-paid video surveys), and a welcome bonus that pays off more if you start with energy. Attapoll holds its own with a simpler app, a better mobile experience, and slightly higher earnings potential. The most profitable approach is to sign up for both and use them in parallel so you almost never run out of surveys.',
       bestFor1: 'Anyone who wants the simplest and most direct survey app for mobile use.',
-      bestFor2: 'Anyone who wants every attempt to count, even when screened out, and is interested in video surveys.',
+      bestFor2: 'Anyone who wants every attempt to count, even when screened out, and is interested in video surveys and a higher-rated app.',
     },
   },
 
