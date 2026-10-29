@@ -157,6 +157,10 @@
             "description": "El panel de encuestas del gigante mundial de investigación de mercado Ipsos. Respondes sobre hábitos de consumo, marcas y actualidad, y acumulas puntos que se canjean por gift cards o sorteos en efectivo. Menos frecuencia que otras apps, pero encuestas más largas y mejor pagadas por su relación directa con marcas reales.",
             "bonus": "acceso directo al registro en el panel."
         },
+        "paidviewpoint": {
+            "description": "Plataforma de encuestas cortas (1-6 minutos) donde una puntuación interna, el TraitScore, decide cuántas encuestas te llegan y cuánto te pagan por cada una. Aunque te descarten sigues cobrando algo por el intento. El mínimo de retiro baja después del primer cobro: de 15$ a 10$ y luego a 5$.",
+            "bonus": "acceso directo al registro."
+        },
         "prolific": {
             "description": "La plataforma favorita de la comunidad científica para reclutar participantes. Estudios académicos reales de universidades de todo el mundo, bien explicados y con pago garantizado. La media ronda los $8 y $12 por hora de estudio activo.",
             "bonus": "acceso directo y seguro a la plataforma.",

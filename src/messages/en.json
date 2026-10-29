@@ -157,6 +157,10 @@
             "description": "The survey panel run by Ipsos, one of the world's largest market research companies. You answer questions on consumer habits, brands, and current events, earning points redeemable for gift cards or cash sweepstakes entries. Fewer surveys than other apps, but longer and better-paid ones thanks to its direct relationship with real brands.",
             "bonus": "direct access to sign up for the panel."
         },
+        "paidviewpoint": {
+            "description": "A short-survey platform (1-6 minutes) where an internal score, the TraitScore, decides how many surveys reach you and how much you get paid for each one. Even when you get screened out, you still get paid something for trying. The withdrawal minimum drops after your first payout: from $15 to $10, then to $5.",
+            "bonus": "direct access to sign up."
+        },
         "prolific": {
             "description": "The go-to platform for academic research teams looking for participants. Studies come from real universities worldwide, are clearly explained, and payment is always guaranteed. Average pay runs between $8 and $12 per active hour.",
             "bonus": "direct and secure access to the platform.",

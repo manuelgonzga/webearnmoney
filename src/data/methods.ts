@@ -113,6 +113,17 @@ export const categories: Category[] = [
         bonusKey: 'apps.ipsosisay.bonus',
         publicRating: { score: 4.1, count: '3K+', source: 'Trustpilot' },
       },
+      {
+        name: 'PaidViewpoint',
+        slug: 'paidviewpoint',
+        domain: 'paidviewpoint.com',
+        url: 'https://paidviewpoint.com/landing/?r=xv5ugo',
+        descriptionKey: 'apps.paidviewpoint.description',
+        tagKeys: [],
+        stars: 4,
+        bonusKey: 'apps.paidviewpoint.bonus',
+        publicRating: { score: 4.7, count: '3.4K', source: 'SurveyPolice' },
+      },
     ],
   },
   {

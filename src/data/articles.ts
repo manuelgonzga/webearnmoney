@@ -7428,6 +7428,168 @@ export const articles: Article[] = [
       ],
     },
   },
+  {
+    slug: 'paidviewpoint-opiniones-traitscore-cuanto-se-gana',
+    category: 'guias',
+    publishedAt: '2026-10-29',
+    updatedAt: '2026-10-29',
+    readingTimeMinutes: 11,
+    youtubeId: 'z53kQgH6aXg',
+    es: {
+      title: 'PaidViewpoint Opiniones: Cuánto se Gana Realmente y el Truco del TraitScore (Análisis)',
+      metaTitle: 'PaidViewpoint: qué es el TraitScore y cómo subirlo rápido',
+      metaDescription: 'Analizamos PaidViewpoint: qué es el TraitScore y por qué decide cuánto ganas, cuánto pagan de verdad las encuestas, cómo baja el mínimo de retiro tras el primer cobro, y por qué tiene notas tan distintas en Trustpilot y SurveyPolice.',
+      keywords: 'paidviewpoint opiniones, paidviewpoint traitscore, paidviewpoint cuánto se gana, paidviewpoint mínimo de retiro, paidviewpoint es fiable, paidviewpoint paypal, encuestas cortas que pagan, apps de encuestas 2026',
+      excerpt: 'Qué es el TraitScore de PaidViewpoint y por qué decide todo lo demás, cuánto pagan de verdad sus encuestas, cómo baja el mínimo de retiro tras el primer cobro, y por qué sus reseñas son tan contradictorias.',
+      relatedArticleSlugs: ['top-5-plataformas-de-encuestas', 'como-recibir-mas-encuestas-pagadas', 'prime-opinion-opiniones-cuanto-se-gana', 'mejor-hora-para-hacer-encuestas-pagadas'],
+      relatedAppSlugs: ['paidviewpoint'],
+      sections: [
+        {
+          id: 'gane-un-dolar-en-dos-minutos',
+          heading: 'Gané un dólar en dos minutos, y luego apareció un número raro',
+          content: 'En esta app gané un dólar en los dos primeros minutos, solo por contestar cuatro preguntas de mi perfil. Y eso para una app de encuestas es una barbaridad, porque lo normal es tirarte una hora para conseguir eso.\n\nSe llama <strong>PaidViewpoint</strong>, y nada más terminar me apareció un número que no entendía: ponía que había ganado 600 puntos y lo llamaban <strong>TraitScore</strong>, sin explicar en ningún sitio para qué servía.\n\nPues resulta que ese número decide cuántas encuestas te van a llegar, cuánto te van a pagar por cada una y hasta a partir de cuánto puedes sacar el dinero. Es lo que más importa de esta app, y por eso tienes esta guía.',
+        },
+        {
+          id: 'que-es-y-por-que-es-distinta',
+          heading: 'Qué es PaidViewpoint y por qué es distinta',
+          content: 'PaidViewpoint es una web y una app de encuestas pagadas. Lleva funcionando muchísimos años y opera en unos 50 países, así que de entrada no es ningún invento de ayer.\n\nLo que la hace distinta son dos cosas que notas el primer día. La primera es que las encuestas son cortas de verdad: las normales rondan los cinco o seis minutos, y las cortitas que salen a diario se hacen en uno o dos. Aquí no existe el cuestionario de cuarenta minutos sobre tu marca de yogur favorita, que es lo que quema a todo el mundo en este sector.\n\nY la segunda, la que la ha hecho famosa, es que aquí nunca te vas con las manos vacías. Más abajo matizamos esto con lo que hemos encontrado al investigar, porque hay trampa, pero la idea de base es que si te quedas fuera de una encuesta igualmente te pagan algo.\n\nPero todo eso depende de ese número del que hablábamos. Vamos a por él.',
+        },
+        {
+          id: 'el-traitscore-la-clave-de-todo',
+          heading: 'El TraitScore, la clave de todo',
+          content: 'El TraitScore es una puntuación que va de 0 a 10.000, y no mide lo listo que seas ni lo bien que contestes. Mide si eres coherente.\n\nTodos los días te van a salir una o dos encuestas cortitas, de uno o dos minutos, que ellos llaman encuestas de rasgos. Son preguntas sobre ti, tus gustos, tus costumbres y tu situación. Y de vez en cuando te repiten una pregunta que ya te habían hecho hace semanas, sin avisar.',
+          subsections: [
+            {
+              heading: 'Lo que sube y baja el número',
+              content: 'Si contestas lo mismo, el número sube. Si te contradices, baja. Así de simple. Lo que están comprando las empresas que pagan esto no son tus respuestas sueltas, es la confianza de que lo que dices es verdad.',
+            },
+            {
+              heading: 'Qué te da ese número',
+              content: 'Tres cosas. La primera, cuántas encuestas te llegan al mes: si lo tienes bajo, te limitan las invitaciones. La segunda, cuánto te pagan por encuesta: agrupan a la gente por puntuación y los de arriba cobran más por el mismo trabajo. Y la tercera, el acceso a algunas formas de cobrar.\n\nLa referencia que tienes que tener en la cabeza es 9.000. A partir de ahí entras en el grupo de los que más ganan, y eso lleva unos meses de entrar en la aplicación a diario.',
+            },
+            {
+              heading: 'Empezar bajo es normal, no es que vaya mal',
+              content: 'Empezarás con unos 600 puntos. Si empiezas parecido, que es lo normal, tienes que entender una cosa, porque es el motivo por el que la mayoría de la gente abandona esta app: las primeras semanas vas a ver pocas encuestas y mal pagadas, y vas a pensar que esto no funciona. No es que no funcione, es que todavía no te conocen y no se fían. Esta es una app de las de sembrar.\n\nUna cosa más que conviene saber: ese número también baja solo si dejas de entrar durante mucho tiempo, porque tus datos se quedan viejos. Y puede bajar temporalmente si cambia algo de verdad en tu vida, como que te mudes o cambies de trabajo, hasta que el sistema se recoloca. Eso no es un fallo, es lo normal.',
+            },
+          ],
+        },
+        {
+          id: 'cuanto-se-gana-de-verdad',
+          heading: 'Cuánto se gana de verdad',
+          content: 'Vamos con las cifras sin maquillar. Empiezo por lo bueno, que es el principio: al registrarte te dan dos encuestas de bienvenida de 50 céntimos cada una, un dólar por contestar cuatro cosas básicas sobre ti. Eso es lo que se gana en los dos primeros minutos.\n\nPero a partir de ahí el ritmo cambia. Las encuestas cortas de rasgos, que son las que suben el TraitScore, pagan entre 3 y 10 céntimos. Poco, la verdad. Y las encuestas normales de investigación ya pagan mejor, y de vez en cuando cae alguna especial de varios dólares.\n\nLa cifra real por hora, juntándolo todo, ronda los 3 dólares. No está mal para el sector, pero tiene un matiz que es el que de verdad define esta app: aquí no puedes echarle horas aunque quieras. Hay un tope de encuestas al mes y el ritmo lo marcan ellos. Esto no es de las de ponerte un domingo y sacar 20 dólares, es de dedicarle dos minutos al día y que al cabo de un tiempo haya algo acumulado.\n\nPuede sonar a poco, pero dos minutos al día son 60 minutos al mes. Y eso es tiempo que de verdad tienes, no como las tres horas que piden otras apps.',
+        },
+        {
+          id: 'el-cobro-empieza-alto-y-luego-baja',
+          heading: 'El cobro: empieza alto y luego baja',
+          content: 'Aquí el cobro funciona de una forma que no habíamos visto en ninguna otra app y que conviene conocer antes de empezar.\n\nEl primer cobro pide 15 dólares. Y sí, es mucho: hay plataformas de este sector donde cobras con cinco.\n\nPero aquí viene lo interesante: ese mínimo baja. Una vez haces el primer cobro, el segundo ya te lo dejan en 10. Y a partir del tercero te lo bajan a 5.\n\nEl muro está solo al principio, como una prueba de que vas en serio, y una vez la pasas la app se vuelve mucho más cómoda.\n\nSe cobra por PayPal, y el primer cobro tiene que ser por ahí obligatoriamente. Dicen que lo procesan en menos de 72 horas, y lo normal es que llegue bastante antes.',
+          subsections: [
+            {
+              heading: 'El aviso que arruina cuentas',
+              content: 'Si cambias la cuenta de PayPal o el número de teléfono asociado, puedes perder el saldo o que te lo congelen durante meses. Si tienes que cambiar algo de eso, hazlo justo después de haber cobrado, cuando el saldo esté a cero, y no antes.',
+            },
+          ],
+        },
+        {
+          id: 'lo-de-que-nunca-te-descalifican-matizado',
+          heading: 'Lo de que "nunca te descalifican", matizado',
+          content: 'Esta app tiene fama de que aquí nunca te echan de una encuesta, y nos hemos puesto a comprobarlo. No es exactamente así: aquí te van a descalificar igual que en todas partes.\n\nLo que pasa es que la promesa real no es esa. La promesa es que aunque te echen, te pagan: unos 10 céntimos por el intento. Y eso es una diferencia enorme con el resto del sector, donde te echan a los siete minutos y te vas con cero.\n\nPero hay que decirlo claro para que no te lleves el chasco, porque hay quejas de gente diciendo que entró a una encuesta de 5 dólares y acabó cobrando 10 céntimos. Y tienen razón en quejarse, pero es que eso es exactamente lo que la app promete: promete que no te vas de vacío, no promete que siempre vas a cobrar lo que ponía en la invitación.',
+        },
+        {
+          id: 'el-referido-del-20',
+          heading: 'El referido del 20%',
+          content: 'Hay una cosa más que conviene saber porque es de lo más generoso que existe en este tipo de apps: el sistema de invitaciones.\n\nAquí te llevas el 20% de lo que gane la persona que invitas con sus encuestas. Veinte, y no diez, que es lo que suele dar el resto. Y eso no sale del bolsillo de esa persona, lo pone la plataforma, así que ella cobra exactamente igual.\n\nLa letra pequeña: ese 20% tiene un tope de 25 dólares por cada persona que invites. No es una renta infinita, pero sigue siendo de los mejores referidos del sector. Puedes registrarte <a href="https://paidviewpoint.com/landing/?r=xv5ugo" target="_blank" rel="noopener noreferrer sponsored" class="text-emerald-600 dark:text-emerald-400 font-semibold hover:underline">desde este enlace</a>.',
+        },
+        {
+          id: 'las-dos-notas-que-no-cuadran',
+          heading: 'Las dos notas que no cuadran',
+          content: 'Y ahora la parte honesta, con una cosa curiosísima que no nos habíamos encontrado nunca.\n\nSi buscas opiniones de PaidViewpoint vas a toparte con dos notas completamente opuestas. En Trustpilot ronda un 2,7 sobre 5, una nota malísima. Y en SurveyPolice, una página de reseñas especializada en encuestas, tiene cerca de un 4,7 sobre 5 con más de 3.400 valoraciones, y lleva varios años seguidos nombrada mejor plataforma de encuestas del año.\n\nHemos leído las dos para entender qué pasa, y la explicación es bastante lógica cuando la ves. Las reseñas malas son casi todas de gente a la que le bloquearon la cuenta, exactamente por cosas como usar VPN o tener varias cuentas para la misma persona. Y eso tiene todo el sentido, porque cuando a alguien le cierran una cuenta con saldo dentro va corriendo a dejar una estrella a la primera web que encuentra. En cambio las buenas son de gente que lleva años usándola tranquilamente.\n\nNo es que una esté mintiendo: una recoge a los que se quedaron fuera y la otra a los que están dentro. Y sabiendo eso, las dos notas dicen lo mismo: que esto funciona bien si sigues las normas, y que te echan sin contemplaciones si no.',
+          subsections: [
+            {
+              heading: 'El consejo que de verdad cambia el resultado',
+              content: 'Haz la encuesta corta diaria sin falta, aunque sean dos minutos y aunque pague tres céntimos. No la haces por los tres céntimos, la haces porque es la que sube el TraitScore, y el TraitScore es el que decide todo lo demás.\n\nTienes el resto de apps de encuestas analizadas en nuestro <a href="/es/blog/top-5-plataformas-de-encuestas" class="text-emerald-600 dark:text-emerald-400 font-semibold hover:underline">top 5 de mejores páginas de encuestas</a>, más trucos en <a href="/es/blog/como-recibir-mas-encuestas-pagadas" class="text-emerald-600 dark:text-emerald-400 font-semibold hover:underline">cómo recibir más encuestas pagadas</a>, otra app con mecánicas parecidas en <a href="/es/blog/prime-opinion-opiniones-cuanto-se-gana" class="text-emerald-600 dark:text-emerald-400 font-semibold hover:underline">Prime Opinion</a>, y cuándo hacerlas en <a href="/es/blog/mejor-hora-para-hacer-encuestas-pagadas" class="text-emerald-600 dark:text-emerald-400 font-semibold hover:underline">la mejor hora para hacer encuestas</a>.',
+            },
+          ],
+        },
+      ],
+    },
+    en: {
+      title: 'PaidViewpoint Review: What It Really Pays and the TraitScore Trick (Analysis)',
+      metaTitle: 'PaidViewpoint: What the TraitScore Is and How to Raise It Fast',
+      metaDescription: "A review of PaidViewpoint: what the TraitScore is and why it decides how much you earn, what surveys really pay, how the withdrawal minimum drops after your first payout, and why its Trustpilot and SurveyPolice ratings are so different.",
+      keywords: 'paidviewpoint review, paidviewpoint traitscore, paidviewpoint how much you earn, paidviewpoint withdrawal minimum, is paidviewpoint legit, paidviewpoint paypal, short surveys that pay, survey apps 2026',
+      excerpt: "What PaidViewpoint's TraitScore is and why it decides everything else, what its surveys really pay, how the withdrawal minimum drops after your first payout, and why its reviews are so contradictory.",
+      relatedArticleSlugs: ['top-5-plataformas-de-encuestas', 'como-recibir-mas-encuestas-pagadas', 'prime-opinion-opiniones-cuanto-se-gana', 'mejor-hora-para-hacer-encuestas-pagadas'],
+      relatedAppSlugs: ['paidviewpoint'],
+      sections: [
+        {
+          id: 'i-earned-a-dollar-in-two-minutes',
+          heading: 'I earned a dollar in two minutes, then a strange number showed up',
+          content: 'On this app I earned a dollar in the first two minutes, just for answering four questions about my profile. And for a survey app, that is a huge deal, because the norm is spending an hour to get that.\n\nIt is called <strong>PaidViewpoint</strong>, and the moment I finished, a number I did not understand appeared: it said I had earned 600 points and called it a <strong>TraitScore</strong>, with no explanation anywhere of what it was for.\n\nIt turns out that number decides how many surveys reach you, how much you get paid for each one, and even the point at which you can withdraw your money. It is the single most important thing about this app, which is why this guide exists.',
+        },
+        {
+          id: 'what-it-is-and-why-its-different',
+          heading: 'What PaidViewpoint is and why it is different',
+          content: 'PaidViewpoint is a website and app for paid surveys. It has been running for many years and operates in around 50 countries, so it is clearly not something thrown together yesterday.\n\nWhat makes it different are two things you notice on day one. The first is that the surveys are genuinely short: the regular ones run about five or six minutes, and the quick daily ones take one or two. There is no forty-minute questionnaire about your favorite yogurt brand here, which is what burns everyone out in this sector.\n\nAnd the second, the one that made it famous, is that you never walk away empty-handed. Further down we qualify this with what we found while researching, because there is a catch, but the basic idea is that even if you get screened out of a survey, you still get paid something.\n\nBut all of that depends on the number mentioned above. Let us get into it.',
+        },
+        {
+          id: 'the-traitscore-the-key-to-everything',
+          heading: 'The TraitScore, the key to everything',
+          content: 'The TraitScore is a rating that runs from 0 to 10,000, and it does not measure how smart you are or how well you answer. It measures whether you are consistent.\n\nEvery day you will get one or two short surveys, one or two minutes long, which they call trait surveys. They ask about you, your preferences, your habits, and your situation. And every now and then they repeat a question they already asked weeks ago, with no warning.',
+          subsections: [
+            {
+              heading: 'What raises and lowers the number',
+              content: 'Answer the same way and the number goes up. Contradict yourself and it goes down. That simple. What the companies paying for this are buying is not your individual answers, it is the confidence that what you say is true.',
+            },
+            {
+              heading: 'What that number gets you',
+              content: 'Three things. First, how many surveys reach you each month: if it is low, your invitations get limited. Second, how much you get paid per survey: people get grouped by score, and those at the top earn more for the same work. And third, access to certain withdrawal methods.\n\nThe benchmark to keep in mind is 9,000. From there you enter the group that earns the most, and getting there takes a few months of logging into the app daily.',
+            },
+            {
+              heading: 'Starting low is normal, not a bad sign',
+              content: "You will start with around 600 points. If you start similarly, which is normal, you need to understand one thing, because it is the reason most people abandon this app: the first few weeks you will see few surveys and poorly paid ones, and you will think this does not work. It is not that it does not work, it is that they do not know you yet and do not trust you. This is a plant-the-seeds kind of app.\n\nOne more thing worth knowing: that number also drops on its own if you stop logging in for a long time, because your data goes stale. And it can drop temporarily if something genuinely changes in your life, like moving or changing jobs, until the system recalibrates. That is not a bug, it is normal.",
+            },
+          ],
+        },
+        {
+          id: 'how-much-you-really-earn',
+          heading: 'How much you really earn',
+          content: 'Let us go with the numbers, no sugarcoating. Starting with the good part, the beginning: when you sign up you get two welcome surveys worth 50 cents each, a dollar for answering four basic things about yourself. That is what you earn in the first two minutes.\n\nBut after that the pace changes. The short trait surveys, the ones that raise your TraitScore, pay between 3 and 10 cents. Not much, honestly. The regular research surveys pay better, and every now and then a special one worth several dollars shows up.\n\nThe real hourly figure, adding it all up, is around 3 dollars. That is not bad for the sector, but there is a nuance that genuinely defines this app: you cannot put in extra hours even if you wanted to. There is a monthly cap on surveys, and they set the pace. This is not the kind of app where you sit down on a Sunday and pull in 20 dollars, it is about spending two minutes a day and having something built up after a while.\n\nThat might sound like little, but two minutes a day is 60 minutes a month. And that is time you genuinely have, unlike the three hours other apps ask for.',
+        },
+        {
+          id: 'withdrawals-start-high-then-drop',
+          heading: 'Withdrawals: they start high, then drop',
+          content: 'Withdrawals here work in a way we had not seen on any other app, and it is worth knowing before you start.\n\nYour first withdrawal requires 15 dollars. And yes, that is a lot: there are platforms in this sector where you can cash out with five.\n\nBut here is the interesting part: that minimum drops. Once you make your first withdrawal, the second one is already down to 10. And from the third one onward, it drops to 5.\n\nThe wall is only at the start, like a test that you are serious, and once you clear it the app becomes much more convenient.\n\nYou get paid via PayPal, and your first withdrawal has to go through there. They say it processes in under 72 hours, and in practice it usually arrives well before that.',
+          subsections: [
+            {
+              heading: 'The warning that ruins accounts',
+              content: 'If you change your PayPal account or the phone number tied to it, you can lose your balance or have it frozen for months. If you need to change either of those, do it right after cashing out, when your balance is at zero, not before.',
+            },
+          ],
+        },
+        {
+          id: 'the-never-screened-out-claim-qualified',
+          heading: '"You never get screened out," qualified',
+          content: 'This app has a reputation for never kicking you out of a survey, so we set out to check it. It is not exactly true: you do get screened out here just like everywhere else.\n\nWhat happens is the real promise is a different one. The promise is that even if you get kicked out, you still get paid: around 10 cents for the attempt. And that is a huge difference from the rest of the sector, where you get kicked out after seven minutes and walk away with nothing.\n\nBut it needs to be said plainly so you do not end up disappointed, because there are complaints from people saying they started a 5-dollar survey and ended up earning 10 cents. And they are right to complain, but that is exactly what the app promises: it promises you will not leave empty-handed, it does not promise you will always get what the invitation listed.',
+        },
+        {
+          id: 'the-20-percent-referral-program',
+          heading: 'The 20% referral program',
+          content: 'There is one more thing worth knowing because it is among the most generous things we have seen on an app like this: the referral system.\n\nHere you get 20% of what the person you invite earns from their surveys. Twenty, not ten, which is what most of the rest give. And that does not come out of that person\'s pocket, the platform covers it, so they earn exactly the same.\n\nThe fine print: that 20% is capped at 25 dollars per person you invite. It is not an infinite income stream, but it is still one of the best referral programs in the sector. You can sign up <a href="https://paidviewpoint.com/landing/?r=xv5ugo" target="_blank" rel="noopener noreferrer sponsored" class="text-emerald-600 dark:text-emerald-400 font-semibold hover:underline">through this link</a>.',
+        },
+        {
+          id: 'the-two-ratings-that-dont-match',
+          heading: 'The two ratings that do not match',
+          content: 'And now the honest part, with something genuinely curious we had never come across before.\n\nIf you search for PaidViewpoint reviews, you will run into two completely opposite ratings. On Trustpilot it sits around 2.7 out of 5, a terrible score. And on SurveyPolice, a review site specializing in surveys, it sits around 4.7 out of 5 with more than 3,400 ratings, and has been named best survey platform of the year for several years running.\n\nWe read through both to understand what is going on, and the explanation is pretty logical once you see it. The bad reviews are almost all from people whose accounts got banned, for things like using a VPN or having multiple accounts for the same person. And that makes total sense, because when someone gets their account closed with a balance still in it, they rush off to leave one star on the first site they find. The good reviews, on the other hand, come from people who have been using it calmly for years.\n\nIt is not that one is lying: one captures the people who got left out, and the other captures the people who are still in. And knowing that, both ratings say the same thing: this works well if you follow the rules, and you get kicked out without mercy if you do not.',
+          subsections: [
+            {
+              heading: 'The tip that genuinely changes the outcome',
+              content: 'Do the short daily survey without fail, even if it is two minutes and pays three cents. You are not doing it for the three cents, you are doing it because it is the one that raises your TraitScore, and the TraitScore is what decides everything else.\n\nYou have the rest of the survey apps we review in our <a href="/en/blog/top-5-plataformas-de-encuestas" class="text-emerald-600 dark:text-emerald-400 font-semibold hover:underline">top 5 best paid survey sites</a>, more tricks in <a href="/en/blog/como-recibir-mas-encuestas-pagadas" class="text-emerald-600 dark:text-emerald-400 font-semibold hover:underline">how to get more paid surveys</a>, another app with similar mechanics in <a href="/en/blog/prime-opinion-opiniones-cuanto-se-gana" class="text-emerald-600 dark:text-emerald-400 font-semibold hover:underline">Prime Opinion</a>, and when to do them in <a href="/en/blog/mejor-hora-para-hacer-encuestas-pagadas" class="text-emerald-600 dark:text-emerald-400 font-semibold hover:underline">the best time to do paid surveys</a>.',
+            },
+          ],
+        },
+      ],
+    },
+  },
 ];
 
 export function getArticleBySlug(slug: string): Article | undefined {
