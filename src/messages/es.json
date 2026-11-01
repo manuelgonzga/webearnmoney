@@ -25,6 +25,12 @@
         "stat3Label": "Gratis para empezar",
         "accessNote": "Haz clic en cualquier tarjeta para acceder directamente al sitio",
         "photoAlt": "Persona sonriendo mientras trabaja desde casa con su ordenador",
+        "payoutTitle": "Pagos recibidos",
+        "payoutReceived": "Pago recibido",
+        "payoutNote": "Ejemplos ilustrativos",
+        "marqueeLabel": "Apps que he probado",
+        "secondaryCta": "Ver todas las apps",
+        "mascotSays": "¡Yo las pruebo por ti!",
         "scrollLabel": "Bajar"
     },
     "ui": {

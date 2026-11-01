@@ -2,6 +2,8 @@ import { Hero } from '@/components/Hero';
 import { CategorySection } from '@/components/CategorySection';
 import { FaqSection } from '@/components/FaqSection';
 import { Footer } from '@/components/Footer';
+import ArticleToc from '@/components/ArticleToc';
+import { getTranslations } from 'next-intl/server';
 import { SchemaMarkup, faqsEs, faqsEn } from '@/components/SchemaMarkup';
 import { categories } from '@/data/methods';
 import type { Metadata } from 'next';
@@ -74,12 +76,22 @@ export default async function HomePage({
   params: Promise<{ locale: string }>;
 }) {
   const { locale } = await params;
+  const t = await getTranslations({ locale });
 
   return (
     <>
       <SchemaMarkup locale={locale} />
       <Hero />
-      <main id="methods" className="max-w-5xl mx-auto px-4 pb-20">
+      <main id="methods" className="relative max-w-5xl mx-auto px-4 pb-20">
+        {/* Sticky index of the sections in the left gutter (wide screens), like in articles */}
+        <aside className="hidden xl:block absolute z-10 right-full top-14 bottom-0 w-[calc((100vw-64rem)/2)] pl-4 pr-3">
+          <div className="sticky top-20">
+            <ArticleToc
+              label={locale === 'es' ? 'Secciones' : 'Sections'}
+              items={categories.map((c) => ({ id: c.id, heading: t(c.titleKey) }))}
+            />
+          </div>
+        </aside>
         {categories.map((category, index) => (
           <CategorySection
             key={category.id}

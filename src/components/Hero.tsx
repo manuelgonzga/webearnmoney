@@ -1,27 +1,10 @@
-import Image from 'next/image';
 import { getLocale, getTranslations } from 'next-intl/server';
 import { HeroCta } from './HeroCta';
+import Image from 'next/image';
+import { LogoMarquee } from './LogoMarquee';
+import { HeroPayouts, type Payout } from './HeroPayouts';
+import { getAppBySlug } from '@/data/methods';
 import { canarina } from '@/lib/fonts';
-import { HighlightedText } from './HighlightedText';
-
-function CheckIcon() {
-  return (
-    <svg
-      xmlns="http://www.w3.org/2000/svg"
-      width="15"
-      height="15"
-      viewBox="0 0 24 24"
-      fill="none"
-      stroke="currentColor"
-      strokeWidth="2.5"
-      strokeLinecap="round"
-      strokeLinejoin="round"
-      className="text-emerald-500 shrink-0"
-    >
-      <polyline points="20 6 9 17 4 12" />
-    </svg>
-  );
-}
 
 function ArrowDownIcon() {
   return (
@@ -42,6 +25,14 @@ function ArrowDownIcon() {
   );
 }
 
+/**
+ * The headline always renders on exactly three lines. `fit` is the font size
+ * (in cqw of the column) at which the longest line still fits on one row.
+ */
+const HEADLINE_LINES: Record<string, { lines: string[]; fit: number }> = {
+  es: { lines: ['Pruebo cada app que', 'dice pagar. Aquí solo', 'están las que lo hacen.'], fit: 10.5 },
+  en: { lines: ['I test every app that', 'claims to pay. Only the', 'ones that do are listed here.'], fit: 8.2 },
+};
 
 const HEADLINE_KEYWORDS: Record<string, Set<string>> = {
   es: new Set(['pruebo', 'pagar', 'hacen']),
@@ -52,6 +43,41 @@ export async function Hero() {
   const t = await getTranslations('hero');
   const locale = await getLocale();
   const keywords = HEADLINE_KEYWORDS[locale] ?? HEADLINE_KEYWORDS.es;
+  const headlineText = t('headline');
+  const preset = HEADLINE_LINES[locale] ?? HEADLINE_LINES.es;
+  // If the copy is edited and no longer matches the preset lines, fall back to natural wrapping
+  const headlineLines = preset.lines.join(' ') === headlineText ? preset.lines : [headlineText];
+  const headlineFit = preset.lines.join(' ') === headlineText ? preset.fit : 6;
+
+  // Always "+$10.00" (dollar sign first); Spanish just swaps the decimal point for a comma
+  const usd = new Intl.NumberFormat('en-US', { style: 'currency', currency: 'USD', signDisplay: 'always' });
+  const fmt = {
+    format: (n: number) => (locale === 'es' ? usd.format(n).replace('.', ',') : usd.format(n)),
+  };
+  // The 14 recommended apps (first app of each category), each with a modest example
+  // payment in line with what that app actually pays out — nothing inflated.
+  const PAYOUTS: [string, number][] = [
+    ['prime-opinion', 5],
+    ['micro1', 30],
+    ['mercor', 40],
+    ['bemyeye', 4],
+    ['honeygain', 20],
+    ['topcashback', 8.4],
+    ['gemsloot', 3.5],
+    ['prolific', 4.2],
+    ['kryptex', 1.85],
+    ['atlas-capture', 12],
+    ['fiverr', 15],
+    ['preply', 14],
+    ['usertesting', 10],
+    ['bit2me', 5],
+  ];
+  const payouts: Payout[] = PAYOUTS.flatMap(([slug, amount]) => {
+    const app = getAppBySlug(slug)?.app;
+    return app
+      ? [{ name: app.name, domain: app.domain, iconUrl: app.iconUrl, href: `/${locale}/blog?q=${encodeURIComponent(app.name)}&slug=${encodeURIComponent(app.slug)}`, amount: fmt.format(amount) }]
+      : [];
+  });
 
   const stats = [
     { value: t('stat1Value'), label: t('stat1Label') },
@@ -60,15 +86,21 @@ export async function Hero() {
   ];
 
   return (
-    <section className="relative min-h-[92vh] flex items-center px-4 pt-20 pb-36 overflow-hidden">
+    <section data-doodle className="relative min-h-[calc(100svh-4.1rem)] flex flex-col px-4 pt-[clamp(1rem,3vh,3rem)] pb-[clamp(0.75rem,2.5vh,2rem)] overflow-hidden">
+      {/* Color washes behind the content: emerald → teal, plus a warm accent */}
+      <div aria-hidden className="pointer-events-none absolute inset-0">
+        <div className="absolute -top-24 left-[8%] h-[28rem] w-[28rem] rounded-full bg-emerald-400/25 dark:bg-emerald-500/15 blur-3xl" />
+        <div className="absolute top-[18%] right-[4%] h-[30rem] w-[30rem] rounded-full bg-teal-400/25 dark:bg-teal-500/15 blur-3xl" />
+        <div className="absolute bottom-[8%] left-[40%] h-80 w-80 rounded-full bg-amber-300/25 dark:bg-amber-400/10 blur-3xl" />
+      </div>
       {/* ── Two-column grid ── */}
-      <div className="relative z-10 max-w-6xl mx-auto w-full grid lg:grid-cols-2 gap-12 lg:gap-20 items-center">
+      <div className="relative z-10 max-w-7xl mx-auto w-full flex-1 grid lg:grid-cols-2 gap-12 lg:gap-16 items-center">
 
         {/* ── Left: text content ── */}
         <div className="flex flex-col items-center lg:items-start text-center lg:text-left">
 
           {/* Live badge */}
-          <div className="animate-fade-in-up inline-flex items-center gap-2.5 px-4 py-1.5 rounded-full border border-emerald-200 dark:border-emerald-800/70 bg-emerald-50 dark:bg-emerald-950/50 text-emerald-700 dark:text-emerald-400 text-sm font-medium mb-8 shadow-sm">
+          <div className="animate-fade-in-up inline-flex items-center gap-2.5 px-4 py-1.5 rounded-full border border-emerald-200 dark:border-emerald-800/70 bg-emerald-50 dark:bg-emerald-950/50 text-emerald-700 dark:text-emerald-400 text-sm font-medium mb-[clamp(0.75rem,3vh,2rem)] shadow-sm">
             <span className="relative flex h-2 w-2">
               <span className="animate-ping absolute inline-flex h-full w-full rounded-full bg-emerald-400 opacity-75" />
               <span className="relative inline-flex rounded-full h-2 w-2 bg-emerald-500" />
@@ -77,18 +109,54 @@ export async function Hero() {
           </div>
 
           {/* Headline — Canarina display font, only the keywords in green */}
-          <h1 className={`${canarina.className} animate-fade-in-up animation-delay-100 text-4xl md:text-5xl lg:text-6xl max-w-xl leading-[1.08] tracking-tight text-gray-900 dark:text-white`}>
-            <HighlightedText text={t('headline')} keywords={keywords} />
-          </h1>
+          {/* The container-type wrapper lets the font size follow the column width (cqw),
+              so each of the three fixed lines always fits on one row */}
+          <div className="w-full [container-type:inline-size]">
+            <h1
+              className={`${canarina.className} leading-[1.08] tracking-tight text-gray-900 dark:text-white`}
+              style={{
+                fontSize: `clamp(1.75rem, min(9vh, ${headlineFit}cqw), 5.25rem)`,
+              }}
+            >
+              {headlineLines.map((line, li) => (
+                <span key={li} className={headlineLines.length === 3 ? 'block whitespace-nowrap' : 'block'}>
+                  {line.split(' ').map((word, wi) => {
+                    const i = headlineLines.slice(0, li).join(' ').split(' ').filter(Boolean).length + wi;
+                    const isKeyword = keywords.has(word.replace(/[.,!?¡¿()]+/g, '').toLowerCase());
+                    return (
+                      <span key={wi}>
+                        <span
+                          className={`animate-word-rise inline-block ${isKeyword ? 'marker-underline text-emerald-500 dark:text-emerald-400' : ''}`}
+                          style={{ animationDelay: `${150 + i * 70}ms` }}
+                        >
+                          {word}
+                        </span>{' '}
+                      </span>
+                    );
+                  })}
+                </span>
+              ))}
+            </h1>
+          </div>
 
           {/* Subheadline */}
-          <p className="animate-fade-in-up animation-delay-200 mt-6 text-lg md:text-xl text-gray-600 dark:text-gray-400 max-w-lg leading-relaxed">
+          <p className="animate-fade-in-up animation-delay-200 mt-[clamp(0.75rem,2.5vh,1.5rem)] text-lg md:text-xl lg:text-[clamp(1rem,2.8vh,1.5rem)] text-gray-600 dark:text-gray-400 max-w-xl leading-relaxed">
             {t('subheadline')}
           </p>
 
           {/* CTA button */}
-          <div className="animate-fade-in-up animation-delay-200 mt-10">
+          <div className="animate-fade-in-up animation-delay-200 mt-[clamp(1.25rem,4.5vh,2.5rem)] flex flex-wrap items-center justify-center lg:justify-start gap-3">
             <HeroCta />
+            <a
+              href="#methods"
+              className="inline-flex items-center gap-2 px-6 py-4 rounded-2xl font-semibold text-lg
+                text-emerald-700 dark:text-emerald-300 border border-emerald-300/70 dark:border-emerald-700/60
+                bg-white/60 dark:bg-gray-900/40 backdrop-blur-sm
+                hover:bg-emerald-50 dark:hover:bg-emerald-950/50 transition-colors"
+            >
+              {t('secondaryCta')}
+              <ArrowDownIcon />
+            </a>
           </div>
 
 
@@ -109,10 +177,24 @@ export async function Hero() {
         </div>
 
         {/* ── Right: photo ── */}
-        <div className="hidden lg:flex justify-center items-center animate-fade-in-up animation-delay-200">
-          <div className="relative w-full max-w-md">
+        {/* Photo hugs the right edge of its column. The payouts card sticks out past it, so the
+            column keeps only as much right padding as the page margin can't absorb. */}
+        <div
+          className="hidden lg:flex justify-end items-center animate-fade-in-up animation-delay-200"
+          style={{ paddingRight: 'max(0px, calc(min(17rem, 40vh) - 2rem + 6.5rem - max(1rem, (100vw - 80rem) / 2)))' }}
+        >
+          <div className="relative w-full lg:w-[min(100%,40rem,58vh)] lg:shrink-0">
+            {/* Payouts card tucked behind the photo, sticking out on the right */}
+            <div className="absolute top-[16%] left-full -ml-8 z-0 w-[min(17rem,40vh)] rotate-3">
+              <HeroPayouts
+                payouts={payouts}
+                title={t('payoutTitle')}
+                note={t('payoutNote')}
+              />
+            </div>
+
             {/* Main photo — layered shadow + inner highlight ring */}
-            <div className="relative rounded-3xl overflow-hidden border border-emerald-100 dark:border-emerald-900/40
+            <div className="relative z-10 rounded-3xl overflow-hidden border border-emerald-100 dark:border-emerald-900/40
               shadow-[0_2px_8px_rgba(16,185,129,0.08),0_18px_40px_-8px_rgba(16,185,129,0.22),0_36px_80px_-16px_rgba(0,0,0,0.18)]">
               <Image
                 src="https://images.unsplash.com/photo-1755541516450-644adb257ad0?w=800&q=85&fit=crop&crop=faces,center"
@@ -126,49 +208,30 @@ export async function Hero() {
               <div className="absolute inset-0 rounded-3xl ring-1 ring-inset ring-white/25" />
             </div>
 
-            {/* Bubble: Sin inversión inicial — top, ligeramente a la izquierda */}
-            <div className="animate-float-slow absolute -top-4 left-[12%] bg-white/90 dark:bg-gray-900/85 backdrop-blur-md rounded-full px-4 py-2
-              shadow-[0_2px_6px_rgba(0,0,0,0.06),0_12px_28px_-6px_rgba(0,0,0,0.14)]
-              border border-white/60 dark:border-white/10 flex items-center gap-2">
-              <CheckIcon />
-              <span className="text-sm font-semibold text-gray-700 dark:text-gray-300 whitespace-nowrap">{t('badge1')}</span>
-            </div>
-
-            {/* Bubble: 12 métodos — lado derecho, tercio superior */}
-            <div className="animate-float-slow [animation-delay:1.2s] absolute top-[20%] -right-10 bg-white/90 dark:bg-gray-900/85 backdrop-blur-md rounded-2xl px-4 py-3
-              shadow-[0_2px_6px_rgba(0,0,0,0.06),0_12px_28px_-6px_rgba(0,0,0,0.14)]
-              border border-white/60 dark:border-white/10">
-              <p className="text-xl font-extrabold text-emerald-600 dark:text-emerald-400 leading-none tabular-nums">{t('stat1Value')}</p>
-              <p className="text-xs text-gray-500 dark:text-gray-400 mt-0.5">{t('stat1Label')}</p>
-            </div>
-
-            {/* Bubble: earn from home — lado izquierdo, zona inferior */}
-            <div className="animate-float-slow [animation-delay:2.1s] absolute top-[78%] -left-10 bg-white/90 dark:bg-gray-900/85 backdrop-blur-md rounded-2xl px-4 py-3
-              shadow-[0_2px_6px_rgba(0,0,0,0.06),0_12px_28px_-6px_rgba(0,0,0,0.14)]
-              border border-white/60 dark:border-white/10">
-              <p className="text-xs text-gray-500 dark:text-gray-400 leading-none">{t('stat2Value')}</p>
-              <p className="text-xl font-extrabold text-emerald-600 dark:text-emerald-400 mt-0.5 leading-none">{t('stat2Label')}</p>
+            {/* Mascot on the photo's right edge, speech bubble up and to its right */}
+            <div className="absolute top-[2%] -right-9 z-20">
+              <Image
+                src="/avatar.png"
+                alt=""
+                width={72}
+                height={72}
+                className="h-[4.5rem] w-[4.5rem] rounded-full border-[3px] border-white dark:border-gray-900 shadow-lg bg-white"
+              />
+              <div className="absolute top-[38%] left-full ml-2.5 bg-white/95 dark:bg-gray-900/90 rounded-2xl px-2.5 py-1.5 text-[11px] font-bold text-gray-700 dark:text-gray-200 whitespace-nowrap
+                shadow-[0_2px_6px_rgba(0,0,0,0.06),0_12px_28px_-6px_rgba(0,0,0,0.14)] border border-white/60 dark:border-white/10">
+                {/* Tail pointing left, at the mascot */}
+                <span aria-hidden className="absolute -left-1 top-1/2 -mt-1 h-2 w-2 rotate-45 bg-white/95 dark:bg-gray-900/90 border-b border-l border-white/60 dark:border-white/10" />
+                {t('mascotSays')}
+              </div>
             </div>
           </div>
         </div>
 
       </div>
 
-      {/* ── Access note + Scroll indicator ── */}
-      <div className="absolute bottom-12 left-1/2 -translate-x-1/2 flex flex-col items-center gap-3 w-[90vw] max-w-sm text-center">
-        <div className="text-xs text-gray-400 dark:text-gray-600">
-          <span>{t('accessNote')}</span>
-        </div>
-        <a
-          href="#methods"
-          aria-label="Scroll to methods"
-          className="flex flex-col items-center gap-1 text-gray-400 dark:text-gray-600 hover:text-emerald-500 dark:hover:text-emerald-500 transition-colors"
-        >
-          <span className="text-xs font-medium tracking-widest uppercase">{t('scrollLabel')}</span>
-          <div className="animate-bounce">
-            <ArrowDownIcon />
-          </div>
-        </a>
+      {/* ── Logo strip ── */}
+      <div className="relative z-10 mt-[clamp(0.5rem,2.5vh,2rem)]">
+        <LogoMarquee label={t('marqueeLabel')} locale={locale} />
       </div>
     </section>
   );

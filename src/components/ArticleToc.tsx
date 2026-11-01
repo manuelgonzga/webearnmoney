@@ -30,8 +30,14 @@ export default function ArticleToc({ items, label }: { items: TocItem[]; label: 
   }, [items]);
 
   return (
-    <nav aria-label={label} className="max-h-[calc(100vh-8rem)] overflow-y-auto rounded-2xl p-4
-        bg-white/10 dark:bg-gray-950/10 backdrop-blur-md">
+    <div className="relative isolate">
+      {/* Frosted backdrop that fades out toward its edges, so there is no hard box outline */}
+      <div
+        aria-hidden
+        className="absolute -inset-5 -z-10 bg-white/25 dark:bg-gray-950/25 backdrop-blur-md
+          [mask-image:radial-gradient(ellipse_closest-side,black_55%,transparent_100%)]"
+      />
+      <nav aria-label={label} className="max-h-[calc(100vh-8rem)] overflow-y-auto p-3">
       <h2 className="text-[11px] font-semibold text-gray-400 dark:text-gray-500 uppercase tracking-widest mb-3">
         {label}
       </h2>
@@ -55,6 +61,7 @@ export default function ArticleToc({ items, label }: { items: TocItem[]; label: 
           );
         })}
       </ol>
-    </nav>
+      </nav>
+    </div>
   );
 }

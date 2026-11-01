@@ -110,7 +110,7 @@ export default async function ArticlePage({
         {/* Sticky table of contents in the left gutter (wide screens) */}
         {content.sections.length > 1 && (
           <aside className="hidden xl:block absolute right-full top-0 bottom-0 w-[calc((100vw-48rem)/2-1rem)] pl-8 pr-6">
-            <div className="sticky top-24 pt-8">
+            <div className="sticky top-20">
               <ArticleToc
                 label={isEs ? 'Índice' : 'Contents'}
                 items={content.sections.map((s) => ({ id: s.id, heading: s.heading }))}

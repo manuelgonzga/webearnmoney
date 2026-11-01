@@ -25,6 +25,12 @@
         "stat3Label": "Free to get started",
         "accessNote": "Click on any card to visit the site directly",
         "photoAlt": "Person smiling while working from home on their computer",
+        "payoutTitle": "Payouts received",
+        "payoutReceived": "Payment received",
+        "payoutNote": "Illustrative examples",
+        "marqueeLabel": "Apps I have tested",
+        "secondaryCta": "See all apps",
+        "mascotSays": "I test them for you!",
         "scrollLabel": "Scroll"
     },
     "ui": {
