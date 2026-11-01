@@ -82,7 +82,7 @@ export async function Hero() {
   ];
 
   return (
-    <section className="relative min-h-[calc(100svh-4.1rem)] flex flex-col px-4 pt-[clamp(1.5rem,6vh,5rem)] pb-[clamp(1rem,3vh,2.5rem)] overflow-hidden">
+    <section data-doodle className="relative min-h-[calc(100svh-4.1rem)] flex flex-col px-4 pt-[clamp(1.5rem,6vh,5rem)] pb-[clamp(1rem,3vh,2.5rem)] overflow-hidden">
       {/* Color washes behind the content: emerald → teal, plus a warm accent */}
       <div aria-hidden className="pointer-events-none absolute inset-0">
         <div className="absolute -top-24 left-[8%] h-[28rem] w-[28rem] rounded-full bg-emerald-400/25 dark:bg-emerald-500/15 blur-3xl" />
