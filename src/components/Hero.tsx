@@ -82,7 +82,7 @@ export async function Hero() {
   ];
 
   return (
-    <section className="relative min-h-[92vh] flex flex-col px-4 pt-20 pb-10 overflow-hidden">
+    <section className="relative min-h-[calc(100svh-4.1rem)] flex flex-col px-4 pt-[clamp(1.5rem,6vh,5rem)] pb-[clamp(1rem,3vh,2.5rem)] overflow-hidden">
       {/* Color washes behind the content: emerald → teal, plus a warm accent */}
       <div aria-hidden className="pointer-events-none absolute inset-0">
         <div className="absolute -top-24 left-[8%] h-[28rem] w-[28rem] rounded-full bg-emerald-400/25 dark:bg-emerald-500/15 blur-3xl" />
@@ -96,7 +96,7 @@ export async function Hero() {
         <div className="flex flex-col items-center lg:items-start text-center lg:text-left">
 
           {/* Live badge */}
-          <div className="animate-fade-in-up inline-flex items-center gap-2.5 px-4 py-1.5 rounded-full border border-emerald-200 dark:border-emerald-800/70 bg-emerald-50 dark:bg-emerald-950/50 text-emerald-700 dark:text-emerald-400 text-sm font-medium mb-8 shadow-sm">
+          <div className="animate-fade-in-up inline-flex items-center gap-2.5 px-4 py-1.5 rounded-full border border-emerald-200 dark:border-emerald-800/70 bg-emerald-50 dark:bg-emerald-950/50 text-emerald-700 dark:text-emerald-400 text-sm font-medium mb-[clamp(0.75rem,3vh,2rem)] shadow-sm">
             <span className="relative flex h-2 w-2">
               <span className="animate-ping absolute inline-flex h-full w-full rounded-full bg-emerald-400 opacity-75" />
               <span className="relative inline-flex rounded-full h-2 w-2 bg-emerald-500" />
@@ -105,7 +105,7 @@ export async function Hero() {
           </div>
 
           {/* Headline — Canarina display font, only the keywords in green */}
-          <h1 className={`${canarina.className} text-4xl md:text-5xl lg:text-6xl max-w-xl leading-[1.08] tracking-tight text-gray-900 dark:text-white`}>
+          <h1 className={`${canarina.className} text-4xl md:text-5xl lg:text-[clamp(2.25rem,7.2vh,3.75rem)] max-w-xl leading-[1.08] tracking-tight text-gray-900 dark:text-white`}>
             {t('headline').split(' ').map((word, i) => {
               const isKeyword = keywords.has(word.replace(/[.,!?¡¿()]+/g, '').toLowerCase());
               return (
@@ -122,12 +122,12 @@ export async function Hero() {
           </h1>
 
           {/* Subheadline */}
-          <p className="animate-fade-in-up animation-delay-200 mt-6 text-lg md:text-xl text-gray-600 dark:text-gray-400 max-w-lg leading-relaxed">
+          <p className="animate-fade-in-up animation-delay-200 mt-[clamp(0.75rem,2.5vh,1.5rem)] text-lg md:text-xl lg:text-[clamp(1rem,2.5vh,1.25rem)] text-gray-600 dark:text-gray-400 max-w-lg leading-relaxed">
             {t('subheadline')}
           </p>
 
           {/* CTA button */}
-          <div className="animate-fade-in-up animation-delay-200 mt-10 flex flex-wrap items-center justify-center lg:justify-start gap-3">
+          <div className="animate-fade-in-up animation-delay-200 mt-[clamp(1.25rem,4.5vh,2.5rem)] flex flex-wrap items-center justify-center lg:justify-start gap-3">
             <HeroCta />
             <a
               href="#methods"
@@ -160,7 +160,7 @@ export async function Hero() {
 
         {/* ── Right: photo ── */}
         <div className="hidden lg:flex justify-center items-center animate-fade-in-up animation-delay-200">
-          <div className="relative w-full max-w-md">
+          <div className="relative w-full max-w-md lg:max-w-[min(28rem,46vh)]">
             <HeroPayouts
               payouts={payouts}
               title={t('payoutTitle')}
@@ -212,7 +212,7 @@ export async function Hero() {
       </div>
 
       {/* ── Logo strip ── */}
-      <div className="relative z-10 mt-12">
+      <div className="relative z-10 mt-[clamp(1rem,4vh,3rem)]">
         <LogoMarquee label={t('marqueeLabel')} />
       </div>
     </section>

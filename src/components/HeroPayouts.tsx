@@ -58,7 +58,7 @@ export function HeroPayouts({
         </span>
       </div>
 
-      <ul className="space-y-3 min-h-[15.5rem]" aria-live="off">
+      <ul className="space-y-3 min-h-[clamp(10.5rem,27vh,15.5rem)]" aria-live="off">
         {visible.map(({ n, payout }, i) => (
           <li
             key={n}
