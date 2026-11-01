@@ -84,7 +84,13 @@ export async function Hero() {
         <div className="absolute bottom-[8%] left-[40%] h-80 w-80 rounded-full bg-amber-300/25 dark:bg-amber-400/10 blur-3xl" />
       </div>
       {/* ── Two-column grid ── */}
-      <div className="relative z-10 max-w-7xl mx-auto w-full flex-1 grid lg:grid-cols-2 gap-12 lg:gap-16 items-center">
+      {/* --p: photo width, --prot: how far the payouts card sticks out past the photo.
+          The right column is exactly photo + card wide, so the text column gets the
+          rest and the two can never overlap. */}
+      <div
+        className="relative z-10 max-w-7xl mx-auto w-full flex-1 grid lg:grid-cols-[minmax(0,1fr)_auto] gap-12 lg:gap-16 items-center"
+        style={{ '--p': 'min(46rem, 65vh, 34vw)', '--prot': 'calc(min(17rem, 40vh) - 2rem)' } as React.CSSProperties}
+      >
 
         {/* ── Left: text content ── */}
         <div className="flex flex-col items-center lg:items-start text-center lg:text-left">
@@ -167,8 +173,11 @@ export async function Hero() {
         </div>
 
         {/* ── Right: photo ── */}
-        <div className="hidden lg:flex justify-end items-center animate-fade-in-up animation-delay-200">
-          <div className="relative w-full max-w-md lg:w-[min(100%,46rem,65vh)] lg:max-w-none lg:shrink-0 lg:mr-[calc(min(17rem,40vh)-2rem)]">
+        <div
+          className="hidden lg:flex justify-start items-center animate-fade-in-up animation-delay-200"
+          style={{ width: 'calc(var(--p) + var(--prot))' }}
+        >
+          <div className="relative shrink-0" style={{ width: 'var(--p)' }}>
             {/* Payouts card tucked behind the photo, sticking out on the right */}
             <div className="absolute top-[16%] left-full -ml-8 z-0 w-[min(17rem,40vh)] rotate-3">
               <HeroPayouts
