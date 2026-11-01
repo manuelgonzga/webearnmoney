@@ -62,7 +62,7 @@ export async function Hero() {
   ];
 
   return (
-    <section data-doodle className="relative min-h-[calc(100svh-4.1rem)] flex flex-col px-4 pt-[clamp(1.5rem,6vh,5rem)] pb-[clamp(1rem,3vh,2.5rem)] overflow-hidden">
+    <section data-doodle className="relative min-h-[calc(100svh-4.1rem)] flex flex-col px-4 pt-[clamp(1rem,3vh,3rem)] pb-[clamp(0.75rem,2.5vh,2rem)] overflow-hidden">
       {/* Color washes behind the content: emerald → teal, plus a warm accent */}
       <div aria-hidden className="pointer-events-none absolute inset-0">
         <div className="absolute -top-24 left-[8%] h-[28rem] w-[28rem] rounded-full bg-emerald-400/25 dark:bg-emerald-500/15 blur-3xl" />
@@ -70,7 +70,7 @@ export async function Hero() {
         <div className="absolute bottom-[8%] left-[40%] h-80 w-80 rounded-full bg-amber-300/25 dark:bg-amber-400/10 blur-3xl" />
       </div>
       {/* ── Two-column grid ── */}
-      <div className="relative z-10 max-w-6xl mx-auto w-full flex-1 grid lg:grid-cols-2 gap-12 lg:gap-20 items-center">
+      <div className="relative z-10 max-w-7xl mx-auto w-full flex-1 grid lg:grid-cols-2 gap-12 lg:gap-16 items-center">
 
         {/* ── Left: text content ── */}
         <div className="flex flex-col items-center lg:items-start text-center lg:text-left">
@@ -85,7 +85,7 @@ export async function Hero() {
           </div>
 
           {/* Headline — Canarina display font, only the keywords in green */}
-          <h1 className={`${canarina.className} text-4xl md:text-5xl lg:text-[clamp(2.25rem,7.2vh,3.75rem)] max-w-xl leading-[1.08] tracking-tight text-gray-900 dark:text-white`}>
+          <h1 className={`${canarina.className} text-4xl md:text-5xl lg:text-[clamp(2.25rem,min(9vh,5.4vw),5.25rem)] max-w-2xl leading-[1.08] tracking-tight text-gray-900 dark:text-white`}>
             {t('headline').split(' ').map((word, i) => {
               const isKeyword = keywords.has(word.replace(/[.,!?¡¿()]+/g, '').toLowerCase());
               return (
@@ -102,7 +102,7 @@ export async function Hero() {
           </h1>
 
           {/* Subheadline */}
-          <p className="animate-fade-in-up animation-delay-200 mt-[clamp(0.75rem,2.5vh,1.5rem)] text-lg md:text-xl lg:text-[clamp(1rem,2.5vh,1.25rem)] text-gray-600 dark:text-gray-400 max-w-lg leading-relaxed">
+          <p className="animate-fade-in-up animation-delay-200 mt-[clamp(0.75rem,2.5vh,1.5rem)] text-lg md:text-xl lg:text-[clamp(1rem,2.8vh,1.5rem)] text-gray-600 dark:text-gray-400 max-w-xl leading-relaxed">
             {t('subheadline')}
           </p>
 
@@ -140,9 +140,9 @@ export async function Hero() {
 
         {/* ── Right: photo ── */}
         <div className="hidden lg:flex justify-center items-center animate-fade-in-up animation-delay-200">
-          <div className="relative w-full max-w-md lg:max-w-[min(26rem,44vh)] lg:-translate-x-[24%]">
+          <div className="relative w-full max-w-md lg:max-w-[min(34rem,50vh)] lg:-translate-x-[24%]">
             {/* Payouts card tucked behind the photo, sticking out on the right */}
-            <div className="absolute top-[16%] left-full -ml-8 z-0 w-[15rem] rotate-3">
+            <div className="absolute top-[16%] left-full -ml-8 z-0 w-[min(17rem,40vh)] rotate-3">
               <HeroPayouts
                 payouts={payouts}
                 title={t('payoutTitle')}
@@ -185,7 +185,7 @@ export async function Hero() {
       </div>
 
       {/* ── Logo strip ── */}
-      <div className="relative z-10 mt-[clamp(1rem,4vh,3rem)]">
+      <div className="relative z-10 mt-[clamp(0.5rem,2.5vh,2rem)]">
         <LogoMarquee label={t('marqueeLabel')} />
       </div>
     </section>
