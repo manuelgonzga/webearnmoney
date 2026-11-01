@@ -1,6 +1,7 @@
-import Image from 'next/image';
 import { getLocale, getTranslations } from 'next-intl/server';
 import { HeroCta } from './HeroCta';
+import { HeroPayouts, type Payout } from './HeroPayouts';
+import { getAppBySlug } from '@/data/methods';
 import { canarina } from '@/lib/fonts';
 import { HighlightedText } from './HighlightedText';
 
@@ -52,6 +53,26 @@ export async function Hero() {
   const t = await getTranslations('hero');
   const locale = await getLocale();
   const keywords = HEADLINE_KEYWORDS[locale] ?? HEADLINE_KEYWORDS.es;
+
+  const fmt = new Intl.NumberFormat(locale === 'es' ? 'es-ES' : 'en-US', {
+    style: 'currency',
+    currency: 'EUR',
+    signDisplay: 'always',
+  });
+  const PAYOUTS: [string, number][] = [
+    ['prime-opinion', 5],
+    ['swagbucks', 10],
+    ['honeygain', 20],
+    ['prolific', 8.5],
+    ['freecash', 15],
+    ['topcashback', 12],
+  ];
+  const payouts: Payout[] = PAYOUTS.flatMap(([slug, amount]) => {
+    const app = getAppBySlug(slug)?.app;
+    return app
+      ? [{ name: app.name, domain: app.domain, iconUrl: app.iconUrl, amount: fmt.format(amount) }]
+      : [];
+  });
 
   const stats = [
     { value: t('stat1Value'), label: t('stat1Label') },
@@ -111,20 +132,12 @@ export async function Hero() {
         {/* ── Right: photo ── */}
         <div className="hidden lg:flex justify-center items-center animate-fade-in-up animation-delay-200">
           <div className="relative w-full max-w-md">
-            {/* Main photo — layered shadow + inner highlight ring */}
-            <div className="relative rounded-3xl overflow-hidden border border-emerald-100 dark:border-emerald-900/40
-              shadow-[0_2px_8px_rgba(16,185,129,0.08),0_18px_40px_-8px_rgba(16,185,129,0.22),0_36px_80px_-16px_rgba(0,0,0,0.18)]">
-              <Image
-                src="https://images.unsplash.com/photo-1755541516450-644adb257ad0?w=800&q=85&fit=crop&crop=faces,center"
-                alt={t('photoAlt')}
-                width={520}
-                height={640}
-                className="object-cover w-full"
-                priority
-              />
-              <div className="absolute inset-0 bg-gradient-to-t from-emerald-900/30 via-transparent to-transparent" />
-              <div className="absolute inset-0 rounded-3xl ring-1 ring-inset ring-white/25" />
-            </div>
+            <HeroPayouts
+              payouts={payouts}
+              title={t('payoutTitle')}
+              receivedLabel={t('payoutReceived')}
+              note={t('payoutNote')}
+            />
 
             {/* Bubble: Sin inversión inicial — top, ligeramente a la izquierda */}
             <div className="animate-float-slow absolute -top-4 left-[12%] bg-white/90 dark:bg-gray-900/85 backdrop-blur-md rounded-full px-4 py-2

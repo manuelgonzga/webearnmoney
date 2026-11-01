@@ -25,6 +25,9 @@
         "stat3Label": "Free to get started",
         "accessNote": "Click on any card to visit the site directly",
         "photoAlt": "Person smiling while working from home on their computer",
+        "payoutTitle": "Payouts received",
+        "payoutReceived": "Payment received",
+        "payoutNote": "Illustrative examples",
         "scrollLabel": "Scroll"
     },
     "ui": {
