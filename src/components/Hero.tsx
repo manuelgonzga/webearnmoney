@@ -140,9 +140,9 @@ export async function Hero() {
 
         {/* ── Right: photo ── */}
         <div className="hidden lg:flex justify-center items-center animate-fade-in-up animation-delay-200">
-          <div className="relative w-full max-w-md lg:max-w-[min(26rem,44vh)] lg:-translate-x-[10%]">
+          <div className="relative w-full max-w-md lg:max-w-[min(26rem,44vh)] lg:-translate-x-[18%]">
             {/* Payouts card tucked behind the photo, sticking out on the right */}
-            <div className="absolute top-[14%] -right-[40%] z-0 w-[80%] rotate-3">
+            <div className="absolute top-[14%] -right-[58%] z-0 w-[90%] rotate-3">
               <HeroPayouts
                 payouts={payouts}
                 title={t('payoutTitle')}

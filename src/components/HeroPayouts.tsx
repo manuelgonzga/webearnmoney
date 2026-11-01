@@ -66,6 +66,13 @@ export function HeroPayouts({
               bg-white/90 dark:bg-gray-800/70 border border-gray-100 dark:border-gray-700/60 px-3.5 py-3
               shadow-sm transition-opacity ${i === 0 ? 'opacity-100' : i === 1 ? 'opacity-80' : 'opacity-55'}`}
           >
+            <div className="min-w-0 flex-1 text-right">
+              <p className="text-sm font-semibold text-gray-900 dark:text-gray-100 truncate">{payout.name}</p>
+              <p className="text-xs text-gray-500 dark:text-gray-400 truncate">{receivedLabel}</p>
+            </div>
+            <span className="text-base font-extrabold text-emerald-600 dark:text-emerald-400 tabular-nums">
+              {payout.amount}
+            </span>
             <AppLogo
               domain={payout.domain}
               iconUrl={payout.iconUrl}
@@ -73,13 +80,6 @@ export function HeroPayouts({
               size={40}
               className="shrink-0"
             />
-            <div className="min-w-0 flex-1">
-              <p className="text-sm font-semibold text-gray-900 dark:text-gray-100 truncate">{payout.name}</p>
-              <p className="text-xs text-gray-500 dark:text-gray-400">{receivedLabel}</p>
-            </div>
-            <span className="text-base font-extrabold text-emerald-600 dark:text-emerald-400 tabular-nums">
-              {payout.amount}
-            </span>
           </li>
         ))}
       </ul>
