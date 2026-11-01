@@ -29,6 +29,8 @@
         "payoutReceived": "Pago recibido",
         "payoutNote": "Ejemplos ilustrativos",
         "marqueeLabel": "Apps que he probado",
+        "secondaryCta": "Ver todas las apps",
+        "mascotSays": "¡Yo las pruebo por ti!",
         "scrollLabel": "Bajar"
     },
     "ui": {

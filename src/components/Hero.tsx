@@ -25,6 +25,25 @@ function CheckIcon() {
   );
 }
 
+function ArrowDownIcon() {
+  return (
+    <svg
+      xmlns="http://www.w3.org/2000/svg"
+      width="18"
+      height="18"
+      viewBox="0 0 24 24"
+      fill="none"
+      stroke="currentColor"
+      strokeWidth="2"
+      strokeLinecap="round"
+      strokeLinejoin="round"
+    >
+      <line x1="12" y1="5" x2="12" y2="19" />
+      <polyline points="19 12 12 19 5 12" />
+    </svg>
+  );
+}
+
 const HEADLINE_KEYWORDS: Record<string, Set<string>> = {
   es: new Set(['pruebo', 'pagar', 'hacen']),
   en: new Set(['test', 'pay', 'do']),
@@ -107,8 +126,18 @@ export async function Hero() {
           </p>
 
           {/* CTA button */}
-          <div className="animate-fade-in-up animation-delay-200 mt-10">
+          <div className="animate-fade-in-up animation-delay-200 mt-10 flex flex-wrap items-center justify-center lg:justify-start gap-3">
             <HeroCta />
+            <a
+              href="#methods"
+              className="inline-flex items-center gap-2 px-6 py-4 rounded-2xl font-semibold text-lg
+                text-emerald-700 dark:text-emerald-300 border border-emerald-300/70 dark:border-emerald-700/60
+                bg-white/60 dark:bg-gray-900/40 backdrop-blur-sm
+                hover:bg-emerald-50 dark:hover:bg-emerald-950/50 transition-colors"
+            >
+              {t('secondaryCta')}
+              <ArrowDownIcon />
+            </a>
           </div>
 
 
