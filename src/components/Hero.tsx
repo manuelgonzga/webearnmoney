@@ -5,7 +5,6 @@ import { LogoMarquee } from './LogoMarquee';
 import { HeroPayouts, type Payout } from './HeroPayouts';
 import { getAppBySlug } from '@/data/methods';
 import { canarina } from '@/lib/fonts';
-import { CountUp } from './CountUp';
 
 function ArrowDownIcon() {
   return (
@@ -141,20 +140,34 @@ export async function Hero() {
 
         {/* ── Right: photo ── */}
         <div className="hidden lg:flex justify-center items-center animate-fade-in-up animation-delay-200">
-          <div className="relative w-full max-w-md lg:max-w-[min(28rem,46vh)]">
-            <HeroPayouts
-              payouts={payouts}
-              title={t('payoutTitle')}
-              receivedLabel={t('payoutReceived')}
-              note={t('payoutNote')}
-            />
+          <div className="relative w-full max-w-md lg:max-w-[min(26rem,44vh)] lg:-translate-x-[10%]">
+            {/* Payouts card tucked behind the photo, sticking out on the right */}
+            <div className="absolute top-[14%] -right-[40%] z-0 w-[80%] rotate-3">
+              <HeroPayouts
+                payouts={payouts}
+                title={t('payoutTitle')}
+                receivedLabel={t('payoutReceived')}
+                note={t('payoutNote')}
+              />
+            </div>
+
+            {/* Main photo — layered shadow + inner highlight ring */}
+            <div className="relative z-10 rounded-3xl overflow-hidden border border-emerald-100 dark:border-emerald-900/40
+              shadow-[0_2px_8px_rgba(16,185,129,0.08),0_18px_40px_-8px_rgba(16,185,129,0.22),0_36px_80px_-16px_rgba(0,0,0,0.18)]">
+              <Image
+                src="https://images.unsplash.com/photo-1755541516450-644adb257ad0?w=800&q=85&fit=crop&crop=faces,center"
+                alt={t('photoAlt')}
+                width={520}
+                height={640}
+                className="object-cover w-full"
+                priority
+              />
+              <div className="absolute inset-0 bg-gradient-to-t from-emerald-900/30 via-transparent to-transparent" />
+              <div className="absolute inset-0 rounded-3xl ring-1 ring-inset ring-white/25" />
+            </div>
 
             {/* Mascot peeking out of the corner, with a speech bubble */}
-            <div className="animate-float-slow [animation-delay:0.6s] absolute -bottom-10 -right-8 z-10 flex items-end gap-1">
-              <div className="mb-14 bg-white/95 dark:bg-gray-900/90 rounded-2xl rounded-br-sm px-3 py-2 text-xs font-bold text-gray-700 dark:text-gray-200 whitespace-nowrap
-                shadow-[0_2px_6px_rgba(0,0,0,0.06),0_12px_28px_-6px_rgba(0,0,0,0.14)] border border-white/60 dark:border-white/10">
-                {t('mascotSays')}
-              </div>
+            <div className="animate-float-slow [animation-delay:0.6s] absolute -bottom-10 -left-8 z-20 flex items-end gap-1">
               <Image
                 src="/avatar.png"
                 alt=""
@@ -162,6 +175,10 @@ export async function Hero() {
                 height={112}
                 className="h-28 w-28 rounded-full border-4 border-white dark:border-gray-900 shadow-lg bg-white"
               />
+              <div className="mb-14 bg-white/95 dark:bg-gray-900/90 rounded-2xl rounded-bl-sm px-3 py-2 text-xs font-bold text-gray-700 dark:text-gray-200 whitespace-nowrap
+                shadow-[0_2px_6px_rgba(0,0,0,0.06),0_12px_28px_-6px_rgba(0,0,0,0.14)] border border-white/60 dark:border-white/10">
+                {t('mascotSays')}
+              </div>
             </div>
           </div>
         </div>
