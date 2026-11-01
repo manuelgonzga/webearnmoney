@@ -35,11 +35,11 @@ export async function Hero() {
   const locale = await getLocale();
   const keywords = HEADLINE_KEYWORDS[locale] ?? HEADLINE_KEYWORDS.es;
 
-  const fmt = new Intl.NumberFormat(locale === 'es' ? 'es-ES' : 'en-US', {
-    style: 'currency',
-    currency: 'EUR',
-    signDisplay: 'always',
-  });
+  // Always "+$10.00" (dollar sign first); Spanish just swaps the decimal point for a comma
+  const usd = new Intl.NumberFormat('en-US', { style: 'currency', currency: 'USD', signDisplay: 'always' });
+  const fmt = {
+    format: (n: number) => (locale === 'es' ? usd.format(n).replace('.', ',') : usd.format(n)),
+  };
   const PAYOUTS: [string, number][] = [
     ['prime-opinion', 5],
     ['swagbucks', 10],
