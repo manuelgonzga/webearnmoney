@@ -1,5 +1,6 @@
 import { getLocale, getTranslations } from 'next-intl/server';
 import { HeroCta } from './HeroCta';
+import { LogoMarquee } from './LogoMarquee';
 import { HeroPayouts, type Payout } from './HeroPayouts';
 import { getAppBySlug } from '@/data/methods';
 import { canarina } from '@/lib/fonts';
@@ -23,26 +24,6 @@ function CheckIcon() {
     </svg>
   );
 }
-
-function ArrowDownIcon() {
-  return (
-    <svg
-      xmlns="http://www.w3.org/2000/svg"
-      width="18"
-      height="18"
-      viewBox="0 0 24 24"
-      fill="none"
-      stroke="currentColor"
-      strokeWidth="2"
-      strokeLinecap="round"
-      strokeLinejoin="round"
-    >
-      <line x1="12" y1="5" x2="12" y2="19" />
-      <polyline points="19 12 12 19 5 12" />
-    </svg>
-  );
-}
-
 
 const HEADLINE_KEYWORDS: Record<string, Set<string>> = {
   es: new Set(['pruebo', 'pagar', 'hacen']),
@@ -81,9 +62,9 @@ export async function Hero() {
   ];
 
   return (
-    <section className="relative min-h-[92vh] flex items-center px-4 pt-20 pb-36 overflow-hidden">
+    <section className="relative min-h-[92vh] flex flex-col px-4 pt-20 pb-10 overflow-hidden">
       {/* ── Two-column grid ── */}
-      <div className="relative z-10 max-w-6xl mx-auto w-full grid lg:grid-cols-2 gap-12 lg:gap-20 items-center">
+      <div className="relative z-10 max-w-6xl mx-auto w-full flex-1 grid lg:grid-cols-2 gap-12 lg:gap-20 items-center">
 
         {/* ── Left: text content ── */}
         <div className="flex flex-col items-center lg:items-start text-center lg:text-left">
@@ -167,21 +148,9 @@ export async function Hero() {
 
       </div>
 
-      {/* ── Access note + Scroll indicator ── */}
-      <div className="absolute bottom-12 left-1/2 -translate-x-1/2 flex flex-col items-center gap-3 w-[90vw] max-w-sm text-center">
-        <div className="text-xs text-gray-400 dark:text-gray-600">
-          <span>{t('accessNote')}</span>
-        </div>
-        <a
-          href="#methods"
-          aria-label="Scroll to methods"
-          className="flex flex-col items-center gap-1 text-gray-400 dark:text-gray-600 hover:text-emerald-500 dark:hover:text-emerald-500 transition-colors"
-        >
-          <span className="text-xs font-medium tracking-widest uppercase">{t('scrollLabel')}</span>
-          <div className="animate-bounce">
-            <ArrowDownIcon />
-          </div>
-        </a>
+      {/* ── Logo strip ── */}
+      <div className="relative z-10 mt-12">
+        <LogoMarquee label={t('marqueeLabel')} />
       </div>
     </section>
   );

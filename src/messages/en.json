@@ -28,6 +28,7 @@
         "payoutTitle": "Payouts received",
         "payoutReceived": "Payment received",
         "payoutNote": "Illustrative examples",
+        "marqueeLabel": "Apps I have tested",
         "scrollLabel": "Scroll"
     },
     "ui": {
