@@ -25,6 +25,15 @@ function ArrowDownIcon() {
   );
 }
 
+/**
+ * The headline always renders on exactly three lines. `fit` is the font size
+ * (in cqw of the column) at which the longest line still fits on one row.
+ */
+const HEADLINE_LINES: Record<string, { lines: string[]; fit: number }> = {
+  es: { lines: ['Pruebo cada app que', 'dice pagar. Aquí solo', 'están las que lo hacen.'], fit: 10.5 },
+  en: { lines: ['I test every app that', 'claims to pay. Only the', 'ones that do are listed here.'], fit: 8.2 },
+};
+
 const HEADLINE_KEYWORDS: Record<string, Set<string>> = {
   es: new Set(['pruebo', 'pagar', 'hacen']),
   en: new Set(['test', 'pay', 'do']),
@@ -34,6 +43,11 @@ export async function Hero() {
   const t = await getTranslations('hero');
   const locale = await getLocale();
   const keywords = HEADLINE_KEYWORDS[locale] ?? HEADLINE_KEYWORDS.es;
+  const headlineText = t('headline');
+  const preset = HEADLINE_LINES[locale] ?? HEADLINE_LINES.es;
+  // If the copy is edited and no longer matches the preset lines, fall back to natural wrapping
+  const headlineLines = preset.lines.join(' ') === headlineText ? preset.lines : [headlineText];
+  const headlineFit = preset.lines.join(' ') === headlineText ? preset.fit : 6;
 
   // Always "+$10.00" (dollar sign first); Spanish just swaps the decimal point for a comma
   const usd = new Intl.NumberFormat('en-US', { style: 'currency', currency: 'USD', signDisplay: 'always' });
@@ -85,21 +99,35 @@ export async function Hero() {
           </div>
 
           {/* Headline — Canarina display font, only the keywords in green */}
-          <h1 className={`${canarina.className} text-4xl md:text-5xl lg:text-[clamp(2.25rem,min(9vh,5.4vw),5.25rem)] max-w-2xl leading-[1.08] tracking-tight text-gray-900 dark:text-white`}>
-            {t('headline').split(' ').map((word, i) => {
-              const isKeyword = keywords.has(word.replace(/[.,!?¡¿()]+/g, '').toLowerCase());
-              return (
-                <span key={i}>
-                  <span
-                    className={`animate-word-rise inline-block ${isKeyword ? 'marker-underline text-emerald-500 dark:text-emerald-400' : ''}`}
-                    style={{ animationDelay: `${150 + i * 70}ms` }}
-                  >
-                    {word}
-                  </span>{' '}
+          {/* The container-type wrapper lets the font size follow the column width (cqw),
+              so each of the three fixed lines always fits on one row */}
+          <div className="w-full [container-type:inline-size]">
+            <h1
+              className={`${canarina.className} leading-[1.08] tracking-tight text-gray-900 dark:text-white`}
+              style={{
+                fontSize: `clamp(1.75rem, min(9vh, ${headlineFit}cqw), 5.25rem)`,
+              }}
+            >
+              {headlineLines.map((line, li) => (
+                <span key={li} className={headlineLines.length === 3 ? 'block whitespace-nowrap' : 'block'}>
+                  {line.split(' ').map((word, wi) => {
+                    const i = headlineLines.slice(0, li).join(' ').split(' ').filter(Boolean).length + wi;
+                    const isKeyword = keywords.has(word.replace(/[.,!?¡¿()]+/g, '').toLowerCase());
+                    return (
+                      <span key={wi}>
+                        <span
+                          className={`animate-word-rise inline-block ${isKeyword ? 'marker-underline text-emerald-500 dark:text-emerald-400' : ''}`}
+                          style={{ animationDelay: `${150 + i * 70}ms` }}
+                        >
+                          {word}
+                        </span>{' '}
+                      </span>
+                    );
+                  })}
                 </span>
-              );
-            })}
-          </h1>
+              ))}
+            </h1>
+          </div>
 
           {/* Subheadline */}
           <p className="animate-fade-in-up animation-delay-200 mt-[clamp(0.75rem,2.5vh,1.5rem)] text-lg md:text-xl lg:text-[clamp(1rem,2.8vh,1.5rem)] text-gray-600 dark:text-gray-400 max-w-xl leading-relaxed">
