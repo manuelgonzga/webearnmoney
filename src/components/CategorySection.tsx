@@ -233,7 +233,7 @@ export async function CategorySection({ category, index = 0, variant = 'preview'
   return (
     <section
       id={category.id}
-      className="relative py-14 border-t border-gray-100 dark:border-gray-800/50 first:border-0"
+      className="relative py-14 scroll-mt-16 border-t border-gray-100 dark:border-gray-800/50 first:border-0"
     >
       <SectionDoodle categoryId={category.id} index={index} />
       {/* ── Category header ── */}

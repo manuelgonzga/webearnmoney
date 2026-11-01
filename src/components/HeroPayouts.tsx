@@ -7,6 +7,8 @@ export type Payout = {
   name: string;
   domain: string;
   iconUrl?: string;
+  /** Link to the app's detailed guide */
+  href: string;
   amount: string;
 };
 
@@ -48,22 +50,21 @@ export function HeroPayouts({
         shadow-[0_2px_8px_rgba(16,185,129,0.08),0_18px_40px_-8px_rgba(16,185,129,0.22),0_36px_80px_-16px_rgba(0,0,0,0.18)]"
     >
       <div className="mx-auto mb-4 h-1.5 w-16 rounded-full bg-gray-200 dark:bg-gray-700" />
-      <div className="flex items-center justify-between px-1 mb-4">
+      <div className="flex items-center px-1 mb-4">
         <p className="text-sm font-bold text-gray-900 dark:text-gray-100">{title}</p>
-        <span className="relative flex h-2 w-2">
-          <span className="animate-ping absolute inline-flex h-full w-full rounded-full bg-emerald-400 opacity-75" />
-          <span className="relative inline-flex rounded-full h-2 w-2 bg-emerald-500" />
-        </span>
       </div>
 
       <ul className="space-y-3 min-h-[clamp(10.5rem,27vh,15.5rem)]" aria-live="off">
         {visible.map(({ n, payout }, i) => (
           <li
             key={n}
-            className={`${i === 0 && n > VISIBLE ? 'animate-notif-in' : ''} flex items-center gap-3 rounded-2xl
-              bg-white/90 dark:bg-gray-800/70 border border-gray-100 dark:border-gray-700/60 px-3 py-2.5
-              shadow-sm transition-opacity ${i === 0 ? 'opacity-100' : i === 1 ? 'opacity-80' : 'opacity-55'}`}
+            className={`${i === 0 && n > VISIBLE ? 'animate-notif-in' : ''} transition-opacity ${i === 0 ? 'opacity-100' : i === 1 ? 'opacity-80' : 'opacity-55'} hover:opacity-100`}
           >
+            <a
+              href={payout.href}
+              className="flex items-center gap-3 rounded-2xl bg-white/90 dark:bg-gray-800/70 border border-gray-100 dark:border-gray-700/60 px-3 py-2.5
+                shadow-sm hover:border-emerald-300 dark:hover:border-emerald-700 transition-colors"
+            >
             <AppLogo
               domain={payout.domain}
               iconUrl={payout.iconUrl}
@@ -77,6 +78,7 @@ export function HeroPayouts({
                 {payout.amount}
               </p>
             </div>
+            </a>
           </li>
         ))}
       </ul>

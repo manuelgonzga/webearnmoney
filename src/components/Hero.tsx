@@ -54,18 +54,28 @@ export async function Hero() {
   const fmt = {
     format: (n: number) => (locale === 'es' ? usd.format(n).replace('.', ',') : usd.format(n)),
   };
+  // The 14 recommended apps (first app of each category), each with a modest example
+  // payment in line with what that app actually pays out — nothing inflated.
   const PAYOUTS: [string, number][] = [
     ['prime-opinion', 5],
-    ['swagbucks', 10],
+    ['micro1', 30],
+    ['mercor', 40],
+    ['bemyeye', 4],
     ['honeygain', 20],
-    ['prolific', 8.5],
-    ['freecash', 15],
-    ['topcashback', 12],
+    ['topcashback', 8.4],
+    ['gemsloot', 3.5],
+    ['prolific', 4.2],
+    ['kryptex', 1.85],
+    ['atlas-capture', 12],
+    ['fiverr', 15],
+    ['preply', 14],
+    ['usertesting', 10],
+    ['bit2me', 5],
   ];
   const payouts: Payout[] = PAYOUTS.flatMap(([slug, amount]) => {
     const app = getAppBySlug(slug)?.app;
     return app
-      ? [{ name: app.name, domain: app.domain, iconUrl: app.iconUrl, amount: fmt.format(amount) }]
+      ? [{ name: app.name, domain: app.domain, iconUrl: app.iconUrl, href: `/${locale}/blog?q=${encodeURIComponent(app.name)}&slug=${encodeURIComponent(app.slug)}`, amount: fmt.format(amount) }]
       : [];
   });
 
@@ -84,13 +94,7 @@ export async function Hero() {
         <div className="absolute bottom-[8%] left-[40%] h-80 w-80 rounded-full bg-amber-300/25 dark:bg-amber-400/10 blur-3xl" />
       </div>
       {/* ── Two-column grid ── */}
-      {/* --p: photo width, --prot: how far the payouts card sticks out past the photo.
-          The right column is exactly photo + card wide, so the text column gets the
-          rest and the two can never overlap. */}
-      <div
-        className="relative z-10 max-w-7xl mx-auto w-full flex-1 grid lg:grid-cols-[minmax(0,1fr)_auto] gap-12 lg:gap-16 items-center"
-        style={{ '--p': 'min(46rem, 65vh, 34vw)', '--prot': 'calc(min(17rem, 40vh) - 2rem)' } as React.CSSProperties}
-      >
+      <div className="relative z-10 max-w-7xl mx-auto w-full flex-1 grid lg:grid-cols-2 gap-12 lg:gap-16 items-center">
 
         {/* ── Left: text content ── */}
         <div className="flex flex-col items-center lg:items-start text-center lg:text-left">
@@ -173,11 +177,13 @@ export async function Hero() {
         </div>
 
         {/* ── Right: photo ── */}
+        {/* Photo hugs the right edge of its column. The payouts card sticks out past it, so the
+            column keeps only as much right padding as the page margin can't absorb. */}
         <div
-          className="hidden lg:flex justify-start items-center animate-fade-in-up animation-delay-200"
-          style={{ width: 'calc(var(--p) + var(--prot))' }}
+          className="hidden lg:flex justify-end items-center animate-fade-in-up animation-delay-200"
+          style={{ paddingRight: 'max(0px, calc(min(17rem, 40vh) - 2rem + 6.5rem - max(1rem, (100vw - 80rem) / 2)))' }}
         >
-          <div className="relative shrink-0" style={{ width: 'var(--p)' }}>
+          <div className="relative w-full lg:w-[min(100%,40rem,58vh)] lg:shrink-0">
             {/* Payouts card tucked behind the photo, sticking out on the right */}
             <div className="absolute top-[16%] left-full -ml-8 z-0 w-[min(17rem,40vh)] rotate-3">
               <HeroPayouts
@@ -202,8 +208,8 @@ export async function Hero() {
               <div className="absolute inset-0 rounded-3xl ring-1 ring-inset ring-white/25" />
             </div>
 
-            {/* Mascot peeking out of the corner, with a speech bubble */}
-            <div className="animate-float-slow [animation-delay:0.6s] absolute -bottom-8 -left-6 z-20 flex items-end gap-1">
+            {/* Mascot on the photo's right edge, speech bubble up and to its right */}
+            <div className="absolute top-[2%] -right-9 z-20">
               <Image
                 src="/avatar.png"
                 alt=""
@@ -211,8 +217,10 @@ export async function Hero() {
                 height={72}
                 className="h-[4.5rem] w-[4.5rem] rounded-full border-[3px] border-white dark:border-gray-900 shadow-lg bg-white"
               />
-              <div className="mb-9 bg-white/95 dark:bg-gray-900/90 rounded-2xl rounded-bl-sm px-2.5 py-1.5 text-[11px] font-bold text-gray-700 dark:text-gray-200 whitespace-nowrap
+              <div className="absolute top-[38%] left-full ml-2.5 bg-white/95 dark:bg-gray-900/90 rounded-2xl px-2.5 py-1.5 text-[11px] font-bold text-gray-700 dark:text-gray-200 whitespace-nowrap
                 shadow-[0_2px_6px_rgba(0,0,0,0.06),0_12px_28px_-6px_rgba(0,0,0,0.14)] border border-white/60 dark:border-white/10">
+                {/* Tail pointing left, at the mascot */}
+                <span aria-hidden className="absolute -left-1 top-1/2 -mt-1 h-2 w-2 rotate-45 bg-white/95 dark:bg-gray-900/90 border-b border-l border-white/60 dark:border-white/10" />
                 {t('mascotSays')}
               </div>
             </div>
@@ -223,7 +231,7 @@ export async function Hero() {
 
       {/* ── Logo strip ── */}
       <div className="relative z-10 mt-[clamp(0.5rem,2.5vh,2rem)]">
-        <LogoMarquee label={t('marqueeLabel')} />
+        <LogoMarquee label={t('marqueeLabel')} locale={locale} />
       </div>
     </section>
   );
