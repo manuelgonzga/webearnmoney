@@ -63,6 +63,12 @@ export async function Hero() {
 
   return (
     <section className="relative min-h-[92vh] flex flex-col px-4 pt-20 pb-10 overflow-hidden">
+      {/* Color washes behind the content: emerald → teal, plus a warm accent */}
+      <div aria-hidden className="pointer-events-none absolute inset-0">
+        <div className="absolute -top-24 left-[8%] h-[28rem] w-[28rem] rounded-full bg-emerald-400/25 dark:bg-emerald-500/15 blur-3xl" />
+        <div className="absolute top-[18%] right-[4%] h-[30rem] w-[30rem] rounded-full bg-teal-400/25 dark:bg-teal-500/15 blur-3xl" />
+        <div className="absolute bottom-[8%] left-[40%] h-80 w-80 rounded-full bg-amber-300/25 dark:bg-amber-400/10 blur-3xl" />
+      </div>
       {/* ── Two-column grid ── */}
       <div className="relative z-10 max-w-6xl mx-auto w-full flex-1 grid lg:grid-cols-2 gap-12 lg:gap-20 items-center">
 
@@ -85,7 +91,7 @@ export async function Hero() {
               return (
                 <span key={i}>
                   <span
-                    className={`animate-word-rise inline-block ${isKeyword ? 'text-emerald-500 dark:text-emerald-400' : ''}`}
+                    className={`animate-word-rise inline-block ${isKeyword ? 'marker-underline text-emerald-500 dark:text-emerald-400' : ''}`}
                     style={{ animationDelay: `${150 + i * 70}ms` }}
                   >
                     {word}

@@ -75,6 +75,10 @@ html {
   to   { opacity: 1; transform: translateY(0); }
 }
 
+@keyframes marker-draw {
+  to { background-size: 100% 100%; }
+}
+
 @layer utilities {
   .animate-fade-in-up {
     animation: fade-in-up 0.6s ease-out both;
@@ -94,6 +98,20 @@ html {
   .animate-word-rise { animation: word-rise 0.55s cubic-bezier(0.22, 1, 0.36, 1) both; }
   @media (prefers-reduced-motion: reduce) {
     .animate-word-rise { animation: none; }
+  }
+
+  /* Highlighter-pen underline behind a keyword */
+  .marker-underline {
+    background-image: linear-gradient(transparent 62%, rgb(52 211 153 / 0.35) 62%, rgb(52 211 153 / 0.35) 92%, transparent 92%);
+    background-repeat: no-repeat;
+    background-size: 0% 100%;
+    animation: marker-draw 0.7s ease-out 0.9s forwards;
+  }
+  .dark .marker-underline {
+    background-image: linear-gradient(transparent 62%, rgb(52 211 153 / 0.28) 62%, rgb(52 211 153 / 0.28) 92%, transparent 92%);
+  }
+  @media (prefers-reduced-motion: reduce) {
+    .marker-underline { animation: none; background-size: 100% 100%; }
   }
 
   /* Quiz modal transitions */
