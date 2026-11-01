@@ -3,6 +3,7 @@ import { Footer } from '@/components/Footer';
 import { ArticleCard } from '@/components/ArticleCard';
 import { ArticleSchema } from '@/components/ArticleSchema';
 import { TrackedArticleBody } from '@/components/TrackedArticleBody';
+import ArticleToc from '@/components/ArticleToc';
 import { articles, getArticleBySlug } from '@/data/articles';
 import type { Metadata } from 'next';
 
@@ -105,7 +106,19 @@ export default async function ArticlePage({
     <>
       <ArticleSchema article={article} locale={locale} />
 
-      <main className="max-w-3xl mx-auto px-4 pt-8 pb-20">
+      <main className="relative max-w-3xl mx-auto px-4 pt-8 pb-20">
+        {/* Sticky table of contents in the left gutter (wide screens) */}
+        {content.sections.length > 1 && (
+          <aside className="hidden xl:block absolute right-full top-0 bottom-0 w-[calc((100vw-48rem)/2-1rem)] pl-8 pr-6">
+            <div className="sticky top-24 pt-8">
+              <ArticleToc
+                label={isEs ? 'Índice' : 'Contents'}
+                items={content.sections.map((s) => ({ id: s.id, heading: s.heading }))}
+              />
+            </div>
+          </aside>
+        )}
+
         {/* Breadcrumbs */}
         <nav aria-label="Breadcrumb" className="mb-8">
           <ol className="flex items-center gap-2 text-sm text-gray-400 dark:text-gray-500">
@@ -199,7 +212,7 @@ export default async function ArticlePage({
         {content.sections.length > 1 && (
           <nav
             aria-label={isEs ? 'Índice del artículo' : 'Table of contents'}
-            className="mb-10 rounded-2xl border border-gray-200/60 dark:border-gray-800/60
+            className="xl:hidden mb-10 rounded-2xl border border-gray-200/60 dark:border-gray-800/60
               bg-gray-50/80 dark:bg-gray-900/40 backdrop-blur-sm p-5"
           >
             <h2 className="text-sm font-bold text-gray-900 dark:text-gray-100 uppercase tracking-wide mb-3">
