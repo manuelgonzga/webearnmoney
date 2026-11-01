@@ -168,7 +168,7 @@ export async function Hero() {
 
         {/* ── Right: photo ── */}
         <div className="hidden lg:flex justify-center items-center animate-fade-in-up animation-delay-200">
-          <div className="relative w-full max-w-md lg:max-w-[min(44rem,62vh)] lg:-translate-x-[24%]">
+          <div className="relative w-full max-w-md lg:max-w-[min(46rem,65vh)] lg:-translate-x-[24%]">
             {/* Payouts card tucked behind the photo, sticking out on the right */}
             <div className="absolute top-[16%] left-full -ml-8 z-0 w-[min(17rem,40vh)] rotate-3">
               <HeroPayouts
@@ -198,11 +198,11 @@ export async function Hero() {
               <Image
                 src="/avatar.png"
                 alt=""
-                width={88}
-                height={88}
-                className="h-[5.5rem] w-[5.5rem] rounded-full border-[3px] border-white dark:border-gray-900 shadow-lg bg-white"
+                width={72}
+                height={72}
+                className="h-[4.5rem] w-[4.5rem] rounded-full border-[3px] border-white dark:border-gray-900 shadow-lg bg-white"
               />
-              <div className="mb-11 bg-white/95 dark:bg-gray-900/90 rounded-2xl rounded-bl-sm px-2.5 py-1.5 text-[11px] font-bold text-gray-700 dark:text-gray-200 whitespace-nowrap
+              <div className="mb-9 bg-white/95 dark:bg-gray-900/90 rounded-2xl rounded-bl-sm px-2.5 py-1.5 text-[11px] font-bold text-gray-700 dark:text-gray-200 whitespace-nowrap
                 shadow-[0_2px_6px_rgba(0,0,0,0.06),0_12px_28px_-6px_rgba(0,0,0,0.14)] border border-white/60 dark:border-white/10">
                 {t('mascotSays')}
               </div>
