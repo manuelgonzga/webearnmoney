@@ -7590,6 +7590,148 @@ export const articles: Article[] = [
       ],
     },
   },
+  {
+    slug: 'mercor-opiniones-cuanto-paga-trabajar-remoto',
+    category: 'guias',
+    publishedAt: '2026-11-01',
+    updatedAt: '2026-11-01',
+    readingTimeMinutes: 10,
+    youtubeId: 'sG6I5raPLZI',
+    es: {
+      title: 'Mercor AI Opiniones: ¿De verdad pagan 75$/h por trabajar en remoto?',
+      metaTitle: 'Mercor: cómo entrar, qué paga y la academia con certificados gratis',
+      metaDescription: 'Analizamos Mercor: tarifas reales de hasta 95$/h por especialidad, cómo funciona la entrevista con IA, la academia con cursos y certificados gratis, y por qué apuntar a idiomas en vez de medicina o derecho puede ser tu mejor estrategia.',
+      keywords: 'mercor opiniones, mercor cuánto paga, mercor trabajo remoto, mercor entrevista ia, mercor academia certificados, mercor es fiable, mercor español idiomas, plataformas trabajo remoto bien pagadas',
+      excerpt: 'Tarifas reales de hasta 95 dólares la hora, cómo funciona la entrevista con inteligencia artificial, la academia con certificados gratis, y por qué apuntar a idiomas puede ser mejor estrategia que medicina o derecho.',
+      relatedArticleSlugs: ['empresas-para-trabajar-desde-casa-sin-experiencia', 'meridial-ai-opiniones-cuanto-paga', 'micro1-entrevista-con-zara-y-tarifas', 'plataformas-ganar-dinero-sin-buscar-clientes'],
+      relatedAppSlugs: ['mercor'],
+      sections: [
+        {
+          id: 'ofertas-que-pagan-entre-50-y-95-la-hora',
+          heading: 'Ofertas que pagan entre 50 y 95 dólares la hora',
+          content: 'He encontrado una plataforma para trabajar en remoto donde las ofertas publicadas pagan entre 50 y 95 dólares la hora. Se llama <strong>Mercor</strong>, y aquí el precio ya viene puesto en la oferta, y lo pone quien contrata.\n\nEn esta guía te la enseño entera, incluida una academia que tiene dentro con cursos y certificados gratis, y te cuento para qué sirve de verdad y para qué no. Pero antes de registrarte en nada, vamos a ver cómo funciona esto por dentro.',
+        },
+        {
+          id: 'que-es-mercor-y-por-que-paga-tanto',
+          heading: 'Qué es Mercor y por qué paga tanto',
+          content: 'Mercor nació en 2023. La fundaron tres chavales de 22 años que dejaron la universidad, y hoy está valorada en 10.000 millones de dólares. Mueve unos 2.000 millones al año y reparte más de 1,5 millones de dólares al día entre la gente que trabaja ahí.\n\nLo que hace es poner en contacto a empresas enormes de tecnología con gente que sabe de algo. Por detrás están trabajando para sitios como OpenAI, así que los clientes no son precisamente dudosos.\n\nLa razón por la que pagan estas tarifas es muy sencilla cuando la entiendes: estas empresas necesitan criterio profesional. El criterio de un médico, de un abogado, de un programador o de alguien que domine un idioma. Y eso es exactamente lo que vendes aquí: tu conocimiento, no tu tiempo.\n\nDe lo que paga la empresa, a la persona que hace el trabajo le llega entre el 60% y el 70%, y Mercor se queda el resto. Es justo decirlo, y es una comisión bastante normal para lo que hace.',
+        },
+        {
+          id: 'la-pestana-de-trabajos',
+          heading: 'La pestaña de trabajos: qué hay dentro',
+          content: 'Esta es la pestaña de trabajos. Cada oferta trae su tarifa por hora puesta, y lo primero que llama la atención es lo alto que está todo: la mediana de lo que hay publicado ronda los 75 dólares la hora, y lo normal se mueve entre 50 y 95.',
+          subsections: [
+            {
+              heading: 'Las profesiones de carrera',
+              content: 'Medicina ronda los 105 dólares la hora, derecho los 95, y programación se mueve entre 60 y 150 según lo que pidan. Para esas tienes que saber de esa profesión de verdad, porque te lo verifican.',
+            },
+            {
+              heading: 'Idiomas: la que más nos interesa',
+              content: 'De vez en cuando también salen ofertas de idiomas. Ahí lo que piden es dominar un idioma a nivel nativo, y eso paga entre 35 y 50 dólares la hora.\n\nHay ofertas específicas de español de España, de español de México y de español de Latinoamérica: redacción, revisión y hasta locución y voz. Es una de las poquísimas veces en las que ser de un país hispanohablante juega a tu favor.\n\nCada oferta indica la tarifa y qué tienes que hacer. Eso hay que mirarlo siempre antes de enviar la solicitud.',
+            },
+          ],
+        },
+        {
+          id: 'la-academia-y-los-certificados',
+          heading: 'La academia y los certificados gratis',
+          content: 'La academia es una cosa que tiene dentro de la que casi nadie habla. En la pestaña de aprender hay cursos gratis: vídeos cortos, una pequeña prueba después de cada uno que puedes repetir hasta tres veces, y al final del curso un trabajo práctico donde aplicas lo que has aprendido. La mayoría se hacen en unas pocas horas y van sobre cosas como trabajar con agentes de inteligencia artificial o redactar buenas instrucciones para un modelo.\n\nSon gratis de verdad y no tienen fecha límite. Puedes dejarlo a medias, cerrarlo y volver otro día, que el progreso se guarda.\n\nAl terminar te dan un certificado que se queda puesto en tu perfil de la plataforma, al lado del resto de tus credenciales. También lo puedes compartir en LinkedIn si te interesa de cara a tu currículum normal, que para alguien que esté empezando en esto no está nada mal tenerlo ahí.\n\nDentro de la plataforma, este certificado sirve para que los equipos que buscan gente lo vean en tu perfil cuando te valoran: es una señal buena que juega a tu favor, y además es gratis y se hace en una tarde. Hacer un par merece la pena, pero no te registres solo por los certificados, regístrate por las ofertas.',
+        },
+        {
+          id: 'como-es-el-proceso-de-entrada',
+          heading: 'Cómo es el proceso de entrada',
+          content: 'Lo primero es el perfil: subes tu currículum y rellenas tu experiencia. Esta es la pieza más importante de todas.\n\nDespués hay una entrevista de unos veinte minutos que te hace una inteligencia artificial, y las preguntas las monta a partir de tu currículum y de la oferta a la que te has apuntado.',
+          subsections: [
+            {
+              heading: 'Tres cosas concretas para esa entrevista',
+              content: '<strong>Primera:</strong> hazla con tiempo y en un sitio tranquilo, no a las dos de la mañana con prisa.\n\n<strong>Segunda:</strong> da respuestas con ejemplos concretos de cosas que has hecho de verdad, porque eso es justo lo que están midiendo.\n\n<strong>Tercera:</strong> tienes intentos de práctica antes de la buena, así que úsalos.',
+            },
+          ],
+        },
+        {
+          id: 'el-consejo-mas-util-apunta-a-tu-punto-fuerte',
+          heading: 'El consejo más útil: apunta a tu punto fuerte, no a lo que más paga',
+          content: 'Es una plataforma selectiva: no todo el mundo entra a la primera, y hay gente que tarda un poco en que le caiga el primer proyecto.\n\nLa gran diferencia entre quien entra y quien se queda fuera no es el currículum, es a qué se apunta. Si te apuntas a las ofertas de 75 dólares la hora de medicina o de derecho, estás compitiendo contra médicos y abogados de medio mundo. Pero si te apuntas a la red de idiomas y audio, donde lo que piden es dominar tu propio idioma, ahí cumples el requisito desde el minuto cero.\n\nVe por donde eres fuerte y no por donde pagan más. Es un consejo que vale para esto y para la vida en general.',
+        },
+        {
+          id: 'que-dice-la-gente',
+          heading: 'Qué dice la gente que ya está dentro',
+          content: 'En Trustpilot tiene un 4,4 sobre 5 con más de 1.300 valoraciones, que es una nota buenísima. En Glassdoor, una web donde se valora a las empresas como sitio para trabajar, ronda entre el 3,5 y el 4,2 según la fuente. El consenso es bastante bueno.\n\nUn matiz honesto: la empresa pide activamente a su gente que deje reseña, y buena parte de esas valoraciones han entrado en el último año. Eso no quiere decir que sean falsas, quiere decir que la nota está un poco empujada y no la leería como si fuera neutral.',
+        },
+        {
+          id: 'como-empezaria-yo',
+          heading: 'Los 3 pasos para empezar',
+          content: 'Los tres pasos que daría yo si empezase hoy, que es lo que de verdad cambia el resultado.\n\n<strong>Primero:</strong> dedícale un rato de verdad al perfil y al currículum, que ya has visto que de ahí sale la entrevista.\n\n<strong>Segundo:</strong> haz un par de cursos de la academia, que son gratis, se hacen en una tarde y dejan los certificados puestos en el perfil.\n\n<strong>Tercero:</strong> si tienes una carrera o experiencia en algo concreto, apúntate ahí, que es donde están las tarifas gordas. Y si no, prueba por idiomas antes que por lo más competido.\n\nY luego paciencia, porque esto no va de registrarte hoy y cobrar mañana. Mercor es de las plataformas mejor pagadas que hemos analizado, pero funciona como un proceso de selección: montas el perfil bien una vez y a partir de ahí trabaja para ti solo.\n\nPuedes registrarte <a href="https://t.mercor.com/xylZU" target="_blank" rel="noopener noreferrer sponsored" class="text-emerald-600 dark:text-emerald-400 font-semibold hover:underline">desde este enlace</a>. Tienes otras plataformas de este estilo en <a href="/es/blog/empresas-para-trabajar-desde-casa-sin-experiencia" class="text-emerald-600 dark:text-emerald-400 font-semibold hover:underline">6 empresas para trabajar desde casa</a>, otra que paga por especialidad en <a href="/es/blog/meridial-ai-opiniones-cuanto-paga" class="text-emerald-600 dark:text-emerald-400 font-semibold hover:underline">Meridial</a>, y el resto de plataformas sin tener que buscar clientes en <a href="/es/blog/plataformas-ganar-dinero-sin-buscar-clientes" class="text-emerald-600 dark:text-emerald-400 font-semibold hover:underline">10 plataformas para ganar dinero sin buscar clientes</a>.',
+        },
+      ],
+    },
+    en: {
+      title: 'Mercor AI Review: Do They Really Pay $75/h for Remote Work?',
+      metaTitle: 'Mercor: How to Get In, What It Pays, and the Free Certificate Academy',
+      metaDescription: "A review of Mercor: real rates up to $95/h by specialty, how the AI interview works, the academy with free courses and certificates, and why aiming for languages instead of medicine or law might be your best strategy.",
+      keywords: 'mercor review, mercor how much it pays, mercor remote work, mercor ai interview, mercor academy certificates, is mercor legit, mercor spanish languages, well-paid remote work platforms',
+      excerpt: 'Real rates up to $95 an hour, how the AI interview works, the academy with free certificates, and why aiming for languages can beat medicine or law as a strategy.',
+      relatedArticleSlugs: ['empresas-para-trabajar-desde-casa-sin-experiencia', 'meridial-ai-opiniones-cuanto-paga', 'micro1-entrevista-con-zara-y-tarifas', 'plataformas-ganar-dinero-sin-buscar-clientes'],
+      relatedAppSlugs: ['mercor'],
+      sections: [
+        {
+          id: 'listings-that-pay-50-to-95-an-hour',
+          heading: 'Listings that pay $50 to $95 an hour',
+          content: 'I found a remote work platform where the listed openings pay between 50 and 95 dollars an hour. It is called <strong>Mercor</strong>, and the rate is already set on the listing itself, set by whoever is hiring.\n\nIn this guide I walk through the whole thing, including an academy inside it with free courses and certificates, and I tell you what it is genuinely good for and what it is not. But before signing up for anything, let us look at how it works on the inside.',
+        },
+        {
+          id: 'what-mercor-is-and-why-it-pays-so-much',
+          heading: 'What Mercor is and why it pays so much',
+          content: 'Mercor launched in 2023. It was founded by three 22-year-olds who dropped out of university, and today it is valued at 10 billion dollars. It moves around 2 billion dollars a year and pays out more than 1.5 million dollars a day to the people working through it.\n\nWhat it does is connect huge tech companies with people who know something. Behind the scenes they work for places like OpenAI, so the clients are far from sketchy.\n\nThe reason they pay these rates is simple once you understand it: these companies need professional judgment. The judgment of a doctor, a lawyer, a programmer, or someone fluent in a language. And that is exactly what you are selling here: your knowledge, not your time.\n\nOut of what the company pays, the person doing the work gets between 60% and 70%, and Mercor keeps the rest. It is only fair to say so, and it is a fairly normal commission for what it does.',
+        },
+        {
+          id: 'the-jobs-tab',
+          heading: 'The jobs tab: what is actually inside',
+          content: 'This is the jobs tab. Every listing shows its hourly rate, and the first thing that stands out is how high it all is: the median of what is posted sits around 75 dollars an hour, with the usual range running between 50 and 95.',
+          subsections: [
+            {
+              heading: 'Career professions',
+              content: 'Medicine sits around 105 dollars an hour, law around 95, and programming ranges from 60 to 150 depending on what is asked for. For those you need to genuinely know that profession, because they verify it.',
+            },
+            {
+              heading: 'Languages: the one that interests us most',
+              content: 'Language listings show up now and then too. There, what they ask for is native-level fluency, and that pays between 35 and 50 dollars an hour.\n\nThere are specific listings for Spanish from Spain, Mexican Spanish, and Latin American Spanish: writing, editing, and even voiceover and narration. It is one of the very few times being from a Spanish-speaking country works in your favor.\n\nEvery listing states the rate and what you need to do. That is always worth checking before sending your application.',
+            },
+          ],
+        },
+        {
+          id: 'the-academy-and-the-free-certificates',
+          heading: 'The academy and the free certificates',
+          content: 'The academy is something it has inside that almost nobody talks about. In the learn tab there are free courses: short videos, a small quiz after each one that you can retake up to three times, and a hands-on project at the end of the course where you apply what you learned. Most take just a few hours and cover things like working with AI agents or writing good instructions for a model.\n\nThey are genuinely free and have no deadline. You can leave one halfway through, close it, and come back another day, since progress is saved.\n\nWhen you finish, you get a certificate that stays on your platform profile, alongside the rest of your credentials. You can also share it on LinkedIn if it matters for your regular résumé, which, for someone just starting out in this, is not a bad thing to have there at all.\n\nInside the platform, this certificate helps teams looking for people see it on your profile when they evaluate you: it is a good signal that works in your favor, and on top of that it is free and takes an afternoon. Doing a couple is worth it, but do not sign up just for the certificates, sign up for the listings.',
+        },
+        {
+          id: 'what-the-application-process-looks-like',
+          heading: 'What the application process looks like',
+          content: 'The first step is your profile: you upload your résumé and fill in your experience. This is the single most important piece of all.\n\nAfter that there is a roughly twenty-minute interview conducted by an AI, and the questions are built from your résumé and the listing you applied to.',
+          subsections: [
+            {
+              heading: 'Three concrete tips for that interview',
+              content: '<strong>First:</strong> do it with time to spare, somewhere quiet, not at 2am in a rush.\n\n<strong>Second:</strong> give answers with concrete examples of things you have genuinely done, because that is exactly what they are measuring.\n\n<strong>Third:</strong> you get practice attempts before the real one, so use them.',
+            },
+          ],
+        },
+        {
+          id: 'the-most-useful-tip-play-to-your-strength',
+          heading: 'The most useful tip: play to your strength, not to the highest rate',
+          content: 'This is a selective platform: not everyone gets in on the first try, and some people take a while before their first project comes through.\n\nThe real difference between who gets in and who gets left out is not the résumé, it is what you apply to. If you apply to the 75-dollar-an-hour medicine or law listings, you are competing against doctors and lawyers from half the world. But if you apply to the languages and audio network, where what they ask for is fluency in your own language, you meet the requirement from minute one.\n\nPlay to where you are strong, not to where it pays the most. That is advice that applies here and to life in general.',
+        },
+        {
+          id: 'what-people-who-are-already-in-say',
+          heading: 'What people who are already in say',
+          content: 'On Trustpilot it has a 4.4 out of 5 with more than 1,300 ratings, which is an excellent score. On Glassdoor, a site where companies get rated as places to work, it runs between 3.5 and 4.2 depending on the source. The consensus is pretty good.\n\nAn honest caveat: the company actively asks its people to leave a review, and a good share of those ratings came in over the last year. That does not mean they are fake, it means the score is a bit nudged, and I would not read it as fully neutral.',
+        },
+        {
+          id: 'the-3-steps-to-get-started',
+          heading: 'The 3 steps to get started',
+          content: 'The three steps I would take if I were starting today, which is what actually changes the outcome.\n\n<strong>First:</strong> spend real time on your profile and résumé, since you have already seen that is where the interview comes from.\n\n<strong>Second:</strong> take a couple of academy courses, which are free, take an afternoon, and leave certificates on your profile.\n\n<strong>Third:</strong> if you have a degree or experience in something specific, apply there, since that is where the big rates are. If not, try languages before the most competitive fields.\n\nAnd then patience, because this is not about signing up today and getting paid tomorrow. Mercor is one of the best-paid platforms we have reviewed, but it works like a hiring process: you set up your profile properly once, and from there it works for you on its own.\n\nYou can sign up <a href="https://t.mercor.com/xylZU" target="_blank" rel="noopener noreferrer sponsored" class="text-emerald-600 dark:text-emerald-400 font-semibold hover:underline">through this link</a>. You have other platforms of this kind in <a href="/en/blog/empresas-para-trabajar-desde-casa-sin-experiencia" class="text-emerald-600 dark:text-emerald-400 font-semibold hover:underline">6 companies to work from home</a>, another that pays by specialty in <a href="/en/blog/meridial-ai-opiniones-cuanto-paga" class="text-emerald-600 dark:text-emerald-400 font-semibold hover:underline">Meridial</a>, and the rest of the platforms with no client hunting in <a href="/en/blog/plataformas-ganar-dinero-sin-buscar-clientes" class="text-emerald-600 dark:text-emerald-400 font-semibold hover:underline">10 platforms to make money without finding clients</a>.',
+        },
+      ],
+    },
+  },
 ];
 
 export function getArticleBySlug(slug: string): Article | undefined {

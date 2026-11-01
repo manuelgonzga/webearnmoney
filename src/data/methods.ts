@@ -210,7 +210,7 @@ export const categories: Category[] = [
         tagKeys: [],
         stars: 5,
         bonusKey: 'apps.mercor.bonus',
-        publicRating: { score: 4.1, count: '226', source: 'Trustpilot' },
+        publicRating: { score: 4.4, count: '1.3K', source: 'Trustpilot' },
       },
       {
         name: 'BairesDev',
