@@ -1,5 +1,6 @@
 import { getLocale, getTranslations } from 'next-intl/server';
 import { HeroCta } from './HeroCta';
+import Image from 'next/image';
 import { LogoMarquee } from './LogoMarquee';
 import { HeroPayouts, type Payout } from './HeroPayouts';
 import { getAppBySlug } from '@/data/methods';
@@ -166,6 +167,21 @@ export async function Hero() {
               receivedLabel={t('payoutReceived')}
               note={t('payoutNote')}
             />
+
+            {/* Mascot peeking out of the corner, with a speech bubble */}
+            <div className="animate-float-slow [animation-delay:0.6s] absolute -bottom-10 -right-8 z-10 flex items-end gap-1">
+              <div className="mb-14 bg-white/95 dark:bg-gray-900/90 rounded-2xl rounded-br-sm px-3 py-2 text-xs font-bold text-gray-700 dark:text-gray-200 whitespace-nowrap
+                shadow-[0_2px_6px_rgba(0,0,0,0.06),0_12px_28px_-6px_rgba(0,0,0,0.14)] border border-white/60 dark:border-white/10">
+                {t('mascotSays')}
+              </div>
+              <Image
+                src="/avatar.png"
+                alt=""
+                width={112}
+                height={112}
+                className="h-28 w-28 rounded-full border-4 border-white dark:border-gray-900 shadow-lg bg-white"
+              />
+            </div>
 
             {/* Bubble: Sin inversión inicial — top, ligeramente a la izquierda */}
             <div className="animate-float-slow absolute -top-4 left-[12%] bg-white/90 dark:bg-gray-900/85 backdrop-blur-md rounded-full px-4 py-2
