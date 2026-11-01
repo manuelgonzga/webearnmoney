@@ -7619,7 +7619,7 @@ export const articles: Article[] = [
         {
           id: 'la-pestana-de-trabajos',
           heading: 'La pestaña de trabajos: qué hay dentro',
-          content: 'Esta es la pestaña de trabajos. Cada oferta trae su tarifa por hora puesta, y lo primero que llama la atención es lo alto que está todo: la mediana de lo que hay publicado ronda los 75 dólares la hora, y lo normal se mueve entre 50 y 95.',
+          content: 'En la pestaña de trabajos aparecen las ofertas abiertas, cada una con su tarifa por hora puesta desde el principio. Lo primero que llama la atención es lo alto que está todo: la mediana de lo que hay publicado ronda los 75 dólares la hora, y lo normal se mueve entre 50 y 95.',
           subsections: [
             {
               heading: 'Las profesiones de carrera',
@@ -7686,7 +7686,7 @@ export const articles: Article[] = [
         {
           id: 'the-jobs-tab',
           heading: 'The jobs tab: what is actually inside',
-          content: 'This is the jobs tab. Every listing shows its hourly rate, and the first thing that stands out is how high it all is: the median of what is posted sits around 75 dollars an hour, with the usual range running between 50 and 95.',
+          content: 'The jobs tab shows the open listings, each one with its hourly rate set from the start. The first thing that stands out is how high it all is: the median of what is posted sits around 75 dollars an hour, with the usual range running between 50 and 95.',
           subsections: [
             {
               heading: 'Career professions',
