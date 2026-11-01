@@ -168,7 +168,7 @@ export async function Hero() {
 
         {/* ── Right: photo ── */}
         <div className="hidden lg:flex justify-center items-center animate-fade-in-up animation-delay-200">
-          <div className="relative w-full max-w-md lg:max-w-[min(34rem,50vh)] lg:-translate-x-[24%]">
+          <div className="relative w-full max-w-md lg:max-w-[min(38rem,54vh)] lg:-translate-x-[24%]">
             {/* Payouts card tucked behind the photo, sticking out on the right */}
             <div className="absolute top-[16%] left-full -ml-8 z-0 w-[min(17rem,40vh)] rotate-3">
               <HeroPayouts
@@ -194,15 +194,15 @@ export async function Hero() {
             </div>
 
             {/* Mascot peeking out of the corner, with a speech bubble */}
-            <div className="animate-float-slow [animation-delay:0.6s] absolute -bottom-10 -left-8 z-20 flex items-end gap-1">
+            <div className="animate-float-slow [animation-delay:0.6s] absolute -bottom-8 -left-6 z-20 flex items-end gap-1">
               <Image
                 src="/avatar.png"
                 alt=""
-                width={112}
-                height={112}
-                className="h-28 w-28 rounded-full border-4 border-white dark:border-gray-900 shadow-lg bg-white"
+                width={88}
+                height={88}
+                className="h-[5.5rem] w-[5.5rem] rounded-full border-[3px] border-white dark:border-gray-900 shadow-lg bg-white"
               />
-              <div className="mb-14 bg-white/95 dark:bg-gray-900/90 rounded-2xl rounded-bl-sm px-3 py-2 text-xs font-bold text-gray-700 dark:text-gray-200 whitespace-nowrap
+              <div className="mb-11 bg-white/95 dark:bg-gray-900/90 rounded-2xl rounded-bl-sm px-2.5 py-1.5 text-[11px] font-bold text-gray-700 dark:text-gray-200 whitespace-nowrap
                 shadow-[0_2px_6px_rgba(0,0,0,0.06),0_12px_28px_-6px_rgba(0,0,0,0.14)] border border-white/60 dark:border-white/10">
                 {t('mascotSays')}
               </div>
