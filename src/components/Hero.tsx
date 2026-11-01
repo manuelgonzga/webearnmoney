@@ -7,25 +7,6 @@ import { getAppBySlug } from '@/data/methods';
 import { canarina } from '@/lib/fonts';
 import { CountUp } from './CountUp';
 
-function CheckIcon() {
-  return (
-    <svg
-      xmlns="http://www.w3.org/2000/svg"
-      width="15"
-      height="15"
-      viewBox="0 0 24 24"
-      fill="none"
-      stroke="currentColor"
-      strokeWidth="2.5"
-      strokeLinecap="round"
-      strokeLinejoin="round"
-      className="text-emerald-500 shrink-0"
-    >
-      <polyline points="20 6 9 17 4 12" />
-    </svg>
-  );
-}
-
 function ArrowDownIcon() {
   return (
     <svg
@@ -181,30 +162,6 @@ export async function Hero() {
                 height={112}
                 className="h-28 w-28 rounded-full border-4 border-white dark:border-gray-900 shadow-lg bg-white"
               />
-            </div>
-
-            {/* Bubble: Sin inversión inicial — top, ligeramente a la izquierda */}
-            <div className="animate-float-slow absolute -top-4 left-[12%] bg-white/90 dark:bg-gray-900/85 backdrop-blur-md rounded-full px-4 py-2
-              shadow-[0_2px_6px_rgba(0,0,0,0.06),0_12px_28px_-6px_rgba(0,0,0,0.14)]
-              border border-white/60 dark:border-white/10 flex items-center gap-2">
-              <CheckIcon />
-              <span className="text-sm font-semibold text-gray-700 dark:text-gray-300 whitespace-nowrap">{t('badge1')}</span>
-            </div>
-
-            {/* Bubble: 12 métodos — lado derecho, tercio superior */}
-            <div className="animate-float-slow [animation-delay:1.2s] absolute top-[20%] -right-10 bg-white/90 dark:bg-gray-900/85 backdrop-blur-md rounded-2xl px-4 py-3
-              shadow-[0_2px_6px_rgba(0,0,0,0.06),0_12px_28px_-6px_rgba(0,0,0,0.14)]
-              border border-white/60 dark:border-white/10">
-              <p className="text-xl font-extrabold text-emerald-600 dark:text-emerald-400 leading-none tabular-nums"><CountUp value={t('stat1Value')} /></p>
-              <p className="text-xs text-gray-500 dark:text-gray-400 mt-0.5">{t('stat1Label')}</p>
-            </div>
-
-            {/* Bubble: earn from home — lado izquierdo, zona inferior */}
-            <div className="animate-float-slow [animation-delay:2.1s] absolute top-[78%] -left-10 bg-white/90 dark:bg-gray-900/85 backdrop-blur-md rounded-2xl px-4 py-3
-              shadow-[0_2px_6px_rgba(0,0,0,0.06),0_12px_28px_-6px_rgba(0,0,0,0.14)]
-              border border-white/60 dark:border-white/10">
-              <p className="text-xs text-gray-500 dark:text-gray-400 leading-none">{t('stat2Value')}</p>
-              <p className="text-xl font-extrabold text-emerald-600 dark:text-emerald-400 mt-0.5 leading-none">{t('stat2Label')}</p>
             </div>
           </div>
         </div>
