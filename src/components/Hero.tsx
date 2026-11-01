@@ -4,7 +4,7 @@ import { LogoMarquee } from './LogoMarquee';
 import { HeroPayouts, type Payout } from './HeroPayouts';
 import { getAppBySlug } from '@/data/methods';
 import { canarina } from '@/lib/fonts';
-import { HighlightedText } from './HighlightedText';
+import { CountUp } from './CountUp';
 
 function CheckIcon() {
   return (
@@ -79,8 +79,20 @@ export async function Hero() {
           </div>
 
           {/* Headline — Canarina display font, only the keywords in green */}
-          <h1 className={`${canarina.className} animate-fade-in-up animation-delay-100 text-4xl md:text-5xl lg:text-6xl max-w-xl leading-[1.08] tracking-tight text-gray-900 dark:text-white`}>
-            <HighlightedText text={t('headline')} keywords={keywords} />
+          <h1 className={`${canarina.className} text-4xl md:text-5xl lg:text-6xl max-w-xl leading-[1.08] tracking-tight text-gray-900 dark:text-white`}>
+            {t('headline').split(' ').map((word, i) => {
+              const isKeyword = keywords.has(word.replace(/[.,!?¡¿()]+/g, '').toLowerCase());
+              return (
+                <span key={i}>
+                  <span
+                    className={`animate-word-rise inline-block ${isKeyword ? 'text-emerald-500 dark:text-emerald-400' : ''}`}
+                    style={{ animationDelay: `${150 + i * 70}ms` }}
+                  >
+                    {word}
+                  </span>{' '}
+                </span>
+              );
+            })}
           </h1>
 
           {/* Subheadline */}
@@ -132,7 +144,7 @@ export async function Hero() {
             <div className="animate-float-slow [animation-delay:1.2s] absolute top-[20%] -right-10 bg-white/90 dark:bg-gray-900/85 backdrop-blur-md rounded-2xl px-4 py-3
               shadow-[0_2px_6px_rgba(0,0,0,0.06),0_12px_28px_-6px_rgba(0,0,0,0.14)]
               border border-white/60 dark:border-white/10">
-              <p className="text-xl font-extrabold text-emerald-600 dark:text-emerald-400 leading-none tabular-nums">{t('stat1Value')}</p>
+              <p className="text-xl font-extrabold text-emerald-600 dark:text-emerald-400 leading-none tabular-nums"><CountUp value={t('stat1Value')} /></p>
               <p className="text-xs text-gray-500 dark:text-gray-400 mt-0.5">{t('stat1Label')}</p>
             </div>
 
