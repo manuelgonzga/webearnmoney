@@ -4,6 +4,7 @@ import { ArticleCard } from '@/components/ArticleCard';
 import { ArticleSchema } from '@/components/ArticleSchema';
 import { TrackedArticleBody } from '@/components/TrackedArticleBody';
 import ArticleToc from '@/components/ArticleToc';
+import ShareButtons from '@/components/ShareButtons';
 import { articles, getArticleBySlug } from '@/data/articles';
 import type { Metadata } from 'next';
 
@@ -102,22 +103,30 @@ export default async function ArticlePage({
     .map((s) => articles.find((a) => a.slug === s))
     .filter(Boolean) as typeof articles;
 
+  const shareUrl = `${SITE_URL}/${locale}/blog/${slug}`;
+  const shareLabels = isEs
+    ? { title: 'Compartir', copy: 'Copiar enlace', copied: '¡Copiado!', native: 'Compartir…' }
+    : { title: 'Share', copy: 'Copy link', copied: 'Copied!', native: 'Share…' };
+
   return (
     <>
       <ArticleSchema article={article} locale={locale} />
 
       <main className="relative max-w-3xl mx-auto px-4 pt-8 pb-20">
-        {/* Sticky table of contents in the left gutter (wide screens) */}
-        {content.sections.length > 1 && (
-          <aside className="hidden xl:block absolute right-full top-0 bottom-0 w-[calc((100vw-48rem)/2-1rem)] pl-8 pr-6">
-            <div className="sticky top-20">
+        {/* Sticky table of contents + share buttons in the left gutter (wide screens) */}
+        <aside className="hidden xl:block absolute z-10 right-full top-0 bottom-0 w-[calc((100vw-48rem)/2-1rem)] pl-8 pr-6">
+          <div className="sticky top-20">
+            {content.sections.length > 1 && (
               <ArticleToc
                 label={isEs ? 'Índice' : 'Contents'}
                 items={content.sections.map((s) => ({ id: s.id, heading: s.heading }))}
               />
+            )}
+            <div className="mt-4 px-3">
+              <ShareButtons url={shareUrl} text={content.title} labels={shareLabels} />
             </div>
-          </aside>
-        )}
+          </div>
+        </aside>
 
         {/* Breadcrumbs */}
         <nav aria-label="Breadcrumb" className="mb-8">
@@ -263,9 +272,14 @@ export default async function ArticlePage({
           ))}
         </TrackedArticleBody>
 
+        {/* Share (screens without the right gutter) */}
+        <div className="xl:hidden mt-12">
+          <ShareButtons url={shareUrl} text={content.title} labels={shareLabels} centered />
+        </div>
+
         {/* Related articles */}
         {relatedArticles.length > 0 && (
-          <section className="mt-16 pt-10 border-t border-gray-200 dark:border-gray-800">
+          <section className="mt-6 xl:mt-16 pt-10 border-t border-gray-200 dark:border-gray-800">
             <h2 className="text-xl font-bold text-gray-900 dark:text-gray-100 mb-6">
               {isEs ? 'Artículos relacionados' : 'Related articles'}
             </h2>
