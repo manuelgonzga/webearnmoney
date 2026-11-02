@@ -10,7 +10,7 @@
     "aboutLink": "About this site"
     },
     "hero": {
-        "headline": "I test every app that claims to pay. Only the ones that do are listed here.",
+        "headline": "I test every app that claims to pay. Only those that do are listed.",
         "subheadline": "With verified payouts and clear guides to start today: which app fits you, what you can make, and how to cash out fast.",
         "cta": "View methods",
         "ctaDone": "Start now",
@@ -31,6 +31,10 @@
         "marqueeLabel": "Apps I have tested",
         "secondaryCta": "See all apps",
         "mascotSays": "I test them for you!",
+        "aboutTitle": "Hi, I'm Gami",
+        "aboutP1": "Computer engineer, and like everyone else, one day I looked for a way to make some extra money. I found a thousand videos promising hundreds a day and very few telling the truth.",
+        "aboutP2": "So I started testing the platforms myself. Here you will find honest reviews of apps, websites and methods, with the good and the bad: what you really earn, the fine print, and who it is worth it for.",
+        "aboutP3": "⚠️ There is no magic formula to quit your job today. But there are real ways to make some money in your spare time, and here I save you the time of finding out which ones work.",
         "scrollLabel": "Scroll"
     },
     "ui": {

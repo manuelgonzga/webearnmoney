@@ -2,25 +2,23 @@
 
 import Link from 'next/link';
 import { usePathname } from 'next/navigation';
+import { navButtonClass } from './navButtonStyles';
 
 type Props = {
   locale: string;
-  className?: string;
 };
 
-export function ToolsNavLink({ locale, className }: Props) {
+export function ToolsNavLink({ locale }: Props) {
   const pathname = usePathname();
   const isTools = pathname?.startsWith(`/${locale}/herramientas`) ?? false;
 
   return (
-    <Link href={isTools ? `/${locale}` : `/${locale}/herramientas`} className={className}>
-      {isTools
-        ? locale === 'es'
-          ? 'Inicio'
-          : 'Home'
-        : locale === 'es'
-          ? 'Negocios'
-          : 'Businesses'}
+    <Link
+      href={`/${locale}/herramientas`}
+      aria-current={isTools ? 'page' : undefined}
+      className={navButtonClass(false)}
+    >
+      {locale === 'es' ? 'Negocios' : 'Businesses'}
     </Link>
   );
 }

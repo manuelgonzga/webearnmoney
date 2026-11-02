@@ -3,6 +3,8 @@ import { CategorySection } from '@/components/CategorySection';
 import { FaqSection } from '@/components/FaqSection';
 import { Footer } from '@/components/Footer';
 import ArticleToc from '@/components/ArticleToc';
+import { LatestArticleCard } from '@/components/LatestArticleCard';
+import { articles } from '@/data/articles';
 import { getTranslations } from 'next-intl/server';
 import { SchemaMarkup, faqsEs, faqsEn } from '@/components/SchemaMarkup';
 import { categories } from '@/data/methods';
@@ -77,14 +79,23 @@ export default async function HomePage({
 }) {
   const { locale } = await params;
   const t = await getTranslations({ locale });
+  const latestArticle = [...articles].sort(
+    (a, b) => new Date(b.publishedAt).getTime() - new Date(a.publishedAt).getTime()
+  )[0];
 
   return (
     <>
       <SchemaMarkup locale={locale} />
       <Hero />
-      <main id="methods" className="relative max-w-5xl mx-auto px-4 pb-20">
+      <main
+        id="methods"
+        className="relative scroll-mt-16 max-w-5xl mx-auto px-4 pb-20 xl:left-[var(--shift)]"
+        // The index needs 15rem at the left. When the natural side margin is narrower, the whole
+        // content slides right by the difference instead of squeezing or scrolling the index.
+        style={{ '--shift': 'max(0px, calc(15rem - (100vw - 64rem) / 2))' } as React.CSSProperties}
+      >
         {/* Sticky index of the sections in the left gutter (wide screens), like in articles */}
-        <aside className="hidden xl:block absolute z-10 right-full top-14 bottom-0 w-[calc((100vw-64rem)/2)] pl-4 pr-3">
+        <aside className="hidden xl:block absolute z-10 right-full top-14 bottom-0 w-[max(15rem,calc((100vw-64rem)/2))] pl-4 pr-3">
           <div className="sticky top-20">
             <ArticleToc
               label={locale === 'es' ? 'Secciones' : 'Sections'}
@@ -92,6 +103,14 @@ export default async function HomePage({
             />
           </div>
         </aside>
+        {/* Sticky "latest article" teaser in the right gutter (needs a wider screen than the index) */}
+        {latestArticle && (
+          <aside className="hidden 2xl:block absolute z-10 left-full top-14 bottom-0 w-[calc((100vw-64rem)/2-1rem-var(--shift))] pl-4 pr-6">
+            <div className="sticky top-20 ml-auto max-w-[17rem]">
+              <LatestArticleCard article={latestArticle} locale={locale} />
+            </div>
+          </aside>
+        )}
         {categories.map((category, index) => (
           <CategorySection
             key={category.id}

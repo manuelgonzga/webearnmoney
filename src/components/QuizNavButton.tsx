@@ -4,6 +4,7 @@ import { useState, useEffect } from 'react';
 import { useLocale } from 'next-intl';
 
 import { QUIZ_ANSWERS_KEY } from '@/data/quiz';
+import { navButtonClass } from './navButtonStyles';
 
 const ANSWERS_KEY = QUIZ_ANSWERS_KEY;
 
@@ -31,19 +32,11 @@ export function QuizNavButton() {
     );
   }
 
-  const labelEs = hasResults ? 'Tu perfil' : 'Test rápido';
-  const labelEn = hasResults ? 'Your profile' : 'Quick quiz';
-  const label = locale === 'es' ? labelEs : labelEn;
+  // Fixed label: it always opens the quiz (intro, or the saved results once completed)
+  const label = locale === 'es' ? 'Tu app ideal' : 'Your ideal app';
 
   return (
-    <button
-      onClick={open}
-      className={`text-sm font-semibold px-3 py-1.5 rounded-lg
-        transition-all duration-200
-        ${hasResults
-          ? 'text-emerald-600 dark:text-emerald-400 border border-emerald-400 dark:border-emerald-500 hover:bg-emerald-500 hover:text-white dark:hover:bg-emerald-500 dark:hover:text-white hover:border-transparent'
-          : 'text-gray-500 dark:text-gray-400 hover:bg-gray-100 dark:hover:bg-gray-800 hover:text-gray-900 dark:hover:text-gray-100'}`}
-    >
+    <button onClick={open} className={navButtonClass(false)}>
       {label}
     </button>
   );

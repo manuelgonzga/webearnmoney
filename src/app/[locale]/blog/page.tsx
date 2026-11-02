@@ -1,5 +1,7 @@
 import { Footer } from '@/components/Footer';
-import { BlogSearch } from '@/components/BlogSearch';
+import { BlogSearch, type FilterMeta } from '@/components/BlogSearch';
+import { getTranslations } from 'next-intl/server';
+import { getAppBySlug } from '@/data/methods';
 import { articles } from '@/data/articles';
 import type { Metadata } from 'next';
 import { jsonLd } from '@/lib/jsonLd';
@@ -78,6 +80,41 @@ export default async function BlogPage({
     (a, b) => new Date(b.publishedAt).getTime() - new Date(a.publishedAt).getTime()
   );
 
+  // Filter metadata: which method categories / apps each article covers, derived from its
+  // related apps. Articles with no related app fall under "general guides".
+  const tAll = await getTranslations({ locale });
+  const catLabels = new Map<string, string>();
+  const catCounts = new Map<string, number>();
+  const appCounts = new Map<string, { name: string; count: number }>();
+  const articleMeta: FilterMeta['articles'] = {};
+  for (const article of sortedArticles) {
+    const slugs = (isEs ? article.es : article.en).relatedAppSlugs;
+    const cats = new Set<string>();
+    const apps: string[] = [];
+    for (const slug of slugs) {
+      const found = getAppBySlug(slug);
+      if (!found) continue;
+      cats.add(found.category.id);
+      catLabels.set(found.category.id, tAll(found.category.titleKey));
+      apps.push(slug);
+      const prev = appCounts.get(slug);
+      appCounts.set(slug, { name: found.app.name, count: (prev?.count ?? 0) + 1 });
+    }
+    if (cats.size === 0) cats.add('general');
+    catLabels.set('general', isEs ? 'Guías generales' : 'General guides');
+    for (const c of cats) catCounts.set(c, (catCounts.get(c) ?? 0) + 1);
+    articleMeta[article.slug] = { cats: [...cats], apps };
+  }
+  const filterMeta: FilterMeta = {
+    articles: articleMeta,
+    categories: [...catCounts.entries()]
+      .map(([id, count]) => ({ id, label: catLabels.get(id) ?? id, count }))
+      .sort((a, b) => (a.id === 'general' ? 1 : b.id === 'general' ? -1 : b.count - a.count)),
+    apps: [...appCounts.entries()]
+      .map(([slug, v]) => ({ slug, name: v.name, count: v.count }))
+      .sort((a, b) => a.name.localeCompare(b.name)),
+  };
+
   // Breadcrumb schema
   const breadcrumbSchema = {
     '@context': 'https://schema.org',
@@ -126,7 +163,7 @@ export default async function BlogPage({
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: jsonLd(breadcrumbSchema) }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: jsonLd(collectionSchema) }} />
 
-      <main className="max-w-6xl mx-auto px-4 pt-8 pb-20">
+      <main className="max-w-6xl lg:max-w-none lg:px-8 min-[1560px]:max-w-6xl min-[1560px]:px-4 mx-auto px-4 pt-8 pb-20 min-[1560px]:relative min-[1560px]:left-36">
         {/* Breadcrumbs */}
         <nav aria-label="Breadcrumb" className="mb-6">
           <ol className="flex items-center gap-2 text-sm text-gray-400 dark:text-gray-500">
@@ -154,7 +191,7 @@ export default async function BlogPage({
 
         {/* Articles search + grid, or empty state */}
         {sortedArticles.length > 0 ? (
-          <BlogSearch articles={sortedArticles} locale={locale} />
+          <BlogSearch articles={sortedArticles} locale={locale} filterMeta={filterMeta} />
         ) : (
           <section className="text-center py-20">
             <div className="inline-flex items-center justify-center w-20 h-20 rounded-3xl bg-emerald-100/60 dark:bg-emerald-900/30 mb-6">

@@ -31,7 +31,7 @@ function ArrowDownIcon() {
  */
 const HEADLINE_LINES: Record<string, { lines: string[]; fit: number }> = {
   es: { lines: ['Pruebo cada app que', 'dice pagar. Aquí solo', 'están las que lo hacen.'], fit: 10.5 },
-  en: { lines: ['I test every app that', 'claims to pay. Only the', 'ones that do are listed here.'], fit: 8.2 },
+  en: { lines: ['I test every app that', 'claims to pay. Only', 'those that do are listed.'], fit: 9.6 },
 };
 
 const HEADLINE_KEYWORDS: Record<string, Set<string>> = {
@@ -193,19 +193,38 @@ export async function Hero() {
               />
             </div>
 
-            {/* Main photo — layered shadow + inner highlight ring */}
-            <div className="relative z-10 rounded-3xl overflow-hidden border border-emerald-100 dark:border-emerald-900/40
-              shadow-[0_2px_8px_rgba(16,185,129,0.08),0_18px_40px_-8px_rgba(16,185,129,0.22),0_36px_80px_-16px_rgba(0,0,0,0.18)]">
-              <Image
-                src="https://images.unsplash.com/photo-1755541516450-644adb257ad0?w=800&q=85&fit=crop&crop=faces,center"
-                alt={t('photoAlt')}
-                width={520}
-                height={640}
-                className="object-cover w-full"
-                priority
-              />
-              <div className="absolute inset-0 bg-gradient-to-t from-emerald-900/30 via-transparent to-transparent" />
-              <div className="absolute inset-0 rounded-3xl ring-1 ring-inset ring-white/25" />
+            {/* Main photo — flips on hover to reveal a short "who I am" on the back */}
+            <div className="group animate-card-wiggle relative z-10 [perspective:1400px]" tabIndex={0}>
+              <div className="relative [transform-style:preserve-3d] transition-transform duration-700 ease-[cubic-bezier(0.4,0.2,0.2,1)]
+                group-hover:[transform:rotateY(180deg)] group-focus-visible:[transform:rotateY(180deg)] motion-reduce:transition-none">
+                {/* Front: photo with layered shadow + inner highlight ring */}
+                <div className="relative rounded-3xl overflow-hidden border border-emerald-100 dark:border-emerald-900/40 [backface-visibility:hidden]
+                  shadow-[0_2px_8px_rgba(16,185,129,0.08),0_18px_40px_-8px_rgba(16,185,129,0.22),0_36px_80px_-16px_rgba(0,0,0,0.18)]">
+                  <Image
+                    src="https://images.unsplash.com/photo-1755541516450-644adb257ad0?w=800&q=85&fit=crop&crop=faces,center"
+                    alt={t('photoAlt')}
+                    width={520}
+                    height={640}
+                    className="object-cover w-full"
+                    priority
+                  />
+                  <div className="absolute inset-0 bg-gradient-to-t from-emerald-900/30 via-transparent to-transparent" />
+                  <div className="absolute inset-0 rounded-3xl ring-1 ring-inset ring-white/25" />
+                </div>
+
+                {/* Back: who I am */}
+                <div className="absolute inset-0 flex flex-col items-start justify-center gap-[clamp(0.5rem,1.6vh,1rem)] rounded-3xl px-[8%] py-[5%] overflow-hidden
+                  [transform:rotateY(180deg)] [backface-visibility:hidden]
+                  bg-gradient-to-br from-emerald-500 via-emerald-600 to-teal-700 text-white border border-emerald-300/40
+                  shadow-[0_2px_8px_rgba(16,185,129,0.08),0_18px_40px_-8px_rgba(16,185,129,0.22),0_36px_80px_-16px_rgba(0,0,0,0.18)]">
+                  <p className={`${canarina.className} text-[clamp(1.4rem,3.8vh,2rem)] leading-none`}>{t('aboutTitle')}</p>
+                  <div className="space-y-[clamp(0.35rem,1.3vh,0.75rem)] text-[clamp(0.62rem,min(2.1vh,1.08vw),1rem)] leading-snug text-emerald-50/95">
+                    <p>{t('aboutP1')}</p>
+                    <p>{t('aboutP2')}</p>
+                    <p className="font-semibold text-white">{t('aboutP3')}</p>
+                  </div>
+                </div>
+              </div>
             </div>
 
             {/* Mascot on the photo's right edge, speech bubble up and to its right */}

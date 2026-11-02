@@ -4,10 +4,12 @@ import { getLocale, getTranslations } from 'next-intl/server';
 import { ThemeToggle } from './ThemeToggle';
 import { SectionsMenu } from './SectionsMenu';
 import { QuizNavButton } from './QuizNavButton';
+import { HomeNavLink } from './HomeNavLink';
 import { ArticlesNavLink } from './ArticlesNavLink';
 import { ToolsNavLink } from './ToolsNavLink';
 import { LocaleSwitchLink } from './LocaleSwitchLink';
 import { categories } from '@/data/methods';
+import { canarina } from '@/lib/fonts';
 
 export async function Navbar() {
   const locale = await getLocale();
@@ -37,42 +39,36 @@ export async function Navbar() {
           href={`/${locale}`}
           className="flex items-center gap-3 group"
         >
-          {/* Logo image */}
-          <div className="relative shrink-0 w-10 h-10 rounded-2xl overflow-hidden bg-emerald-50 dark:bg-emerald-100 shadow-md shadow-emerald-500/25 group-hover:shadow-lg group-hover:shadow-emerald-500/40 group-hover:scale-105 transition-all duration-300">
-            <Image src="/avatarmarca.png" alt="Gami · ExtraEarnings" width={40} height={40} className="object-cover w-full h-full" priority />
+          {/* Avatar with a gradient ring */}
+          <div className="relative shrink-0">
+            <div className="w-11 h-11 rounded-2xl p-[2px] bg-gradient-to-br from-emerald-400 via-teal-400 to-cyan-400 shadow-md shadow-emerald-500/25 group-hover:shadow-lg group-hover:shadow-emerald-500/45 group-hover:scale-105 transition-all duration-300">
+              <div className="relative w-full h-full rounded-[0.85rem] overflow-hidden bg-emerald-50 dark:bg-emerald-100">
+                <Image src="/avatarmarca.png" alt="Gami · ExtraEarnings" width={44} height={44} className="object-cover w-full h-full" priority />
+              </div>
+            </div>
           </div>
 
-          {/* Brand name — hidden on mobile so Artículos/Herramientas have room to
-              sit directly in the header instead of behind the drawer. */}
-          <span className="hidden sm:flex flex-col items-start leading-none gap-[3px]">
-            <span className="flex items-center gap-1.5 leading-none" aria-hidden="true">
-              <span className="px-1 py-[2px] rounded-[4px] bg-gradient-to-r from-emerald-500 to-teal-500 text-white text-[7.5px] font-black tracking-[0.16em] leading-none uppercase shadow-sm shadow-emerald-500/30 group-hover:from-emerald-400 group-hover:to-cyan-500 transition-colors duration-300">
-                Gami
-              </span>
-              <span className="text-[8.5px] font-black tracking-[0.38em] text-emerald-500 dark:text-emerald-400 leading-none uppercase">
-                extra
-              </span>
+          {/* Brand name — hidden on mobile so the header buttons have room.
+              One line in the hero display font, with "Gami" as a small seal above. */}
+          <span className="hidden sm:flex flex-col items-start leading-none gap-1">
+            <span className="px-1.5 py-[2px] rounded-[5px] bg-gradient-to-r from-emerald-500 to-teal-500 text-white text-[8px] font-black tracking-[0.2em] leading-none uppercase shadow-sm shadow-emerald-500/30 group-hover:from-emerald-400 group-hover:to-cyan-500 transition-colors duration-300" aria-hidden="true">
+              Gami
             </span>
             <span className="sr-only">Gami · ExtraEarnings</span>
-            <span className="text-[17px] font-black tracking-[-0.03em] leading-none gradient-text dark:hidden pr-0.5">
-              EARNINGS
-            </span>
-            <span className="text-[17px] font-black tracking-[-0.03em] leading-none hidden dark:inline gradient-text-dark pr-0.5">
-              EARNINGS
+            <span aria-hidden="true" className={`${canarina.className} text-[1.65rem] leading-none tracking-tight pb-0.5`}>
+              <span className="text-gray-900 dark:text-white">Extra</span>
+              <span className="logo-name">Earnings</span>
             </span>
           </span>
         </Link>
 
         {/* Right controls */}
         <div className="flex items-center gap-1 sm:gap-2">
+          <div className="hidden sm:block">
+            <HomeNavLink locale={locale} />
+          </div>
           <ArticlesNavLink locale={locale} />
-          <ToolsNavLink
-            locale={locale}
-            className="inline-flex items-center justify-center w-[111px] sm:w-[128px] text-sm font-semibold py-1.5 rounded-lg
-              transition-all duration-200
-              text-emerald-600 dark:text-emerald-400 border border-emerald-400 dark:border-emerald-500
-              hover:bg-emerald-500 hover:text-white dark:hover:bg-emerald-500 dark:hover:text-white hover:border-transparent"
-          />
+          <ToolsNavLink locale={locale} />
           <div className="hidden sm:block">
             <QuizNavButton />
           </div>
@@ -89,8 +85,8 @@ export async function Navbar() {
             menuTitle={t('navMenuTitle')}
             sectionsLabel={t('navMenuSections')}
             quizLabels={locale === 'es'
-              ? { quiz: 'Test rápido', profile: 'Tu perfil' }
-              : { quiz: 'Quick quiz', profile: 'Your profile' }}
+              ? { quiz: 'Test rápido', profile: 'Tu app ideal' }
+              : { quiz: 'Quick quiz', profile: 'Your ideal app' }}
           />
         </div>
       </div>
