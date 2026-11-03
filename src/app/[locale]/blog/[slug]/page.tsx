@@ -1,4 +1,5 @@
 import { notFound } from 'next/navigation';
+import Image from 'next/image';
 import { Footer } from '@/components/Footer';
 import { ArticleCard } from '@/components/ArticleCard';
 import { ArticleSchema } from '@/components/ArticleSchema';
@@ -101,7 +102,8 @@ export default async function ArticlePage({
   // Related articles
   const relatedArticles = content.relatedArticleSlugs
     .map((s) => articles.find((a) => a.slug === s))
-    .filter(Boolean) as typeof articles;
+    .filter(Boolean)
+    .slice(0, 2) as typeof articles;
 
   const shareUrl = `${SITE_URL}/${locale}/blog/${slug}`;
   const shareLabels = isEs
@@ -127,6 +129,42 @@ export default async function ArticlePage({
             </div>
           </div>
         </aside>
+
+        {/* Sticky related articles in the right gutter (wide screens) */}
+        {relatedArticles.length > 0 && (
+          <aside className="hidden xl:block absolute z-10 left-full top-0 bottom-0 w-[calc((100vw-48rem)/2-1rem)] pl-6 pr-8">
+            <div className="sticky top-20 max-h-[calc(100vh-7rem)] overflow-y-auto p-3">
+              <p className="mb-4 text-[11px] font-semibold uppercase tracking-widest text-gray-400 dark:text-gray-500">
+                {isEs ? 'Artículos relacionados' : 'Related articles'}
+              </p>
+              <ul className="space-y-4">
+                {relatedArticles.map((related) => {
+                  const rc = isEs ? related.es : related.en;
+                  return (
+                    <li key={related.slug}>
+                      <a href={`/${locale}/blog/${related.slug}`} className="group block">
+                        {related.youtubeId && (
+                          <div className="relative w-full aspect-video overflow-hidden rounded-xl bg-gray-100 dark:bg-gray-800 mb-2">
+                            <Image
+                              src={`https://img.youtube.com/vi/${related.youtubeId}/maxresdefault.jpg`}
+                              alt={rc.title}
+                              fill
+                              className="object-cover group-hover:scale-105 transition-transform duration-500"
+                              sizes="480px"
+                            />
+                          </div>
+                        )}
+                        <span className="block text-[13px] font-bold leading-snug text-gray-700 dark:text-gray-300 line-clamp-2 group-hover:text-emerald-600 dark:group-hover:text-emerald-400 transition-colors">
+                          {rc.title}
+                        </span>
+                      </a>
+                    </li>
+                  );
+                })}
+              </ul>
+            </div>
+          </aside>
+        )}
 
         {/* Breadcrumbs */}
         <nav aria-label="Breadcrumb" className="mb-8">
@@ -279,7 +317,7 @@ export default async function ArticlePage({
 
         {/* Related articles */}
         {relatedArticles.length > 0 && (
-          <section className="mt-6 xl:mt-16 pt-10 border-t border-gray-200 dark:border-gray-800">
+          <section className="xl:hidden mt-6 pt-10 border-t border-gray-200 dark:border-gray-800">
             <h2 className="text-xl font-bold text-gray-900 dark:text-gray-100 mb-6">
               {isEs ? 'Artículos relacionados' : 'Related articles'}
             </h2>

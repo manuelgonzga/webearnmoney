@@ -370,7 +370,7 @@ export function BlogSearch({ articles, locale, filterMeta }: Props) {
       {/* Wide screens: filters live in the left gutter, fixed while scrolling (same strip as the
           article index), so the article grid keeps its full width. */}
       <aside className="hidden min-[1560px]:block absolute z-10 right-full top-0 bottom-0 w-[calc((100vw-72rem)/2+10rem)] pl-8 pr-7">
-        <div className="sticky top-24 isolate">
+        <div className="sticky top-20 -mt-6 isolate">
           {/* Frosted backdrop that fades out toward its edges, same as the article indexes */}
           <div
             aria-hidden
@@ -388,7 +388,7 @@ export function BlogSearch({ articles, locale, filterMeta }: Props) {
 
       {/* Medium screens (laptops): filters stay on the left as a fixed column next to the grid */}
       <aside className="hidden lg:block min-[1560px]:hidden">
-        <div className="sticky top-24 isolate">
+        <div className="sticky top-20 -mt-6 isolate">
           <div
             aria-hidden
             className="absolute -inset-4 -z-10 bg-white/25 dark:bg-gray-950/25 backdrop-blur-md
