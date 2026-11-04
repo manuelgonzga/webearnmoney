@@ -1096,7 +1096,7 @@ function AppCard({ slug, desc, createAccount }: { slug: string; desc: string; cr
   const { app } = found;
   return (
     <div className="my-3 flex gap-4 rounded-xl border-l-4 border-emerald-500 bg-emerald-50/60 dark:bg-emerald-950/30 p-5">
-      <AppLogo domain={app.domain} iconUrl={app.iconUrl} name={app.name} size={56} className="shrink-0" />
+      <AppLogo domain={app.domain} iconUrl={app.iconUrl} name={app.name} size={56} className="shrink-0" decorative />
       <div className="min-w-0 flex-1">
         <p className="text-lg font-bold text-gray-900 dark:text-gray-100">{app.name}</p>
         <p className="mt-1 mb-3 text-sm leading-relaxed text-gray-600 dark:text-gray-400">{desc}</p>

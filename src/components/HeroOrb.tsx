@@ -23,16 +23,17 @@ export function HeroOrb({ className }: { className?: string }) {
     const ctx = canvas.getContext('2d', { willReadFrequently: true });
     if (!ctx) return;
 
+    // `motion-reduce:hidden` solo oculta el bloque con CSS; el vídeo y el bucle
+    // de píxeles seguirían gastando CPU. Con "reducir movimiento" no arrancamos.
+    const reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)');
+    if (reduceMotion.matches) return;
+
     canvas.width = CANVAS_WIDTH;
     canvas.height = CANVAS_HEIGHT;
 
-    // The `autoplay` attribute is unreliable once the element is inserted by React
-    // and kept off-screen — force playback explicitly instead of trusting it.
-    video.playbackRate = 0.6;
-    video.play().catch(() => {});
-
     let raf = 0;
     let frameCount = 0;
+    let started = false;
 
     const draw = () => {
       raf = requestAnimationFrame(draw);
@@ -50,8 +51,43 @@ export function HeroOrb({ className }: { className?: string }) {
         ctx.putImageData(frame, 0, 0);
       }
     };
-    raf = requestAnimationFrame(draw);
-    return () => cancelAnimationFrame(raf);
+
+    const start = () => {
+      if (started || document.hidden) return;
+      started = true;
+      // The `autoplay` attribute is unreliable once the element is inserted by React
+      // and kept off-screen — force playback explicitly instead of trusting it.
+      video.playbackRate = 0.6;
+      video.play().catch(() => {});
+      raf = requestAnimationFrame(draw);
+    };
+
+    // Pestaña oculta: se para el vídeo y el bucle; al volver se retoma.
+    const onVisibility = () => {
+      if (document.hidden) {
+        cancelAnimationFrame(raf);
+        video.pause();
+        started = false;
+      } else {
+        start();
+      }
+    };
+    document.addEventListener('visibilitychange', onVisibility);
+
+    // Arranque diferido: el fondo es decorativo, no debe competir con el LCP ni
+    // con las primeras interacciones.
+    // Safari no implementa requestIdleCallback: ahí se usa un timeout.
+    const hasIdle = 'requestIdleCallback' in window;
+    const idle = hasIdle
+      ? window.requestIdleCallback(start, { timeout: 2000 })
+      : window.setTimeout(start, 1200);
+
+    return () => {
+      document.removeEventListener('visibilitychange', onVisibility);
+      if (hasIdle) window.cancelIdleCallback(idle);
+      else window.clearTimeout(idle);
+      cancelAnimationFrame(raf);
+    };
   }, []);
 
   return (
@@ -68,10 +104,10 @@ export function HeroOrb({ className }: { className?: string }) {
           frames for display:none video elements, which froze the canvas. */}
       <video
         ref={videoRef}
-        autoPlay
         muted
         loop
         playsInline
+        preload="none"
         className="absolute w-px h-px opacity-0 -z-50"
       >
         <source src="/video/hero-orb.webm" type="video/webm" />

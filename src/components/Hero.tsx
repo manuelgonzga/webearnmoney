@@ -205,6 +205,7 @@ export async function Hero() {
                     alt={t('photoAlt')}
                     width={520}
                     height={640}
+                    sizes="(min-width: 1024px) 520px, 90vw"
                     className="object-cover w-full"
                     priority
                   />

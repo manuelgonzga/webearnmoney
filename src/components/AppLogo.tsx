@@ -11,9 +11,11 @@ type Props = {
   name: string;
   size?: number;
   className?: string;
+  /** El nombre ya está escrito junto al logo: alt vacío para no leerlo dos veces. */
+  decorative?: boolean;
 };
 
-export function AppLogo({ domain, iconUrl, name, size = 48, className = '' }: Props) {
+export function AppLogo({ domain, iconUrl, name, size = 48, className = '', decorative = false }: Props) {
   const { loaded, failed, imgProps } = useImageReady();
 
   return (
@@ -35,7 +37,7 @@ export function AppLogo({ domain, iconUrl, name, size = 48, className = '' }: Pr
           )}
           <Image
             src={iconUrl ?? appIconUrl(domain)}
-            alt={name}
+            alt={decorative ? '' : name}
             width={size}
             height={size}
             className={`rounded-2xl object-contain transition-opacity duration-300 ${loaded ? 'opacity-100' : 'opacity-0'}`}

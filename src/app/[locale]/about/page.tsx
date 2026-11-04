@@ -3,6 +3,7 @@ import { getLocale } from 'next-intl/server';
 import Link from 'next/link';
 import type { Metadata } from 'next';
 import { canarina } from '@/lib/fonts';
+import { socialMeta } from '@/lib/seo';
 
 const SITE_URL = process.env.NEXT_PUBLIC_SITE_URL ?? 'https://extraearnings.co';
 
@@ -13,13 +14,14 @@ export async function generateMetadata({
 }): Promise<Metadata> {
   const { locale } = await params;
   const isEs = locale === 'es';
+  const title = isEs ? 'Sobre esta web · ExtraEarnings' : 'About this site · ExtraEarnings';
+  const description = isEs
+    ? 'Quién está detrás de ExtraEarnings.co, por qué creé este sitio y cómo verifico cada plataforma antes de recomendarla.'
+    : 'Who is behind ExtraEarnings.co, why I built this site, and how I verify each platform before recommending it.';
   return {
-    title: isEs
-      ? 'Sobre esta web · ExtraEarnings'
-      : 'About this site · ExtraEarnings',
-    description: isEs
-      ? 'Quién está detrás de ExtraEarnings.co, por qué creé este sitio y cómo verifico cada plataforma antes de recomendarla.'
-      : 'Who is behind ExtraEarnings.co, why I built this site, and how I verify each platform before recommending it.',
+    title,
+    description,
+    ...socialMeta({ title, description, url: `${SITE_URL}/${locale}/about`, locale }),
     alternates: {
       canonical: `${SITE_URL}/${locale}/about`,
       languages: {

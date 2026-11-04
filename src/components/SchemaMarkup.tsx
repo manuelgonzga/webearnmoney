@@ -189,10 +189,6 @@ export function SchemaMarkup({ locale }: Props) {
       ? 'Métodos verificados para ganar dinero desde casa sin inversión ni engaños'
       : 'Verified methods to earn money from home with no investment and no scams',
     inLanguage: isEs ? 'es' : 'en',
-    potentialAction: {
-      '@type': 'ReadAction',
-      target: pageUrl,
-    },
   };
 
   const itemListSchema = {
@@ -202,26 +198,17 @@ export function SchemaMarkup({ locale }: Props) {
       ? 'Las mejores plataformas para ganar dinero desde casa en 2026'
       : 'Best platforms to earn money from home in 2026',
     description: isEs
-      ? '10 plataformas verificadas para generar ingresos extra online sin inversión'
-      : '10 verified platforms to generate extra income online with no investment',
+      ? `${allApps.length} plataformas verificadas para generar ingresos extra online sin inversión`
+      : `${allApps.length} verified platforms to generate extra income online with no investment`,
     url: pageUrl,
     numberOfItems: allApps.length,
+    // Solo nombre y enlace: son plataformas de terceros, así que no se
+    // declaran como aplicaciones propias ni con una oferta que no controlamos.
     itemListElement: allApps.map((app, index) => ({
       '@type': 'ListItem',
       position: index + 1,
-      item: {
-        '@type': 'WebApplication',
-        name: app.name,
-        url: `https://${app.domain}`,
-        applicationCategory: 'Finance',
-        operatingSystem: 'Web, iOS, Android',
-        offers: {
-          '@type': 'Offer',
-          price: '0',
-          priceCurrency: 'USD',
-          description: isEs ? 'Registro gratuito' : 'Free to join',
-        },
-      },
+      name: app.name,
+      url: `https://${app.domain}`,
     })),
   };
 

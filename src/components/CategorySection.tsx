@@ -245,12 +245,19 @@ export async function CategorySection({ category, index = 0, variant = 'preview'
             after the description on mobile, where the title row has no spare
             width for it. `sm:pr-*` keeps the title clear of the pinned copy. */}
         <div className="relative flex-1 min-w-0">
-          <h2 className={`${canarina.className} text-2xl md:text-3xl text-gray-900 dark:text-gray-100 leading-tight ${isFull ? '' : 'sm:pr-28'}`}>
-            <HighlightedText
-              text={t(category.titleKey)}
-              keywords={CATEGORY_KEYWORDS[category.id]?.[locale] ?? []}
-            />
-          </h2>
+          {/* En la página propia de la categoría el título es el H1; en la home
+              es un H2 más de la portada. */}
+          {(() => {
+            const Heading = isFull ? 'h1' : 'h2';
+            return (
+              <Heading className={`${canarina.className} text-2xl md:text-3xl text-gray-900 dark:text-gray-100 leading-tight ${isFull ? '' : 'sm:pr-28'}`}>
+                <HighlightedText
+                  text={t(category.titleKey)}
+                  keywords={CATEGORY_KEYWORDS[category.id]?.[locale] ?? []}
+                />
+              </Heading>
+            );
+          })()}
           <p className="mt-2 text-gray-600 dark:text-gray-400 max-w-2xl leading-relaxed">
             {t(category.descriptionKey)}
           </p>
@@ -319,8 +326,6 @@ export async function CategorySection({ category, index = 0, variant = 'preview'
         return (
           <a
             href={`/${locale}/comparativa/${comparison.slug}`}
-            target="_blank"
-            rel="noopener noreferrer"
             className="group flex items-center gap-4 rounded-xl border border-gray-200 dark:border-gray-800 bg-white dark:bg-gray-900 hover:border-emerald-300 dark:hover:border-emerald-700 hover:shadow-md transition-all p-4"
           >
             <div className="flex items-center gap-2 shrink-0">

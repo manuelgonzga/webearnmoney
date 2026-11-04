@@ -10,7 +10,28 @@ import { SparkleEffect } from '@/components/SparkleEffect';
 import { ScrollIllustrations } from '@/components/ScrollIllustrations';
 import { HeroOrb } from '@/components/HeroOrb';
 import { routing } from '@/i18n/routing';
+import { jsonLd } from '@/lib/jsonLd';
+import type { Metadata } from 'next';
 import '@/app/globals.css';
+
+const SITE_URL = process.env.NEXT_PUBLIC_SITE_URL ?? 'https://extraearnings.co';
+
+// Sin metadataBase, Next no puede convertir en absolutas las URLs de las
+// imágenes de Open Graph / Twitter que generan los opengraph-image.
+export const metadata: Metadata = {
+  metadataBase: new URL(SITE_URL),
+};
+
+// Entidad del sitio para todas las páginas (logo y perfiles sociales).
+const organizationSchema = {
+  '@context': 'https://schema.org',
+  '@type': 'Organization',
+  name: 'Gami · ExtraEarnings',
+  alternateName: 'ExtraEarnings',
+  url: SITE_URL,
+  logo: `${SITE_URL}/logo.png`,
+  sameAs: ['https://www.youtube.com/@extraearningsco'],
+};
 
 const inter = Inter({ subsets: ['latin'], variable: '--font-inter' });
 
@@ -74,8 +95,12 @@ gtag('js', new Date());
 gtag('config', 'G-ZET0QTRY44');`,
           }}
         />
+        <script
+          type="application/ld+json"
+          dangerouslySetInnerHTML={{ __html: jsonLd(organizationSchema) }}
+        />
         {/* CookieYes Banner Script */}
-        <script id="cookieyes" type="text/javascript" src="https://cdn-cookieyes.com/client_data/24ea447f7a2493f805292af0a9787f5b/script.js" />
+        <script id="cookieyes" type="text/javascript" async src="https://cdn-cookieyes.com/client_data/24ea447f7a2493f805292af0a9787f5b/script.js" />
       </head>
       <body className={`${inter.variable} font-sans bg-white dark:bg-gray-950 antialiased relative`}>
         <ThemeProvider attribute="class" defaultTheme="dark" enableSystem disableTransitionOnChange>

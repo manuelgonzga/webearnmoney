@@ -4,6 +4,7 @@ import { getTranslations } from 'next-intl/server';
 import { getAppBySlug } from '@/data/methods';
 import { articles } from '@/data/articles';
 import type { Metadata } from 'next';
+import { defaultOgImage } from '@/lib/seo';
 import { jsonLd } from '@/lib/jsonLd';
 
 const SITE_URL = process.env.NEXT_PUBLIC_SITE_URL ?? 'https://extraearnings.co';
@@ -48,11 +49,13 @@ export async function generateMetadata({
       description,
       siteName: 'Gami · ExtraEarnings',
       locale: isEs ? 'es_ES' : 'en_US',
+      images: [defaultOgImage(locale)],
     },
     twitter: {
       card: 'summary_large_image',
       title,
       description,
+      images: [defaultOgImage(locale).url],
     },
     robots: {
       index: true,

@@ -141,7 +141,7 @@ export const articles: Article[] = [
     es: {
       title: 'AttaPoll: ¿Paga de verdad? Cuánto se gana y cómo cobrar (2026)',
       metaTitle: 'AttaPoll: cómo funciona y cuánto paga · Guía completa 2026',
-      metaDescription: 'Descubre cómo funciona AttaPoll, cuánto paga de verdad por encuesta, cómo evitar las descalificaciones, el truco del 10% de referidos y cómo cobrar por PayPal.',
+      metaDescription: 'Cómo funciona AttaPoll, cuánto paga por encuesta, cómo evitar descalificaciones, el truco del 10% de referidos y cómo cobrar por PayPal.',
       keywords: 'attapoll, attapoll opiniones, attapoll paga, encuestas remuneradas, ganar dinero con encuestas, attapoll cuánto se gana, cobrar attapoll paypal, apps de encuestas',
       excerpt: 'Te cuento la verdad sobre AttaPoll: cómo funciona, cuánto paga por encuesta, cómo evitar que te descalifiquen y los trucos para cobrar por PayPal lo antes posible.',
       relatedArticleSlugs: ['honeygain-tutorial-cuanto-se-gana', '5-errores-que-impiden-ganar-dinero-online', 'ganar-dinero-solo-con-el-movil', 'clickworker-opiniones-vale-la-pena', 'por-que-bloquean-tu-cuenta-al-retirar', 'prolific-opiniones-y-trucos', 'que-hacen-con-tus-datos-encuestas', 'top-5-plataformas-de-encuestas'],
@@ -214,7 +214,7 @@ export const articles: Article[] = [
     },
     en: {
       title: 'AttaPoll: Does it really pay? How much you earn and how to cash out (2026)',
-      metaTitle: 'AttaPoll: how it works and how much it pays · Complete 2026 guide',
+      metaTitle: 'AttaPoll: how it works and how much it pays (2026 guide)',
       metaDescription: 'Find out how AttaPoll works, how much it really pays per survey, how to avoid disqualifications, the 10% referral trick, and how to cash out via PayPal.',
       keywords: 'attapoll, attapoll review, does attapoll pay, paid surveys, earn money with surveys, attapoll how much you earn, cash out attapoll paypal, survey apps',
       excerpt: 'The truth about AttaPoll: how it works, how much it pays per survey, how to avoid getting disqualified, and the tricks to cash out via PayPal as soon as possible.',
@@ -296,8 +296,8 @@ export const articles: Article[] = [
     youtubeId: 'DZQDmm_nxxY',
     es: {
       title: '5 errores que te impiden ganar dinero por internet (evítalos YA)',
-      metaTitle: 'Microtrabajos online 2026: errores de principiante y estafas a evitar',
-      metaDescription: 'Los 5 errores más comunes al buscar ingresos extra por internet: expectativas irreales, influencers, IA, no diversificar y pagar por trabajar. Aprende a evitarlos.',
+      metaTitle: 'Microtrabajos online 2026: errores de novato y estafas',
+      metaDescription: 'Los 5 errores más comunes al buscar ingresos extra online: expectativas irreales, influencers, IA, no diversificar y pagar por trabajar. Evítalos.',
       keywords: 'ganar dinero por internet, microtrabajos online, errores ganar dinero online, ingresos extra internet, encuestas remuneradas, estafas ingresos online, ganar dinero desde casa',
       excerpt: 'Los cinco errores que cometen casi todos los principiantes al intentar ganar dinero por internet, y que les hacen tirar la toalla antes de cobrar su primer euro.',
       relatedArticleSlugs: ['attapoll-como-funciona-y-cuanto-paga', 'honeygain-tutorial-cuanto-se-gana', 'gemsloot-opiniones-cofres-y-pagos', 'ganar-dinero-solo-con-el-movil', 'clickworker-opiniones-vale-la-pena', 'por-que-bloquean-tu-cuenta-al-retirar', 'sms-profit-opiniones-y-peligros', 'mejores-herramientas-ia-crear-shorts', 'ganar-dinero-con-elevenlabs', 'mejores-webs-trabajo-remoto'],
@@ -343,7 +343,7 @@ export const articles: Article[] = [
     en: {
       title: '5 mistakes that stop you from earning money online (avoid them NOW)',
       metaTitle: 'Online microtasks 2026: beginner mistakes and scams to avoid',
-      metaDescription: 'The 5 most common mistakes when looking for extra income online: unrealistic expectations, influencers, AI, not diversifying, and paying to work. Learn to avoid them.',
+      metaDescription: 'The 5 most common mistakes when seeking extra income online: unrealistic hopes, influencers, AI, not diversifying and paying to work. Learn to avoid them.',
       keywords: 'earn money online, online microtasks, mistakes earning money online, extra income internet, paid surveys, online income scams, make money from home',
       excerpt: 'The five mistakes almost every beginner makes when trying to earn money online, the ones that make them quit before cashing out their first dollar.',
       relatedArticleSlugs: ['attapoll-como-funciona-y-cuanto-paga', 'honeygain-tutorial-cuanto-se-gana', 'gemsloot-opiniones-cofres-y-pagos', 'ganar-dinero-solo-con-el-movil', 'clickworker-opiniones-vale-la-pena', 'por-que-bloquean-tu-cuenta-al-retirar', 'sms-profit-opiniones-y-peligros', 'mejores-herramientas-ia-crear-shorts', 'ganar-dinero-con-elevenlabs', 'mejores-webs-trabajo-remoto'],
@@ -397,10 +397,10 @@ export const articles: Article[] = [
     es: {
       title: 'Probé GemsLoot: lo que nadie te cuenta (cofres, pagos y truco secreto)',
       metaTitle: 'Gemsloot: cómo funciona, cuánto paga y cómo cobrar (2026)',
-      metaDescription: 'Análisis honesto de Gemsloot: cómo funciona esta plataforma GPT, el cofre de bienvenida de hasta $250, los métodos de pago por PayPal y cripto, y un truco para ganar gratis cada 4 horas.',
+      metaDescription: 'Análisis honesto de Gemsloot: cofre de bienvenida de hasta $250, pagos por PayPal y cripto, y un truco para ganar gratis cada 4 horas.',
       keywords: 'gemsloot, gemsloot opiniones, gemsloot paga, plataforma gpt, ganar dinero jugando, gemsloot cofre bienvenida, cobrar gemsloot paypal, gemsloot truco',
       excerpt: 'Analizo Gemsloot a fondo: cómo funciona, el cofre de bienvenida de hasta $250, cómo se cobra por PayPal o cripto y la función oculta para ganar dinero gratis cada 4 horas.',
-      relatedArticleSlugs: ['5-errores-que-impiden-ganar-dinero-online', 'honeygain-tutorial-cuanto-se-gana', 'ganar-dinero-solo-con-el-movil'],
+      relatedArticleSlugs: ['5-errores-que-impiden-ganar-dinero-online', 'honeygain-tutorial-cuanto-se-gana'],
       relatedAppSlugs: ['gemsloot'],
       sections: [
         {
@@ -472,11 +472,11 @@ export const articles: Article[] = [
     },
     en: {
       title: 'I tried GemsLoot: what nobody tells you (cases, payouts, and a secret trick)',
-      metaTitle: 'Gemsloot: how it works, how much it pays, and how to cash out (2026)',
-      metaDescription: 'An honest Gemsloot review: how this GPT platform works, the welcome case worth up to $250, the payout methods via PayPal and crypto, and a trick to earn free money every 4 hours.',
+      metaTitle: 'Gemsloot review 2026: how it works, pay and cashing out',
+      metaDescription: 'An honest Gemsloot review: the welcome case worth up to $250, PayPal and crypto payouts, and a trick to earn free money every 4 hours.',
       keywords: 'gemsloot, gemsloot review, does gemsloot pay, gpt platform, earn money playing games, gemsloot welcome case, cash out gemsloot paypal, gemsloot trick',
       excerpt: 'An in-depth look at Gemsloot: how it works, the welcome case worth up to $250, how to cash out via PayPal or crypto, and the hidden feature to earn free money every 4 hours.',
-      relatedArticleSlugs: ['5-errores-que-impiden-ganar-dinero-online', 'honeygain-tutorial-cuanto-se-gana', 'ganar-dinero-solo-con-el-movil'],
+      relatedArticleSlugs: ['5-errores-que-impiden-ganar-dinero-online', 'honeygain-tutorial-cuanto-se-gana'],
       relatedAppSlugs: ['gemsloot'],
       sections: [
         {
@@ -556,8 +556,8 @@ export const articles: Article[] = [
     youtubeId: 'ZejmOwqN9GU',
     es: {
       title: 'Cómo ganar dinero SOLO con tu móvil (sin ordenador) — 5 formas reales',
-      metaTitle: 'Ganar dinero con el móvil: las mejores apps y métodos en 2026',
-      metaDescription: 'Descubre 5 formas reales de ganar dinero solo con tu móvil, sin ordenador: encuestas, apps de juegos, encargos locales, redes sociales y negocios digitales. Todo desde la pantalla táctil.',
+      metaTitle: 'Ganar dinero con el móvil: mejores apps y métodos 2026',
+      metaDescription: '5 formas reales de ganar dinero solo con el móvil, sin ordenador: encuestas, apps de juegos, encargos locales, redes sociales y negocios digitales.',
       keywords: 'ganar dinero con el móvil, ganar dinero desde el móvil, apps para ganar dinero, ganar dinero sin ordenador, encuestas desde el móvil, ganar dinero jugando en el móvil, ganar dinero android iphone',
       excerpt: 'Cinco formas reales y verificadas de ganar dinero solo con tu móvil, sin necesidad de ordenador: desde encuestas y juegos hasta encargos locales y creación de contenido.',
       relatedArticleSlugs: ['5-errores-que-impiden-ganar-dinero-online', 'attapoll-como-funciona-y-cuanto-paga', 'gemsloot-opiniones-cofres-y-pagos', 'clickworker-opiniones-vale-la-pena', 'por-que-bloquean-tu-cuenta-al-retirar', 'sms-profit-opiniones-y-peligros', 'prolific-opiniones-y-trucos', 'mejores-herramientas-ia-crear-shorts', 'mejores-plataformas-entrenar-ia', 'pawns-app-opiniones-y-cuanto-se-gana', 'ganar-dinero-con-elevenlabs', 'formas-ganar-dinero-en-tu-ciudad'],
@@ -602,8 +602,8 @@ export const articles: Article[] = [
     },
     en: {
       title: 'How to make money with ONLY your phone (no computer) — 5 real ways',
-      metaTitle: 'Make money with your phone: the best apps and methods in 2026',
-      metaDescription: 'Discover 5 real ways to make money with only your phone, no computer needed: surveys, game apps, local gig apps, social media, and digital businesses. All from your touchscreen.',
+      metaTitle: 'Make money with your phone: best apps and methods 2026',
+      metaDescription: '5 real ways to make money with only your phone, no computer: surveys, game apps, local gigs, social media and digital businesses.',
       keywords: 'make money with your phone, earn money from your phone, apps to make money, make money without a computer, surveys on your phone, earn money playing mobile games, make money android iphone',
       excerpt: 'Five real, verified ways to make money with only your phone, no computer required: from surveys and games to local gigs and content creation.',
       relatedArticleSlugs: ['5-errores-que-impiden-ganar-dinero-online', 'attapoll-como-funciona-y-cuanto-paga', 'gemsloot-opiniones-cofres-y-pagos', 'clickworker-opiniones-vale-la-pena', 'por-que-bloquean-tu-cuenta-al-retirar', 'sms-profit-opiniones-y-peligros', 'prolific-opiniones-y-trucos', 'mejores-herramientas-ia-crear-shorts', 'mejores-plataformas-entrenar-ia', 'pawns-app-opiniones-y-cuanto-se-gana', 'ganar-dinero-con-elevenlabs', 'formas-ganar-dinero-en-tu-ciudad'],
@@ -709,8 +709,8 @@ export const articles: Article[] = [
     },
     en: {
       title: 'Clickworker: is it worth it in 2026? My real experience + how to unlock UHRS',
-      metaTitle: 'Clickworker: how much you earn, how to cash out, and real reviews',
-      metaDescription: 'An honest Clickworker review: how it works, what tasks are available, how much you really earn, how to unlock UHRS, and its payment methods with a €10 minimum.',
+      metaTitle: 'Clickworker review: earnings, cashing out and real opinions',
+      metaDescription: 'An honest Clickworker review: available tasks, what you really earn, how to unlock UHRS and payment methods with a €10 minimum.',
       keywords: 'clickworker, clickworker review, does clickworker pay, uhrs, online microtasks, earn money with microtasks, clickworker how much you earn, clickworker paypal',
       excerpt: 'My real experience with Clickworker: who can sign up, what tasks are available, how much you really earn, how to unlock UHRS, and how you get paid.',
       relatedArticleSlugs: ['ganar-dinero-solo-con-el-movil', '5-errores-que-impiden-ganar-dinero-online', 'attapoll-como-funciona-y-cuanto-paga', 'mejores-plataformas-entrenar-ia', 'usertesting-como-aprobar-el-examen', 'formas-ganar-dinero-en-tu-ciudad', 'clickworker-sin-tareas-panel-vacio', 'alternativas-clickworker-que-pagan-mejor'],
@@ -770,8 +770,8 @@ export const articles: Article[] = [
     youtubeId: 'SCc3peuF1_w',
     es: {
       title: '¿Te bloquean al retirar? La verdad de los baneos en páginas de encuestas',
-      metaTitle: 'Cuenta bloqueada en apps de encuestas: cómo evitarlo y recuperarla',
-      metaDescription: 'Por qué las plataformas de encuestas bloquean cuentas justo al retirar, qué son los falsos positivos y las 6 reglas para blindar tu perfil y no perder tus ganancias.',
+      metaTitle: 'Cuenta bloqueada en apps de encuestas: evítalo y recupérala',
+      metaDescription: 'Por qué las plataformas de encuestas bloquean cuentas al retirar, qué son los falsos positivos y 6 reglas para blindar tu perfil y tus ganancias.',
       keywords: 'baneo páginas de encuestas, cuenta bloqueada encuestas, bloqueo cuenta al retirar, falsos positivos vpn, evitar baneo plataformas, recuperar cuenta suspendida, encuestas remuneradas seguridad',
       excerpt: 'Por qué las plataformas bloquean cuentas justo al solicitar el pago, cuándo es culpa tuya y cuándo es un falso positivo, y las 6 reglas para blindar tu perfil.',
       relatedArticleSlugs: ['5-errores-que-impiden-ganar-dinero-online', 'attapoll-como-funciona-y-cuanto-paga', 'ganar-dinero-solo-con-el-movil', 'sms-profit-opiniones-y-peligros', 'prolific-opiniones-y-trucos', 'que-hacen-con-tus-datos-encuestas', 'mejores-webs-trabajo-remoto', 'como-recibir-mas-encuestas-pagadas'],
@@ -842,7 +842,7 @@ export const articles: Article[] = [
     },
     en: {
       title: 'Blocked when withdrawing? The truth about bans on survey sites',
-      metaTitle: 'Account banned on survey apps: how to prevent it and get it back',
+      metaTitle: 'Banned from survey apps: how to avoid it and get back in',
       metaDescription: 'Why survey platforms block accounts right at withdrawal, what false positives are, and the 6 rules to protect your profile so you do not lose your earnings.',
       keywords: 'survey site ban, account blocked surveys, account banned at withdrawal, vpn false positives, avoid platform ban, recover suspended account, paid surveys security',
       excerpt: 'Why platforms block accounts right when you request payment, when it is your fault and when it is a false positive, and the 6 rules to protect your profile.',
@@ -923,10 +923,10 @@ export const articles: Article[] = [
     es: {
       title: 'SMS Profit: NO la instales sin ver esto (el peligro que nadie te cuenta)',
       metaTitle: 'SMS Profit opiniones 2026: ¿paga de verdad y es segura?',
-      metaDescription: 'Análisis honesto de SMS Profit: cuánto paga realmente por SMS, por qué tardarías meses en llegar al mínimo de retiro y los riesgos del APK fuera de Google Play.',
+      metaDescription: 'Análisis honesto de SMS Profit: cuánto paga por SMS, por qué tardarías meses en llegar al mínimo de retiro y los riesgos del APK fuera de Google Play.',
       keywords: 'sms profit, sms profit opiniones, sms profit paga, sms profit es segura, ganar dinero recibiendo sms, apk peligroso, apps falsas para ganar dinero, permisos sms riesgo',
       excerpt: 'La verdad sobre SMS Profit: cuánto paga de verdad, cuánto tardarías en cobrar y por qué los permisos de SMS y el APK fuera de Google Play son un riesgo serio.',
-      relatedArticleSlugs: ['por-que-bloquean-tu-cuenta-al-retirar', '5-errores-que-impiden-ganar-dinero-online', 'ganar-dinero-solo-con-el-movil'],
+      relatedArticleSlugs: ['por-que-bloquean-tu-cuenta-al-retirar', '5-errores-que-impiden-ganar-dinero-online'],
       relatedAppSlugs: [],
       sections: [
         {
@@ -969,10 +969,10 @@ export const articles: Article[] = [
     en: {
       title: 'SMS Profit: do NOT install it before reading this (the danger nobody mentions)',
       metaTitle: 'SMS Profit review 2026: does it really pay and is it safe?',
-      metaDescription: 'An honest SMS Profit review: how much it actually pays per SMS, why it would take months to reach the withdrawal minimum, and the risks of an APK outside Google Play.',
+      metaDescription: 'An honest SMS Profit review: what it pays per SMS, why reaching the withdrawal minimum takes months, and the risks of an APK outside Google Play.',
       keywords: 'sms profit, sms profit review, does sms profit pay, is sms profit safe, earn money receiving sms, dangerous apk, fake money making apps, sms permissions risk',
       excerpt: 'The truth about SMS Profit: how much it really pays, how long you would wait to cash out, and why the SMS permissions and the APK outside Google Play are a serious risk.',
-      relatedArticleSlugs: ['por-que-bloquean-tu-cuenta-al-retirar', '5-errores-que-impiden-ganar-dinero-online', 'ganar-dinero-solo-con-el-movil'],
+      relatedArticleSlugs: ['por-que-bloquean-tu-cuenta-al-retirar', '5-errores-que-impiden-ganar-dinero-online'],
       relatedAppSlugs: [],
       sections: [
         {
@@ -1023,7 +1023,7 @@ export const articles: Article[] = [
     es: {
       title: 'Prolific: la página de encuestas MEJOR PAGADA (mi experiencia real)',
       metaTitle: 'Prolific: cómo funciona, cuánto se gana y trucos (guía 2026)',
-      metaDescription: 'Tutorial completo de Prolific, la plataforma de encuestas mejor pagada: cómo funciona pestaña por pestaña, cuánto se gana de verdad, cómo cobrar por PayPal y los trucos para exprimirla.',
+      metaDescription: 'Tutorial de Prolific, la plataforma de encuestas mejor pagada: cómo funciona pestaña por pestaña, cuánto se gana, cómo cobrar por PayPal y trucos.',
       keywords: 'prolific, prolific opiniones, prolific paga, prolific encuestas, prolific tutorial español, ganar dinero con prolific, prolific cuánto se gana, estudios remunerados, prolific trucos',
       excerpt: 'La plataforma de encuestas que mejor paga por hora, explicada pestaña por pestaña: cuánto se gana de verdad, cómo cobrar por PayPal y los trucos de veterano para exprimirla.',
       relatedArticleSlugs: ['por-que-bloquean-tu-cuenta-al-retirar', 'attapoll-como-funciona-y-cuanto-paga', 'ganar-dinero-solo-con-el-movil', 'mejores-herramientas-ia-crear-shorts', 'que-hacen-con-tus-datos-encuestas', 'mejores-plataformas-entrenar-ia', 'top-5-plataformas-de-encuestas', 'ganar-dinero-con-elevenlabs', 'usertesting-como-aprobar-el-examen', 'usertesting-un-mes-entero-cuanto-se-gana'],
@@ -1126,8 +1126,8 @@ export const articles: Article[] = [
     },
     en: {
       title: 'Prolific: the BEST-PAID survey site (my real experience)',
-      metaTitle: 'Prolific: how it works, how much you earn, and tips (2026 guide)',
-      metaDescription: 'A complete Prolific tutorial, the best-paid survey platform: how it works tab by tab, how much you really earn, how to cash out via PayPal, and the tricks to get the most out of it.',
+      metaTitle: 'Prolific review: how it works, earnings and tips (2026)',
+      metaDescription: 'A Prolific tutorial, the best-paid survey platform: how it works tab by tab, what you really earn, how to cash out via PayPal and tricks to get more.',
       keywords: 'prolific, prolific review, does prolific pay, prolific surveys, prolific tutorial, earn money with prolific, prolific how much you earn, paid research studies, prolific tips',
       excerpt: 'The best-paying survey site per hour, explained tab by tab: how much you really earn, how to cash out via PayPal, and the veteran tricks to get the most out of it.',
       relatedArticleSlugs: ['por-que-bloquean-tu-cuenta-al-retirar', 'attapoll-como-funciona-y-cuanto-paga', 'ganar-dinero-solo-con-el-movil', 'mejores-herramientas-ia-crear-shorts', 'que-hacen-con-tus-datos-encuestas', 'mejores-plataformas-entrenar-ia', 'top-5-plataformas-de-encuestas', 'ganar-dinero-con-elevenlabs', 'usertesting-como-aprobar-el-examen', 'usertesting-un-mes-entero-cuanto-se-gana'],
@@ -1239,10 +1239,10 @@ export const articles: Article[] = [
     es: {
       title: 'Las 3 MEJORES herramientas para crear Shorts en 2026 (con IA)',
       metaTitle: 'CapCut, OpusClip y Fliki: crear shorts con IA gratis (2026)',
-      metaDescription: 'Las 3 mejores herramientas de IA para crear shorts en 2026: CapCut para editar, OpusClip para reciclar vídeos largos y Fliki para crear desde cero, con la letra pequeña de cada una.',
+      metaDescription: 'Las 3 mejores herramientas de IA para crear shorts en 2026: CapCut para editar, OpusClip para reciclar vídeos largos y Fliki para crear desde cero.',
       keywords: 'crear shorts con ia, herramientas ia para shorts, capcut opusclip fliki, editar shorts sin saber editar, crear videos con ia, contenido faceless, shorts youtube tiktok instagram, mejores apps para shorts',
       excerpt: 'Las tres herramientas de IA que de verdad merecen la pena para crear shorts en 2026: una para editar, otra para reciclar vídeos largos y otra para crear desde cero sin grabar nada.',
-      relatedArticleSlugs: ['ganar-dinero-solo-con-el-movil', '5-errores-que-impiden-ganar-dinero-online', 'prolific-opiniones-y-trucos', 'certificaciones-ia-gratis-cuales-sirven', 'creatify-crear-anuncios-con-ia'],
+      relatedArticleSlugs: ['ganar-dinero-solo-con-el-movil', '5-errores-que-impiden-ganar-dinero-online', 'prolific-opiniones-y-trucos', 'certificaciones-ia-gratis-cuales-sirven'],
       relatedAppSlugs: [],
       sections: [
         {
@@ -1297,11 +1297,11 @@ export const articles: Article[] = [
     },
     en: {
       title: 'The 3 BEST tools to create Shorts in 2026 (with AI)',
-      metaTitle: 'CapCut, OpusClip and Fliki: create shorts with AI for free (2026)',
-      metaDescription: 'The 3 best AI tools to create shorts in 2026: CapCut for editing, OpusClip for repurposing long videos, and Fliki for creating from scratch, with the fine print of each one.',
+      metaTitle: 'CapCut, OpusClip and Fliki: make AI shorts for free (2026)',
+      metaDescription: 'The 3 best AI tools to create shorts in 2026: CapCut for editing, OpusClip for repurposing long videos and Fliki for creating from scratch.',
       keywords: 'create shorts with ai, ai tools for shorts, capcut opusclip fliki, edit shorts without editing skills, create videos with ai, faceless content, shorts youtube tiktok instagram, best apps for shorts',
       excerpt: 'The three AI tools that are genuinely worth it for creating shorts in 2026: one for editing, one for repurposing long videos, and one for creating from scratch without recording anything.',
-      relatedArticleSlugs: ['ganar-dinero-solo-con-el-movil', '5-errores-que-impiden-ganar-dinero-online', 'prolific-opiniones-y-trucos', 'certificaciones-ia-gratis-cuales-sirven', 'creatify-crear-anuncios-con-ia'],
+      relatedArticleSlugs: ['ganar-dinero-solo-con-el-movil', '5-errores-que-impiden-ganar-dinero-online', 'prolific-opiniones-y-trucos', 'certificaciones-ia-gratis-cuales-sirven'],
       relatedAppSlugs: [],
       sections: [
         {
@@ -1364,8 +1364,8 @@ export const articles: Article[] = [
     youtubeId: 'lbM8XQakHno',
     es: {
       title: '¿Qué hacen con tus DATOS cuando respondes encuestas? (la verdad)',
-      metaTitle: 'Encuestas remuneradas: ¿venden tus datos? Estafas y RGPD 2026',
-      metaDescription: '¿Qué pasa de verdad con tus datos al responder encuestas por dinero? Cómo se usan, por qué te descalifican, las 5 señales de estafa y el error de PayPal que hace perder pagos.',
+      metaTitle: 'Encuestas remuneradas: ¿venden tus datos? RGPD y estafas',
+      metaDescription: '¿Qué pasa con tus datos al responder encuestas por dinero? Cómo se usan, por qué te descalifican, 5 señales de estafa y el error de PayPal que cuesta pagos.',
       keywords: 'qué hacen con tus datos encuestas, encuestas remuneradas seguras, venden mis datos encuestas, estafas encuestas online, rgpd encuestas, por qué me descalifican encuestas, paypal email encuestas',
       excerpt: 'La verdad sobre qué hacen con tus datos al responder encuestas, por qué te descalifican, cómo detectar las estafas y el error de PayPal que hace perder pagos ya ganados.',
       relatedArticleSlugs: ['por-que-bloquean-tu-cuenta-al-retirar', 'attapoll-como-funciona-y-cuanto-paga', 'prolific-opiniones-y-trucos', 'top-5-plataformas-de-encuestas', 'como-recibir-mas-encuestas-pagadas', 'swagbucks-opiniones-y-cuanto-se-gana'],
@@ -1446,7 +1446,7 @@ export const articles: Article[] = [
     en: {
       title: 'What do they do with your DATA when you answer surveys? (the truth)',
       metaTitle: 'Paid surveys: do they sell your data? Scams and GDPR 2026',
-      metaDescription: 'What really happens to your data when you answer surveys for money? How it is used, why you get disqualified, the 5 scam warning signs, and the PayPal mistake that loses payments.',
+      metaDescription: 'What happens to your data when you answer paid surveys? How it is used, why you get disqualified, 5 scam signs and the PayPal mistake that loses payouts.',
       keywords: 'what they do with your survey data, are paid surveys safe, do surveys sell my data, online survey scams, gdpr surveys, why am i disqualified from surveys, paypal email surveys',
       excerpt: 'The truth about what they do with your data when you answer surveys, why you get disqualified, how to spot scams, and the PayPal mistake that loses payments you already earned.',
       relatedArticleSlugs: ['por-que-bloquean-tu-cuenta-al-retirar', 'attapoll-como-funciona-y-cuanto-paga', 'prolific-opiniones-y-trucos', 'top-5-plataformas-de-encuestas', 'como-recibir-mas-encuestas-pagadas', 'swagbucks-opiniones-y-cuanto-se-gana'],
@@ -1534,8 +1534,8 @@ export const articles: Article[] = [
     youtubeId: 'IrjyHW1lXuo',
     es: {
       title: 'Trabajar entrenando IA: comparo las 6 plataformas más grandes (tier list)',
-      metaTitle: 'Entrenar IA por dinero: mejores plataformas y cuánto pagan (2026)',
-      metaDescription: 'Tier list de las 6 mejores plataformas para ganar dinero entrenando IA: micro1, Alignerr, DataAnnotation, Clickworker, Outlier y Toloka. Tarifas, disponibilidad y la letra pequeña.',
+      metaTitle: 'Entrenar IA por dinero: mejores plataformas y pagos (2026)',
+      metaDescription: 'Tier list de las 6 mejores plataformas para ganar dinero entrenando IA: micro1, Alignerr, DataAnnotation, Clickworker, Outlier y Toloka. Tarifas y pegas.',
       keywords: 'entrenar ia por dinero, trabajar entrenando inteligencia artificial, ganar dinero entrenando ia, outlier opiniones, dataannotation, alignerr, micro1, plataformas etiquetar datos, mejores plataformas entrenar ia',
       excerpt: 'Mi tier list de las 6 grandes plataformas para ganar dinero entrenando IA, medidas por lo que de verdad ingresas: tarifa, disponibilidad real de trabajo y frecuencia de pago.',
       relatedArticleSlugs: ['clickworker-opiniones-vale-la-pena', 'prolific-opiniones-y-trucos', 'ganar-dinero-solo-con-el-movil', 'usertesting-como-aprobar-el-examen', 'dataannotation-como-aprobar-la-prueba', 'certificaciones-ia-gratis-cuales-sirven', 'micro1-entrevista-con-zara-y-tarifas', 'negocios-con-ia-que-realmente-pagan'],
@@ -1601,8 +1601,8 @@ export const articles: Article[] = [
     },
     en: {
       title: 'Working training AI: I compare the 6 biggest platforms (tier list)',
-      metaTitle: 'Get paid to train AI: best platforms and how much they pay (2026)',
-      metaDescription: 'A tier list of the 6 best platforms to earn money training AI: micro1, Alignerr, DataAnnotation, Clickworker, Outlier, and Toloka. Rates, availability, and the fine print.',
+      metaTitle: 'Get paid to train AI: best platforms and pay rates (2026)',
+      metaDescription: 'A tier list of the 6 best platforms to earn by training AI: micro1, Alignerr, DataAnnotation, Clickworker, Outlier and Toloka. Rates and fine print.',
       keywords: 'get paid to train ai, work training artificial intelligence, earn money training ai, outlier review, dataannotation, alignerr, micro1, data labeling platforms, best ai training platforms',
       excerpt: 'My tier list of the 6 big platforms to earn money training AI, measured by what you actually take home: rate, real work availability, and payment frequency.',
       relatedArticleSlugs: ['clickworker-opiniones-vale-la-pena', 'prolific-opiniones-y-trucos', 'ganar-dinero-solo-con-el-movil', 'usertesting-como-aprobar-el-examen', 'dataannotation-como-aprobar-la-prueba', 'certificaciones-ia-gratis-cuales-sirven', 'micro1-entrevista-con-zara-y-tarifas', 'negocios-con-ia-que-realmente-pagan'],
@@ -1677,7 +1677,7 @@ export const articles: Article[] = [
     es: {
       title: 'TOP 5 mejores páginas de encuestas pagadas en 2026 (que sí pagan)',
       metaTitle: 'Mejores encuestas pagadas 2026: cuál paga más por tu tiempo',
-      metaDescription: 'Top 5 de las mejores plataformas de encuestas pagadas en 2026, ordenadas por lo que vale tu tiempo: Prolific, AttaPoll, Swagbucks, Pawns e Ipsos i-Say. Con la letra pequeña de cada una.',
+      metaDescription: 'Top 5 de plataformas de encuestas pagadas en 2026 según lo que vale tu tiempo: Prolific, AttaPoll, Swagbucks, Pawns e Ipsos i-Say, con sus pegas.',
       keywords: 'mejores páginas de encuestas pagadas, encuestas que pagan de verdad, mejores apps de encuestas 2026, prolific attapoll swagbucks pawns ipsos, cuánto pagan las encuestas, encuestas remuneradas paypal',
       excerpt: 'Mi top 5 de plataformas de encuestas ordenado por una sola cosa: cuánto vale tu tiempo en cada una. De la más fiable a la que mejor paga por hora.',
       relatedArticleSlugs: ['prolific-opiniones-y-trucos', 'attapoll-como-funciona-y-cuanto-paga', 'que-hacen-con-tus-datos-encuestas', 'pawns-app-opiniones-y-cuanto-se-gana', 'swagbucks-opiniones-y-cuanto-se-gana', 'como-recibir-mas-encuestas-pagadas'],
@@ -1753,7 +1753,7 @@ export const articles: Article[] = [
     en: {
       title: 'TOP 5 best paid survey sites in 2026 (that actually pay)',
       metaTitle: 'Best paid surveys 2026: which pays the most for your time',
-      metaDescription: 'The top 5 best paid survey platforms in 2026, ranked by what your time is worth: Prolific, AttaPoll, Swagbucks, Pawns, and Ipsos i-Say. With the fine print of each one.',
+      metaDescription: 'The top 5 paid survey platforms in 2026, ranked by what your time is worth: Prolific, AttaPoll, Swagbucks, Pawns and Ipsos i-Say, with the fine print.',
       keywords: 'best paid survey sites, surveys that actually pay, best survey apps 2026, prolific attapoll swagbucks pawns ipsos, how much surveys pay, paid surveys paypal',
       excerpt: 'My top 5 survey platforms ranked by one thing only: how much your time is worth on each. From the most reliable to the best-paying per hour.',
       relatedArticleSlugs: ['prolific-opiniones-y-trucos', 'attapoll-como-funciona-y-cuanto-paga', 'que-hacen-con-tus-datos-encuestas', 'pawns-app-opiniones-y-cuanto-se-gana', 'swagbucks-opiniones-y-cuanto-se-gana', 'como-recibir-mas-encuestas-pagadas'],
@@ -1837,7 +1837,7 @@ export const articles: Article[] = [
     es: {
       title: 'Pawns.app: ¿paga de verdad? Análisis completo y cuánto se gana (2026)',
       metaTitle: 'Pawns.app opiniones 2026: cuánto se gana y cómo cobrar',
-      metaDescription: 'Análisis honesto de Pawns.app: cómo funciona, cuánto se gana compartiendo tu ancho de banda, encuestas, juegos, el sistema de referidos y la comisión que nadie menciona al retirar.',
+      metaDescription: 'Análisis honesto de Pawns.app: cuánto se gana compartiendo tu ancho de banda, encuestas, juegos, referidos y la comisión que nadie menciona al retirar.',
       keywords: 'pawns.app, pawns app opiniones, pawns app paga, cuánto se gana con pawns, compartir ancho de banda, iproyal pawns, pawns app cobrar paypal, ingresos pasivos internet',
       excerpt: 'Analizo Pawns.app a fondo: sus tres formas de ganar, cuánto se gana de verdad, el bono de bienvenida, el sistema de referidos y la comisión que conviene conocer antes de cobrar.',
       relatedArticleSlugs: ['honeygain-tutorial-cuanto-se-gana', 'top-5-plataformas-de-encuestas', 'ganar-dinero-solo-con-el-movil', 'repocket-opiniones-y-referidos'],
@@ -1900,7 +1900,7 @@ export const articles: Article[] = [
     en: {
       title: 'Pawns.app: does it really pay? Full review and how much you earn (2026)',
       metaTitle: 'Pawns.app review 2026: how much you earn and how to cash out',
-      metaDescription: 'An honest Pawns.app review: how it works, how much you earn sharing your bandwidth, surveys, games, the referral system, and the fee nobody mentions before withdrawing.',
+      metaDescription: 'An honest Pawns.app review: what you earn sharing bandwidth, surveys, games, referrals and the fee nobody mentions before you withdraw.',
       keywords: 'pawns.app, pawns app review, does pawns app pay, how much you earn with pawns, share bandwidth, iproyal pawns, pawns app cash out paypal, passive internet income',
       excerpt: 'An in-depth Pawns.app review: its three ways to earn, how much you really make, the welcome bonus, the referral system, and the fee worth knowing before you cash out.',
       relatedArticleSlugs: ['honeygain-tutorial-cuanto-se-gana', 'top-5-plataformas-de-encuestas', 'ganar-dinero-solo-con-el-movil', 'repocket-opiniones-y-referidos'],
@@ -1970,8 +1970,8 @@ export const articles: Article[] = [
     youtubeId: 'R--q0dWlXk0',
     es: {
       title: 'ElevenLabs: 4 formas REALES de ganar dinero con voces IA (2026)',
-      metaTitle: 'Cómo ganar dinero con ElevenLabs: vender tu voz, doblaje y más',
-      metaDescription: 'Las 4 formas reales de ganar dinero con ElevenLabs en 2026: locuciones para clientes, doblaje, canales faceless y audiolibros, y alquilar tu voz en su marketplace.',
+      metaTitle: 'Ganar dinero con ElevenLabs: vender tu voz, doblaje y más',
+      metaDescription: 'Las 4 formas reales de ganar dinero con ElevenLabs en 2026: locuciones para clientes, doblaje, canales faceless, audiolibros y alquilar tu voz.',
       keywords: 'ganar dinero con elevenlabs, elevenlabs español, vender tu voz con ia, voice marketplace elevenlabs, doblaje con inteligencia artificial, canales faceless monetización, audiolibros con ia, locuciones con ia',
       excerpt: 'Las cuatro formas reales de ganar dinero con ElevenLabs, con su letra pequeña: locuciones para clientes, doblaje, canales sin rostro y audiolibros, y alquilar tu propia voz.',
       relatedArticleSlugs: ['mejores-herramientas-ia-crear-shorts', 'ganar-dinero-solo-con-el-movil', '5-errores-que-impiden-ganar-dinero-online', 'certificaciones-ia-gratis-cuales-sirven', 'creatify-crear-anuncios-con-ia', 'negocios-con-ia-que-realmente-pagan'],
@@ -2043,8 +2043,8 @@ export const articles: Article[] = [
     },
     en: {
       title: 'ElevenLabs: 4 REAL ways to make money with AI voices (2026)',
-      metaTitle: 'How to make money with ElevenLabs: rent your voice, dubbing and more',
-      metaDescription: 'The 4 real ways to make money with ElevenLabs in 2026: client voiceovers, dubbing, faceless channels and audiobooks, and renting out your voice on its marketplace.',
+      metaTitle: 'Make money with ElevenLabs: rent your voice, dubbing & more',
+      metaDescription: 'The 4 real ways to make money with ElevenLabs in 2026: client voiceovers, dubbing, faceless channels, audiobooks and renting out your voice.',
       keywords: 'make money with elevenlabs, elevenlabs review, sell your voice ai, elevenlabs voice marketplace, ai dubbing, faceless channel monetization, ai audiobooks, ai voiceovers',
       excerpt: 'The four real ways to make money with ElevenLabs, with the fine print: client voiceovers, dubbing, faceless channels and audiobooks, and renting out your own voice.',
       relatedArticleSlugs: ['mejores-herramientas-ia-crear-shorts', 'ganar-dinero-solo-con-el-movil', '5-errores-que-impiden-ganar-dinero-online', 'certificaciones-ia-gratis-cuales-sirven', 'creatify-crear-anuncios-con-ia', 'negocios-con-ia-que-realmente-pagan'],
@@ -2124,7 +2124,7 @@ export const articles: Article[] = [
     youtubeId: 'zqXmi5i3BWo',
     es: {
       title: 'UserTesting: cómo APROBAR el examen y ganar 10$ por test (2026)',
-      metaTitle: 'UserTesting opiniones 2026: cuánto se gana probando webs y apps',
+      metaTitle: 'UserTesting opiniones 2026: cuánto se gana probando webs',
       metaDescription: 'Guía completa de UserTesting: cómo aprobar el examen de entrada, el sistema de estrellas, las sesiones en directo de 30-60$ y cuánto se gana realmente al mes.',
       keywords: 'usertesting, usertesting opiniones, usertesting español, usertesting examen, cómo aprobar usertesting, ganar dinero probando apps, pruebas de usabilidad remuneradas, usertesting cuánto se gana, usertesting paypal',
       excerpt: 'Cómo aprobar el examen de entrada de UserTesting, cómo funciona el sistema de estrellas y cuánto se gana de verdad probando webs y aplicaciones.',
@@ -2209,7 +2209,7 @@ export const articles: Article[] = [
     },
     en: {
       title: 'UserTesting: how to PASS the exam and earn $10 per test (2026)',
-      metaTitle: 'UserTesting review 2026: how much you earn testing websites and apps',
+      metaTitle: 'UserTesting review 2026: what you earn testing websites',
       metaDescription: 'A complete UserTesting guide: how to pass the entry exam, how the star system works, the $30-60 live sessions, and how much you really earn per month.',
       keywords: 'usertesting, usertesting review, usertesting practice test, how to pass usertesting, get paid to test apps, paid usability testing, usertesting how much you earn, usertesting paypal',
       excerpt: 'How to pass the UserTesting entry exam, how the star rating system works, and how much you really earn testing websites and apps.',
@@ -2302,11 +2302,11 @@ export const articles: Article[] = [
     youtubeId: 'eemXcVwHm5k',
     es: {
       title: 'TOP 5 mejores páginas para encontrar TRABAJO REMOTO en 2026',
-      metaTitle: 'Trabajo remoto 2026: las mejores webs y cómo conseguir entrevista',
-      metaDescription: 'Las 5 mejores páginas para encontrar trabajo remoto de verdad en 2026, ordenadas por probabilidad real de conseguir entrevista siendo hispanohablante, más la estrategia para que te respondan.',
+      metaTitle: 'Trabajo remoto 2026: mejores webs y cómo lograr entrevista',
+      metaDescription: 'Las 5 mejores webs para encontrar trabajo remoto real en 2026, ordenadas por probabilidad de entrevista siendo hispanohablante, y cómo lograr respuesta.',
       keywords: 'mejores páginas trabajo remoto, trabajo remoto hispanohablantes, torre.ai, we work remotely, buscar trabajo remoto 2026, trabajo remoto worldwide, work from anywhere, empleo remoto internacional',
       excerpt: 'Las cinco mejores webs para encontrar trabajo remoto de verdad, ordenadas por probabilidad real de conseguir entrevista siendo hispanohablante, más la estrategia de búsqueda que hace que te respondan.',
-      relatedArticleSlugs: ['5-errores-que-impiden-ganar-dinero-online', 'por-que-bloquean-tu-cuenta-al-retirar', 'ganar-dinero-solo-con-el-movil', 'formas-ganar-dinero-en-tu-ciudad', 'universia-buscar-empleo-sin-experiencia'],
+      relatedArticleSlugs: ['5-errores-que-impiden-ganar-dinero-online', 'por-que-bloquean-tu-cuenta-al-retirar', 'ganar-dinero-solo-con-el-movil', 'formas-ganar-dinero-en-tu-ciudad'],
       relatedAppSlugs: ['upwork'],
       sections: [
         {
@@ -2414,11 +2414,11 @@ export const articles: Article[] = [
     },
     en: {
       title: 'TOP 5 best websites to find REMOTE WORK in 2026',
-      metaTitle: 'Remote work 2026: the best websites and how to land an interview',
-      metaDescription: 'The 5 best websites to find real remote work in 2026, ranked by real odds of landing an interview as a non-US candidate, plus the search strategy that gets you replies.',
+      metaTitle: 'Remote work 2026: best sites and how to land an interview',
+      metaDescription: 'The 5 best sites to find real remote work in 2026, ranked by your odds of landing an interview as a non-US candidate, plus the strategy that gets replies.',
       keywords: 'best remote work websites, remote jobs worldwide, torre.ai, we work remotely, find remote job 2026, remote work worldwide, work from anywhere, international remote employment',
       excerpt: 'The five best websites to find real remote work, ranked by real odds of landing an interview, plus the search strategy that actually gets you replies.',
-      relatedArticleSlugs: ['5-errores-que-impiden-ganar-dinero-online', 'por-que-bloquean-tu-cuenta-al-retirar', 'ganar-dinero-solo-con-el-movil', 'formas-ganar-dinero-en-tu-ciudad', 'universia-buscar-empleo-sin-experiencia'],
+      relatedArticleSlugs: ['5-errores-que-impiden-ganar-dinero-online', 'por-que-bloquean-tu-cuenta-al-retirar', 'ganar-dinero-solo-con-el-movil', 'formas-ganar-dinero-en-tu-ciudad'],
       relatedAppSlugs: ['upwork'],
       sections: [
         {
@@ -2534,8 +2534,8 @@ export const articles: Article[] = [
     youtubeId: 'xDFhurC0HYc',
     es: {
       title: '3 alternativas a Clickworker que pagan mucho mejor (Prolific, DataAnnotation y micro1)',
-      metaTitle: 'Alternativas a Clickworker que pagan más en 2026: 3 opciones reales',
-      metaDescription: 'Clickworker es fácil de entrar pero paga poco. Prolific, DataAnnotation y micro1 pagan bastante mejor por tu tiempo. Qué piden, cuánto pagan y cuál encaja con tu perfil.',
+      metaTitle: 'Alternativas a Clickworker que pagan más (3 opciones, 2026)',
+      metaDescription: 'Clickworker es fácil de entrar pero paga poco. Prolific, DataAnnotation y micro1 pagan mejor: qué piden, cuánto pagan y cuál encaja con tu perfil.',
       keywords: 'alternativas a clickworker, plataformas que pagan mejor que clickworker, prolific opiniones, dataannotation opiniones, micro1 opiniones, ganar dinero online 2026, microtareas que pagan bien, entrenar ia por dinero',
       excerpt: 'Clickworker es la puerta de entrada del sector de las microtareas, pero es de las que menos paga. Prolific, DataAnnotation y micro1 son tres alternativas reales que pagan bastante mejor, cada una con su propio filtro de entrada.',
       relatedArticleSlugs: ['clickworker-opiniones-vale-la-pena', 'prolific-opiniones-y-trucos', 'mejores-plataformas-entrenar-ia', 'dataannotation-como-aprobar-la-prueba', 'micro1-entrevista-con-zara-y-tarifas', 'usertesting-como-aprobar-el-examen'],
@@ -2598,8 +2598,8 @@ export const articles: Article[] = [
     },
     en: {
       title: '3 alternatives to Clickworker that pay much better (Prolific, DataAnnotation, and micro1)',
-      metaTitle: 'Alternatives to Clickworker that pay more in 2026: 3 real options',
-      metaDescription: 'Clickworker is easy to get into but pays little. Prolific, DataAnnotation, and micro1 pay noticeably better for your time. What each one asks for, how much it pays, and which one fits your profile.',
+      metaTitle: 'Clickworker alternatives that pay more: 3 real options 2026',
+      metaDescription: 'Clickworker is easy to join but pays little. Prolific, DataAnnotation and micro1 pay better: what each asks for, what it pays and which fits your profile.',
       keywords: 'clickworker alternatives, platforms that pay better than clickworker, prolific review, dataannotation review, micro1 review, make money online 2026, microtasks that pay well, get paid to train ai',
       excerpt: 'Clickworker is the entry point into microtasking, but it is one of the lowest-paying options out there. Prolific, DataAnnotation, and micro1 are three real alternatives that pay noticeably better, each with its own entry barrier.',
       relatedArticleSlugs: ['clickworker-opiniones-vale-la-pena', 'prolific-opiniones-y-trucos', 'mejores-plataformas-entrenar-ia', 'dataannotation-como-aprobar-la-prueba', 'micro1-entrevista-con-zara-y-tarifas', 'usertesting-como-aprobar-el-examen'],
@@ -2671,10 +2671,10 @@ export const articles: Article[] = [
     es: {
       title: 'Cómo APROBAR la prueba de DataAnnotation (solo tienes 1 intento)',
       metaTitle: 'DataAnnotation: ejemplos de la prueba y por qué te rechazan',
-      metaDescription: 'Qué evalúa realmente la prueba de admisión de DataAnnotation, ejemplos reales de cómo se puntúa bien y mal, y los errores exactos que provocan el rechazo automático.',
+      metaDescription: 'Qué evalúa la prueba de admisión de DataAnnotation, ejemplos reales de respuestas bien y mal puntuadas y los errores que provocan el rechazo automático.',
       keywords: 'dataannotation, dataannotation prueba de admisión, dataannotation examen, cómo aprobar dataannotation, por qué me rechazaron en dataannotation, dataannotation opiniones, rlhf trabajo, entrenar ia por dinero, dataannotation ejemplos',
       excerpt: 'Qué evalúa de verdad la prueba de admisión de DataAnnotation, con ejemplos concretos de respuestas buenas y malas, y la lista de errores que provocan el rechazo automático en tu único intento.',
-      relatedArticleSlugs: ['mejores-plataformas-entrenar-ia', 'alternativas-clickworker-que-pagan-mejor', 'usertesting-como-aprobar-el-examen'],
+      relatedArticleSlugs: ['mejores-plataformas-entrenar-ia', 'alternativas-clickworker-que-pagan-mejor'],
       relatedAppSlugs: [],
       sections: [
         {
@@ -2769,7 +2769,7 @@ export const articles: Article[] = [
       metaDescription: 'What the DataAnnotation qualification test actually evaluates, real examples of good and bad scoring, and the exact mistakes that trigger automatic rejection.',
       keywords: 'dataannotation, dataannotation qualification test, dataannotation exam, how to pass dataannotation, why did dataannotation reject me, dataannotation review, rlhf work, get paid to train ai, dataannotation examples',
       excerpt: 'What the DataAnnotation qualification test actually evaluates, with concrete examples of good and bad answers, and the list of mistakes that trigger automatic rejection on your single attempt.',
-      relatedArticleSlugs: ['mejores-plataformas-entrenar-ia', 'alternativas-clickworker-que-pagan-mejor', 'usertesting-como-aprobar-el-examen'],
+      relatedArticleSlugs: ['mejores-plataformas-entrenar-ia', 'alternativas-clickworker-que-pagan-mejor'],
       relatedAppSlugs: [],
       sections: [
         {
@@ -2868,8 +2868,8 @@ export const articles: Article[] = [
     youtubeId: 'ufcqYCIwjZo',
     es: {
       title: 'TIER LIST: las mejores certificaciones de IA GRATIS en 2026',
-      metaTitle: 'Certificaciones de IA gratis: cuáles miran los reclutadores (2026)',
-      metaDescription: 'Tier list de certificaciones de IA gratuitas en 2026: cuáles son puro relleno de currículum, cuáles sí valoran los reclutadores y la ruta gratis que yo haría si empezara hoy.',
+      metaTitle: 'Certificaciones de IA gratis: cuáles valoran al contratar',
+      metaDescription: 'Tier list de certificaciones de IA gratis en 2026: cuáles son relleno de currículum, cuáles valoran los reclutadores y la ruta gratuita que seguiría hoy.',
       keywords: 'certificaciones de ia gratis, mejores certificaciones de inteligencia artificial, elements of ai, google ai essentials gratis, ibm skillsbuild, google cloud skills boost, microsoft ai-900, certificado ia para el currículum',
       excerpt: 'Mi tier list de certificaciones de IA gratuitas, de las que no sirven para nada a las que de verdad valoran los reclutadores, más la ruta exacta que yo haría si empezara hoy desde cero.',
       relatedArticleSlugs: ['mejores-plataformas-entrenar-ia', 'mejores-herramientas-ia-crear-shorts', 'ganar-dinero-con-elevenlabs', 'universia-buscar-empleo-sin-experiencia'],
@@ -2959,8 +2959,8 @@ export const articles: Article[] = [
     },
     en: {
       title: 'TIER LIST: the best FREE AI certifications in 2026',
-      metaTitle: 'Free AI certifications: which ones recruiters actually check (2026)',
-      metaDescription: 'A tier list of free AI certifications in 2026: which ones are pure résumé filler, which ones recruiters genuinely value, and the free path I would take starting today.',
+      metaTitle: 'Free AI certifications: which ones recruiters check (2026)',
+      metaDescription: 'A tier list of free AI certifications in 2026: which are résumé filler, which recruiters really value, and the free path I would take starting today.',
       keywords: 'free ai certifications, best artificial intelligence certifications, elements of ai, google ai essentials free, ibm skillsbuild, google cloud skills boost, microsoft ai-900, ai certificate for resume',
       excerpt: 'My tier list of free AI certifications, from the ones that are worthless to the ones recruiters genuinely value, plus the exact path I would take if I were starting from zero today.',
       relatedArticleSlugs: ['mejores-plataformas-entrenar-ia', 'mejores-herramientas-ia-crear-shorts', 'ganar-dinero-con-elevenlabs', 'universia-buscar-empleo-sin-experiencia'],
@@ -3058,8 +3058,8 @@ export const articles: Article[] = [
     youtubeId: 'azr6Js7YZxs',
     es: {
       title: '6 formas de ganar dinero EXTRA en tu ciudad (sin currículum)',
-      metaTitle: 'Ganar dinero en tu ciudad sin experiencia: 6 opciones reales (2026)',
-      metaDescription: 'Seis formas reales de ganar dinero extra en tu propia ciudad, sin currículum ni entrevistas: desde clases online y paseos de perros hasta reparto, microtareas presenciales y anuncios que sí funcionan.',
+      metaTitle: 'Ganar dinero en tu ciudad sin experiencia: 6 ideas (2026)',
+      metaDescription: '6 formas reales de ganar dinero extra en tu ciudad sin currículum: clases online, paseo de perros, reparto, microtareas presenciales y anuncios que funcionan.',
       keywords: 'ganar dinero en mi ciudad, trabajillos extra sin experiencia, ganar dinero sin currículum, trabajos locales que pagan bien, milanuncios servicios, clickworker tareas presenciales, ganar dinero paseando perros, uber eats cuánto se gana',
       excerpt: 'Seis formas reales de ganar dinero extra en tu propia ciudad esta misma semana, sin currículum ni entrevistas, ordenadas de la seis a la uno.',
       relatedArticleSlugs: ['clickworker-opiniones-vale-la-pena', 'ganar-dinero-solo-con-el-movil', 'mejores-webs-trabajo-remoto', 'studentjob-trabajo-para-estudiantes'],
@@ -3133,8 +3133,8 @@ export const articles: Article[] = [
     },
     en: {
       title: '6 ways to make EXTRA money in your city (no résumé needed)',
-      metaTitle: 'Make money in your city with no experience: 6 real options (2026)',
-      metaDescription: 'Six real ways to make extra money in your own city, no résumé or interviews needed: from online tutoring and dog walking to delivery, in-person microtasks, and ads that actually work.',
+      metaTitle: 'Make money in your city with no experience: 6 ideas (2026)',
+      metaDescription: '6 real ways to make extra money in your own city, no résumé needed: online tutoring, dog walking, delivery, in-person microtasks and ads that work.',
       keywords: 'make money in my city, extra gigs no experience, make money without a resume, local jobs that pay well, classifieds services, clickworker in-person tasks, make money walking dogs, how much do uber eats drivers make',
       excerpt: 'Six real ways to make extra money in your own city this very week, no résumé or interviews needed, ranked from six to one.',
       relatedArticleSlugs: ['clickworker-opiniones-vale-la-pena', 'ganar-dinero-solo-con-el-movil', 'mejores-webs-trabajo-remoto', 'studentjob-trabajo-para-estudiantes'],
@@ -3216,11 +3216,11 @@ export const articles: Article[] = [
     youtubeId: 'Xd5YKcRx_bA',
     es: {
       title: 'Repocket: ¿paga de verdad o pierdes el tiempo? Análisis honesto',
-      metaTitle: 'Repocket opiniones: cuánto se gana y su sistema de referidos (2026)',
-      metaDescription: 'Análisis honesto de Repocket: cómo funciona, cuánto se gana compartiendo tu ancho de banda, su sistema de referidos a 4 niveles y por qué combinarla con Honeygain y Pawns multiplica lo que ganas.',
+      metaTitle: 'Repocket opiniones: cuánto se gana y referidos (2026)',
+      metaDescription: 'Análisis honesto de Repocket: cuánto se gana compartiendo tu ancho de banda, su sistema de referidos a 4 niveles y por qué combinarla con Honeygain y Pawns.',
       keywords: 'repocket, repocket opiniones, repocket paga, repocket referidos, compartir ancho de banda, ingresos pasivos internet, repocket cuánto se gana, combinar apps ancho de banda',
       excerpt: 'Analizo Repocket a fondo: cómo funciona, cuánto se gana compartiendo tu ancho de banda, y su sistema de referidos a 4 niveles, el más generoso que he visto en este tipo de apps.',
-      relatedArticleSlugs: ['honeygain-tutorial-cuanto-se-gana', 'pawns-app-opiniones-y-cuanto-se-gana', 'ganar-dinero-solo-con-el-movil'],
+      relatedArticleSlugs: ['honeygain-tutorial-cuanto-se-gana', 'pawns-app-opiniones-y-cuanto-se-gana'],
       relatedAppSlugs: ['repocket', 'honeygain', 'pawns-app'],
       sections: [
         {
@@ -3258,11 +3258,11 @@ export const articles: Article[] = [
     },
     en: {
       title: 'Repocket: does it really pay or is it a waste of time? Honest review',
-      metaTitle: 'Repocket review: how much you earn and its referral system (2026)',
-      metaDescription: 'An honest Repocket review: how it works, how much you earn sharing your bandwidth, its 4-level referral system, and why combining it with Honeygain and Pawns multiplies your earnings.',
+      metaTitle: 'Repocket review: earnings and referral system (2026)',
+      metaDescription: 'An honest Repocket review: what you earn sharing bandwidth, its 4-level referral system and why combining it with Honeygain and Pawns boosts earnings.',
       keywords: 'repocket, repocket review, does repocket pay, repocket referrals, share bandwidth, passive internet income, repocket how much you earn, combine bandwidth sharing apps',
       excerpt: 'An in-depth Repocket review: how it works, how much you earn sharing your bandwidth, and its 4-level referral system, the most generous I have seen in this type of app.',
-      relatedArticleSlugs: ['honeygain-tutorial-cuanto-se-gana', 'pawns-app-opiniones-y-cuanto-se-gana', 'ganar-dinero-solo-con-el-movil'],
+      relatedArticleSlugs: ['honeygain-tutorial-cuanto-se-gana', 'pawns-app-opiniones-y-cuanto-se-gana'],
       relatedAppSlugs: ['repocket', 'honeygain', 'pawns-app'],
       sections: [
         {
@@ -3309,7 +3309,7 @@ export const articles: Article[] = [
     es: {
       title: 'Creatify: crea anuncios de vídeo con IA en 2 minutos (tutorial)',
       metaTitle: 'Ganar dinero con Creatify: vender anuncios con IA a negocios',
-      metaDescription: 'Cómo funciona Creatify, la plataforma que convierte un enlace de producto en un anuncio de vídeo con IA, y cómo ganar dinero vendiendo esos anuncios a negocios sin tener producto propio.',
+      metaDescription: 'Cómo funciona Creatify, que convierte un enlace de producto en un anuncio de vídeo con IA, y cómo ganar dinero vendiendo esos anuncios a negocios.',
       keywords: 'creatify, creatify opiniones, crear anuncios con ia, ganar dinero creando anuncios, anuncios de vídeo con inteligencia artificial, vender anuncios a negocios locales, herramientas ia para ecommerce, creatify precio',
       excerpt: 'Cómo funciona Creatify, la web que convierte un enlace de producto en un anuncio de vídeo con IA en minutos, y cómo ganar dinero vendiendo esos anuncios a negocios sin tener producto propio.',
       relatedArticleSlugs: ['ganar-dinero-con-elevenlabs', 'mejores-herramientas-ia-crear-shorts', 'ganar-dinero-solo-con-el-movil', 'negocios-con-ia-que-realmente-pagan'],
@@ -3362,7 +3362,7 @@ export const articles: Article[] = [
     en: {
       title: 'Creatify: create AI video ads in 2 minutes (tutorial)',
       metaTitle: 'Make money with Creatify: sell AI-made ads to businesses',
-      metaDescription: 'How Creatify works, the platform that turns a product link into an AI video ad, and how to make money selling those ads to businesses without owning a product yourself.',
+      metaDescription: 'How Creatify turns a product link into an AI video ad, and how to make money selling those ads to businesses without owning a product yourself.',
       keywords: 'creatify, creatify review, create ads with ai, make money creating ads, ai video ads, sell ads to local businesses, ai tools for ecommerce, creatify pricing',
       excerpt: 'How Creatify works, the site that turns a product link into an AI video ad in minutes, and how to make money selling those ads to businesses without owning a product yourself.',
       relatedArticleSlugs: ['ganar-dinero-con-elevenlabs', 'mejores-herramientas-ia-crear-shorts', 'ganar-dinero-solo-con-el-movil', 'negocios-con-ia-que-realmente-pagan'],
@@ -3423,7 +3423,7 @@ export const articles: Article[] = [
     es: {
       title: 'Cómo encontrar trabajo SIN EXPERIENCIA (Universia)',
       metaTitle: 'Universia: currículum con IA y ofertas para tu primer empleo',
-      metaDescription: 'Análisis de Universia, la plataforma gratuita para encontrar tu primer empleo: ofertas pensadas para principiantes, generador de currículum con IA y el test competencial con medida antitrampas.',
+      metaDescription: 'Análisis de Universia, plataforma gratuita para tu primer empleo: ofertas para principiantes, generador de currículum con IA y test competencial antitrampas.',
       keywords: 'universia, universia opiniones, buscar trabajo sin experiencia, primer empleo sin experiencia, currículum con inteligencia artificial, prácticas para estudiantes, test competencial universia, portal de empleo gratis',
       excerpt: 'Cómo funciona Universia, la plataforma gratuita cuyas ofertas están pensadas para quien no tiene experiencia: generador de currículum con IA y un test competencial con medida antitrampas incluida.',
       relatedArticleSlugs: ['mejores-webs-trabajo-remoto', 'certificaciones-ia-gratis-cuales-sirven', '5-errores-que-impiden-ganar-dinero-online', 'studentjob-trabajo-para-estudiantes'],
@@ -3476,7 +3476,7 @@ export const articles: Article[] = [
     en: {
       title: 'How to find a job with NO EXPERIENCE (Universia)',
       metaTitle: 'Universia: AI résumé builder and listings for your first job',
-      metaDescription: 'A look at Universia, the free platform for landing your first job: listings aimed at beginners, an AI résumé generator, and the competency test with an anti-cheating measure.',
+      metaDescription: 'A look at Universia, the free platform for your first job: beginner listings, an AI résumé generator and a competency test with anti-cheating measures.',
       keywords: 'universia, universia review, find a job with no experience, first job no experience, ai resume builder, internships for students, universia competency test, free job portal',
       excerpt: 'How Universia works, the free platform whose listings are built for people with no experience: an AI résumé generator and a competency test with a built-in anti-cheating measure.',
       relatedArticleSlugs: ['mejores-webs-trabajo-remoto', 'certificaciones-ia-gratis-cuales-sirven', '5-errores-que-impiden-ganar-dinero-online', 'studentjob-trabajo-para-estudiantes'],
@@ -3536,8 +3536,8 @@ export const articles: Article[] = [
     youtubeId: 'yHJ9x4EO0R4',
     es: {
       title: 'Los trucos de Swagbucks que casi nadie usa (juegos, cashback y más)',
-      metaTitle: 'Swagbucks opiniones 2026: cómo funciona y cuánto se gana al mes',
-      metaDescription: 'Analizamos Swagbucks a fondo: encuestas, juegos que pagan, cashback en compras y viajes, retos diarios y hasta una app de trivia. Te contamos cuánto se gana realmente al mes y cómo cobrar.',
+      metaTitle: 'Swagbucks opiniones 2026: cómo funciona y cuánto se gana',
+      metaDescription: 'Swagbucks a fondo: encuestas, juegos que pagan, cashback en compras y viajes, retos diarios y trivia. Cuánto se gana al mes y cómo cobrar.',
       keywords: 'swagbucks opiniones, swagbucks paga de verdad, cuánto se gana con swagbucks, cómo cobrar en swagbucks, swagbucks encuestas, swagbucks cashback, trucos swagbucks, puntos SB swagbucks',
       excerpt: 'Te enseño Swagbucks entera: encuestas, juegos, cashback en compras y viajes, retos diarios y hasta una app de trivia. Y al final, cuánto se puede ganar realmente al mes.',
       relatedArticleSlugs: ['top-5-plataformas-de-encuestas', 'pawns-app-opiniones-y-cuanto-se-gana', 'attapoll-como-funciona-y-cuanto-paga', 'como-recibir-mas-encuestas-pagadas'],
@@ -3626,8 +3626,8 @@ export const articles: Article[] = [
     },
     en: {
       title: 'The Swagbucks Tricks Almost Nobody Uses (Games, Cashback, and More)',
-      metaTitle: 'Swagbucks Review 2026: How It Works and How Much You Can Earn',
-      metaDescription: 'A deep dive into Swagbucks: surveys, paid games, cashback on shopping and travel, daily streaks, and even a trivia app. Real numbers on monthly earnings and how to cash out.',
+      metaTitle: 'Swagbucks Review 2026: How It Works and What You Earn',
+      metaDescription: 'A deep dive into Swagbucks: surveys, paid games, cashback on shopping and travel, daily streaks and trivia. Real monthly earnings and how to cash out.',
       keywords: 'swagbucks review, does swagbucks really pay, how much can you earn with swagbucks, how to cash out swagbucks, swagbucks surveys, swagbucks cashback, swagbucks tips and tricks, swagbucks SB points',
       excerpt: 'A full walkthrough of Swagbucks: surveys, games, cashback on shopping and travel, daily challenges, and even a trivia app. Plus, how much you can realistically earn per month.',
       relatedArticleSlugs: ['top-5-plataformas-de-encuestas', 'pawns-app-opiniones-y-cuanto-se-gana', 'attapoll-como-funciona-y-cuanto-paga', 'como-recibir-mas-encuestas-pagadas'],
@@ -3725,7 +3725,7 @@ export const articles: Article[] = [
     es: {
       title: 'Cómo llegar a los 20$ en Honeygain MUCHO MÁS RÁPIDO (5 Trucos)',
       metaTitle: 'Honeygain: cuánto se gana al mes en 2026 y cómo cobrar antes',
-      metaDescription: 'Los 5 trucos para maximizar tus ingresos en Honeygain: IPs distintas, Content Delivery, Lucky Pot, cobro en cripto y referidos. Con cifras reales de cuánto se gana al mes.',
+      metaDescription: '5 trucos para maximizar tus ingresos en Honeygain: IPs distintas, Content Delivery, Lucky Pot, cobro en cripto y referidos. Cifras reales al mes.',
       keywords: 'honeygain trucos, honeygain cuánto se gana, honeygain cómo cobrar más rápido, honeygain ips distintas, honeygain content delivery, honeygain lucky pot, honeygain referidos, honeygain opiniones 2026',
       excerpt: 'Los 5 trucos que la mayoría no conoce para maximizar lo que ganas con Honeygain, empezando por el error número uno que casi todo el mundo comete, con cifras reales de cuánto se puede ganar al mes.',
       relatedArticleSlugs: ['honeygain-tutorial-cuanto-se-gana', 'repocket-opiniones-y-referidos'],
@@ -3777,7 +3777,7 @@ export const articles: Article[] = [
     en: {
       title: 'How to Reach $20 on Honeygain MUCH FASTER (5 Tricks)',
       metaTitle: 'Honeygain: How Much You Can Really Earn Per Month in 2026',
-      metaDescription: 'The 5 tricks to maximize your Honeygain earnings: different IPs, Content Delivery, the Lucky Pot, crypto payouts, and referrals. With real numbers on monthly earnings.',
+      metaDescription: '5 tricks to maximize your Honeygain earnings: different IPs, Content Delivery, the Lucky Pot, crypto payouts and referrals. Real monthly numbers.',
       keywords: 'honeygain tricks, honeygain how much you earn, honeygain how to cash out faster, honeygain different ips, honeygain content delivery, honeygain lucky pot, honeygain referrals, honeygain review 2026',
       excerpt: 'The 5 tricks almost nobody knows to maximize what you earn with Honeygain, starting with the number one mistake most people make, plus real numbers on monthly earnings.',
       relatedArticleSlugs: ['honeygain-tutorial-cuanto-se-gana', 'repocket-opiniones-y-referidos'],
@@ -3836,8 +3836,8 @@ export const articles: Article[] = [
     youtubeId: '-GiIAamGiUs',
     es: {
       title: 'Cómo recibir MÁS encuestas PAGADAS (7 trucos que sí funcionan)',
-      metaTitle: 'Por qué no te llegan encuestas y cómo solucionarlo (guía 2026)',
-      metaDescription: 'Siete cambios concretos para dejar de recibir pocas encuestas: desde un ajuste del navegador hasta cómo rellenar tu perfil para que te lleguen los estudios mejor pagados.',
+      metaTitle: 'Por qué no te llegan encuestas y cómo solucionarlo (2026)',
+      metaDescription: '7 cambios concretos para recibir más encuestas: desde un ajuste del navegador hasta cómo rellenar tu perfil para que lleguen los estudios mejor pagados.',
       keywords: 'por qué no me llegan encuestas, cómo conseguir más encuestas pagadas, por qué me descalifican de las encuestas, trucos encuestas pagadas, aumentar encuestas paneles online, encuestas remuneradas trucos',
       excerpt: 'Siete cambios concretos, desde un ajuste del navegador hasta cómo rellenar tu perfil, para dejar de quedarte sin encuestas y empezar a recibir las mejor pagadas.',
       relatedArticleSlugs: ['top-5-plataformas-de-encuestas', 'que-hacen-con-tus-datos-encuestas', 'por-que-bloquean-tu-cuenta-al-retirar', 'swagbucks-opiniones-y-cuanto-se-gana'],
@@ -3914,7 +3914,7 @@ export const articles: Article[] = [
     },
     en: {
       title: 'How to Get MORE PAID Surveys (7 Tricks That Actually Work)',
-      metaTitle: "Why You're Not Getting Surveys and How to Fix It (2026 Guide)",
+      metaTitle: "Why You're Not Getting Surveys and How to Fix It (2026)",
       metaDescription: 'Seven concrete changes to stop getting so few surveys: from a browser setting to how you fill out your profile so the best-paid studies actually reach you.',
       keywords: 'why am I not getting surveys, how to get more paid surveys, why do surveys screen me out, paid survey tips, increase survey invitations, online survey panel tricks',
       excerpt: "Seven concrete changes, from a browser setting to how you fill out your profile, to stop missing out on surveys and start getting the best-paid ones.",
@@ -4000,8 +4000,8 @@ export const articles: Article[] = [
     youtubeId: 'Fl_gV5coqck',
     es: {
       title: 'Cómo Conseguir TRABAJO SIENDO ESTUDIANTE (Sin Experiencia y Fines de Semana)',
-      metaTitle: 'StudentJob: trabajos de fin de semana y sin experiencia en 2026',
-      metaDescription: 'Descubre StudentJob, el portal de empleo para estudiantes con filtros de fin de semana y sin experiencia. Te contamos qué ofertas reales hay dentro, incluidas clases particulares desde 12€/hora.',
+      metaTitle: 'StudentJob: trabajos de finde y sin experiencia en 2026',
+      metaDescription: 'StudentJob, el portal de empleo para estudiantes con filtros de fin de semana y sin experiencia. Ofertas reales, con clases particulares desde 12 €/hora.',
       keywords: 'trabajo para estudiantes sin experiencia, trabajo fines de semana estudiantes, studentjob opiniones, ofertas de empleo estudiantes, trabajo por las tardes estudiantes, clases particulares precio hora, primer empleo sin experiencia',
       excerpt: 'Te enseño StudentJob por dentro: el filtro que cambia todo si solo puedes trabajar fines de semana o por las tardes, y las ofertas reales que me encontré al buscar, con tarifas incluidas.',
       relatedArticleSlugs: ['universia-buscar-empleo-sin-experiencia', 'formas-ganar-dinero-en-tu-ciudad', 'top-5-plataformas-de-encuestas', 'mejores-webs-trabajo-remoto'],
@@ -4052,7 +4052,7 @@ export const articles: Article[] = [
     en: {
       title: 'How to Get a Job as a Student (No Experience and Weekends)',
       metaTitle: 'StudentJob: Weekend and No-Experience Jobs in 2026',
-      metaDescription: 'Discover StudentJob, the job portal for students with weekend and no-experience filters. Real listings we found inside, including tutoring gigs starting at €12/hour.',
+      metaDescription: 'StudentJob, the student job portal with weekend and no-experience filters. Real listings, including tutoring gigs starting at €12/hour.',
       keywords: 'student jobs no experience, weekend jobs for students, studentjob review, part time jobs for students, afternoon jobs for students, private tutoring hourly rate, first job no experience',
       excerpt: 'A look inside StudentJob: the filter that changes everything if you can only work weekends or afternoons, plus the real listings we found while searching, rates included.',
       relatedArticleSlugs: ['universia-buscar-empleo-sin-experiencia', 'formas-ganar-dinero-en-tu-ciudad', 'top-5-plataformas-de-encuestas', 'mejores-webs-trabajo-remoto'],
@@ -4111,7 +4111,7 @@ export const articles: Article[] = [
     es: {
       title: '6 Negocios con IA que Realmente Pagan y Funcionan (Tarifas y Datos Reales)',
       metaTitle: 'Cómo ganar dinero con IA en 2026: negocios reales y tarifas',
-      metaDescription: 'Seis negocios con inteligencia artificial que sí generan ingresos reales: anuncios en vídeo, alquilar tu voz, automatización con n8n, asistentes con RAG, micro-SaaS y agentes de voz. Con tarifas y datos de 2026.',
+      metaDescription: '6 negocios con IA que generan ingresos reales: anuncios en vídeo, alquilar tu voz, automatización con n8n, asistentes RAG, micro-SaaS y agentes de voz.',
       keywords: 'negocios con inteligencia artificial, cómo ganar dinero con ia, ia rentable 2026, automatización de procesos con ia, micro saas con ia, agente de voz ia negocio, ganar dinero con n8n, monetizar inteligencia artificial',
       excerpt: 'Seis negocios reales con inteligencia artificial, con las tarifas que se están cobrando ahora mismo por cada uno, desde el que puedes montar esta misma tarde hasta el que tiene el mejor modelo de ingresos recurrentes.',
       relatedArticleSlugs: ['creatify-crear-anuncios-con-ia', 'ganar-dinero-con-elevenlabs', 'certificaciones-ia-gratis-cuales-sirven', 'mejores-plataformas-entrenar-ia'],
@@ -4168,7 +4168,7 @@ export const articles: Article[] = [
     en: {
       title: '6 AI Businesses That Actually Pay and Work (Real Rates and Data)',
       metaTitle: 'How to Make Money With AI in 2026: Real Businesses and Rates',
-      metaDescription: 'Six AI businesses that generate real income: video ads, voice licensing, process automation, RAG assistants, micro-SaaS, and voice agents. With real 2026 rates and numbers.',
+      metaDescription: 'Six AI businesses that generate real income: video ads, voice licensing, automation, RAG assistants, micro-SaaS and voice agents, with real 2026 rates.',
       keywords: 'ai business ideas, how to make money with ai, profitable ai business 2026, ai process automation, micro saas with ai, ai voice agent business, make money with n8n, monetize artificial intelligence',
       excerpt: 'Six real AI businesses, with the rates people are actually charging right now for each one, from the one you can set up this afternoon to the one with the best recurring revenue model.',
       relatedArticleSlugs: ['creatify-crear-anuncios-con-ia', 'ganar-dinero-con-elevenlabs', 'certificaciones-ia-gratis-cuales-sirven', 'mejores-plataformas-entrenar-ia'],
@@ -4232,8 +4232,8 @@ export const articles: Article[] = [
     youtubeId: 'M78NbrbtD2g',
     es: {
       title: 'Cómo ganar hasta $100/h en Micro1: Entrevista con Zara y Tarifas (Review)',
-      metaTitle: 'micro1 opiniones: cómo preparar la entrevista y poner tu tarifa',
-      metaDescription: 'Cómo funciona micro1 por dentro: el proceso completo, cómo preparar la entrevista con Zara, qué tarifa poner sin quedarte corto y cuánto se gana de verdad al mes, con cifras reales.',
+      metaTitle: 'micro1 opiniones: prepara la entrevista y fija tu tarifa',
+      metaDescription: 'Cómo funciona micro1 por dentro: el proceso, cómo preparar la entrevista con Zara, qué tarifa poner sin quedarte corto y cuánto se gana al mes.',
       keywords: 'micro1 opiniones, entrevista con zara micro1, micro1 cuánto se gana, micro1 tarifa por hora, cómo entrar en micro1, micro1 es de fiar, ganar dinero con tu especialidad, trabajo remoto para expertos',
       excerpt: 'El proceso completo de micro1: cómo preparar la entrevista con Zara, cómo poner tu tarifa sin quedarte corto y cuánto se gana de verdad al mes, con cifras reales.',
       relatedArticleSlugs: ['mejores-plataformas-entrenar-ia', 'alternativas-clickworker-que-pagan-mejor', 'prolific-opiniones-y-trucos', 'dataannotation-como-aprobar-la-prueba'],
@@ -4308,7 +4308,7 @@ export const articles: Article[] = [
     en: {
       title: 'How to Earn Up to $100/h on Micro1: Zara Interview and Rates (Review)',
       metaTitle: 'micro1 Review: How to Prep the Interview and Set Your Rate',
-      metaDescription: 'How micro1 actually works: the full process, how to prepare for the Zara interview, what rate to set without underselling yourself, and how much you really earn per month.',
+      metaDescription: 'How micro1 works: the full process, how to prepare for the Zara interview, what rate to set without underselling yourself and what you earn monthly.',
       keywords: 'micro1 review, zara interview micro1, micro1 how much you earn, micro1 hourly rate, how to get into micro1, is micro1 legit, get paid for your expertise, remote work for experts',
       excerpt: 'The full micro1 process: how to prepare for the Zara interview, how to set your rate without underselling yourself, and how much you really earn per month, with real numbers.',
       relatedArticleSlugs: ['mejores-plataformas-entrenar-ia', 'alternativas-clickworker-que-pagan-mejor', 'prolific-opiniones-y-trucos', 'dataannotation-como-aprobar-la-prueba'],
@@ -4391,7 +4391,7 @@ export const articles: Article[] = [
     es: {
       title: 'La Verdad Sobre Ganar Dinero Por Internet: Encuestas, Sitios GPT y Cashback',
       metaTitle: 'Encuestas, GPT y cashback: cuál te conviene según tu perfil',
-      metaDescription: 'Comparamos encuestas remuneradas, sitios GPT y cashback: qué te piden a cambio, ventajas y desventajas de cada uno, y con qué tipo de persona encaja cada modelo para ganar dinero online.',
+      metaDescription: 'Encuestas remuneradas, sitios GPT y cashback comparados: qué piden a cambio, ventajas y desventajas, y qué tipo de persona encaja con cada modelo.',
       keywords: 'encuestas vs cashback, qué son los sitios gpt, diferencia entre encuestas y gpt, mejores formas de ganar dinero online, cashback cómo funciona, get paid to sites, ganar dinero con encuestas o cashback',
       excerpt: 'Encuestas, sitios GPT y cashback no son lo mismo ni sirven para la misma persona. Te explico qué te piden a cambio, sus pros y contras, y cuál encaja mejor con tu situación.',
       relatedArticleSlugs: ['top-5-plataformas-de-encuestas', 'como-recibir-mas-encuestas-pagadas', 'swagbucks-opiniones-y-cuanto-se-gana', 'pawns-app-opiniones-y-cuanto-se-gana'],
@@ -4453,7 +4453,7 @@ export const articles: Article[] = [
     en: {
       title: 'The Truth About Making Money Online: Surveys, GPT Sites, and Cashback',
       metaTitle: 'Surveys vs GPT Sites vs Cashback: Which One Fits You',
-      metaDescription: 'A comparison of paid surveys, GPT (get-paid-to) sites, and cashback: what each one asks of you, their pros and cons, and which type of person each model actually fits.',
+      metaDescription: 'Paid surveys, GPT sites and cashback compared: what each asks of you, pros and cons, and which type of person each model actually fits.',
       keywords: 'surveys vs cashback, what are gpt sites, difference between surveys and gpt sites, best ways to make money online, how cashback works, get paid to sites, surveys or cashback which is better',
       excerpt: 'Surveys, GPT sites, and cashback are not the same thing, and they do not fit the same person. What each one asks in exchange, their pros and cons, and which fits your situation best.',
       relatedArticleSlugs: ['top-5-plataformas-de-encuestas', 'como-recibir-mas-encuestas-pagadas', 'swagbucks-opiniones-y-cuanto-se-gana', 'pawns-app-opiniones-y-cuanto-se-gana'],
@@ -4522,8 +4522,8 @@ export const articles: Article[] = [
     youtubeId: 'L4CTLVRdqso',
     es: {
       title: '10 plataformas para ganar dinero sin buscar clientes (Tier List)',
-      metaTitle: 'Trabajar desde casa sin clientes: mejores plataformas y tarifas (2026)',
-      metaDescription: 'Tier list de 10 plataformas donde te dan trabajo sin buscar clientes ni hacer videollamadas, ordenadas por tarifa por hora, volumen de trabajo y fricción social.',
+      metaTitle: 'Trabajar desde casa sin clientes: plataformas y tarifas',
+      metaDescription: 'Tier list de 10 plataformas donde te dan trabajo sin buscar clientes ni hacer videollamadas, ordenadas por tarifa por hora, volumen y fricción social.',
       keywords: 'ganar dinero sin buscar clientes, trabajo desde casa sin clientes, plataformas para trabajar sin propuestas, tier list plataformas freelance, alternativas a upwork, trabajar entrenando ia, microtareas que pagan bien, trabajo remoto sin videollamadas',
       excerpt: 'Diez plataformas donde te asignan trabajo en vez de tener que buscarlo, ordenadas de la D a la S por tarifa real por hora, cantidad de trabajo disponible y fricción social.',
       relatedArticleSlugs: ['mejores-plataformas-entrenar-ia', 'prolific-opiniones-y-trucos', 'micro1-entrevista-con-zara-y-tarifas', 'dataannotation-como-aprobar-la-prueba'],
@@ -4612,7 +4612,7 @@ export const articles: Article[] = [
     },
     en: {
       title: '10 Platforms to Make Money Without Finding Clients (Tier List)',
-      metaTitle: 'Work From Home Without Clients: Best Platforms and Rates (2026)',
+      metaTitle: 'Work From Home Without Clients: Platforms and Rates (2026)',
       metaDescription: 'A tier list of 10 platforms where work comes to you with no client hunting or video calls, ranked by hourly rate, work volume, and social friction.',
       keywords: 'make money without finding clients, work from home no clients, platforms with no proposals, freelance platforms tier list, upwork alternatives, get paid to train ai, microtasks that pay well, remote work no video calls',
       excerpt: 'Ten platforms that hand you work instead of making you chase it, ranked D to S by real hourly rate, how much work is actually available, and how much social friction they demand.',
@@ -4710,8 +4710,8 @@ export const articles: Article[] = [
     youtubeId: 'p9AnTSzeamw',
     es: {
       title: 'Este canal no me da dinero: así gano yo de verdad',
-      metaTitle: 'Fuentes de ingresos extra reales: trabajo, apps, inversión y plataformas',
-      metaDescription: 'Cómo gano dinero yo de verdad, sin adornos: mi sueldo, apps publicadas en Play Store, fondos indexados, un alquiler, plataformas como micro1 o Prolific y dos proyectos que aún no dan nada.',
+      metaTitle: 'Ingresos extra reales: trabajo, apps, inversión y webs',
+      metaDescription: 'Cómo gano dinero yo de verdad: mi sueldo, apps en Play Store, fondos indexados, un alquiler, micro1 o Prolific y dos proyectos que aún no dan nada.',
       keywords: 'cómo gano dinero de verdad, fuentes de ingresos extra, ingresos extra siendo programador, cuánto gana un canal de youtube pequeño, apps en play store ingresos, invertir en fondos indexados, ingresos pasivos reales, ganar dinero con plataformas online',
       excerpt: 'Mis fuentes de ingresos reales, de la que más dinero da a la que menos: un sueldo, apps publicadas, inversiones, un alquiler, plataformas online y dos experimentos que todavía no facturan.',
       relatedArticleSlugs: ['micro1-entrevista-con-zara-y-tarifas', 'prolific-opiniones-y-trucos', 'usertesting-como-aprobar-el-examen', 'plataformas-ganar-dinero-sin-buscar-clientes'],
@@ -4777,8 +4777,8 @@ export const articles: Article[] = [
     },
     en: {
       title: "This Channel Doesn't Pay Me: How I Actually Make Money",
-      metaTitle: 'Real Side Income Sources: Job, Apps, Investing, and Online Platforms',
-      metaDescription: 'How I actually make money, no sugarcoating: my salary, apps published on the Play Store, index funds, a rental, platforms like micro1 or Prolific, and two projects that still earn nothing.',
+      metaTitle: 'Real Side Income: Job, Apps, Investing and Online Platforms',
+      metaDescription: 'How I actually make money, no sugarcoating: my salary, Play Store apps, index funds, a rental, micro1 or Prolific, and two projects that still earn nothing.',
       keywords: 'how i actually make money, side income sources, side income as a developer, how much does a small youtube channel make, play store apps income, investing in index funds, real passive income, make money with online platforms',
       excerpt: 'My real income sources, from the one that pays the most to the one that pays the least: a salary, published apps, investments, a rental, online platforms, and two experiments that still earn nothing.',
       relatedArticleSlugs: ['micro1-entrevista-con-zara-y-tarifas', 'prolific-opiniones-y-trucos', 'usertesting-como-aprobar-el-examen', 'plataformas-ganar-dinero-sin-buscar-clientes'],
@@ -4852,8 +4852,8 @@ export const articles: Article[] = [
     youtubeId: 'W97QUD5oslo',
     es: {
       title: 'Clickworker SIN TAREAS: Por qué tu panel está VACÍO (y cómo solucionarlo)',
-      metaTitle: 'Clickworker no me da tareas: causas, evaluaciones y cómo desbloquear más',
-      metaDescription: 'Por qué no te salen tareas en Clickworker y cómo arreglarlo: las evaluaciones que desbloquean el trabajo, el perfil incompleto, app y web, la espera real de las primeras semanas y el acceso a UHRS.',
+      metaTitle: 'Clickworker sin tareas: causas y cómo desbloquear más',
+      metaDescription: 'Por qué no te salen tareas en Clickworker y cómo arreglarlo: evaluaciones que desbloquean trabajo, perfil incompleto, app y web, espera real y acceso a UHRS.',
       keywords: 'clickworker no tengo tareas, clickworker panel vacío, clickworker no salen tareas, clickworker evaluaciones, clickworker assessments, clickworker uhrs acceso, por qué no hay tareas en clickworker, clickworker app o navegador',
       excerpt: 'Si tu panel de Clickworker está vacío, casi siempre falta un paso que nadie explica. Las evaluaciones, el perfil, la app y la web, y por qué conviene aceptar las primeras ofertas aunque paguen poco.',
       relatedArticleSlugs: ['clickworker-opiniones-vale-la-pena', 'alternativas-clickworker-que-pagan-mejor', 'mejores-plataformas-entrenar-ia', 'plataformas-ganar-dinero-sin-buscar-clientes'],
@@ -4921,8 +4921,8 @@ export const articles: Article[] = [
     },
     en: {
       title: 'Clickworker With NO TASKS: Why Your Dashboard Is EMPTY (and How to Fix It)',
-      metaTitle: 'Clickworker Not Giving Me Tasks: Causes, Assessments, and How to Unlock More',
-      metaDescription: 'Why you get no tasks on Clickworker and how to fix it: the assessments that unlock work, an incomplete profile, app vs web, the real wait in the first weeks, and access to UHRS.',
+      metaTitle: 'Clickworker Not Giving Tasks: Causes and How to Unlock More',
+      metaDescription: 'Why you get no tasks on Clickworker and how to fix it: the assessments that unlock work, an incomplete profile, app vs web, the real wait and UHRS access.',
       keywords: 'clickworker no tasks, clickworker empty dashboard, clickworker no tasks available, clickworker assessments, clickworker qualifications, clickworker uhrs access, why are there no tasks on clickworker, clickworker app vs browser',
       excerpt: 'If your Clickworker dashboard is empty, a step almost nobody explains is usually missing. Assessments, your profile, the app and the browser, and why you should accept the first offers even if they pay little.',
       relatedArticleSlugs: ['clickworker-opiniones-vale-la-pena', 'alternativas-clickworker-que-pagan-mejor', 'mejores-plataformas-entrenar-ia', 'plataformas-ganar-dinero-sin-buscar-clientes'],
@@ -4998,8 +4998,8 @@ export const articles: Article[] = [
     youtubeId: 'K0U3PZZrRRE',
     es: {
       title: 'TopSurveys opiniones: ¿paga de verdad? Así funciona y cuánto tarda',
-      metaTitle: 'TopSurveys: cobrar en minutos, mínimo de 5$ y cómo sacarle partido',
-      metaDescription: 'Análisis de TopSurveys: cómo funciona, por qué su pago es de los más rápidos, mínimo de retiro de 5 dólares, encuestas y juegos, 4 consejos para ganar más y sus pegas.',
+      metaTitle: 'TopSurveys: cobro en minutos, mínimo de 5$ y cómo usarla',
+      metaDescription: 'Análisis de TopSurveys: cómo funciona, por qué su pago es de los más rápidos, mínimo de 5 dólares, encuestas y juegos, 4 consejos y sus pegas.',
       keywords: 'topsurveys opiniones, topsurveys paga de verdad, topsurveys cuánto tarda en pagar, topsurveys mínimo de retiro, topsurveys es fiable, apps de encuestas que pagan rápido, topsurveys paypal, cobrar encuestas rápido',
       excerpt: 'TopSurveys presume de pagar en minutos. Cómo funciona, qué la diferencia de otras apps de encuestas, cuatro consejos para sacarle partido y las dos pegas que debes conocer.',
       relatedArticleSlugs: ['top-5-plataformas-de-encuestas', 'como-recibir-mas-encuestas-pagadas', 'swagbucks-opiniones-y-cuanto-se-gana', 'attapoll-como-funciona-y-cuanto-paga'],
@@ -5088,8 +5088,8 @@ export const articles: Article[] = [
     },
     en: {
       title: 'TopSurveys Review: Does It Really Pay? How It Works and How Long It Takes',
-      metaTitle: 'TopSurveys: Get Paid in Minutes, $5 Minimum, and How to Get the Most Out of It',
-      metaDescription: 'A TopSurveys review: how it works, why its payouts are among the fastest, the $5 withdrawal minimum, surveys and games, 4 tips to earn more, and its downsides.',
+      metaTitle: 'TopSurveys: Paid in Minutes, $5 Minimum and How to Use It',
+      metaDescription: 'A TopSurveys review: how it works, why payouts are among the fastest, the $5 withdrawal minimum, surveys and games, 4 earning tips and its downsides.',
       keywords: 'topsurveys review, does topsurveys really pay, topsurveys how long to get paid, topsurveys minimum payout, is topsurveys legit, survey apps that pay fast, topsurveys paypal, get paid for surveys fast',
       excerpt: 'TopSurveys claims to pay in minutes. How it works, what sets it apart from other survey apps, four tips to get the most out of it, and the two downsides you should know.',
       relatedArticleSlugs: ['top-5-plataformas-de-encuestas', 'como-recibir-mas-encuestas-pagadas', 'swagbucks-opiniones-y-cuanto-se-gana', 'attapoll-como-funciona-y-cuanto-paga'],
@@ -5188,7 +5188,7 @@ export const articles: Article[] = [
     es: {
       title: 'Trabajo remoto de noche y fines de semana: 6 opciones reales',
       metaTitle: 'Trabajo remoto de noche y fines de semana: 6 opciones (2026)',
-      metaDescription: 'Seis formas reales de ganar dinero en remoto de madrugada y los fines de semana, ordenadas de menos a más, con el sitio exacto y el filtro que hay que usar en cada una.',
+      metaDescription: '6 formas reales de ganar dinero en remoto de madrugada y en fines de semana, de menos a más pago, con el sitio exacto y el filtro que usar en cada una.',
       keywords: 'trabajo remoto de noche, trabajo remoto fines de semana, ganar dinero de madrugada, trabajo nocturno desde casa, plus de nocturnidad, analista soc remoto, entrenador de ia, tutor online, testear apps pagado, trabajo online sin horario fijo',
       excerpt: 'Seis formas reales de ganar dinero en remoto por la noche y los fines de semana, ordenadas de menos a más según lo que se gana y lo que cuesta entrar, con el sitio exacto y el filtro que hay que usar en cada una.',
       relatedArticleSlugs: ['plataformas-ganar-dinero-sin-buscar-clientes', 'micro1-entrevista-con-zara-y-tarifas', 'dataannotation-como-aprobar-la-prueba', 'usertesting-como-aprobar-el-examen'],
@@ -5279,7 +5279,7 @@ export const articles: Article[] = [
     en: {
       title: 'Remote Work at Night and on Weekends: 6 Real Options',
       metaTitle: 'Remote work at night and on weekends: 6 options (2026)',
-      metaDescription: 'Six real ways to make money remotely at night and on weekends, ranked from lowest to highest pay, with the exact site and the exact filter to use for each one.',
+      metaDescription: 'Six real ways to make money remotely at night and on weekends, ranked by pay, with the exact site and the filter to use for each one.',
       keywords: 'remote work at night, weekend remote jobs, make money overnight, night shift work from home, night shift differential pay, remote soc analyst, ai trainer jobs, online tutoring jobs, get paid to test apps, flexible remote jobs no fixed schedule',
       excerpt: 'Six real ways to make money remotely at night and on weekends, ranked from lowest to highest by real pay and how hard it is to get in, with the exact site and the exact filter to use for each one.',
       relatedArticleSlugs: ['plataformas-ganar-dinero-sin-buscar-clientes', 'micro1-entrevista-con-zara-y-tarifas', 'dataannotation-como-aprobar-la-prueba', 'usertesting-como-aprobar-el-examen'],
@@ -5378,7 +5378,7 @@ export const articles: Article[] = [
     es: {
       title: '7 Apps para Ganar Dinero con el Móvil (De Peor a Mejor)',
       metaTitle: 'Cuánto pagan de verdad las apps de ganar dinero con el móvil',
-      metaDescription: 'Comparamos 7 apps para ganar dinero con el móvil: cashback, encuestas, compartir internet, misiones en tiendas, recados, alquilar lo que no usas y entrenar IA. Cuál paga más y cuál menos.',
+      metaDescription: 'Comparamos 7 apps para ganar dinero con el móvil: cashback, encuestas, compartir internet, misiones en tiendas, recados y entrenar IA. Cuál paga más.',
       keywords: 'apps para ganar dinero con el móvil, ganar dinero con el móvil 2026, mejores apps para ganar dinero, apps de cashback, misiones en tiendas app, entrenar ia desde el móvil, alquilar plaza de garaje, apps de recados y trabajos sueltos',
       excerpt: 'Siete formas de ganar dinero con el móvil, ordenadas de la que menos paga a la que más: cashback, encuestas, compartir internet, misiones en tiendas, recados, alquilar lo que no usas y entrenar IA.',
       relatedArticleSlugs: ['mejores-plataformas-entrenar-ia', 'honeygain-tutorial-cuanto-se-gana', 'top-5-plataformas-de-encuestas', 'plataformas-ganar-dinero-sin-buscar-clientes'],
@@ -5502,7 +5502,7 @@ export const articles: Article[] = [
     en: {
       title: '7 Apps to Make Money With Your Phone (Worst to Best)',
       metaTitle: 'How Much Money-Making Phone Apps Actually Pay (Ranked)',
-      metaDescription: "We compare 7 apps to make money with your phone: cashback, surveys, sharing bandwidth, store missions, errands, renting out what you don't use, and training AI. Which pays most and least.",
+      metaDescription: "We compare 7 apps to make money with your phone: cashback, surveys, sharing bandwidth, store missions, errands and AI training. Which pays most and least.",
       keywords: 'apps to make money with your phone, make money with your phone 2026, best money making apps, cashback apps, store missions app, train ai from your phone, rent out parking spot, gig apps for errands and odd jobs',
       excerpt: "Seven ways to make money with your phone, ranked from lowest pay to highest: cashback, surveys, sharing bandwidth, store missions, errands, renting out what you don't use, and training AI.",
       relatedArticleSlugs: ['mejores-plataformas-entrenar-ia', 'honeygain-tutorial-cuanto-se-gana', 'top-5-plataformas-de-encuestas', 'plataformas-ganar-dinero-sin-buscar-clientes'],
@@ -5634,7 +5634,7 @@ export const articles: Article[] = [
     es: {
       title: 'ATLAS CAPTURE: te PAGAN por LIMPIAR tu CASA (Cómo funciona)',
       metaTitle: 'Atlas Capture opiniones: cuánto se gana y cómo empezar',
-      metaDescription: 'Cómo funciona Atlas Capture, la app que paga 3$ por hora aprobada grabando tareas domésticas con un soporte de cabeza. Requisitos, normas, cuánto se gana de verdad y las pegas.',
+      metaDescription: 'Cómo funciona Atlas Capture, la app que paga 3$ por hora aprobada grabando tareas domésticas con un soporte de cabeza. Requisitos, ingresos reales y pegas.',
       keywords: 'atlas capture opiniones, atlas capture cuánto se gana, atlas capture es fiable, atlas capture código de referido, te pagan por limpiar la casa, grabar tareas domésticas pagado, atlas capture iphone, atlas capture requisitos',
       excerpt: 'Atlas Capture te paga por grabar tareas de casa que ya ibas a hacer, con un soporte de cabeza para iPhone. Cómo funciona, los requisitos, cuánto se gana de verdad y lo que no te cuentan.',
       relatedArticleSlugs: ['clickworker-opiniones-vale-la-pena', '7-apps-para-ganar-dinero-con-el-movil', 'formas-ganar-dinero-en-tu-ciudad', 'ganar-dinero-solo-con-el-movil'],
@@ -5720,8 +5720,8 @@ export const articles: Article[] = [
     },
     en: {
       title: 'Atlas Capture: Get PAID to CLEAN Your HOUSE (How It Works)',
-      metaTitle: 'Atlas Capture Review: How Much You Earn and How to Get Started',
-      metaDescription: "How Atlas Capture works, the app that pays $3 per approved hour for recording household chores with a head mount. Requirements, rules, real earnings, and the downsides.",
+      metaTitle: 'Atlas Capture Review: What You Earn and How to Start',
+      metaDescription: "How Atlas Capture works, the app that pays $3 per approved hour recording household chores with a head mount. Requirements, real earnings and downsides.",
       keywords: 'atlas capture review, atlas capture how much you earn, is atlas capture legit, atlas capture referral code, get paid to clean your house, get paid to record chores, atlas capture iphone, atlas capture requirements',
       excerpt: "Atlas Capture pays you to record chores you were already going to do, using a head mount for iPhone. How it works, the requirements, real earnings, and what they don't tell you.",
       relatedArticleSlugs: ['clickworker-opiniones-vale-la-pena', '7-apps-para-ganar-dinero-con-el-movil', 'formas-ganar-dinero-en-tu-ciudad', 'ganar-dinero-solo-con-el-movil'],
@@ -5816,7 +5816,7 @@ export const articles: Article[] = [
     es: {
       title: 'La mejor HORA para hacer Encuestas Pagadas (y por qué te descalifican)',
       metaTitle: 'Calendario de las encuestas: mejor y peor hora, día y mes',
-      metaDescription: 'El calendario completo para ganar más con encuestas pagadas: la mejor y peor hora del día, el mejor y peor día de la semana, y la mejor y peor época del año, con el motivo de cada una.',
+      metaDescription: 'El calendario para ganar más con encuestas pagadas: la mejor y peor hora del día, día de la semana y época del año, con el motivo de cada una.',
       keywords: 'mejor hora para hacer encuestas, por qué me descalifican de las encuestas, mejor día para encuestas pagadas, cuándo hay más encuestas disponibles, mejor época del año para encuestas, calendario encuestas remuneradas, notificaciones apps de encuestas',
       excerpt: 'La mejor y la peor hora del día, el mejor y el peor día de la semana, y la mejor y la peor época del año para hacer encuestas pagadas, con el motivo de cada una.',
       relatedArticleSlugs: ['top-5-plataformas-de-encuestas', 'como-recibir-mas-encuestas-pagadas', 'que-hacen-con-tus-datos-encuestas', 'por-que-bloquean-tu-cuenta-al-retirar'],
@@ -5912,7 +5912,7 @@ export const articles: Article[] = [
     en: {
       title: 'The Best TIME to Do Paid Surveys (and Why You Get Screened Out)',
       metaTitle: 'Paid Survey Calendar: Best and Worst Hour, Day, and Month',
-      metaDescription: 'The full calendar for earning more from paid surveys: the best and worst hour of the day, the best and worst day of the week, and the best and worst time of year, with the reason behind each.',
+      metaDescription: 'The full calendar for earning more from paid surveys: the best and worst hour of the day, day of the week and time of year, with the reason for each.',
       keywords: 'best time to do paid surveys, why do surveys disqualify me, best day for paid surveys, when are more surveys available, best time of year for surveys, paid survey calendar, survey app notifications',
       excerpt: 'The best and worst hour of the day, the best and worst day of the week, and the best and worst time of year to do paid surveys, with the reason behind each one.',
       relatedArticleSlugs: ['top-5-plataformas-de-encuestas', 'como-recibir-mas-encuestas-pagadas', 'que-hacen-con-tus-datos-encuestas', 'por-que-bloquean-tu-cuenta-al-retirar'],
@@ -6016,7 +6016,7 @@ export const articles: Article[] = [
     es: {
       title: '6 Empresas para Trabajar Desde Casa: De CERO Experiencia a Sueldo Internacional',
       metaTitle: 'Empresas que contratan para trabajar desde casa en 2026',
-      metaDescription: 'Seis empresas que contratan todos los días para trabajar 100% remoto, sin carrera ni experiencia previa en la mayoría de puestos: de atención al cliente a entrenamiento de IA y desarrollo de software, con sueldos internacionales.',
+      metaDescription: '6 empresas que contratan cada día para trabajar 100% en remoto, sin carrera ni experiencia en la mayoría de puestos, con sueldos internacionales.',
       keywords: 'empresas que contratan para trabajar desde casa, trabajo remoto sin experiencia, empleo 100% remoto, trabajar desde casa atención al cliente, automattic trabajo remoto, gitlab trabajo remoto, bairesdev opiniones, sueldo internacional remoto',
       excerpt: 'Seis empresas que contratan todos los días para trabajar desde casa, ordenadas de la que menos pide a la que mejor paga, con sus requisitos reales y sus pegas.',
       relatedArticleSlugs: ['mejores-webs-trabajo-remoto', 'universia-buscar-empleo-sin-experiencia', 'micro1-entrevista-con-zara-y-tarifas', 'studentjob-trabajo-para-estudiantes'],
@@ -6131,7 +6131,7 @@ export const articles: Article[] = [
     en: {
       title: '6 Companies to Work From Home: From ZERO Experience to an International Salary',
       metaTitle: 'Companies Hiring for Remote Work in 2026',
-      metaDescription: 'Six companies hiring every day for fully remote jobs, most requiring no degree or prior experience: from customer service to AI training and software development, with international-level pay.',
+      metaDescription: 'Six companies hiring daily for fully remote jobs, most with no degree or experience needed: customer service, AI training and software, with global pay.',
       keywords: 'companies hiring for remote work, remote jobs no experience, fully remote jobs, work from home customer service, automattic remote jobs, gitlab remote jobs, bairesdev review, international remote salary',
       excerpt: 'Six companies that hire every day for remote work, ranked from the one asking least to the one paying best, with their real requirements and downsides.',
       relatedArticleSlugs: ['mejores-webs-trabajo-remoto', 'universia-buscar-empleo-sin-experiencia', 'micro1-entrevista-con-zara-y-tarifas', 'studentjob-trabajo-para-estudiantes'],
@@ -6253,8 +6253,8 @@ export const articles: Article[] = [
     youtubeId: 'Pyz4I4qsDNs',
     es: {
       title: 'La trampa del Dropshipping: Guía completa (IA y Proveedores)',
-      metaTitle: 'Cómo montar una tienda online en 2026: Shopify, proveedores y ventas',
-      metaDescription: 'Guía completa para montar una tienda de dropshipping: Shopify, proveedores con entrega rápida (BigBuy, Printful, Dropi), cómo conseguir visitas con IA y la trampa de los envíos lentos que hunde la mayoría de tiendas.',
+      metaTitle: 'Montar una tienda online en 2026: Shopify y proveedores',
+      metaDescription: 'Guía para montar una tienda dropshipping: Shopify, proveedores de entrega rápida (BigBuy, Printful, Dropi), tráfico con IA y la trampa de los envíos lentos.',
       keywords: 'cómo montar una tienda online, dropshipping 2026, dropshipping españa, contra entrega latinoamérica, dropi opiniones, bigbuy opiniones, shopify para principiantes, creatify anuncios ia, ganar dinero con dropshipping',
       excerpt: 'El proceso completo para montar una tienda online en tres fases: la tienda, los proveedores (y la trampa de los envíos lentos) y cómo conseguir las primeras ventas, con las herramientas concretas para cada paso.',
       relatedArticleSlugs: ['creatify-crear-anuncios-con-ia', 'negocios-con-ia-que-realmente-pagan'],
@@ -6327,8 +6327,8 @@ export const articles: Article[] = [
     },
     en: {
       title: 'The Dropshipping Trap: Complete Guide (AI and Suppliers)',
-      metaTitle: 'How to Start an Online Store in 2026: Shopify, Suppliers, and Sales',
-      metaDescription: 'A complete guide to launching a dropshipping store: Shopify, fast-shipping suppliers (BigBuy, Printful, Dropi), getting traffic with AI, and the slow-shipping trap that sinks most new stores.',
+      metaTitle: 'Start an Online Store in 2026: Shopify, Suppliers, Sales',
+      metaDescription: 'A guide to launching a dropshipping store: Shopify, fast-shipping suppliers (BigBuy, Printful, Dropi), traffic with AI and the slow-shipping trap.',
       keywords: 'how to start an online store, dropshipping 2026, dropshipping shipping times, cash on delivery dropshipping, dropi review, bigbuy review, shopify for beginners, creatify ai ads, make money with dropshipping',
       excerpt: 'The complete process to launch an online store in three phases: the store, the suppliers (and the slow-shipping trap), and how to get your first sales, with the specific tools for each step.',
       relatedArticleSlugs: ['creatify-crear-anuncios-con-ia', 'negocios-con-ia-que-realmente-pagan'],
@@ -6410,7 +6410,7 @@ export const articles: Article[] = [
     es: {
       title: 'UserTesting un mes entero: cuánto gané de verdad (14 tests, 80 $)',
       metaTitle: 'UserTesting: cuánto se gana en un mes (14 tests, 80 $)',
-      metaDescription: 'Probé UserTesting un mes entero con solo 2 horas al día: 14 tests, 80 $ y los 3 errores que cometí. Cuánto se gana de verdad por hora trabajada y por hora disponible.',
+      metaDescription: 'Probé UserTesting un mes con solo 2 horas al día: 14 tests, 80 $ y 3 errores. Cuánto se gana de verdad por hora trabajada y por hora disponible.',
       keywords: 'usertesting cuánto se gana, usertesting opiniones, usertesting un mes, ganar dinero con usertesting, usertesting vale la pena, usertesting experiencia real, usertesting errores, usertesting notificaciones, pruebas de usabilidad remuneradas, usertesting 2026',
       excerpt: 'Un mes entero con UserTesting abierta: 14 tests, 80 dólares, los 3 errores que cometí y las dos formas de calcular cuánto se gana de verdad (11 $/h trabajada o 1,5 $/h disponible).',
       relatedArticleSlugs: ['usertesting-como-aprobar-el-examen', 'prolific-opiniones-y-trucos', 'mejor-hora-para-hacer-encuestas-pagadas', 'top-5-plataformas-de-encuestas'],
@@ -6532,7 +6532,7 @@ export const articles: Article[] = [
     en: {
       title: 'UserTesting for a Full Month: What I Really Earned (14 Tests, $80)',
       metaTitle: 'UserTesting: How Much You Earn in a Month (14 Tests, $80)',
-      metaDescription: 'I tried UserTesting for a full month with just 2 hours a day: 14 tests, $80 and the 3 mistakes I made. What you really earn per hour worked and per hour available.',
+      metaDescription: 'I tried UserTesting for a month at 2 hours a day: 14 tests, $80 and 3 mistakes. What you really earn per hour worked and per hour available.',
       keywords: 'how much does usertesting pay, usertesting review, usertesting one month, make money with usertesting, is usertesting worth it, usertesting real experience, usertesting mistakes, usertesting notifications, paid usability testing, usertesting 2026',
       excerpt: 'A full month with UserTesting open: 14 tests, $80, the 3 mistakes I made and the two ways to work out what you really earn ($11/h worked or $1.50/h available).',
       relatedArticleSlugs: ['usertesting-como-aprobar-el-examen', 'prolific-opiniones-y-trucos', 'mejor-hora-para-hacer-encuestas-pagadas', 'top-5-plataformas-de-encuestas'],
@@ -6661,8 +6661,8 @@ export const articles: Article[] = [
     youtubeId: 'ZAiXNDq5zHY',
     es: {
       title: 'Meridial AI (Invisible Technologies): La VERDAD antes de aplicar',
-      metaTitle: 'Meridial: cómo entrar, qué paga y por qué tu especialidad importa',
-      metaDescription: 'Analizamos Meridial AI (Invisible Technologies): por qué paga más por tu especialidad que por saber de IA, cómo superar las 6 puertas de entrada, qué proyectos hay y la verdad detrás de sus malas reseñas.',
+      metaTitle: 'Meridial: cómo entrar, qué paga y por qué importa tu perfil',
+      metaDescription: 'Meridial AI (Invisible Technologies): por qué paga más por tu especialidad que por saber IA, cómo superar las 6 puertas de entrada y sus malas reseñas.',
       keywords: 'meridial opiniones, meridial ai cuánto paga, invisible technologies opiniones, meridial proceso de entrada, meridial evaluación de inglés, entrenar ia por especialidad, meridial es fiable, plataformas entrenar ia 2026',
       excerpt: 'Lo que de verdad decide cuánto cobras en Meridial no es lo que sepas de IA, es tu especialidad. Cómo funciona, las 6 puertas de entrada, qué paga y la verdad detrás de sus malas reseñas.',
       relatedArticleSlugs: ['mejores-plataformas-entrenar-ia', 'micro1-entrevista-con-zara-y-tarifas', 'dataannotation-como-aprobar-la-prueba', 'plataformas-ganar-dinero-sin-buscar-clientes'],
@@ -6743,8 +6743,8 @@ export const articles: Article[] = [
     },
     en: {
       title: 'Meridial AI (Invisible Technologies): The TRUTH Before You Apply',
-      metaTitle: 'Meridial Review: How to Get In, What It Pays, and Why Your Specialty Matters',
-      metaDescription: 'A review of Meridial AI (Invisible Technologies): why your specialty pays more than knowing AI, how to clear the 6 entry gates, what projects are available, and the truth behind its bad reviews.',
+      metaTitle: 'Meridial Review: How to Get In and What It Pays (2026)',
+      metaDescription: 'Meridial AI (Invisible Technologies): why your specialty pays more than knowing AI, how to clear the 6 entry gates and the truth behind its bad reviews.',
       keywords: 'meridial review, meridial ai how much it pays, invisible technologies review, meridial application process, meridial english test, get paid for your specialty ai training, is meridial legit, ai training platforms 2026',
       excerpt: 'What really decides your rate on Meridial is not what you know about AI, it is your specialty. How it works, the 6 entry gates, what it pays, and the truth behind its bad reviews.',
       relatedArticleSlugs: ['mejores-plataformas-entrenar-ia', 'micro1-entrevista-con-zara-y-tarifas', 'dataannotation-como-aprobar-la-prueba', 'plataformas-ganar-dinero-sin-buscar-clientes'],
@@ -6834,7 +6834,7 @@ export const articles: Article[] = [
     es: {
       title: 'Trabajo Remoto de Atención al Cliente (Sin Experiencia): 6 Portales Ocultos',
       metaTitle: 'Dónde buscar trabajo remoto de atención al cliente en 2026',
-      metaDescription: 'Los 6 portales donde de verdad se publican ofertas de atención al cliente 100% remoto, sin experiencia: We Work Remotely, Himalayas, Remote OK, Get on Board, WeRemoto y cómo usar bien LinkedIn.',
+      metaDescription: 'Los 6 portales con ofertas de atención al cliente 100% remoto sin experiencia: We Work Remotely, Himalayas, Remote OK, Get on Board, WeRemoto y LinkedIn.',
       keywords: 'trabajo remoto atención al cliente, atención al cliente sin experiencia, portales de empleo remoto, we work remotely español, himalayas trabajo remoto, remote ok atención al cliente, spanish support remoto, customer support remoto',
       excerpt: 'La atención al cliente remota es la puerta de entrada más realista al trabajo en remoto, pero las ofertas no están donde la mayoría busca. Los 6 portales donde sí están, uno por uno.',
       relatedArticleSlugs: ['mejores-webs-trabajo-remoto', 'empresas-para-trabajar-desde-casa-sin-experiencia', 'universia-buscar-empleo-sin-experiencia', 'studentjob-trabajo-para-estudiantes'],
@@ -6925,7 +6925,7 @@ export const articles: Article[] = [
     en: {
       title: 'Remote Customer Support Jobs (No Experience): 6 Hidden Job Boards',
       metaTitle: 'Where to Find Remote Customer Support Jobs in 2026',
-      metaDescription: 'The 6 job boards where fully remote customer support roles with no experience required actually get posted: We Work Remotely, Himalayas, Remote OK, Get on Board, WeRemoto, and how to use LinkedIn properly.',
+      metaDescription: 'The 6 job boards for fully remote customer support roles with no experience: We Work Remotely, Himalayas, Remote OK, Get on Board, WeRemoto and LinkedIn.',
       keywords: 'remote customer support jobs, customer support no experience, remote job boards, we work remotely customer support, himalayas remote jobs, remote ok customer support, spanish support remote job, bilingual support remote',
       excerpt: 'Remote customer support is the most realistic entry point into remote work, but the listings are not where most people look. The 6 job boards where they actually are, one by one.',
       relatedArticleSlugs: ['mejores-webs-trabajo-remoto', 'empresas-para-trabajar-desde-casa-sin-experiencia', 'universia-buscar-empleo-sin-experiencia', 'studentjob-trabajo-para-estudiantes'],
@@ -7024,7 +7024,7 @@ export const articles: Article[] = [
     es: {
       title: 'CLIENTE MISTERIOSO: Las 3 apps que SÍ funcionan en español',
       metaTitle: 'Cliente misterioso: cuánto se paga y cómo evitar las estafas',
-      metaDescription: 'Las 3 apps de cliente misterioso que sí funcionan en español (BeMyEye, Roamler, Premise), cuánto pagan de verdad, la agencia que paga más (Auditor Service) y las 3 señales para detectar las estafas del sector.',
+      metaDescription: 'Las 3 apps de cliente misterioso que funcionan en español (BeMyEye, Roamler, Premise), cuánto pagan, la agencia que paga más y 3 señales de estafa.',
       keywords: 'cliente misterioso app, mystery shopper español, bemyeye opiniones, roamler opiniones, premise opiniones, auditor service cliente misterioso, estafas cliente misterioso, cómo ser mystery shopper',
       excerpt: 'Las 3 apps de cliente misterioso que de verdad funcionan en español, cuánto pagan, una agencia que paga bastante más que las apps y las 3 señales para detectar las estafas de este sector.',
       relatedArticleSlugs: ['formas-ganar-dinero-en-tu-ciudad', '7-apps-para-ganar-dinero-con-el-movil'],
@@ -7125,7 +7125,7 @@ export const articles: Article[] = [
     en: {
       title: 'MYSTERY SHOPPER: The 3 Apps That ACTUALLY Work in Spanish',
       metaTitle: 'Mystery Shopping: What It Really Pays and How to Avoid Scams',
-      metaDescription: 'The 3 mystery shopper apps that actually work for Spanish speakers (BeMyEye, Roamler, Premise), what they really pay, the agency that pays more than any app, and the 3 red flags of this sector\'s scams.',
+      metaDescription: 'The 3 mystery shopper apps that work for Spanish speakers (BeMyEye, Roamler, Premise), what they pay, the agency that pays more and 3 scam red flags.',
       keywords: 'mystery shopper app, mystery shopping spanish speakers, bemyeye review, roamler review, premise review, auditor service mystery shopper, mystery shopping scams, how to become a mystery shopper',
       excerpt: 'The 3 mystery shopper apps that genuinely work for Spanish speakers, what they really pay, an agency that pays noticeably more than any app, and the 3 red flags that reveal this sector\'s scams.',
       relatedArticleSlugs: ['formas-ganar-dinero-en-tu-ciudad', '7-apps-para-ganar-dinero-con-el-movil'],
@@ -7233,8 +7233,8 @@ export const articles: Article[] = [
     youtubeId: 'TQAjx35snCQ',
     es: {
       title: 'PRIME OPINION ¿paga de verdad? Retiré el dinero y os lo cuento',
-      metaTitle: 'Prime Opinion: niveles, racha, ranking y cuánto se gana de verdad',
-      metaDescription: 'Analizamos Prime Opinion a fondo: hice un retiro real para comprobar que paga, cuánto se gana por hora, cómo funcionan los niveles, la racha diaria, el ranking semanal y el 10% de referidos.',
+      metaTitle: 'Prime Opinion: niveles, racha, ranking y cuánto se gana',
+      metaDescription: 'Prime Opinion a fondo: hice un retiro real para comprobar que paga, cuánto se gana por hora, niveles, racha diaria, ranking semanal y 10% de referidos.',
       keywords: 'prime opinion opiniones, prime opinion paga de verdad, prime opinion cuánto se gana, prime opinion retiro, prime opinion niveles, prime opinion ranking semanal, prime opinion código referido, apps de encuestas con juegos',
       excerpt: 'Hice un retiro real en Prime Opinion para comprobar que paga. Cómo funcionan sus niveles, la racha diaria, el ranking semanal del que cobran 500 personas, y cuánto se gana de verdad por hora.',
       relatedArticleSlugs: ['top-5-plataformas-de-encuestas', 'como-recibir-mas-encuestas-pagadas', 'attapoll-como-funciona-y-cuanto-paga', 'mejor-hora-para-hacer-encuestas-pagadas'],
@@ -7331,8 +7331,8 @@ export const articles: Article[] = [
     },
     en: {
       title: "PRIME OPINION Does It Really Pay? I Withdrew the Money and Here's What Happened",
-      metaTitle: 'Prime Opinion: Levels, Streaks, Leaderboard, and What It Really Pays',
-      metaDescription: 'A deep dive into Prime Opinion: a real withdrawal to confirm it pays, how much you earn per hour, and how levels, the daily streak, the weekly leaderboard, and the 10% referral program work.',
+      metaTitle: 'Prime Opinion: Levels, Streaks, Ranking and What It Pays',
+      metaDescription: 'A deep dive into Prime Opinion: a real withdrawal to confirm it pays, hourly earnings, levels, daily streak, weekly leaderboard and the 10% referral bonus.',
       keywords: 'prime opinion review, does prime opinion really pay, prime opinion how much you earn, prime opinion withdrawal, prime opinion levels, prime opinion weekly leaderboard, prime opinion referral code, survey apps with games',
       excerpt: 'A real withdrawal from Prime Opinion to confirm it pays. How its levels, daily streak, and weekly leaderboard that pays 500 people actually work, and what it really earns per hour.',
       relatedArticleSlugs: ['top-5-plataformas-de-encuestas', 'como-recibir-mas-encuestas-pagadas', 'attapoll-como-funciona-y-cuanto-paga', 'mejor-hora-para-hacer-encuestas-pagadas'],
@@ -7438,7 +7438,7 @@ export const articles: Article[] = [
     es: {
       title: 'PaidViewpoint Opiniones: Cuánto se Gana Realmente y el Truco del TraitScore (Análisis)',
       metaTitle: 'PaidViewpoint: qué es el TraitScore y cómo subirlo rápido',
-      metaDescription: 'Analizamos PaidViewpoint: qué es el TraitScore y por qué decide cuánto ganas, cuánto pagan de verdad las encuestas, cómo baja el mínimo de retiro tras el primer cobro, y por qué tiene notas tan distintas en Trustpilot y SurveyPolice.',
+      metaDescription: 'PaidViewpoint: qué es el TraitScore y por qué decide cuánto ganas, lo que pagan las encuestas, el mínimo de retiro y sus notas dispares en Trustpilot.',
       keywords: 'paidviewpoint opiniones, paidviewpoint traitscore, paidviewpoint cuánto se gana, paidviewpoint mínimo de retiro, paidviewpoint es fiable, paidviewpoint paypal, encuestas cortas que pagan, apps de encuestas 2026',
       excerpt: 'Qué es el TraitScore de PaidViewpoint y por qué decide todo lo demás, cuánto pagan de verdad sus encuestas, cómo baja el mínimo de retiro tras el primer cobro, y por qué sus reseñas son tan contradictorias.',
       relatedArticleSlugs: ['top-5-plataformas-de-encuestas', 'como-recibir-mas-encuestas-pagadas', 'prime-opinion-opiniones-cuanto-se-gana', 'mejor-hora-para-hacer-encuestas-pagadas'],
@@ -7514,8 +7514,8 @@ export const articles: Article[] = [
     },
     en: {
       title: 'PaidViewpoint Review: What It Really Pays and the TraitScore Trick (Analysis)',
-      metaTitle: 'PaidViewpoint: What the TraitScore Is and How to Raise It Fast',
-      metaDescription: "A review of PaidViewpoint: what the TraitScore is and why it decides how much you earn, what surveys really pay, how the withdrawal minimum drops after your first payout, and why its Trustpilot and SurveyPolice ratings are so different.",
+      metaTitle: 'PaidViewpoint: What the TraitScore Is and How to Raise It',
+      metaDescription: "PaidViewpoint: what the TraitScore is and why it sets your earnings, what surveys pay, how the minimum drops after payout, and its mixed Trustpilot ratings.",
       keywords: 'paidviewpoint review, paidviewpoint traitscore, paidviewpoint how much you earn, paidviewpoint withdrawal minimum, is paidviewpoint legit, paidviewpoint paypal, short surveys that pay, survey apps 2026',
       excerpt: "What PaidViewpoint's TraitScore is and why it decides everything else, what its surveys really pay, how the withdrawal minimum drops after your first payout, and why its reviews are so contradictory.",
       relatedArticleSlugs: ['top-5-plataformas-de-encuestas', 'como-recibir-mas-encuestas-pagadas', 'prime-opinion-opiniones-cuanto-se-gana', 'mejor-hora-para-hacer-encuestas-pagadas'],
@@ -7599,8 +7599,8 @@ export const articles: Article[] = [
     youtubeId: 'sG6I5raPLZI',
     es: {
       title: 'Mercor AI Opiniones: ¿De verdad pagan 75$/h por trabajar en remoto?',
-      metaTitle: 'Mercor: cómo entrar, qué paga y la academia con certificados gratis',
-      metaDescription: 'Analizamos Mercor: tarifas reales de hasta 95$/h por especialidad, cómo funciona la entrevista con IA, la academia con cursos y certificados gratis, y por qué apuntar a idiomas en vez de medicina o derecho puede ser tu mejor estrategia.',
+      metaTitle: 'Mercor: cómo entrar, qué paga y su academia con certificados',
+      metaDescription: 'Mercor: tarifas de hasta 95$/h por especialidad, entrevista con IA, la academia con certificados gratis y por qué apuntar a idiomas puede convenirte.',
       keywords: 'mercor opiniones, mercor cuánto paga, mercor trabajo remoto, mercor entrevista ia, mercor academia certificados, mercor es fiable, mercor español idiomas, plataformas trabajo remoto bien pagadas',
       excerpt: 'Tarifas reales de hasta 95 dólares la hora, cómo funciona la entrevista con inteligencia artificial, la academia con certificados gratis, y por qué apuntar a idiomas puede ser mejor estrategia que medicina o derecho.',
       relatedArticleSlugs: ['empresas-para-trabajar-desde-casa-sin-experiencia', 'meridial-ai-opiniones-cuanto-paga', 'micro1-entrevista-con-zara-y-tarifas', 'plataformas-ganar-dinero-sin-buscar-clientes'],
@@ -7666,8 +7666,8 @@ export const articles: Article[] = [
     },
     en: {
       title: 'Mercor AI Review: Do They Really Pay $75/h for Remote Work?',
-      metaTitle: 'Mercor: How to Get In, What It Pays, and the Free Certificate Academy',
-      metaDescription: "A review of Mercor: real rates up to $95/h by specialty, how the AI interview works, the academy with free courses and certificates, and why aiming for languages instead of medicine or law might be your best strategy.",
+      metaTitle: 'Mercor: How to Get In, Pay and the Free Certificate Academy',
+      metaDescription: "Mercor: rates up to $95/h by specialty, how the AI interview works, the academy with free certificates and why aiming for languages may be your best bet.",
       keywords: 'mercor review, mercor how much it pays, mercor remote work, mercor ai interview, mercor academy certificates, is mercor legit, mercor spanish languages, well-paid remote work platforms',
       excerpt: 'Real rates up to $95 an hour, how the AI interview works, the academy with free certificates, and why aiming for languages can beat medicine or law as a strategy.',
       relatedArticleSlugs: ['empresas-para-trabajar-desde-casa-sin-experiencia', 'meridial-ai-opiniones-cuanto-paga', 'micro1-entrevista-con-zara-y-tarifas', 'plataformas-ganar-dinero-sin-buscar-clientes'],
@@ -7741,8 +7741,8 @@ export const articles: Article[] = [
     youtubeId: 'mpk0yxqLylY',
     es: {
       title: 'Por qué te DESCALIFICAN de las encuestas pagadas (y 7 trucos para evitarlo)',
-      metaTitle: 'Por qué te descalifican de las encuestas pagadas (y cómo evitarlo)',
-      metaDescription: '7 trucos probados para que te descalifiquen mucho menos a mitad de encuesta: perfil, velocidad, horario, conexión, rentabilidad por minuto, bloqueador de anuncios y cómo reclamar lo no acreditado.',
+      metaTitle: 'Por qué te descalifican de encuestas pagadas y cómo evitarlo',
+      metaDescription: '7 trucos probados para que te descalifiquen menos a mitad de encuesta: perfil, velocidad, horario, conexión, rentabilidad por minuto y cómo reclamar pagos.',
       keywords: 'por qué me descalifican de las encuestas, encuestas pagadas trucos, cuota encuestas, preguntas trampa encuestas, mejor hora para hacer encuestas, VPN encuestas, reclamar encuesta no acreditada, rentabilidad encuestas pagadas',
       excerpt: 'Las plataformas de encuestas llevan por detrás una nota de fiabilidad que no puedes ver. Estos son los 7 trucos para subirla, que te descalifiquen mucho menos y que recuperes el dinero de las encuestas que nunca se acreditan.',
       relatedArticleSlugs: ['mejor-hora-para-hacer-encuestas-pagadas', 'como-recibir-mas-encuestas-pagadas', 'prime-opinion-opiniones-cuanto-se-gana', 'que-hacen-con-tus-datos-encuestas'],
@@ -7802,8 +7802,8 @@ export const articles: Article[] = [
     },
     en: {
       title: 'Why You Get DISQUALIFIED From Paid Surveys (and 7 Tricks to Avoid It)',
-      metaTitle: 'Why you get disqualified from paid surveys (and how to avoid it)',
-      metaDescription: '7 proven tricks to stop getting disqualified halfway through paid surveys: profile, speed, timing, connection, pay-per-minute math, ad blockers, and how to claim surveys that never get credited.',
+      metaTitle: 'Why you get disqualified from paid surveys (and the fix)',
+      metaDescription: '7 proven tricks to stop getting disqualified mid-survey: profile, speed, timing, connection, pay-per-minute math and how to claim uncredited surveys.',
       keywords: 'why am I disqualified from surveys, paid survey tips, survey quota, trick questions surveys, best time to do surveys, VPN surveys, claim survey not credited, paid survey profitability',
       excerpt: 'Survey platforms carry a hidden reliability score you never see. Here are the 7 tricks to raise it, get disqualified far less often, and recover money from surveys that never get credited.',
       relatedArticleSlugs: ['mejor-hora-para-hacer-encuestas-pagadas', 'como-recibir-mas-encuestas-pagadas', 'prime-opinion-opiniones-cuanto-se-gana', 'que-hacen-con-tus-datos-encuestas'],

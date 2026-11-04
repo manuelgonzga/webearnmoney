@@ -4,6 +4,7 @@ import type { Metadata } from 'next';
 import { canarina } from '@/lib/fonts';
 import { HighlightedText } from '@/components/HighlightedText';
 import { GuideSteps } from '@/components/GuideSteps';
+import { socialMeta } from '@/lib/seo';
 
 const SITE_URL = process.env.NEXT_PUBLIC_SITE_URL ?? 'https://extraearnings.co';
 
@@ -14,13 +15,17 @@ export async function generateMetadata({
 }): Promise<Metadata> {
   const { locale } = await params;
   const isEs = locale === 'es';
+  const title = isEs
+    ? 'Cómo empezar a ganar dinero online sin agobiarte · ExtraEarnings'
+    : 'How to start earning money online without burning out · ExtraEarnings';
+  const description = isEs
+    ? 'Guía práctica y honesta en 8 pasos para empezar a ganar un extra cada mes sin agobiarte: qué añadir a tu rutina diaria, sin cambiar nada.'
+    : 'A practical and honest 8-step guide to start earning an extra every month without burning out: what to add to your daily routine, without changing anything.';
   return {
-    title: isEs
-      ? 'Cómo empezar a ganar dinero online sin agobiarte · ExtraEarnings'
-      : 'How to start earning money online without burning out · ExtraEarnings',
-    description: isEs
-      ? 'Guía práctica y honesta en 8 pasos para empezar a ganar un extra cada mes sin agobiarte: qué añadir a tu rutina diaria, sin cambiar nada.'
-      : 'A practical and honest 8-step guide to start earning an extra every month without burning out: what to add to your daily routine, without changing anything.',
+    title,
+    description,
+    ...socialMeta({ title, description, url: `${SITE_URL}/${locale}/empezar`, locale }),
+    robots: { index: true, follow: true },
     alternates: {
       canonical: `${SITE_URL}/${locale}/empezar`,
       languages: { 'x-default': `${SITE_URL}/en/empezar`, es: `${SITE_URL}/es/empezar`, en: `${SITE_URL}/en/empezar` },

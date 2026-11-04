@@ -65,81 +65,97 @@
         "surveys": {
             "title": "Paid Surveys",
             "description": "The easiest way to start making money online. No experience needed, no money upfront. Fill out surveys from home or your phone and get paid through PayPal or gift cards. Twenty to thirty minutes a day is all it takes to build a small but steady extra income.",
+            "metaDescription": "Make money with paid surveys from home or your phone. No experience or investment needed: get paid by PayPal or gift cards with 20-30 minutes a day.",
             "tip": "Sign up for both so you always have surveys available. Attapoll works great on your phone; Prime Opinion pays you points even when you get screened out of a survey. Stay consistent and the money adds up faster than you'd expect."
         },
         "research": {
             "title": "Research Studies",
             "description": "Take part in academic and market research studies run by universities and researchers around the world. Sessions last anywhere from 15 to 60 minutes and pay much more than regular surveys. All you need is an account and a filled-out profile.",
+            "metaDescription": "Join university and market research studies and earn far more than with regular surveys. Sessions last 15 to 60 minutes, from home, no experience needed.",
             "tip": "Complete your profile from day one. The more detail you add, the more studies will match you. Prolific is the best place to start because there is always something available; Respondent pays more but focuses on professional profiles."
         },
         "aiRemote": {
             "title": "AI Training & Remote Work",
             "description": "The fastest-growing and best-paying category right now. Help train AI models for big tech companies, or find real remote work on well-paid tech projects from wherever you are in the world.",
+            "metaDescription": "Train and evaluate AI models for big tech companies, or find well-paid remote work from anywhere in the world. Verified platforms, reviewed one by one.",
             "tip": "If you can code, do math, or write at an advanced level, these platforms will pay you well above average. Outlier is the go-to for technical people; Mercor is for developers who want steady remote work."
         },
         "gaming": {
             "title": "Gaming Rewards",
             "description": "Get paid to download and play new games, hit certain levels, or complete in-game missions on mobile and desktop. No money upfront, just your time. Great for regular gamers and anyone who wants to turn their free time into actual cash.",
+            "metaDescription": "Platforms that pay you to play mobile and PC games, reach levels or finish missions. No money upfront, just your time. Compare the best options.",
             "tip": "Stick to games you already know or ones that are quick to finish. Running both platforms at the same time gives you more options: Gemsloot has better crypto payouts, Freecash pays more for app missions."
         },
         "bandwidth": {
             "title": "Rent Your Connection",
             "description": "Earn money completely passively by sharing the bandwidth you are not using. Install the app, leave it running in the background, and receive automatic payments every month without doing anything else. It does not noticeably affect your connection or consume visible data.",
+            "metaDescription": "Earn passive income by sharing the internet bandwidth you are not using. Install the app, leave it running in the background and get paid every month.",
             "tip": "The more devices you have connected at once, the more you earn. You can run Honeygain and Pawns.app at the same time on the same machine and stack income from both platforms with zero extra effort."
         },
         "microtasks": {
             "title": "Online Microtasks",
             "description": "Complete small digital tasks from any device and get paid for each one. Sorting images, transcribing audio, doing web lookups, or testing apps — each task takes one to ten minutes and the earnings add up with consistency. No previous experience needed, no fixed schedule required.",
+            "metaDescription": "Complete online microtasks from any device and get paid for each one: sorting images, transcribing audio or testing apps. No experience, no fixed schedule.",
             "tip": "Atlas Capture pays you to record short videos with your iPhone and is the easiest to start, but for now it is iPhone-only. Clickworker has more varied tasks and works on any device, though you need to pass an initial assessment first. Using both means you will always find something available."
         },
         "languages": {
             "title": "Online Private Tutoring",
             "description": "If you know a subject well you can get paid to teach it to other people from home: languages, math, music, coding, or any subject you're good at. You set your own price, your own schedule, and how many classes you want to take on. No mandatory qualifications to get started.",
+            "metaDescription": "Get paid to teach private lessons online: languages, math, music or coding. You set your price and schedule, and no qualification is needed to start.",
             "tip": "Preply and iTalki are the best picks for language tutoring, with higher international student volume. Superprof, Classgap, and TusClasesParticulares cover any subject and are more geared toward the Spanish-speaking market. Combining several platforms gives you more visibility and more students."
         },
         "cashback": {
             "title": "Cashback Shopping",
             "description": "Get a percentage of what you already spend at online stores back in your account, just by accessing them through these platforms. No change to your shopping habits, no discount codes, no cost at all. The money comes back automatically after each confirmed purchase.",
+            "metaDescription": "Get money back on your online purchases with cashback platforms. No discount codes and no change to your habits: it returns after each confirmed order.",
             "tip": "Install the browser extension so it alerts you automatically whenever you land on a participating store. TopCashback has the highest commission rates on the market; iGraal stands out for its catalogue of European and Spanish retailers. Use both together to cover more stores. Beruby adds cashback on travel, fashion, and tech, and La Cuponera refunds you on supermarket shopping by uploading your receipt."
         },
         "freelance": {
             "title": "Freelance Work",
             "description": "Offer your skills to clients around the world and get paid per project or per hour. Design, coding, writing, marketing, translation, video editing, and much more. No boss, no fixed schedule, and no income ceiling — you earn what the market pays for what you know how to do.",
+            "metaDescription": "Offer your skills to clients worldwide and get paid per project or per hour: design, coding, writing, translation and more. No boss and no fixed schedule.",
             "tip": "Upwork works better for larger projects and recurring clients; Fiverr is ideal for specific packaged services and building a reputation quickly. Many freelancers use both: Fiverr to land the first clients and Upwork to scale up income."
         },
         "fintech": {
             "title": "Crypto Mining",
             "description": "Earn cryptocurrency using your computer's processing power while you are not using it. These platforms install mining software that runs your GPU or CPU to generate passive income automatically. No technical knowledge needed: install, activate, and start earning.",
+            "metaDescription": "Earn crypto by mining with your computer's GPU or CPU while you are not using it. No technical knowledge needed: install, activate and start earning.",
             "tip": "Ember is a mobile app where you tap a button once a day to earn Bitcoin satoshis — no hardware or technical knowledge needed. Kryptex is real PC mining with a GPU, with higher potential earnings but requiring a powerful computer. They work great together: use Ember on your phone and Kryptex on your PC."
         },
         "photography": {
             "title": "Selling Photos",
             "description": "If you own a decent camera or know how to create digital images with design tools or AI, you can sell them as stock on the world's top platforms. Every download earns you a commission automatically, and your files keep earning even when you are offline.",
+            "metaDescription": "Sell your photos and digital images as stock on the top platforms. Every download earns you an automatic commission, even when you are offline.",
             "tip": "Upload regularly and use specific, descriptive tags so buyers can find your work. The more files you have up there, the more your passive income grows each month."
         },
         "webTesting": {
             "title": "Web Testing",
             "description": "Get paid to browse websites and apps as a real user and share your feedback. Companies need to know if their products are easy to use before they launch, and they pay well for that insight. No technical skills required — just a computer, headphones, and the ability to say what you think as you navigate.",
+            "metaDescription": "Get paid to browse websites and apps like a real user and share your feedback. No technical skills: just a computer, headphones and an honest opinion.",
             "tip": "SerpClix is the best entry point: you get paid to search keywords on Google and click on results, no technical skills needed. UserTesting pays considerably more per test, but first you have to pass the practice test and wait for your profile to match. With both active you maximise your opportunities."
         },
         "investing": {
             "title": "Crypto investing",
             "description": "Grow your money by buying and holding crypto on regulated, easy-to-use platforms. You can start with small amounts, buy with euros, and in some cases earn extra yield through staking. This is a long-term option, not a get-rich-quick method: the value goes up and down. Informational content, not investment advice.",
+            "metaDescription": "Compare regulated platforms to buy and hold crypto with small amounts. A long-term option with real risk. Informational content, not financial advice.",
             "tip": "Bit2Me is the best main option: good customer support, competitive fees, and investor tools. Coinbase stands out for its simple interface and wide catalogue. Only invest what you can afford to lose and do not put everything in a single coin."
         },
         "remoteJobs": {
             "title": "Remote jobs",
             "description": "Remote jobs and contracts with companies around the world, paid in dollars and without leaving home. There are no microtasks here: these are real jobs, with a selection process, hours and projects that can turn into a salary. They call for a professional profile, mostly technical, and a good level of English.",
+            "metaDescription": "Real remote jobs and contracts with companies worldwide, paid in dollars. They involve a selection process and a professional, mostly technical profile.",
             "tip": "Mercor is the best way in: screening starts with a roughly 20-minute video interview, it takes everyone from generalists to specialists and pays by the hour every week. BairesDev is a different league: stable long-term positions for tech profiles, with a longer and more demanding selection process. Before applying, check on each listing whether your country is eligible."
         },
         "mysteryShopping": {
             "title": "Mystery Shopping",
             "description": "Get paid for simple tasks in stores near you: checking prices, verifying a product is displayed correctly or a promotion is actually up, and sending a photo as proof. No experience needed and no special trips: you piggyback on errands you were already running and get paid along the way.",
+            "metaDescription": "Get paid for simple tasks in stores near you: check prices or promotions and send a photo as proof. Piggyback on errands you already run. No experience.",
             "tip": "BeMyEye is the best entry point: it has the widest variety of missions and pays straight to PayPal, though its lower-paying tasks require volume. Roamler stands out for better-paid, more structured retail missions, though availability depends heavily on your area. Turn both on and check your city's map before getting your hopes up about either."
         },
         "aiTraining": {
             "title": "AI Training Jobs",
             "description": "The major AI companies pay by the hour for people to review, correct, and improve the answers their models give. You work remotely and at your own pace within each project's deadlines, and you are paid for the time you log. That said, it does require proving real knowledge in some field: coding, maths, writing, medicine, law, or any specialised trade.",
+            "metaDescription": "Top AI companies pay by the hour for people who review and improve their models' answers. Work remotely at your own pace, but real expertise is required.",
             "tip": "micro1 is the best way in: the initial screening is an interview with their own AI, there are more open projects, and the hourly rate is higher. Alignerr works well as a second platform to fill the gaps, because on both of them projects appear and fill up in waves. Sign up for both and list every skill you have on your profile — that is what decides how many projects you can apply to."
         }
     },

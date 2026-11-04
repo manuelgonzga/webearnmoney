@@ -26,15 +26,19 @@ export function ArticleSchema({ article, locale }: Props) {
       '@type': 'WebPage',
       '@id': pageUrl,
     },
+    // Los artículos con vídeo usan su miniatura (más abajo); el resto, el logo.
+    image: `${SITE_URL}/logo.png`,
+    // Autor visible: Gami, la persona que firma el sitio (ver /about).
     author: {
-      '@type': 'Organization',
-      name: 'Gami · ExtraEarnings',
-      url: SITE_URL,
+      '@type': 'Person',
+      name: 'Gami',
+      url: `${SITE_URL}/${locale}/about`,
     },
     publisher: {
       '@type': 'Organization',
       name: 'Gami · ExtraEarnings',
       url: SITE_URL,
+      logo: { '@type': 'ImageObject', url: `${SITE_URL}/logo.png` },
     },
     isPartOf: {
       '@type': 'WebSite',

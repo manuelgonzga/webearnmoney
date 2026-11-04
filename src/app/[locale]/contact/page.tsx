@@ -2,6 +2,7 @@ import { Footer } from '@/components/Footer';
 import { ContactForm } from '@/components/ContactForm';
 import { getLocale } from 'next-intl/server';
 import type { Metadata } from 'next';
+import { socialMeta } from '@/lib/seo';
 
 const SITE_URL = process.env.NEXT_PUBLIC_SITE_URL ?? 'https://extraearnings.co';
 
@@ -12,11 +13,14 @@ export async function generateMetadata({
 }): Promise<Metadata> {
   const { locale } = await params;
   const isEs = locale === 'es';
+  const title = isEs ? 'Contacto · ExtraEarnings' : 'Contact · ExtraEarnings';
+  const description = isEs
+    ? 'Escríbeme para hacer una pregunta, sugerir una plataforma o avisarme de un error en ExtraEarnings.co.'
+    : 'Write to me to ask a question, suggest a platform, or report an error on ExtraEarnings.co.';
   return {
-    title: isEs ? 'Contacto · ExtraEarnings' : 'Contact · ExtraEarnings',
-    description: isEs
-      ? 'Escríbeme para hacer una pregunta, sugerir una plataforma o avisarme de un error en ExtraEarnings.co.'
-      : 'Write to me to ask a question, suggest a platform, or report an error on ExtraEarnings.co.',
+    title,
+    description,
+    ...socialMeta({ title, description, url: `${SITE_URL}/${locale}/contact`, locale }),
     alternates: {
       canonical: `${SITE_URL}/${locale}/contact`,
       languages: {

@@ -2,11 +2,54 @@ import { notFound } from 'next/navigation';
 import { Footer } from '@/components/Footer';
 import { AppLogo } from '@/components/AppLogo';
 import { TrackedAffiliateLink } from '@/components/TrackedAffiliateLink';
+import { ArticleCard } from '@/components/ArticleCard';
 import { getComparison, comparisons } from '@/data/comparisons';
+import type { Comparison } from '@/data/comparisons';
 import { getAppBySlug } from '@/data/methods';
+import { articles } from '@/data/articles';
+import { jsonLd } from '@/lib/jsonLd';
 import type { Metadata } from 'next';
 
 const SITE_URL = process.env.NEXT_PUBLIC_SITE_URL ?? 'https://extraearnings.co';
+
+// Título y descripción de la SERP salen del propio contenido de la comparativa
+// (nombres de las apps y recuento de criterios ganados) en vez de recortar la
+// introducción a mitad de palabra. Se mantienen dentro de ~60 / ~155 caracteres.
+function seoText(comparison: Comparison, locale: string) {
+  const isEs = locale === 'es';
+  const guide = isEs ? comparison.es : comparison.en;
+  const a = getAppBySlug(comparison.app1Slug)?.app.name ?? comparison.app1Slug;
+  const b = getAppBySlug(comparison.app2Slug)?.app.name ?? comparison.app2Slug;
+  const w1 = guide.criteria.filter((c) => c.winner === 'app1').length;
+  const w2 = guide.criteria.filter((c) => c.winner === 'app2').length;
+  const n = guide.criteria.length;
+
+  const title = isEs ? `${a} vs ${b}: comparativa 2026` : `${a} vs ${b}: 2026 comparison`;
+  const outcome =
+    w1 === w2
+      ? isEs ? 'Empate técnico' : 'Too close to call'
+      : isEs
+        ? `Gana ${w1 > w2 ? a : b} por ${Math.max(w1, w2)}-${Math.min(w1, w2)}`
+        : `${w1 > w2 ? a : b} wins ${Math.max(w1, w2)}-${Math.min(w1, w2)}`;
+  const description = isEs
+    ? `${a} vs ${b} en ${n} criterios: ingresos, pagos y facilidad. ${outcome}. Descubre cuál te conviene más.`
+    : `${a} vs ${b} across ${n} criteria: earnings, payouts and ease of use. ${outcome}. See which one suits you best.`;
+  return { title, description, names: [a, b] as const };
+}
+
+// Artículos del blog que hablan de alguna de las dos apps (el slug empieza por
+// el nombre de la app). Siempre un número par, para la rejilla de 2 columnas.
+function relatedArticlesFor(comparison: Comparison) {
+  const keys = [comparison.app1Slug, comparison.app2Slug].map((s) => s.replace(/-app$/, ''));
+  const found: typeof articles = [];
+  for (const key of keys) {
+    articles
+      .filter((a) => a.slug.startsWith(`${key}-`) && !found.includes(a))
+      .slice(0, 2)
+      .forEach((a) => found.push(a));
+  }
+  return found.length % 2 === 0 ? found : found.slice(0, found.length - 1);
+}
 
 export function generateStaticParams() {
   return comparisons.flatMap((c) => [
@@ -23,12 +66,14 @@ export async function generateMetadata({
   const { locale, slug } = await params;
   const comparison = getComparison(slug);
   if (!comparison) return {};
-  const guide = locale === 'es' ? comparison.es : comparison.en;
+  const isEs = locale === 'es';
+  const { title, description } = seoText(comparison, locale);
+  const pageUrl = `${SITE_URL}/${locale}/comparativa/${slug}`;
   return {
-    title: guide.title,
-    description: guide.intro.slice(0, 160),
+    title,
+    description,
     alternates: {
-      canonical: `${SITE_URL}/${locale}/comparativa/${slug}`,
+      canonical: pageUrl,
       languages: {
         'x-default': `${SITE_URL}/en/comparativa/${slug}`,
         es: `${SITE_URL}/es/comparativa/${slug}`,
@@ -37,9 +82,16 @@ export async function generateMetadata({
     },
     openGraph: {
       type: 'article',
-      url: `${SITE_URL}/${locale}/comparativa/${slug}`,
-      title: guide.title,
-      description: guide.intro.slice(0, 160),
+      url: pageUrl,
+      title,
+      description,
+      siteName: 'Gami · ExtraEarnings',
+      locale: isEs ? 'es_ES' : 'en_US',
+    },
+    twitter: {
+      card: 'summary_large_image',
+      title,
+      description,
     },
     robots: { index: true, follow: true },
   };
@@ -70,20 +122,37 @@ export default async function ComparisonPage({
   const app1Wins = winnerCount('app1');
   const app2Wins = winnerCount('app2');
 
+  const related = relatedArticlesFor(comparison);
+  const seo = seoText(comparison, locale);
+  const pageUrl = `${SITE_URL}/${locale}/comparativa/${slug}`;
+  const breadcrumbSchema = {
+    '@context': 'https://schema.org',
+    '@type': 'BreadcrumbList',
+    itemListElement: [
+      { '@type': 'ListItem', position: 1, name: isEs ? 'Inicio' : 'Home', item: `${SITE_URL}/${locale}` },
+      { '@type': 'ListItem', position: 2, name: seo.title, item: pageUrl },
+    ],
+  };
+
   return (
     <>
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: jsonLd(breadcrumbSchema) }} />
       <main className="max-w-3xl mx-auto px-4 pt-8 pb-20">
 
-        {/* Back */}
-        <a
-          href={`/${locale}`}
-          className="inline-flex items-center gap-2 text-sm font-medium text-gray-500 dark:text-gray-400 hover:text-emerald-600 dark:hover:text-emerald-400 transition-colors mb-8"
-        >
-          <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.5" strokeLinecap="round" strokeLinejoin="round">
-            <polyline points="15 18 9 12 15 6" />
-          </svg>
-          {isEs ? 'Volver al inicio' : 'Back to home'}
-        </a>
+        {/* Breadcrumbs */}
+        <nav aria-label="Breadcrumb" className="mb-8">
+          <ol className="flex items-center gap-2 text-sm text-gray-400 dark:text-gray-500">
+            <li>
+              <a href={`/${locale}`} className="hover:text-emerald-600 dark:hover:text-emerald-400 transition-colors">
+                {isEs ? 'Inicio' : 'Home'}
+              </a>
+            </li>
+            <li aria-hidden="true">›</li>
+            <li className="font-medium text-gray-600 dark:text-gray-300 truncate">
+              {seo.names[0]} vs {seo.names[1]}
+            </li>
+          </ol>
+        </nav>
 
         {/* Header */}
         <div className="mb-8">
@@ -136,13 +205,13 @@ export default async function ComparisonPage({
             <div className="p-3 text-xs font-bold uppercase tracking-wider text-gray-500 dark:text-gray-400">{isEs ? 'Criterio' : 'Criterion'}</div>
             <div className="p-3 text-xs font-bold text-gray-900 dark:text-gray-100 border-l border-gray-200 dark:border-gray-800 flex items-center gap-2">
               <span className="w-5 h-5 rounded-md bg-white dark:bg-gray-800 border border-gray-200 dark:border-gray-700 flex items-center justify-center overflow-hidden shrink-0">
-                <AppLogo domain={app1.iconDomain ?? app1.domain} iconUrl={app1.iconUrl} name={app1.name} size={16} />
+                <AppLogo domain={app1.iconDomain ?? app1.domain} iconUrl={app1.iconUrl} name={app1.name} size={16} decorative />
               </span>
               {app1.name}
             </div>
             <div className="p-3 text-xs font-bold text-gray-900 dark:text-gray-100 border-l border-gray-200 dark:border-gray-800 flex items-center gap-2">
               <span className="w-5 h-5 rounded-md bg-white dark:bg-gray-800 border border-gray-200 dark:border-gray-700 flex items-center justify-center overflow-hidden shrink-0">
-                <AppLogo domain={app2.iconDomain ?? app2.domain} iconUrl={app2.iconUrl} name={app2.name} size={16} />
+                <AppLogo domain={app2.iconDomain ?? app2.domain} iconUrl={app2.iconUrl} name={app2.name} size={16} decorative />
               </span>
               {app2.name}
             </div>
@@ -222,6 +291,22 @@ export default async function ComparisonPage({
             </div>
           );
         })()}
+
+        {/* Related articles about the compared apps */}
+        {related.length > 0 && (
+          <section className="mt-14 pt-10 border-t border-gray-200 dark:border-gray-800">
+            <h2 className="text-xl font-bold text-gray-900 dark:text-gray-100 mb-6">
+              {isEs
+                ? `Más sobre ${seo.names[0]} y ${seo.names[1]}`
+                : `More about ${seo.names[0]} and ${seo.names[1]}`}
+            </h2>
+            <div className="grid grid-cols-1 sm:grid-cols-2 gap-5">
+              {related.map((article) => (
+                <ArticleCard key={article.slug} article={article} locale={locale} />
+              ))}
+            </div>
+          </section>
+        )}
 
       </main>
       <Footer />

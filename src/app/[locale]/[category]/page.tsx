@@ -4,6 +4,7 @@ import { CategorySection } from '@/components/CategorySection';
 import { Footer } from '@/components/Footer';
 import { categories, getCategoryBySlug } from '@/data/methods';
 import type { Metadata } from 'next';
+import { defaultOgImage } from '@/lib/seo';
 import { jsonLd } from '@/lib/jsonLd';
 
 const SITE_URL = process.env.NEXT_PUBLIC_SITE_URL ?? 'https://extraearnings.co';
@@ -28,7 +29,9 @@ export async function generateMetadata({
   const t = await getTranslations({ locale, namespace: 'categories' });
   const categoryId = cat.id as 'surveys' | 'research' | 'aiTraining' | 'gaming' | 'photography';
   const title = t(`${categoryId}.title`);
-  const description = t(`${categoryId}.description`);
+  // Texto propio de 140-160 caracteres: `description` es el párrafo largo de la
+  // sección y Google lo recortaba.
+  const description = t(`${categoryId}.metaDescription`);
   const pageUrl = `${SITE_URL}/${locale}/${slug}`;
 
   const seoTitle = isEs
@@ -53,11 +56,13 @@ export async function generateMetadata({
       description,
       siteName: 'Gami · ExtraEarnings',
       locale: isEs ? 'es_ES' : 'en_US',
+      images: [defaultOgImage(locale)],
     },
     twitter: {
       card: 'summary_large_image',
       title: seoTitle,
       description,
+      images: [defaultOgImage(locale).url],
     },
     robots: {
       index: true,
@@ -76,7 +81,9 @@ export default async function CategoryPage({
   if (!cat) notFound();
 
   const t = await getTranslations({ locale, namespace: 'ui' });
+  const tAll = await getTranslations({ locale });
   const isEs = locale === 'es';
+  const categoryTitle = tAll(cat.titleKey as never);
 
   const otherCategories = categories.filter((c) => c.id !== cat.id);
 
@@ -93,9 +100,7 @@ export default async function CategoryPage({
       {
         '@type': 'ListItem',
         position: 2,
-        name: isEs
-          ? cat.titleKey
-          : cat.titleKey,
+        name: categoryTitle,
         item: `${SITE_URL}/${locale}/${slug}`,
       },
     ],

@@ -64,7 +64,7 @@ export function BusinessCard({ business, locale }: Props) {
                   hover:border-emerald-300 dark:hover:border-emerald-700 hover:-translate-y-0.5
                   transition-all duration-200"
               >
-                <AppLogo domain={tool.domain} name={tool.name} size={40} />
+                <AppLogo domain={tool.domain} name={tool.name} size={40} decorative />
                 <span className="min-w-0">
                   <span className="block font-extrabold text-[15px] text-gray-900 dark:text-gray-100 leading-tight">
                     {tool.name}

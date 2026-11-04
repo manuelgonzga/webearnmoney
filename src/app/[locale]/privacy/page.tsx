@@ -1,5 +1,6 @@
 import { Footer } from '@/components/Footer';
 import type { Metadata } from 'next';
+import { socialMeta } from '@/lib/seo';
 
 const SITE_URL = process.env.NEXT_PUBLIC_SITE_URL ?? 'https://extraearnings.co';
 
@@ -10,14 +11,18 @@ export async function generateMetadata({
 }): Promise<Metadata> {
   const { locale } = await params;
   const isEs = locale === 'es';
+  const title = isEs ? 'Política de Privacidad · ExtraEarnings' : 'Privacy Policy · ExtraEarnings';
+  const description = isEs
+    ? 'Política de privacidad y cookies de ExtraEarnings.co'
+    : 'Privacy policy and cookies for ExtraEarnings.co';
   return {
-    title: isEs ? 'Política de Privacidad · ExtraEarnings' : 'Privacy Policy · ExtraEarnings',
-    description: isEs
-      ? 'Política de privacidad y cookies de ExtraEarnings.co'
-      : 'Privacy policy and cookies for ExtraEarnings.co',
+    title,
+    description,
+    ...socialMeta({ title, description, url: `${SITE_URL}/${locale}/privacy`, locale }),
     alternates: {
       canonical: `${SITE_URL}/${locale}/privacy`,
       languages: {
+        'x-default': `${SITE_URL}/en/privacy`,
         es: `${SITE_URL}/es/privacy`,
         en: `${SITE_URL}/en/privacy`,
       },

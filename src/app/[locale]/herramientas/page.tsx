@@ -2,6 +2,7 @@ import { Footer } from '@/components/Footer';
 import { BusinessCard } from '@/components/BusinessCard';
 import { businesses } from '@/data/businesses';
 import type { Metadata } from 'next';
+import { defaultOgImage } from '@/lib/seo';
 import { jsonLd } from '@/lib/jsonLd';
 import { canarina } from '@/lib/fonts';
 import { HighlightedText } from '@/components/HighlightedText';
@@ -52,11 +53,13 @@ export async function generateMetadata({
       description,
       siteName: 'Gami · ExtraEarnings',
       locale: isEs ? 'es_ES' : 'en_US',
+      images: [defaultOgImage(locale)],
     },
     twitter: {
       card: 'summary_large_image',
       title,
       description,
+      images: [defaultOgImage(locale).url],
     },
     robots: {
       index: true,
