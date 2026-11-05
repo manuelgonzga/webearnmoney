@@ -54,7 +54,8 @@ export function ArticleSchema({ article, locale }: Props) {
       name: content.title,
       description: content.metaDescription,
       thumbnailUrl: `https://img.youtube.com/vi/${article.youtubeId}/maxresdefault.jpg`,
-      uploadDate: article.publishedAt,
+      // Fecha real del vídeo en YouTube; si faltara, la del artículo.
+      uploadDate: article.videoUploadDate ?? article.publishedAt,
       contentUrl: `https://www.youtube.com/watch?v=${article.youtubeId}`,
       embedUrl: `https://www.youtube.com/embed/${article.youtubeId}`,
     };

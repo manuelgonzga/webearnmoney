@@ -22,12 +22,12 @@ export async function generateMetadata({
   const pageUrl = `${SITE_URL}/${locale}`;
 
   const title = isEs
-    ? 'Gami · ExtraEarnings | Apps verificadas para ganar dinero desde casa'
-    : 'Gami · ExtraEarnings | Verified apps to earn money from home';
+    ? 'Apps para ganar dinero desde casa | Gami · ExtraEarnings'
+    : 'Apps to Earn Money From Home | Gami · ExtraEarnings';
 
   const description = isEs
-    ? 'Descubre más de 20 apps verificadas para ganar dinero desde casa: encuestas pagadas, juegos, ancho de banda compartido, cashback, microtareas y más. Sin inversión, sin engaños. Actualizado 2026.'
-    : 'Discover 20+ verified apps to earn money from home: paid surveys, gaming rewards, bandwidth sharing, cashback, microtasks, and more. No investment required. Updated 2026.';
+    ? 'Pruebo cada app que dice pagar y solo listo las que lo hacen: encuestas, microtareas, cashback, IA y más. Sin inversión. Pagos reales, 2026.'
+    : 'I test every app that claims to pay and list only those that do: surveys, microtasks, cashback, AI work and more. No investment. Real payouts, 2026.';
 
   const keywords = isEs
     ? 'ganar dinero desde casa, encuestas remuneradas, trabajo remoto, ganar dinero online, ganar dinero sin inversión, apps para ganar dinero, attapoll, swagbucks, prolific, freecash'

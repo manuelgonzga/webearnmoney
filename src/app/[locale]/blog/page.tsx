@@ -19,12 +19,12 @@ export async function generateMetadata({
   const pageUrl = `${SITE_URL}/${locale}/blog`;
 
   const title = isEs
-    ? 'Blog · Artículos sobre cómo ganar dinero desde casa en 2026'
-    : 'Blog · Articles on how to earn money from home in 2026';
+    ? 'Guías para ganar dinero desde casa | Gami · ExtraEarnings'
+    : 'Guides to Earn Money From Home | Gami · ExtraEarnings';
 
   const description = isEs
-    ? 'Guías, estrategias y consejos actualizados para ganar dinero online desde casa. Artículos verificados con métodos reales, sin inversión y sin engaños.'
-    : 'Updated guides, strategies, and tips to earn money online from home. Verified articles with real methods, no investment, and no scams.';
+    ? 'Reseñas y guías para ganar dinero online desde casa: cuánto paga cada app, cómo cobrar y cómo evitar estafas. Probado por mí, sin humo.'
+    : 'Reviews and guides to earn money online from home: what each app really pays, how to cash out and how to avoid scams. Tested by me, no hype.';
 
   const keywords = isEs
     ? 'blog ganar dinero, artículos ganar dinero online, guías ingresos extra, consejos dinero desde casa, estrategias ingresos pasivos'

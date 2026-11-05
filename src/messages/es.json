@@ -11,7 +11,7 @@
     },
     "hero": {
         "headline": "Pruebo cada app que dice pagar. Aquí solo están las que lo hacen.",
-        "subheadline": "Con pagos comprobados y guías claras para empezar hoy: qué app encaja contigo, cuánto puedes sacar y cómo cobrar cuanto antes.",
+        "subheadline": "Apps para ganar dinero desde casa, con pagos comprobados y guías claras: cuál encaja contigo, cuánto puedes sacar y cómo cobrar cuanto antes.",
         "cta": "Ver métodos",
         "ctaDone": "Empezar ahora",
         "badge1": "Sin inversión inicial",
@@ -65,13 +65,16 @@
         "surveys": {
             "title": "Encuestas remuneradas",
             "description": "La forma más sencilla de empezar a ganar dinero online. Sin experiencia ni inversión: completa encuestas desde casa o desde el móvil y cobra por PayPal o gift cards. Con solo 20 o 30 minutos al día puedes construir un ingreso extra constante sin complicaciones.",
-            "metaDescription": "Gana dinero con encuestas remuneradas desde casa o el móvil. Sin experiencia ni inversión: cobra por PayPal o gift cards con 20-30 minutos al día.",
+            "metaDescription": "Encuestas remuneradas para ganar dinero desde casa o el móvil, sin experiencia ni inversión. Cobra por PayPal o gift cards con 20-30 min al día.",
+            "metaTitle": "Mejores encuestas remuneradas 2026: apps que sí pagan | Gami",
             "tip": "Regístrate en las dos para tener siempre encuestas disponibles. Attapoll va perfecta para el móvil; Prime Opinion te da puntos incluso cuando te descartan de una encuesta. Con constancia el dinero se acumula antes de lo que crees."
         },
         "research": {
             "title": "Estudios de investigación",
             "description": "Participa en estudios académicos y de mercado realizados por universidades e investigadores de todo el mundo. Cada sesión dura entre 15 y 60 minutos y la remuneración es bastante mayor que la de las encuestas normales. Solo necesitas una cuenta y tener el perfil completo.",
-            "metaDescription": "Participa en estudios de universidades e investigadores y cobra más que con encuestas normales. Sesiones de 15 a 60 minutos desde casa y sin experiencia.",
+            "metaDescription": "Estudios remunerados de universidades e investigadores: sesiones de 15 a 60 minutos desde casa y pagos mayores que en las encuestas normales.",
+            "metaTitle": "Estudios remunerados: cobra por participar (2026) | Gami",
+            "h1": "Estudios remunerados de investigación",
             "tip": "Rellena tu perfil desde el primer día. Cuanto más detallado esté, más estudios te encajarán. Prolific es ideal para empezar porque siempre hay algo disponible; Respondent paga mejor pero apunta a perfiles más profesionales."
         },
         "aiRemote": {
@@ -83,43 +86,51 @@
         "gaming": {
             "title": "Dinero jugando",
             "description": "Plataformas que te pagan por descargar y jugar nuevos títulos, alcanzar ciertos niveles o completar misiones en juegos de móvil y escritorio. Sin inversión previa, solo tu tiempo. Ideal tanto para gamers habituales como para quien quiera sacarle partido a sus ratos libres.",
-            "metaDescription": "Plataformas que te pagan por jugar a juegos de móvil y PC, subir de nivel o completar misiones. Sin inversión: solo tu tiempo. Compara las mejores opciones.",
+            "metaDescription": "Gana dinero jugando: plataformas que pagan por jugar en móvil y PC, subir de nivel o completar misiones. Sin inversión, solo tu tiempo.",
+            "metaTitle": "Ganar dinero jugando: apps y juegos que pagan (2026) | Gami",
             "tip": "Céntrate en juegos que ya conozcas o que sean fáciles de completar rápido. Usar las dos plataformas a la vez te da más oportunidades: Gemsloot tiene más opciones con criptomonedas, Freecash paga mejor por misiones de apps."
         },
         "bandwidth": {
             "title": "Alquila tu conexión",
             "description": "Gana dinero de forma completamente pasiva compartiendo el ancho de banda que no utilizas. Instala la app, déjala activa en segundo plano y recibe pagos automáticos cada mes sin hacer nada más. No consume datos visibles ni afecta a tu conexión habitual.",
-            "metaDescription": "Gana dinero pasivo compartiendo el ancho de banda que no usas. Instala la app, déjala en segundo plano y cobra cada mes sin hacer nada más.",
+            "metaDescription": "Ingresos pasivos con tu conexión: comparte el ancho de banda que no usas, deja la app en segundo plano y cobra cada mes sin hacer nada más.",
+            "metaTitle": "Ingresos pasivos con tu internet: apps que pagan | Gami",
+            "h1": "Ingresos pasivos con tu conexión",
             "tip": "Cuantos más dispositivos tengas conectados a la vez, más ganas. Puedes tener Honeygain y Pawns.app activos al mismo tiempo en el mismo equipo y sumar ingresos de las dos plataformas sin esfuerzo adicional."
         },
         "microtasks": {
             "title": "Microtareas online",
             "description": "Completa pequeñas tareas digitales desde cualquier dispositivo y cobra por cada una. Clasificar imágenes, transcribir audios, hacer búsquedas web o probar apps: cada tarea tarda entre uno y diez minutos y los pagos se acumulan con constancia. Sin experiencia previa, sin compromisos de horario.",
-            "metaDescription": "Completa microtareas online desde cualquier dispositivo y cobra por cada una: clasificar imágenes, transcribir audio o probar apps. Sin experiencia ni horarios.",
+            "metaDescription": "Microtareas online para cobrar por cada tarea desde cualquier dispositivo: clasificar imágenes, transcribir audio o probar apps. Sin horarios.",
+            "metaTitle": "Microtareas online: apps para cobrar por tarea (2026) | Gami",
             "tip": "Atlas Capture paga por grabar vídeos cortos con tu iPhone y es la más sencilla de empezar, pero de momento solo está disponible en iPhone. Clickworker tiene tareas más variadas y funciona en cualquier dispositivo, aunque requiere pasar una evaluación inicial. Usar las dos te garantiza siempre algo disponible."
         },
         "languages": {
             "title": "Clases particulares online",
             "description": "Si dominas una materia puedes cobrar por enseñarla a otras personas desde casa: idiomas, matemáticas, música, programación o cualquier asignatura que domines. Tú fijas tu precio, tu horario y el número de clases que quieres dar. Sin titulación obligatoria para empezar.",
-            "metaDescription": "Cobra por dar clases particulares online: idiomas, matemáticas, música o programación. Tú fijas precio y horario, y no necesitas titulación para empezar.",
+            "metaDescription": "Da clases particulares online de idiomas, matemáticas, música o programación. Fijas tu precio y horario, sin necesitar titulación.",
+            "metaTitle": "Dar clases particulares online: dónde y cuánto cobrar | Gami",
             "tip": "Preply e iTalki son las mejores opciones para idiomas, con más volumen de alumnos internacionales. Superprof, Classgap y TusClasesParticulares cubren cualquier materia y están más orientadas al mercado hispanohablante. Combinar varias plataformas te da más visibilidad y más alumnos."
         },
         "cashback": {
             "title": "Cashback en compras",
             "description": "Recupera un porcentaje de lo que ya gastas en tiendas online simplemente accediendo a ellas a través de estas plataformas. Sin cambiar tus hábitos de compra, sin códigos de descuento y sin coste alguno. El dinero vuelve a tu cuenta de forma automática después de cada compra confirmada.",
-            "metaDescription": "Recupera dinero de tus compras online con plataformas de cashback. Sin códigos ni cambiar tus hábitos: el dinero vuelve tras cada compra confirmada.",
+            "metaDescription": "Cashback en compras online: recupera dinero de lo que ya compras, sin códigos de descuento ni cambiar tus hábitos. Se abona tras cada compra.",
+            "metaTitle": "Cashback en compras online: mejores plataformas | Gami",
             "tip": "Activa la extensión del navegador para que te avise automáticamente cada vez que entres en una tienda compatible. TopCashback tiene las comisiones más altas del mercado; iGraal destaca por su catálogo en tiendas europeas y españolas. Úsalas juntas para cubrir más tiendas. Beruby suma cashback en viajes, moda y tecnología, y La Cuponera te devuelve dinero en la compra del súper subiendo el ticket."
         },
         "freelance": {
             "title": "Trabajo freelance",
             "description": "Ofrece tus habilidades a clientes de todo el mundo y cobra por proyecto o por hora. Diseño, programación, redacción, marketing, traducción, edición de vídeo y mucho más. Sin jefe, sin horario fijo y sin límite de ingresos: cobras lo que el mercado paga por lo que sabes hacer.",
-            "metaDescription": "Ofrece tus habilidades a clientes de todo el mundo y cobra por proyecto o por hora: diseño, programación, redacción, traducción y más. Sin jefe ni horario fijo.",
+            "metaDescription": "Trabajo freelance: ofrece diseño, programación, redacción o traducción a clientes de todo el mundo y cobra por proyecto o por hora.",
+            "metaTitle": "Trabajo freelance: dónde conseguir clientes | Gami",
             "tip": "Upwork funciona mejor para proyectos de mayor envergadura y clientes recurrentes; Fiverr es ideal para servicios concretos y empezar a construir reputación rápido. Muchos freelancers usan las dos: Fiverr para atraer los primeros clientes y Upwork para escalar los ingresos."
         },
         "fintech": {
             "title": "Minería de criptomonedas",
             "description": "Gana criptomonedas usando la potencia de tu ordenador mientras no lo estás usando. Estas plataformas instalan un software de minería que aprovecha tu GPU o CPU para generar ingresos pasivos de forma automática. Sin conocimientos técnicos: instalas, activas y empiezas a acumular.",
-            "metaDescription": "Gana criptomonedas minando con la GPU o CPU de tu ordenador cuando no lo usas. Sin conocimientos técnicos: instalas, activas y acumulas. Opciones verificadas.",
+            "metaDescription": "Minería de criptomonedas con tu PC: gana cripto con la GPU o CPU cuando no la usas. Sin conocimientos técnicos: instalas, activas y acumulas.",
+            "metaTitle": "Minar criptomonedas con tu PC: plataformas probadas | Gami",
             "tip": "Ember es una app móvil donde acumulas satoshis de Bitcoin pulsando un botón cada día, sin hardware ni conocimientos técnicos. Kryptex sí es minería real de PC con GPU, con ingresos mayores pero que requieren un ordenador potente. Perfectamente compatibles: usa Ember desde el móvil y Kryptex en el ordenador."
         },
         "photography": {
@@ -131,31 +142,37 @@
         "webTesting": {
             "title": "Tester web",
             "description": "Cobra por navegar webs y apps como un usuario real y dar tu opinión. Las empresas necesitan saber si sus productos son fáciles de usar antes de lanzarlos, y pagan bien por ese feedback. Sin conocimientos técnicos: solo necesitas un ordenador, auriculares y ser capaz de expresar lo que piensas mientras navegas.",
-            "metaDescription": "Cobra por navegar webs y apps como un usuario real y dar tu opinión. Sin conocimientos técnicos: solo un ordenador y auriculares.",
+            "metaDescription": "Cobra por probar webs y apps como un usuario real y contar tu opinión. Sin conocimientos técnicos: solo un ordenador y auriculares.",
+            "metaTitle": "Cobrar por probar webs y apps: plataformas de testers | Gami",
+            "h1": "Cobrar por probar webs y apps",
             "tip": "SerpClix es el mejor punto de entrada: te pagan por hacer clics en resultados de búsqueda de Google, sin conocimientos técnicos. UserTesting paga bastante más por test, pero antes hay que superar el test de práctica y esperar a que tu perfil encaje. Con las dos activas maximizas tus oportunidades."
         },
         "investing": {
             "title": "Inversión en criptos",
             "description": "Haz crecer tu dinero comprando y manteniendo criptomonedas desde plataformas reguladas y fáciles de usar. Puedes empezar con pequeñas cantidades, comprar con euros y, en algunos casos, generar rendimiento extra con staking. Es una opción a largo plazo, no un método de dinero rápido: el valor sube y baja. Contenido informativo, no es consejo de inversión.",
-            "metaDescription": "Compara plataformas reguladas para comprar y mantener criptomonedas con poco dinero. A largo plazo y con riesgo. Informativo, no es consejo financiero.",
+            "metaDescription": "Invertir en criptomonedas desde plataformas reguladas y con poco dinero. Es a largo plazo y con riesgo. Contenido informativo, no consejo financiero.",
+            "metaTitle": "Invertir en criptomonedas: plataformas para empezar | Gami",
             "tip": "Bit2Me es la mejor opción principal: buena atención al cliente, comisiones competitivas y herramientas para el inversor. Coinbase destaca por su interfaz sencilla y su amplio catálogo. Invierte solo lo que puedas permitirte perder y no pongas todo en una única criptomoneda."
         },
         "remoteJobs": {
             "title": "Trabajos remotos",
             "description": "Empleos y contratos en remoto con empresas de todo el mundo, cobrando en dólares y sin moverte de casa. Aquí no hay microtareas: son trabajos de verdad, con proceso de selección, horas y proyectos que pueden convertirse en un sueldo. Exigen un perfil profesional, sobre todo técnico, y un buen nivel de inglés.",
-            "metaDescription": "Empleos y contratos remotos reales con empresas de todo el mundo, pagados en dólares. Con proceso de selección, perfil técnico y buen inglés.",
+            "metaDescription": "Trabajos remotos reales con empresas de todo el mundo, pagados en dólares. Con proceso de selección, perfil técnico y buen nivel de inglés.",
+            "metaTitle": "Trabajos remotos en dólares: dónde buscarlos (2026) | Gami",
             "tip": "Mercor es la mejor puerta de entrada: la selección empieza con una entrevista en vídeo de unos 20 minutos, admite desde perfiles generalistas hasta especialistas y paga por horas cada semana. BairesDev es otra liga: puestos estables a largo plazo para perfiles tecnológicos, con un proceso de selección más largo y exigente. Antes de aplicar, revisa en cada oferta si tu país está entre los admitidos."
         },
         "mysteryShopping": {
             "title": "Cliente misterioso",
             "description": "Cobra por hacer tareas sencillas en tiendas y comercios de tu ciudad: comprobar precios, verificar que un producto está bien colocado o que una promoción se cumple, y mandar una foto como prueba. No necesitas experiencia ni ir expresamente: aprovechas recados que ya ibas a hacer y cobras por el camino.",
-            "metaDescription": "Cobra por tareas sencillas en tiendas de tu ciudad: comprobar precios o promociones y enviar una foto. Aprovecha recados que ya ibas a hacer. Sin experiencia.",
+            "metaDescription": "Cliente misterioso: cobra por comprobar precios o promociones en tiendas de tu ciudad y enviar una foto. Aprovecha tus recados, sin experiencia.",
+            "metaTitle": "Cliente misterioso: apps y cuánto se cobra (2026) | Gami",
             "tip": "BeMyEye es la mejor puerta de entrada: tiene la mayor variedad de misiones y paga directo por PayPal, aunque sus tarifas más bajas exigen volumen. Roamler destaca por misiones mejor pagadas y más estructuradas en retail, aunque la disponibilidad depende mucho de tu zona. Activa las dos y comprueba el mapa de tu ciudad antes de ilusionarte con ninguna."
         },
         "aiTraining": {
             "title": "Entrenamiento de IA",
             "description": "Las grandes empresas de IA pagan por horas a personas que evalúan y mejoran las respuestas de sus modelos, en remoto y a tu ritmo. Eso sí, exige conocimientos reales en algún campo: programación, matemáticas, redacción, medicina, derecho u otro oficio especializado.",
-            "metaDescription": "Las grandes empresas de IA pagan por horas a quien evalúa y mejora las respuestas de sus modelos. En remoto y a tu ritmo, pero exige conocimientos reales.",
+            "metaDescription": "Trabaja entrenando IA: las grandes empresas pagan por horas a quien evalúa y mejora sus modelos. En remoto y a tu ritmo, con conocimientos reales.",
+            "metaTitle": "Trabajar entrenando IA: plataformas que pagan (2026) | Gami",
             "tip": "micro1 es la mejor puerta de entrada: la criba inicial es una entrevista con su propia IA, hay más proyectos abiertos y el pago por hora es superior. Alignerr funciona bien como segunda plataforma para cubrir los huecos, porque en ambas los proyectos aparecen y se agotan por rachas. Regístrate en las dos y detalla todas tus habilidades en el perfil: es lo que determina a cuántos proyectos puedes optar."
         }
     },

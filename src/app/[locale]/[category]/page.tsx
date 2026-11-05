@@ -28,15 +28,14 @@ export async function generateMetadata({
   const isEs = locale === 'es';
   const t = await getTranslations({ locale, namespace: 'categories' });
   const categoryId = cat.id as 'surveys' | 'research' | 'aiTraining' | 'gaming' | 'photography';
-  const title = t(`${categoryId}.title`);
   // Texto propio de 140-160 caracteres: `description` es el párrafo largo de la
   // sección y Google lo recortaba.
   const description = t(`${categoryId}.metaDescription`);
   const pageUrl = `${SITE_URL}/${locale}/${slug}`;
 
-  const seoTitle = isEs
-    ? `${title} · Guía completa 2026 para ganar dinero desde casa`
-    : `${title} · Complete 2026 guide to earn money from home`;
+  // Title propio de cada categoría (keyword específica + "| Gami"), en vez del
+  // mismo sufijo largo para las 14: pasaba de 60 caracteres y se repetía.
+  const seoTitle = t(`${categoryId}.metaTitle`);
 
   return {
     title: seoTitle,

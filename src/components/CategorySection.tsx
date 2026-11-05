@@ -19,7 +19,7 @@ const CATEGORY_KEYWORDS: Record<string, Record<string, string[]>> = {
   fintech: { es: ['criptomonedas'], en: ['crypto'] },
   microtasks: { es: ['microtareas'], en: ['microtasks'] },
   freelance: { es: ['freelance'], en: ['freelance'] },
-  webTesting: { es: ['tester'], en: ['testing'] },
+  webTesting: { es: ['tester', 'probar'], en: ['testing', 'test'] },
   languages: { es: ['particulares'], en: ['private'] },
   investing: { es: ['criptos'], en: ['crypto'] },
   remoteJobs: { es: ['remotos'], en: ['remote'] },
@@ -225,6 +225,10 @@ export async function CategorySection({ category, index = 0, variant = 'preview'
   const t = await getTranslations();
   const locale = await getLocale();
   const isFull = variant === 'full';
+  // En la página propia de la categoría el H1 puede ser más descriptivo que el
+  // nombre corto de la home (campo `h1` opcional en los mensajes).
+  const h1Key = `categories.${category.id}.h1`;
+  const headingText = isFull && t.has(h1Key as never) ? t(h1Key as never) : t(category.titleKey as never);
   const displayApps = isFull ? category.apps : category.apps.slice(0, 2);
   // Two cards already fill the row on desktop, so a carousel would have nothing
   // left to reveal — only paginate once there is a third app to reach.
@@ -252,7 +256,7 @@ export async function CategorySection({ category, index = 0, variant = 'preview'
             return (
               <Heading className={`${canarina.className} text-2xl md:text-3xl text-gray-900 dark:text-gray-100 leading-tight ${isFull ? '' : 'sm:pr-28'}`}>
                 <HighlightedText
-                  text={t(category.titleKey)}
+                  text={headingText}
                   keywords={CATEGORY_KEYWORDS[category.id]?.[locale] ?? []}
                 />
               </Heading>

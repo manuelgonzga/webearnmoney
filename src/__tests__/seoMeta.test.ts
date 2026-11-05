@@ -41,6 +41,19 @@ describe('SEO: categorías', () => {
       const entry = (messages.categories as Record<string, { metaDescription?: string }>)[cat.id];
       expect(entry?.metaDescription).toBeTruthy();
       expect(entry!.metaDescription!.length).toBeLessThanOrEqual(MAX_DESCRIPTION);
+      const title = (entry as { metaTitle?: string }).metaTitle;
+      expect(title).toBeTruthy();
+      expect(title!.length).toBeLessThanOrEqual(MAX_TITLE);
+      expect(title!).toMatch(/\| Gami$/);
+    }
+  });
+});
+
+describe('SEO: vídeos', () => {
+  it('cada artículo con vídeo tiene la fecha real de subida en ISO 8601', () => {
+    for (const a of articles) {
+      if (!a.youtubeId) continue;
+      expect({ slug: a.slug, ok: !!a.videoUploadDate && !Number.isNaN(Date.parse(a.videoUploadDate)) }).toEqual({ slug: a.slug, ok: true });
     }
   });
 });

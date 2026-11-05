@@ -26,6 +26,8 @@ export type Article = {
   updatedAt: string;
   readingTimeMinutes: number;
   youtubeId?: string;
+  /** Fecha real de subida del vídeo a YouTube (ISO 8601), para el VideoObject. */
+  videoUploadDate?: string;
   es: ArticleContent;
   en: ArticleContent;
 };
@@ -38,6 +40,7 @@ export const articles: Article[] = [
     updatedAt: '2026-07-14',
     readingTimeMinutes: 6,
     youtubeId: '5vHuYz6wZ3g',
+    videoUploadDate: '2026-07-13T07:47:25-07:00',
     es: {
       title: 'Honeygain: La VERDAD de cuánto se gana (Tutorial completo 2026)',
       metaTitle: 'Honeygain opiniones 2026: cómo funciona y si merece la pena',
@@ -138,6 +141,7 @@ export const articles: Article[] = [
     updatedAt: '2026-07-15',
     readingTimeMinutes: 6,
     youtubeId: 'ErkvxAF-R6U',
+    videoUploadDate: '2026-07-15T01:00:29-07:00',
     es: {
       title: 'AttaPoll: ¿Paga de verdad? Cuánto se gana y cómo cobrar (2026)',
       metaTitle: 'AttaPoll: cómo funciona y cuánto paga · Guía completa 2026',
@@ -294,10 +298,11 @@ export const articles: Article[] = [
     updatedAt: '2026-07-16',
     readingTimeMinutes: 5,
     youtubeId: 'DZQDmm_nxxY',
+    videoUploadDate: '2026-07-16T09:00:33-07:00',
     es: {
       title: '5 errores que te impiden ganar dinero por internet (evítalos YA)',
-      metaTitle: 'Microtrabajos online 2026: errores de novato y estafas',
-      metaDescription: 'Los 5 errores más comunes al buscar ingresos extra online: expectativas irreales, influencers, IA, no diversificar y pagar por trabajar. Evítalos.',
+      metaTitle: 'Ganar dinero por internet: 5 errores que debes evitar',
+      metaDescription: 'Los 5 errores más comunes al ganar dinero por internet: expectativas irreales, influencers, IA, no diversificar y pagar por trabajar. Cómo evitarlos.',
       keywords: 'ganar dinero por internet, microtrabajos online, errores ganar dinero online, ingresos extra internet, encuestas remuneradas, estafas ingresos online, ganar dinero desde casa',
       excerpt: 'Los cinco errores que cometen casi todos los principiantes al intentar ganar dinero por internet, y que les hacen tirar la toalla antes de cobrar su primer euro.',
       relatedArticleSlugs: ['attapoll-como-funciona-y-cuanto-paga', 'honeygain-tutorial-cuanto-se-gana', 'gemsloot-opiniones-cofres-y-pagos', 'ganar-dinero-solo-con-el-movil', 'clickworker-opiniones-vale-la-pena', 'por-que-bloquean-tu-cuenta-al-retirar', 'sms-profit-opiniones-y-peligros', 'mejores-herramientas-ia-crear-shorts', 'ganar-dinero-con-elevenlabs', 'mejores-webs-trabajo-remoto'],
@@ -342,8 +347,8 @@ export const articles: Article[] = [
     },
     en: {
       title: '5 mistakes that stop you from earning money online (avoid them NOW)',
-      metaTitle: 'Online microtasks 2026: beginner mistakes and scams to avoid',
-      metaDescription: 'The 5 most common mistakes when seeking extra income online: unrealistic hopes, influencers, AI, not diversifying and paying to work. Learn to avoid them.',
+      metaTitle: 'Earn Money Online: 5 Mistakes That Hold You Back (2026)',
+      metaDescription: 'The 5 most common mistakes when trying to earn money online: unrealistic hopes, influencers, AI, not diversifying and paying to work. How to avoid them.',
       keywords: 'earn money online, online microtasks, mistakes earning money online, extra income internet, paid surveys, online income scams, make money from home',
       excerpt: 'The five mistakes almost every beginner makes when trying to earn money online, the ones that make them quit before cashing out their first dollar.',
       relatedArticleSlugs: ['attapoll-como-funciona-y-cuanto-paga', 'honeygain-tutorial-cuanto-se-gana', 'gemsloot-opiniones-cofres-y-pagos', 'ganar-dinero-solo-con-el-movil', 'clickworker-opiniones-vale-la-pena', 'por-que-bloquean-tu-cuenta-al-retirar', 'sms-profit-opiniones-y-peligros', 'mejores-herramientas-ia-crear-shorts', 'ganar-dinero-con-elevenlabs', 'mejores-webs-trabajo-remoto'],
@@ -394,6 +399,7 @@ export const articles: Article[] = [
     updatedAt: '2026-07-17',
     readingTimeMinutes: 7,
     youtubeId: 'p5WDtH6R76k',
+    videoUploadDate: '2026-07-17T07:00:14-07:00',
     es: {
       title: 'Probé GemsLoot: lo que nadie te cuenta (cofres, pagos y truco secreto)',
       metaTitle: 'Gemsloot: cómo funciona, cuánto paga y cómo cobrar (2026)',
@@ -554,6 +560,7 @@ export const articles: Article[] = [
     updatedAt: '2026-07-18',
     readingTimeMinutes: 7,
     youtubeId: 'ZejmOwqN9GU',
+    videoUploadDate: '2026-07-18T08:00:08-07:00',
     es: {
       title: 'Cómo ganar dinero SOLO con tu móvil (sin ordenador) — 5 formas reales',
       metaTitle: 'Ganar dinero con el móvil: mejores apps y métodos 2026',
@@ -654,6 +661,7 @@ export const articles: Article[] = [
     updatedAt: '2026-07-19',
     readingTimeMinutes: 6,
     youtubeId: 'lAfgjVbCHdg',
+    videoUploadDate: '2026-07-19T07:00:20-07:00',
     es: {
       title: 'Clickworker: ¿vale la pena en 2026? Mi experiencia real + cómo desbloquear UHRS',
       metaTitle: 'Clickworker: cuánto se gana, cómo cobrar y opiniones reales',
@@ -768,10 +776,11 @@ export const articles: Article[] = [
     updatedAt: '2026-07-20',
     readingTimeMinutes: 7,
     youtubeId: 'SCc3peuF1_w',
+    videoUploadDate: '2026-07-20T08:00:13-07:00',
     es: {
       title: '¿Te bloquean al retirar? La verdad de los baneos en páginas de encuestas',
       metaTitle: 'Cuenta bloqueada en apps de encuestas: evítalo y recupérala',
-      metaDescription: 'Por qué las plataformas de encuestas bloquean cuentas al retirar, qué son los falsos positivos y 6 reglas para blindar tu perfil y tus ganancias.',
+      metaDescription: 'Baneo en páginas de encuestas: por qué bloquean cuentas al retirar, qué son los falsos positivos y 6 reglas para blindar tu perfil y tus ganancias.',
       keywords: 'baneo páginas de encuestas, cuenta bloqueada encuestas, bloqueo cuenta al retirar, falsos positivos vpn, evitar baneo plataformas, recuperar cuenta suspendida, encuestas remuneradas seguridad',
       excerpt: 'Por qué las plataformas bloquean cuentas justo al solicitar el pago, cuándo es culpa tuya y cuándo es un falso positivo, y las 6 reglas para blindar tu perfil.',
       relatedArticleSlugs: ['5-errores-que-impiden-ganar-dinero-online', 'attapoll-como-funciona-y-cuanto-paga', 'ganar-dinero-solo-con-el-movil', 'sms-profit-opiniones-y-peligros', 'prolific-opiniones-y-trucos', 'que-hacen-con-tus-datos-encuestas', 'mejores-webs-trabajo-remoto', 'como-recibir-mas-encuestas-pagadas'],
@@ -843,7 +852,7 @@ export const articles: Article[] = [
     en: {
       title: 'Blocked when withdrawing? The truth about bans on survey sites',
       metaTitle: 'Banned from survey apps: how to avoid it and get back in',
-      metaDescription: 'Why survey platforms block accounts right at withdrawal, what false positives are, and the 6 rules to protect your profile so you do not lose your earnings.',
+      metaDescription: 'Survey site ban: why platforms block accounts right at withdrawal, what false positives are and 6 rules to protect your profile and earnings.',
       keywords: 'survey site ban, account blocked surveys, account banned at withdrawal, vpn false positives, avoid platform ban, recover suspended account, paid surveys security',
       excerpt: 'Why platforms block accounts right when you request payment, when it is your fault and when it is a false positive, and the 6 rules to protect your profile.',
       relatedArticleSlugs: ['5-errores-que-impiden-ganar-dinero-online', 'attapoll-como-funciona-y-cuanto-paga', 'ganar-dinero-solo-con-el-movil', 'sms-profit-opiniones-y-peligros', 'prolific-opiniones-y-trucos', 'que-hacen-con-tus-datos-encuestas', 'mejores-webs-trabajo-remoto', 'como-recibir-mas-encuestas-pagadas'],
@@ -920,6 +929,7 @@ export const articles: Article[] = [
     updatedAt: '2026-07-21',
     readingTimeMinutes: 6,
     youtubeId: '1N38nOezPy0',
+    videoUploadDate: '2026-07-21T11:25:58-07:00',
     es: {
       title: 'SMS Profit: NO la instales sin ver esto (el peligro que nadie te cuenta)',
       metaTitle: 'SMS Profit opiniones 2026: ¿paga de verdad y es segura?',
@@ -1020,6 +1030,7 @@ export const articles: Article[] = [
     updatedAt: '2026-07-23',
     readingTimeMinutes: 9,
     youtubeId: '-JvDhuJisLI',
+    videoUploadDate: '2026-07-23T11:08:41-07:00',
     es: {
       title: 'Prolific: la página de encuestas MEJOR PAGADA (mi experiencia real)',
       metaTitle: 'Prolific: cómo funciona, cuánto se gana y trucos (guía 2026)',
@@ -1236,6 +1247,7 @@ export const articles: Article[] = [
     updatedAt: '2026-07-28',
     readingTimeMinutes: 8,
     youtubeId: 'iRcLrgNpLMk',
+    videoUploadDate: '2026-07-28T10:30:26-07:00',
     es: {
       title: 'Las 3 MEJORES herramientas para crear Shorts en 2026 (con IA)',
       metaTitle: 'CapCut, OpusClip y Fliki: crear shorts con IA gratis (2026)',
@@ -1362,6 +1374,7 @@ export const articles: Article[] = [
     updatedAt: '2026-07-31',
     readingTimeMinutes: 8,
     youtubeId: 'lbM8XQakHno',
+    videoUploadDate: '2026-07-31T10:36:36-07:00',
     es: {
       title: '¿Qué hacen con tus DATOS cuando respondes encuestas? (la verdad)',
       metaTitle: 'Encuestas remuneradas: ¿venden tus datos? RGPD y estafas',
@@ -1532,6 +1545,7 @@ export const articles: Article[] = [
     updatedAt: '2026-08-01',
     readingTimeMinutes: 11,
     youtubeId: 'IrjyHW1lXuo',
+    videoUploadDate: '2026-08-01T11:58:15-07:00',
     es: {
       title: 'Trabajar entrenando IA: comparo las 6 plataformas más grandes (tier list)',
       metaTitle: 'Entrenar IA por dinero: mejores plataformas y pagos (2026)',
@@ -1674,6 +1688,7 @@ export const articles: Article[] = [
     updatedAt: '2026-08-03',
     readingTimeMinutes: 9,
     youtubeId: 'xhPCOiwjzQs',
+    videoUploadDate: '2026-08-02T13:24:27-07:00',
     es: {
       title: 'TOP 5 mejores páginas de encuestas pagadas en 2026 (que sí pagan)',
       metaTitle: 'Mejores encuestas pagadas 2026: cuál paga más por tu tiempo',
@@ -1834,6 +1849,7 @@ export const articles: Article[] = [
     updatedAt: '2026-08-06',
     readingTimeMinutes: 9,
     youtubeId: 'UlsRsy8ZVT8',
+    videoUploadDate: '2026-08-05T14:30:00-07:00',
     es: {
       title: 'Pawns.app: ¿paga de verdad? Análisis completo y cuánto se gana (2026)',
       metaTitle: 'Pawns.app opiniones 2026: cuánto se gana y cómo cobrar',
@@ -1968,6 +1984,7 @@ export const articles: Article[] = [
     updatedAt: '2026-08-07',
     readingTimeMinutes: 10,
     youtubeId: 'R--q0dWlXk0',
+    videoUploadDate: '2026-08-07T11:48:54-07:00',
     es: {
       title: 'ElevenLabs: 4 formas REALES de ganar dinero con voces IA (2026)',
       metaTitle: 'Ganar dinero con ElevenLabs: vender tu voz, doblaje y más',
@@ -2122,6 +2139,7 @@ export const articles: Article[] = [
     updatedAt: '2026-08-08',
     readingTimeMinutes: 10,
     youtubeId: 'zqXmi5i3BWo',
+    videoUploadDate: '2026-08-08T05:34:59-07:00',
     es: {
       title: 'UserTesting: cómo APROBAR el examen y ganar 10$ por test (2026)',
       metaTitle: 'UserTesting opiniones 2026: cuánto se gana probando webs',
@@ -2300,6 +2318,7 @@ export const articles: Article[] = [
     updatedAt: '2026-08-09',
     readingTimeMinutes: 10,
     youtubeId: 'eemXcVwHm5k',
+    videoUploadDate: '2026-08-09T09:11:17-07:00',
     es: {
       title: 'TOP 5 mejores páginas para encontrar TRABAJO REMOTO en 2026',
       metaTitle: 'Trabajo remoto 2026: mejores webs y cómo lograr entrevista',
@@ -2532,6 +2551,7 @@ export const articles: Article[] = [
     updatedAt: '2026-08-14',
     readingTimeMinutes: 8,
     youtubeId: 'xDFhurC0HYc',
+    videoUploadDate: '2026-08-14T10:47:13-07:00',
     es: {
       title: '3 alternativas a Clickworker que pagan mucho mejor (Prolific, DataAnnotation y micro1)',
       metaTitle: 'Alternativas a Clickworker que pagan más (3 opciones, 2026)',
@@ -2668,6 +2688,7 @@ export const articles: Article[] = [
     updatedAt: '2026-08-16',
     readingTimeMinutes: 10,
     youtubeId: 'CY7xEP49qJI',
+    videoUploadDate: '2026-08-15T04:24:57-07:00',
     es: {
       title: 'Cómo APROBAR la prueba de DataAnnotation (solo tienes 1 intento)',
       metaTitle: 'DataAnnotation: ejemplos de la prueba y por qué te rechazan',
@@ -2866,6 +2887,7 @@ export const articles: Article[] = [
     updatedAt: '2026-08-18',
     readingTimeMinutes: 10,
     youtubeId: 'ufcqYCIwjZo',
+    videoUploadDate: '2026-08-23T14:03:22-07:00',
     es: {
       title: 'TIER LIST: las mejores certificaciones de IA GRATIS en 2026',
       metaTitle: 'Certificaciones de IA gratis: cuáles valoran al contratar',
@@ -3056,6 +3078,7 @@ export const articles: Article[] = [
     updatedAt: '2026-08-24',
     readingTimeMinutes: 9,
     youtubeId: 'azr6Js7YZxs',
+    videoUploadDate: '2026-08-25T11:29:28-07:00',
     es: {
       title: '6 formas de ganar dinero EXTRA en tu ciudad (sin currículum)',
       metaTitle: 'Ganar dinero en tu ciudad sin experiencia: 6 ideas (2026)',
@@ -3214,6 +3237,7 @@ export const articles: Article[] = [
     updatedAt: '2026-08-28',
     readingTimeMinutes: 8,
     youtubeId: 'Xd5YKcRx_bA',
+    videoUploadDate: '2026-08-27T12:05:50-07:00',
     es: {
       title: 'Repocket: ¿paga de verdad o pierdes el tiempo? Análisis honesto',
       metaTitle: 'Repocket opiniones: cuánto se gana y referidos (2026)',
@@ -3306,6 +3330,7 @@ export const articles: Article[] = [
     updatedAt: '2026-08-30',
     readingTimeMinutes: 8,
     youtubeId: 'a3ETMhlR5gc',
+    videoUploadDate: '2026-08-29T09:30:16-07:00',
     es: {
       title: 'Creatify: crea anuncios de vídeo con IA en 2 minutos (tutorial)',
       metaTitle: 'Ganar dinero con Creatify: vender anuncios con IA a negocios',
@@ -3420,6 +3445,7 @@ export const articles: Article[] = [
     updatedAt: '2026-08-31',
     readingTimeMinutes: 8,
     youtubeId: 'Q57iNQxo0vY',
+    videoUploadDate: '2026-08-31T10:17:30-07:00',
     es: {
       title: 'Cómo encontrar trabajo SIN EXPERIENCIA (Universia)',
       metaTitle: 'Universia: currículum con IA y ofertas para tu primer empleo',
@@ -3534,6 +3560,7 @@ export const articles: Article[] = [
     updatedAt: '2026-09-03',
     readingTimeMinutes: 8,
     youtubeId: 'yHJ9x4EO0R4',
+    videoUploadDate: '2026-09-02T13:26:06-07:00',
     es: {
       title: 'Los trucos de Swagbucks que casi nadie usa (juegos, cashback y más)',
       metaTitle: 'Swagbucks opiniones 2026: cómo funciona y cuánto se gana',
@@ -3722,6 +3749,7 @@ export const articles: Article[] = [
     updatedAt: '2026-09-04',
     readingTimeMinutes: 7,
     youtubeId: '0NrKtDsgmI0',
+    videoUploadDate: '2026-09-04T10:26:16-07:00',
     es: {
       title: 'Cómo llegar a los 20$ en Honeygain MUCHO MÁS RÁPIDO (5 Trucos)',
       metaTitle: 'Honeygain: cuánto se gana al mes en 2026 y cómo cobrar antes',
@@ -3834,6 +3862,7 @@ export const articles: Article[] = [
     updatedAt: '2026-09-05',
     readingTimeMinutes: 8,
     youtubeId: '-GiIAamGiUs',
+    videoUploadDate: '2026-09-06T04:34:14-07:00',
     es: {
       title: 'Cómo recibir MÁS encuestas PAGADAS (7 trucos que sí funcionan)',
       metaTitle: 'Por qué no te llegan encuestas y cómo solucionarlo (2026)',
@@ -3998,6 +4027,7 @@ export const articles: Article[] = [
     updatedAt: '2026-09-08',
     readingTimeMinutes: 7,
     youtubeId: 'Fl_gV5coqck',
+    videoUploadDate: '2026-09-08T05:06:04-07:00',
     es: {
       title: 'Cómo Conseguir TRABAJO SIENDO ESTUDIANTE (Sin Experiencia y Fines de Semana)',
       metaTitle: 'StudentJob: trabajos de finde y sin experiencia en 2026',
@@ -4108,10 +4138,11 @@ export const articles: Article[] = [
     updatedAt: '2026-09-12',
     readingTimeMinutes: 11,
     youtubeId: 'epk89n61d64',
+    videoUploadDate: '2026-09-11T10:57:35-07:00',
     es: {
       title: '6 Negocios con IA que Realmente Pagan y Funcionan (Tarifas y Datos Reales)',
       metaTitle: 'Cómo ganar dinero con IA en 2026: negocios reales y tarifas',
-      metaDescription: '6 negocios con IA que generan ingresos reales: anuncios en vídeo, alquilar tu voz, automatización con n8n, asistentes RAG, micro-SaaS y agentes de voz.',
+      metaDescription: 'Negocios con inteligencia artificial que dan ingresos reales: anuncios en vídeo, alquilar tu voz, automatización con n8n, RAG, micro-SaaS y agentes de voz.',
       keywords: 'negocios con inteligencia artificial, cómo ganar dinero con ia, ia rentable 2026, automatización de procesos con ia, micro saas con ia, agente de voz ia negocio, ganar dinero con n8n, monetizar inteligencia artificial',
       excerpt: 'Seis negocios reales con inteligencia artificial, con las tarifas que se están cobrando ahora mismo por cada uno, desde el que puedes montar esta misma tarde hasta el que tiene el mejor modelo de ingresos recurrentes.',
       relatedArticleSlugs: ['creatify-crear-anuncios-con-ia', 'ganar-dinero-con-elevenlabs', 'certificaciones-ia-gratis-cuales-sirven', 'mejores-plataformas-entrenar-ia'],
@@ -4168,7 +4199,7 @@ export const articles: Article[] = [
     en: {
       title: '6 AI Businesses That Actually Pay and Work (Real Rates and Data)',
       metaTitle: 'How to Make Money With AI in 2026: Real Businesses and Rates',
-      metaDescription: 'Six AI businesses that generate real income: video ads, voice licensing, automation, RAG assistants, micro-SaaS and voice agents, with real 2026 rates.',
+      metaDescription: 'AI business ideas that generate real income: video ads, voice licensing, automation, RAG assistants, micro-SaaS and voice agents, with real 2026 rates.',
       keywords: 'ai business ideas, how to make money with ai, profitable ai business 2026, ai process automation, micro saas with ai, ai voice agent business, make money with n8n, monetize artificial intelligence',
       excerpt: 'Six real AI businesses, with the rates people are actually charging right now for each one, from the one you can set up this afternoon to the one with the best recurring revenue model.',
       relatedArticleSlugs: ['creatify-crear-anuncios-con-ia', 'ganar-dinero-con-elevenlabs', 'certificaciones-ia-gratis-cuales-sirven', 'mejores-plataformas-entrenar-ia'],
@@ -4230,6 +4261,7 @@ export const articles: Article[] = [
     updatedAt: '2026-09-13',
     readingTimeMinutes: 9,
     youtubeId: 'M78NbrbtD2g',
+    videoUploadDate: '2026-09-13T04:33:17-07:00',
     es: {
       title: 'Cómo ganar hasta $100/h en Micro1: Entrevista con Zara y Tarifas (Review)',
       metaTitle: 'micro1 opiniones: prepara la entrevista y fija tu tarifa',
@@ -4388,6 +4420,7 @@ export const articles: Article[] = [
     updatedAt: '2026-09-16',
     readingTimeMinutes: 8,
     youtubeId: 'leagdUVAeWI',
+    videoUploadDate: '2026-09-15T10:58:31-07:00',
     es: {
       title: 'La Verdad Sobre Ganar Dinero Por Internet: Encuestas, Sitios GPT y Cashback',
       metaTitle: 'Encuestas, GPT y cashback: cuál te conviene según tu perfil',
@@ -4520,10 +4553,11 @@ export const articles: Article[] = [
     updatedAt: '2026-09-19',
     readingTimeMinutes: 11,
     youtubeId: 'L4CTLVRdqso',
+    videoUploadDate: '2026-09-18T15:28:49-07:00',
     es: {
       title: '10 plataformas para ganar dinero sin buscar clientes (Tier List)',
-      metaTitle: 'Trabajar desde casa sin clientes: plataformas y tarifas',
-      metaDescription: 'Tier list de 10 plataformas donde te dan trabajo sin buscar clientes ni hacer videollamadas, ordenadas por tarifa por hora, volumen y fricción social.',
+      metaTitle: 'Ganar dinero sin buscar clientes: 10 plataformas (2026)',
+      metaDescription: 'Ganar dinero sin buscar clientes: tier list de 10 plataformas donde te dan trabajo, sin videollamadas, ordenadas por tarifa, volumen y fricción social.',
       keywords: 'ganar dinero sin buscar clientes, trabajo desde casa sin clientes, plataformas para trabajar sin propuestas, tier list plataformas freelance, alternativas a upwork, trabajar entrenando ia, microtareas que pagan bien, trabajo remoto sin videollamadas',
       excerpt: 'Diez plataformas donde te asignan trabajo en vez de tener que buscarlo, ordenadas de la D a la S por tarifa real por hora, cantidad de trabajo disponible y fricción social.',
       relatedArticleSlugs: ['mejores-plataformas-entrenar-ia', 'prolific-opiniones-y-trucos', 'micro1-entrevista-con-zara-y-tarifas', 'dataannotation-como-aprobar-la-prueba'],
@@ -4612,8 +4646,8 @@ export const articles: Article[] = [
     },
     en: {
       title: '10 Platforms to Make Money Without Finding Clients (Tier List)',
-      metaTitle: 'Work From Home Without Clients: Platforms and Rates (2026)',
-      metaDescription: 'A tier list of 10 platforms where work comes to you with no client hunting or video calls, ranked by hourly rate, work volume, and social friction.',
+      metaTitle: 'Make Money Without Finding Clients: 10 Platforms (2026)',
+      metaDescription: 'Make money without finding clients: a tier list of 10 platforms where work comes to you, no video calls, ranked by rate, volume and social friction.',
       keywords: 'make money without finding clients, work from home no clients, platforms with no proposals, freelance platforms tier list, upwork alternatives, get paid to train ai, microtasks that pay well, remote work no video calls',
       excerpt: 'Ten platforms that hand you work instead of making you chase it, ranked D to S by real hourly rate, how much work is actually available, and how much social friction they demand.',
       relatedArticleSlugs: ['mejores-plataformas-entrenar-ia', 'prolific-opiniones-y-trucos', 'micro1-entrevista-con-zara-y-tarifas', 'dataannotation-como-aprobar-la-prueba'],
@@ -4708,9 +4742,10 @@ export const articles: Article[] = [
     updatedAt: '2026-09-21',
     readingTimeMinutes: 8,
     youtubeId: 'p9AnTSzeamw',
+    videoUploadDate: '2026-09-20T10:00:29-07:00',
     es: {
       title: 'Este canal no me da dinero: así gano yo de verdad',
-      metaTitle: 'Ingresos extra reales: trabajo, apps, inversión y webs',
+      metaTitle: 'Cómo gano dinero de verdad: sueldo, apps, inversión y webs',
       metaDescription: 'Cómo gano dinero yo de verdad: mi sueldo, apps en Play Store, fondos indexados, un alquiler, micro1 o Prolific y dos proyectos que aún no dan nada.',
       keywords: 'cómo gano dinero de verdad, fuentes de ingresos extra, ingresos extra siendo programador, cuánto gana un canal de youtube pequeño, apps en play store ingresos, invertir en fondos indexados, ingresos pasivos reales, ganar dinero con plataformas online',
       excerpt: 'Mis fuentes de ingresos reales, de la que más dinero da a la que menos: un sueldo, apps publicadas, inversiones, un alquiler, plataformas online y dos experimentos que todavía no facturan.',
@@ -4777,7 +4812,7 @@ export const articles: Article[] = [
     },
     en: {
       title: "This Channel Doesn't Pay Me: How I Actually Make Money",
-      metaTitle: 'Real Side Income: Job, Apps, Investing and Online Platforms',
+      metaTitle: 'How I Actually Make Money: Job, Apps, Investing, Platforms',
       metaDescription: 'How I actually make money, no sugarcoating: my salary, Play Store apps, index funds, a rental, micro1 or Prolific, and two projects that still earn nothing.',
       keywords: 'how i actually make money, side income sources, side income as a developer, how much does a small youtube channel make, play store apps income, investing in index funds, real passive income, make money with online platforms',
       excerpt: 'My real income sources, from the one that pays the most to the one that pays the least: a salary, published apps, investments, a rental, online platforms, and two experiments that still earn nothing.',
@@ -4850,6 +4885,7 @@ export const articles: Article[] = [
     updatedAt: '2026-09-23',
     readingTimeMinutes: 8,
     youtubeId: 'W97QUD5oslo',
+    videoUploadDate: '2026-09-22T09:00:14-07:00',
     es: {
       title: 'Clickworker SIN TAREAS: Por qué tu panel está VACÍO (y cómo solucionarlo)',
       metaTitle: 'Clickworker sin tareas: causas y cómo desbloquear más',
@@ -4996,6 +5032,7 @@ export const articles: Article[] = [
     updatedAt: '2026-09-26',
     readingTimeMinutes: 6,
     youtubeId: 'K0U3PZZrRRE',
+    videoUploadDate: '2026-09-25T09:00:24-07:00',
     es: {
       title: 'TopSurveys opiniones: ¿paga de verdad? Así funciona y cuánto tarda',
       metaTitle: 'TopSurveys: cobro en minutos, mínimo de 5$ y cómo usarla',
@@ -5185,10 +5222,11 @@ export const articles: Article[] = [
     updatedAt: '2026-10-01',
     readingTimeMinutes: 12,
     youtubeId: 'yaJjD9Hemrc',
+    videoUploadDate: '2026-10-01T11:03:23-07:00',
     es: {
       title: 'Trabajo remoto de noche y fines de semana: 6 opciones reales',
       metaTitle: 'Trabajo remoto de noche y fines de semana: 6 opciones (2026)',
-      metaDescription: '6 formas reales de ganar dinero en remoto de madrugada y en fines de semana, de menos a más pago, con el sitio exacto y el filtro que usar en cada una.',
+      metaDescription: 'Trabajo remoto de noche y fines de semana: 6 formas reales de ganar dinero de madrugada, de menos a más pago, con el sitio exacto y el filtro de cada una.',
       keywords: 'trabajo remoto de noche, trabajo remoto fines de semana, ganar dinero de madrugada, trabajo nocturno desde casa, plus de nocturnidad, analista soc remoto, entrenador de ia, tutor online, testear apps pagado, trabajo online sin horario fijo',
       excerpt: 'Seis formas reales de ganar dinero en remoto por la noche y los fines de semana, ordenadas de menos a más según lo que se gana y lo que cuesta entrar, con el sitio exacto y el filtro que hay que usar en cada una.',
       relatedArticleSlugs: ['plataformas-ganar-dinero-sin-buscar-clientes', 'micro1-entrevista-con-zara-y-tarifas', 'dataannotation-como-aprobar-la-prueba', 'usertesting-como-aprobar-el-examen'],
@@ -5279,7 +5317,7 @@ export const articles: Article[] = [
     en: {
       title: 'Remote Work at Night and on Weekends: 6 Real Options',
       metaTitle: 'Remote work at night and on weekends: 6 options (2026)',
-      metaDescription: 'Six real ways to make money remotely at night and on weekends, ranked by pay, with the exact site and the filter to use for each one.',
+      metaDescription: 'Remote work at night and on weekends: 6 real ways to make money overnight, ranked by pay, with the exact site and filter to use for each one.',
       keywords: 'remote work at night, weekend remote jobs, make money overnight, night shift work from home, night shift differential pay, remote soc analyst, ai trainer jobs, online tutoring jobs, get paid to test apps, flexible remote jobs no fixed schedule',
       excerpt: 'Six real ways to make money remotely at night and on weekends, ranked from lowest to highest by real pay and how hard it is to get in, with the exact site and the exact filter to use for each one.',
       relatedArticleSlugs: ['plataformas-ganar-dinero-sin-buscar-clientes', 'micro1-entrevista-con-zara-y-tarifas', 'dataannotation-como-aprobar-la-prueba', 'usertesting-como-aprobar-el-examen'],
@@ -5375,6 +5413,7 @@ export const articles: Article[] = [
     updatedAt: '2026-10-03',
     readingTimeMinutes: 10,
     youtubeId: 'm3mHe5TE7i8',
+    videoUploadDate: '2026-10-03T08:35:43-07:00',
     es: {
       title: '7 Apps para Ganar Dinero con el Móvil (De Peor a Mejor)',
       metaTitle: 'Cuánto pagan de verdad las apps de ganar dinero con el móvil',
@@ -5631,6 +5670,7 @@ export const articles: Article[] = [
     updatedAt: '2026-10-06',
     readingTimeMinutes: 9,
     youtubeId: '-SzS9P_F2cA',
+    videoUploadDate: '2026-10-05T12:47:23-07:00',
     es: {
       title: 'ATLAS CAPTURE: te PAGAN por LIMPIAR tu CASA (Cómo funciona)',
       metaTitle: 'Atlas Capture opiniones: cuánto se gana y cómo empezar',
@@ -5813,6 +5853,7 @@ export const articles: Article[] = [
     updatedAt: '2026-10-10',
     readingTimeMinutes: 9,
     youtubeId: 'P0S8VviHo_0',
+    videoUploadDate: '2026-10-08T12:17:48-07:00',
     es: {
       title: 'La mejor HORA para hacer Encuestas Pagadas (y por qué te descalifican)',
       metaTitle: 'Calendario de las encuestas: mejor y peor hora, día y mes',
@@ -6013,6 +6054,7 @@ export const articles: Article[] = [
     updatedAt: '2026-10-11',
     readingTimeMinutes: 11,
     youtubeId: 'D3yDsPTr22E',
+    videoUploadDate: '2026-10-10T07:41:06-07:00',
     es: {
       title: '6 Empresas para Trabajar Desde Casa: De CERO Experiencia a Sueldo Internacional',
       metaTitle: 'Empresas que contratan para trabajar desde casa en 2026',
@@ -6251,10 +6293,11 @@ export const articles: Article[] = [
     updatedAt: '2026-10-13',
     readingTimeMinutes: 12,
     youtubeId: 'Pyz4I4qsDNs',
+    videoUploadDate: '2026-10-12T05:08:04-07:00',
     es: {
       title: 'La trampa del Dropshipping: Guía completa (IA y Proveedores)',
       metaTitle: 'Montar una tienda online en 2026: Shopify y proveedores',
-      metaDescription: 'Guía para montar una tienda dropshipping: Shopify, proveedores de entrega rápida (BigBuy, Printful, Dropi), tráfico con IA y la trampa de los envíos lentos.',
+      metaDescription: 'Cómo montar una tienda online con dropshipping: Shopify, proveedores de entrega rápida (BigBuy, Printful, Dropi), tráfico con IA y envíos lentos.',
       keywords: 'cómo montar una tienda online, dropshipping 2026, dropshipping españa, contra entrega latinoamérica, dropi opiniones, bigbuy opiniones, shopify para principiantes, creatify anuncios ia, ganar dinero con dropshipping',
       excerpt: 'El proceso completo para montar una tienda online en tres fases: la tienda, los proveedores (y la trampa de los envíos lentos) y cómo conseguir las primeras ventas, con las herramientas concretas para cada paso.',
       relatedArticleSlugs: ['creatify-crear-anuncios-con-ia', 'negocios-con-ia-que-realmente-pagan'],
@@ -6328,7 +6371,7 @@ export const articles: Article[] = [
     en: {
       title: 'The Dropshipping Trap: Complete Guide (AI and Suppliers)',
       metaTitle: 'Start an Online Store in 2026: Shopify, Suppliers, Sales',
-      metaDescription: 'A guide to launching a dropshipping store: Shopify, fast-shipping suppliers (BigBuy, Printful, Dropi), traffic with AI and the slow-shipping trap.',
+      metaDescription: 'How to start an online store with dropshipping: Shopify, fast-shipping suppliers (BigBuy, Printful, Dropi), AI traffic and the slow-shipping trap.',
       keywords: 'how to start an online store, dropshipping 2026, dropshipping shipping times, cash on delivery dropshipping, dropi review, bigbuy review, shopify for beginners, creatify ai ads, make money with dropshipping',
       excerpt: 'The complete process to launch an online store in three phases: the store, the suppliers (and the slow-shipping trap), and how to get your first sales, with the specific tools for each step.',
       relatedArticleSlugs: ['creatify-crear-anuncios-con-ia', 'negocios-con-ia-que-realmente-pagan'],
@@ -6407,10 +6450,11 @@ export const articles: Article[] = [
     updatedAt: '2026-10-16',
     readingTimeMinutes: 9,
     youtubeId: 'JMr3Inr59mE',
+    videoUploadDate: '2026-10-15T11:11:41-07:00',
     es: {
       title: 'UserTesting un mes entero: cuánto gané de verdad (14 tests, 80 $)',
       metaTitle: 'UserTesting: cuánto se gana en un mes (14 tests, 80 $)',
-      metaDescription: 'Probé UserTesting un mes con solo 2 horas al día: 14 tests, 80 $ y 3 errores. Cuánto se gana de verdad por hora trabajada y por hora disponible.',
+      metaDescription: '¿Cuánto se gana en UserTesting? Lo probé un mes con 2 horas al día: 14 tests, 80 $ y 3 errores. Pago real por hora trabajada y por hora disponible.',
       keywords: 'usertesting cuánto se gana, usertesting opiniones, usertesting un mes, ganar dinero con usertesting, usertesting vale la pena, usertesting experiencia real, usertesting errores, usertesting notificaciones, pruebas de usabilidad remuneradas, usertesting 2026',
       excerpt: 'Un mes entero con UserTesting abierta: 14 tests, 80 dólares, los 3 errores que cometí y las dos formas de calcular cuánto se gana de verdad (11 $/h trabajada o 1,5 $/h disponible).',
       relatedArticleSlugs: ['usertesting-como-aprobar-el-examen', 'prolific-opiniones-y-trucos', 'mejor-hora-para-hacer-encuestas-pagadas', 'top-5-plataformas-de-encuestas'],
@@ -6531,8 +6575,8 @@ export const articles: Article[] = [
     },
     en: {
       title: 'UserTesting for a Full Month: What I Really Earned (14 Tests, $80)',
-      metaTitle: 'UserTesting: How Much You Earn in a Month (14 Tests, $80)',
-      metaDescription: 'I tried UserTesting for a month at 2 hours a day: 14 tests, $80 and 3 mistakes. What you really earn per hour worked and per hour available.',
+      metaTitle: 'How Much Does UserTesting Pay? My 1-Month Test ($80)',
+      metaDescription: 'How much does UserTesting pay? I tried it for a month at 2 hours a day: 14 tests, $80 and 3 mistakes. Real pay per hour worked and per hour available.',
       keywords: 'how much does usertesting pay, usertesting review, usertesting one month, make money with usertesting, is usertesting worth it, usertesting real experience, usertesting mistakes, usertesting notifications, paid usability testing, usertesting 2026',
       excerpt: 'A full month with UserTesting open: 14 tests, $80, the 3 mistakes I made and the two ways to work out what you really earn ($11/h worked or $1.50/h available).',
       relatedArticleSlugs: ['usertesting-como-aprobar-el-examen', 'prolific-opiniones-y-trucos', 'mejor-hora-para-hacer-encuestas-pagadas', 'top-5-plataformas-de-encuestas'],
@@ -6659,6 +6703,7 @@ export const articles: Article[] = [
     updatedAt: '2026-10-18',
     readingTimeMinutes: 11,
     youtubeId: 'ZAiXNDq5zHY',
+    videoUploadDate: '2026-10-17T05:06:23-07:00',
     es: {
       title: 'Meridial AI (Invisible Technologies): La VERDAD antes de aplicar',
       metaTitle: 'Meridial: cómo entrar, qué paga y por qué importa tu perfil',
@@ -6831,6 +6876,7 @@ export const articles: Article[] = [
     updatedAt: '2026-10-21',
     readingTimeMinutes: 11,
     youtubeId: '2ZmW3oZRUXg',
+    videoUploadDate: '2026-10-20T11:07:38-07:00',
     es: {
       title: 'Trabajo Remoto de Atención al Cliente (Sin Experiencia): 6 Portales Ocultos',
       metaTitle: 'Dónde buscar trabajo remoto de atención al cliente en 2026',
@@ -7021,6 +7067,7 @@ export const articles: Article[] = [
     updatedAt: '2026-10-24',
     readingTimeMinutes: 11,
     youtubeId: 'QXIvMWB_XbQ',
+    videoUploadDate: '2026-10-23T09:21:45-07:00',
     es: {
       title: 'CLIENTE MISTERIOSO: Las 3 apps que SÍ funcionan en español',
       metaTitle: 'Cliente misterioso: cuánto se paga y cómo evitar las estafas',
@@ -7231,6 +7278,7 @@ export const articles: Article[] = [
     updatedAt: '2026-10-26',
     readingTimeMinutes: 11,
     youtubeId: 'TQAjx35snCQ',
+    videoUploadDate: '2026-10-25T15:10:44-07:00',
     es: {
       title: 'PRIME OPINION ¿paga de verdad? Retiré el dinero y os lo cuento',
       metaTitle: 'Prime Opinion: niveles, racha, ranking y cuánto se gana',
@@ -7435,6 +7483,7 @@ export const articles: Article[] = [
     updatedAt: '2026-10-29',
     readingTimeMinutes: 11,
     youtubeId: 'z53kQgH6aXg',
+    videoUploadDate: '2026-10-28T11:02:42-07:00',
     es: {
       title: 'PaidViewpoint Opiniones: Cuánto se Gana Realmente y el Truco del TraitScore (Análisis)',
       metaTitle: 'PaidViewpoint: qué es el TraitScore y cómo subirlo rápido',
@@ -7597,6 +7646,7 @@ export const articles: Article[] = [
     updatedAt: '2026-11-01',
     readingTimeMinutes: 10,
     youtubeId: 'sG6I5raPLZI',
+    videoUploadDate: '2026-10-31T05:48:18-07:00',
     es: {
       title: 'Mercor AI Opiniones: ¿De verdad pagan 75$/h por trabajar en remoto?',
       metaTitle: 'Mercor: cómo entrar, qué paga y su academia con certificados',
@@ -7739,6 +7789,7 @@ export const articles: Article[] = [
     updatedAt: '2026-11-04',
     readingTimeMinutes: 10,
     youtubeId: 'mpk0yxqLylY',
+    videoUploadDate: '2026-11-03T13:49:57-08:00',
     es: {
       title: 'Por qué te DESCALIFICAN de las encuestas pagadas (y 7 trucos para evitarlo)',
       metaTitle: 'Por qué te descalifican de encuestas pagadas y cómo evitarlo',
