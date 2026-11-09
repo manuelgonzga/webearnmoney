@@ -29,6 +29,12 @@ export type App = {
    * no declaran rango en vez de estimar uno que nadie llega a leer.
    */
   monthlyEarningsKey?: string;
+  /**
+   * Si se define, la insignia "Recomendada" solo aparece en ese tipo de
+   * dispositivo ('mobile' = móvil y tablet, 'desktop' = ordenador) y sustituye
+   * a la regla por defecto (primera app de la categoría).
+   */
+  recommendedOn?: 'mobile' | 'desktop';
 };
 
 export type Category = {
@@ -60,6 +66,7 @@ export const categories: Category[] = [
         bonusKey: 'apps.primeopinion.bonus',
         publicRating: { score: 4.7, count: '48K', source: 'App Store' },
         monthlyEarningsKey: 'apps.primeopinion.monthlyEarnings',
+        recommendedOn: 'desktop',
       },
       {
         name: 'Attapoll',
@@ -72,6 +79,7 @@ export const categories: Category[] = [
         bonusKey: 'apps.attapoll.bonus',
         publicRating: { score: 4.6, count: '344K', source: 'Google Play' },
         monthlyEarningsKey: 'apps.attapoll.monthlyEarnings',
+        recommendedOn: 'mobile',
       },
       {
         name: 'Swagbucks',

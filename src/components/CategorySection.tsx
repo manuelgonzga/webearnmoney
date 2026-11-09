@@ -284,7 +284,7 @@ export async function CategorySection({ category, index = 0, variant = 'preview'
         <div className="mb-6">
           <AppCarousel>
             {displayApps.map((app, index) => {
-              const recommended: boolean | 'mobile' | 'desktop' = index === 0;
+              const recommended: boolean | 'mobile' | 'desktop' = app.recommendedOn ?? index === 0;
               return (
                 <AppCard
                   key={app.name}
@@ -300,7 +300,7 @@ export async function CategorySection({ category, index = 0, variant = 'preview'
       ) : (
         <div className="grid grid-cols-1 sm:grid-cols-2 gap-4 mb-6">
           {displayApps.map((app, index) => {
-            const recommended: boolean | 'mobile' | 'desktop' = index === 0;
+            const recommended: boolean | 'mobile' | 'desktop' = app.recommendedOn ?? index === 0;
             // Deep-link into the blog search prefiltered by the app name, plus its
             // slug so BlogSearch also matches articles that discuss the app via
             // their curated relatedAppSlugs even when the exact name isn't

@@ -114,22 +114,23 @@ export function AppCard({ name, domain, iconDomain, iconUrl, url, descriptionKey
 
   const resolvedIconSrc = iconUrl ?? appIconUrl(iconDomain ?? domain);
 
-  // Recommended styling can be pinned to a device via CSS (md breakpoint = 768px,
-  // matching the app's mobile definition) so it works without client-side JS.
+  // Recommended styling can be pinned to a device via CSS so it works without
+  // client-side JS. The cut-off is lg (1024px): phones AND tablets count as
+  // "mobile", only laptop/desktop-width screens count as "desktop".
   const recBorder =
     recommended === 'desktop'
-      ? 'border-gray-200 dark:border-gray-800 md:border-emerald-400 md:dark:border-emerald-600 md:ring-1 md:ring-emerald-400/40 md:dark:ring-emerald-600/40'
+      ? 'border-gray-200 dark:border-gray-800 lg:border-emerald-400 lg:dark:border-emerald-600 lg:ring-1 lg:ring-emerald-400/40 lg:dark:ring-emerald-600/40'
       : recommended === 'mobile'
-        ? 'border-emerald-400 dark:border-emerald-600 ring-1 ring-emerald-400/40 dark:ring-emerald-600/40 md:border-gray-200 md:dark:border-gray-800 md:ring-0'
+        ? 'border-emerald-400 dark:border-emerald-600 ring-1 ring-emerald-400/40 dark:ring-emerald-600/40 lg:border-gray-200 lg:dark:border-gray-800 lg:ring-0'
         : recommended
           ? 'border-emerald-400 dark:border-emerald-600 ring-1 ring-emerald-400/40 dark:ring-emerald-600/40'
           : 'border-gray-200 dark:border-gray-800';
 
   const badgeVis =
     recommended === 'desktop'
-      ? 'hidden md:inline-block'
+      ? 'hidden lg:inline-block'
       : recommended === 'mobile'
-        ? 'inline-block md:hidden'
+        ? 'inline-block lg:hidden'
         : 'inline-block';
 
   return (
