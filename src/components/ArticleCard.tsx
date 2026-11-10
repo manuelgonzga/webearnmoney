@@ -13,9 +13,22 @@ export function ArticleCard({ article, locale }: Props) {
 
   const formattedDate = new Date(article.publishedAt).toLocaleDateString(
     isEs ? 'es-ES' : 'en-US',
-    { year: 'numeric', month: 'long', day: 'numeric' }
+    { year: 'numeric', month: 'short', day: 'numeric' }
   );
 
+  const publishedTime = new Date(article.publishedAt).getTime();
+  const updatedTime = new Date(article.updatedAt).getTime();
+  const daysSinceUpdate = Math.round((updatedTime - publishedTime) / 86400000);
+  // Only surface the "updated" badge once there has been a real revision,
+  // not for the same-day updatedAt some articles are seeded with.
+  const showUpdatedBadge = daysSinceUpdate >= 3;
+  const formattedUpdatedDate = showUpdatedBadge
+    ? new Date(article.updatedAt).toLocaleDateString(isEs ? 'es-ES' : 'en-US', {
+        year: 'numeric',
+        month: 'short',
+        day: 'numeric',
+      })
+    : null;
 
 
   return (
@@ -71,9 +84,24 @@ export function ArticleCard({ article, locale }: Props) {
 
         {/* Date + Read more */}
         <div className="flex items-center justify-between mt-auto pt-4 border-t border-gray-100 dark:border-gray-800/60">
-          <time dateTime={article.publishedAt} className="text-[12px] font-medium text-gray-400 dark:text-gray-500">
-            {formattedDate}
-          </time>
+          <div className="flex items-center gap-1.5 min-w-0 text-[11px] whitespace-nowrap overflow-hidden">
+            <time dateTime={article.publishedAt} className="font-medium text-gray-400 dark:text-gray-500 shrink-0">
+              {formattedDate}
+            </time>
+            {showUpdatedBadge && (
+              <>
+                <span className="text-gray-300 dark:text-gray-700 shrink-0" aria-hidden>·</span>
+                <time dateTime={article.updatedAt} className="inline-flex items-center gap-1 font-semibold text-emerald-600 dark:text-emerald-400 overflow-hidden">
+                  <svg xmlns="http://www.w3.org/2000/svg" width="10" height="10" viewBox="0 0 24 24"
+                    fill="none" stroke="currentColor" strokeWidth="2.5" strokeLinecap="round" strokeLinejoin="round" className="shrink-0">
+                    <polyline points="23 4 23 10 17 10" />
+                    <path d="M20.49 15a9 9 0 1 1-2.12-9.36L23 10" />
+                  </svg>
+                  <span className="truncate">{formattedUpdatedDate}</span>
+                </time>
+              </>
+            )}
+          </div>
           <span className="inline-flex items-center gap-1.5 text-[13px] font-bold text-emerald-600 dark:text-emerald-400
             group-hover:gap-2.5 transition-all duration-300">
             {isEs ? 'Ver artículo' : 'View article'}
