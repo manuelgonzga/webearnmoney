@@ -53,7 +53,25 @@ async function translateThreads(threads: YoutubeThread[]): Promise<void> {
   );
 }
 
-function mapComment(c: any, ownerChannelId: string): YoutubeComment {
+/** Minimal shape of the YouTube Data API v3 `commentThreads.list` response. */
+interface ApiComment {
+  id: string;
+  snippet: {
+    authorDisplayName: string;
+    authorProfileImageUrl: string;
+    authorChannelId?: { value: string };
+    textDisplay: string;
+    likeCount?: number;
+    publishedAt: string;
+  };
+}
+
+interface ApiThread {
+  snippet: { channelId: string; topLevelComment: ApiComment };
+  replies?: { comments: ApiComment[] };
+}
+
+function mapComment(c: ApiComment, ownerChannelId: string): YoutubeComment {
   const s = c.snippet;
   return {
     id: c.id as string,
@@ -81,16 +99,16 @@ async function fetchThreads(videoId: string): Promise<YoutubeThread[]> {
   try {
     const res = await fetch(url, { next: { revalidate: REVALIDATE_SECONDS } });
     if (!res.ok) return [];
-    const data = await res.json();
+    const data: { items?: ApiThread[] } = await res.json();
     const threads: YoutubeThread[] = [];
     for (const item of data.items ?? []) {
-      const ownerChannelId = item.snippet.channelId as string;
+      const ownerChannelId = item.snippet.channelId;
       const top = mapComment(item.snippet.topLevelComment, ownerChannelId);
       // The API does not expose the "pinned" flag; pinned comments are the
       // creator's own, so every top-level comment by the creator is skipped.
       if (top.isOwner) continue;
       const replies = (item.replies?.comments ?? [])
-        .map((r: any) => mapComment(r, ownerChannelId))
+        .map((r) => mapComment(r, ownerChannelId))
         .reverse(); // API returns newest first; show oldest first like YouTube
       threads.push({ ...top, replies });
     }
