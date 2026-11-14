@@ -37,13 +37,13 @@ export async function Navbar() {
         {/* Logo */}
         <Link
           href={`/${locale}`}
-          className="flex items-center gap-3 group"
+          className="flex items-center gap-3 group shrink-0"
         >
           {/* Avatar with a gradient ring */}
           <div className="relative shrink-0">
             <div className="w-11 h-11 rounded-2xl p-[2px] bg-gradient-to-br from-emerald-400 via-teal-400 to-cyan-400 shadow-md shadow-emerald-500/25 group-hover:shadow-lg group-hover:shadow-emerald-500/45 group-hover:scale-105 transition-all duration-300">
               <div className="relative w-full h-full rounded-[0.85rem] overflow-hidden bg-emerald-50 dark:bg-emerald-100">
-                <Image src="/avatarmarca.png" alt="Gami · ExtraEarnings" width={44} height={44} className="object-cover w-full h-full" priority />
+                <Image src="/hormiga-logo.png" alt="Gami · ExtraEarnings" width={44} height={44} className="object-cover w-full h-full" priority />
               </div>
             </div>
           </div>
@@ -63,7 +63,7 @@ export async function Navbar() {
         </Link>
 
         {/* Right controls */}
-        <div className="flex items-center gap-1 sm:gap-2">
+        <div className="flex items-center gap-1 sm:gap-2 flex-1 min-w-0 sm:flex-none">
           <div className="hidden sm:block">
             <HomeNavLink locale={locale} />
           </div>

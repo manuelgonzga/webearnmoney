@@ -257,7 +257,11 @@ export function BlogSearch({ articles, locale, filterMeta }: Props) {
       if (!matchesReading(a.readingTimeMinutes, reading)) return false;
       if (recency !== 'any') {
         const limit = (recency === '30d' ? 30 : 90) * DAY_MS;
-        if (now - new Date(a.publishedAt).getTime() > limit) return false;
+        const latest = Math.max(
+          new Date(a.publishedAt).getTime(),
+          new Date(a.updatedAt).getTime() || 0
+        );
+        if (now - latest > limit) return false;
       }
       return true;
     });
@@ -287,7 +291,7 @@ export function BlogSearch({ articles, locale, filterMeta }: Props) {
     allApps: isEs ? 'Todas las apps' : 'All apps',
     allMethods: isEs ? 'Todos los métodos' : 'All methods',
     reading: isEs ? 'Tiempo de lectura' : 'Reading time',
-    recency: isEs ? 'Publicado' : 'Published',
+    recency: isEs ? 'Publicado / actualizado' : 'Published / updated',
     sort: isEs ? 'Ordenar por' : 'Sort by',
     any: isEs ? 'Cualquiera' : 'Any',
   };

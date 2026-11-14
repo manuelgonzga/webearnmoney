@@ -26,6 +26,8 @@ export type Article = {
   updatedAt: string;
   readingTimeMinutes: number;
   youtubeId?: string;
+  /** Muestra los comentarios del vídeo de YouTube al final del artículo (ES y EN, sin traducir). */
+  showYoutubeComments?: boolean;
   /** Fecha real de subida del vídeo a YouTube (ISO 8601), para el VideoObject. */
   videoUploadDate?: string;
   es: ArticleContent;
@@ -40,6 +42,7 @@ export const articles: Article[] = [
     updatedAt: '2026-11-10',
     readingTimeMinutes: 6,
     youtubeId: '5vHuYz6wZ3g',
+    showYoutubeComments: true,
     videoUploadDate: '2026-07-13T07:47:25-07:00',
     es: {
       title: 'Honeygain: La VERDAD de cuánto se gana (Tutorial completo 2026)',
@@ -141,6 +144,7 @@ export const articles: Article[] = [
     updatedAt: '2026-11-10',
     readingTimeMinutes: 6,
     youtubeId: 'ErkvxAF-R6U',
+    showYoutubeComments: true,
     videoUploadDate: '2026-07-15T01:00:29-07:00',
     es: {
       title: 'AttaPoll: ¿Paga de verdad? Cuánto se gana y cómo cobrar (2026)',
@@ -298,6 +302,7 @@ export const articles: Article[] = [
     updatedAt: '2026-07-16',
     readingTimeMinutes: 5,
     youtubeId: 'DZQDmm_nxxY',
+    showYoutubeComments: true,
     videoUploadDate: '2026-07-16T09:00:33-07:00',
     es: {
       title: '5 errores que te impiden ganar dinero por internet (evítalos YA)',
@@ -399,6 +404,7 @@ export const articles: Article[] = [
     updatedAt: '2026-07-17',
     readingTimeMinutes: 7,
     youtubeId: 'p5WDtH6R76k',
+    showYoutubeComments: true,
     videoUploadDate: '2026-07-17T07:00:14-07:00',
     es: {
       title: 'Probé GemsLoot: lo que nadie te cuenta (cofres, pagos y truco secreto)',
@@ -560,6 +566,7 @@ export const articles: Article[] = [
     updatedAt: '2026-07-18',
     readingTimeMinutes: 7,
     youtubeId: 'ZejmOwqN9GU',
+    showYoutubeComments: true,
     videoUploadDate: '2026-07-18T08:00:08-07:00',
     es: {
       title: 'Cómo ganar dinero SOLO con tu móvil (sin ordenador) — 5 formas reales',
@@ -661,6 +668,7 @@ export const articles: Article[] = [
     updatedAt: '2026-11-13',
     readingTimeMinutes: 6,
     youtubeId: 'lAfgjVbCHdg',
+    showYoutubeComments: true,
     videoUploadDate: '2026-07-19T07:00:20-07:00',
     es: {
       title: 'Clickworker: ¿vale la pena en 2026? Mi experiencia real + cómo desbloquear UHRS',
@@ -776,6 +784,7 @@ export const articles: Article[] = [
     updatedAt: '2026-07-20',
     readingTimeMinutes: 7,
     youtubeId: 'SCc3peuF1_w',
+    showYoutubeComments: true,
     videoUploadDate: '2026-07-20T08:00:13-07:00',
     es: {
       title: '¿Te bloquean al retirar? La verdad de los baneos en páginas de encuestas',
@@ -929,6 +938,7 @@ export const articles: Article[] = [
     updatedAt: '2026-07-21',
     readingTimeMinutes: 6,
     youtubeId: '1N38nOezPy0',
+    showYoutubeComments: true,
     videoUploadDate: '2026-07-21T11:25:58-07:00',
     es: {
       title: 'SMS Profit: NO la instales sin ver esto (el peligro que nadie te cuenta)',
@@ -1030,6 +1040,7 @@ export const articles: Article[] = [
     updatedAt: '2026-07-23',
     readingTimeMinutes: 9,
     youtubeId: '-JvDhuJisLI',
+    showYoutubeComments: true,
     videoUploadDate: '2026-07-23T11:08:41-07:00',
     es: {
       title: 'Prolific: la página de encuestas MEJOR PAGADA (mi experiencia real)',
@@ -1247,6 +1258,7 @@ export const articles: Article[] = [
     updatedAt: '2026-07-28',
     readingTimeMinutes: 8,
     youtubeId: 'iRcLrgNpLMk',
+    showYoutubeComments: true,
     videoUploadDate: '2026-07-28T10:30:26-07:00',
     es: {
       title: 'Las 3 MEJORES herramientas para crear Shorts en 2026 (con IA)',
@@ -1374,6 +1386,7 @@ export const articles: Article[] = [
     updatedAt: '2026-07-31',
     readingTimeMinutes: 8,
     youtubeId: 'lbM8XQakHno',
+    showYoutubeComments: true,
     videoUploadDate: '2026-07-31T10:36:36-07:00',
     es: {
       title: '¿Qué hacen con tus DATOS cuando respondes encuestas? (la verdad)',
@@ -1545,6 +1558,7 @@ export const articles: Article[] = [
     updatedAt: '2026-08-01',
     readingTimeMinutes: 11,
     youtubeId: 'IrjyHW1lXuo',
+    showYoutubeComments: true,
     videoUploadDate: '2026-08-01T11:58:15-07:00',
     es: {
       title: 'Trabajar entrenando IA: comparo las 6 plataformas más grandes (tier list)',
@@ -1688,6 +1702,7 @@ export const articles: Article[] = [
     updatedAt: '2026-08-03',
     readingTimeMinutes: 9,
     youtubeId: 'xhPCOiwjzQs',
+    showYoutubeComments: true,
     videoUploadDate: '2026-08-02T13:24:27-07:00',
     es: {
       title: 'TOP 5 mejores páginas de encuestas pagadas en 2026 (que sí pagan)',
@@ -1849,6 +1864,7 @@ export const articles: Article[] = [
     updatedAt: '2026-08-06',
     readingTimeMinutes: 9,
     youtubeId: 'UlsRsy8ZVT8',
+    showYoutubeComments: true,
     videoUploadDate: '2026-08-05T14:30:00-07:00',
     es: {
       title: 'Pawns.app: ¿paga de verdad? Análisis completo y cuánto se gana (2026)',
@@ -1984,6 +2000,7 @@ export const articles: Article[] = [
     updatedAt: '2026-08-07',
     readingTimeMinutes: 10,
     youtubeId: 'R--q0dWlXk0',
+    showYoutubeComments: true,
     videoUploadDate: '2026-08-07T11:48:54-07:00',
     es: {
       title: 'ElevenLabs: 4 formas REALES de ganar dinero con voces IA (2026)',
@@ -2139,6 +2156,7 @@ export const articles: Article[] = [
     updatedAt: '2026-08-08',
     readingTimeMinutes: 10,
     youtubeId: 'zqXmi5i3BWo',
+    showYoutubeComments: true,
     videoUploadDate: '2026-08-08T05:34:59-07:00',
     es: {
       title: 'UserTesting: cómo APROBAR el examen y ganar 10$ por test (2026)',
@@ -2318,6 +2336,7 @@ export const articles: Article[] = [
     updatedAt: '2026-08-09',
     readingTimeMinutes: 10,
     youtubeId: 'eemXcVwHm5k',
+    showYoutubeComments: true,
     videoUploadDate: '2026-08-09T09:11:17-07:00',
     es: {
       title: 'TOP 5 mejores páginas para encontrar TRABAJO REMOTO en 2026',
@@ -2551,6 +2570,7 @@ export const articles: Article[] = [
     updatedAt: '2026-08-14',
     readingTimeMinutes: 8,
     youtubeId: 'xDFhurC0HYc',
+    showYoutubeComments: true,
     videoUploadDate: '2026-08-14T10:47:13-07:00',
     es: {
       title: '3 alternativas a Clickworker que pagan mucho mejor (Prolific, DataAnnotation y micro1)',
@@ -2688,6 +2708,7 @@ export const articles: Article[] = [
     updatedAt: '2026-08-16',
     readingTimeMinutes: 10,
     youtubeId: 'CY7xEP49qJI',
+    showYoutubeComments: true,
     videoUploadDate: '2026-08-15T04:24:57-07:00',
     es: {
       title: 'Cómo APROBAR la prueba de DataAnnotation (solo tienes 1 intento)',
@@ -2887,6 +2908,7 @@ export const articles: Article[] = [
     updatedAt: '2026-08-18',
     readingTimeMinutes: 10,
     youtubeId: 'ufcqYCIwjZo',
+    showYoutubeComments: true,
     videoUploadDate: '2026-08-23T14:03:22-07:00',
     es: {
       title: 'TIER LIST: las mejores certificaciones de IA GRATIS en 2026',
@@ -3078,6 +3100,7 @@ export const articles: Article[] = [
     updatedAt: '2026-08-24',
     readingTimeMinutes: 9,
     youtubeId: 'azr6Js7YZxs',
+    showYoutubeComments: true,
     videoUploadDate: '2026-08-25T11:29:28-07:00',
     es: {
       title: '6 formas de ganar dinero EXTRA en tu ciudad (sin currículum)',
@@ -3237,6 +3260,7 @@ export const articles: Article[] = [
     updatedAt: '2026-08-28',
     readingTimeMinutes: 8,
     youtubeId: 'Xd5YKcRx_bA',
+    showYoutubeComments: true,
     videoUploadDate: '2026-08-27T12:05:50-07:00',
     es: {
       title: 'Repocket: ¿paga de verdad o pierdes el tiempo? Análisis honesto',
@@ -3330,6 +3354,7 @@ export const articles: Article[] = [
     updatedAt: '2026-08-30',
     readingTimeMinutes: 8,
     youtubeId: 'a3ETMhlR5gc',
+    showYoutubeComments: true,
     videoUploadDate: '2026-08-29T09:30:16-07:00',
     es: {
       title: 'Creatify: crea anuncios de vídeo con IA en 2 minutos (tutorial)',
@@ -3445,6 +3470,7 @@ export const articles: Article[] = [
     updatedAt: '2026-08-31',
     readingTimeMinutes: 8,
     youtubeId: 'Q57iNQxo0vY',
+    showYoutubeComments: true,
     videoUploadDate: '2026-08-31T10:17:30-07:00',
     es: {
       title: 'Cómo encontrar trabajo SIN EXPERIENCIA (Universia)',
@@ -3560,6 +3586,7 @@ export const articles: Article[] = [
     updatedAt: '2026-11-13',
     readingTimeMinutes: 8,
     youtubeId: 'yHJ9x4EO0R4',
+    showYoutubeComments: true,
     videoUploadDate: '2026-09-02T13:26:06-07:00',
     es: {
       title: 'Los trucos de Swagbucks que casi nadie usa (juegos, cashback y más)',
@@ -3749,6 +3776,7 @@ export const articles: Article[] = [
     updatedAt: '2026-09-04',
     readingTimeMinutes: 7,
     youtubeId: '0NrKtDsgmI0',
+    showYoutubeComments: true,
     videoUploadDate: '2026-09-04T10:26:16-07:00',
     es: {
       title: 'Cómo llegar a los 20$ en Honeygain MUCHO MÁS RÁPIDO (5 Trucos)',
@@ -3862,6 +3890,7 @@ export const articles: Article[] = [
     updatedAt: '2026-09-05',
     readingTimeMinutes: 8,
     youtubeId: '-GiIAamGiUs',
+    showYoutubeComments: true,
     videoUploadDate: '2026-09-06T04:34:14-07:00',
     es: {
       title: 'Cómo recibir MÁS encuestas PAGADAS (7 trucos que sí funcionan)',
@@ -4027,6 +4056,7 @@ export const articles: Article[] = [
     updatedAt: '2026-09-08',
     readingTimeMinutes: 7,
     youtubeId: 'Fl_gV5coqck',
+    showYoutubeComments: true,
     videoUploadDate: '2026-09-08T05:06:04-07:00',
     es: {
       title: 'Cómo Conseguir TRABAJO SIENDO ESTUDIANTE (Sin Experiencia y Fines de Semana)',
@@ -4138,6 +4168,7 @@ export const articles: Article[] = [
     updatedAt: '2026-09-12',
     readingTimeMinutes: 11,
     youtubeId: 'epk89n61d64',
+    showYoutubeComments: true,
     videoUploadDate: '2026-09-11T10:57:35-07:00',
     es: {
       title: '6 Negocios con IA que Realmente Pagan y Funcionan (Tarifas y Datos Reales)',
@@ -4261,6 +4292,7 @@ export const articles: Article[] = [
     updatedAt: '2026-09-13',
     readingTimeMinutes: 9,
     youtubeId: 'M78NbrbtD2g',
+    showYoutubeComments: true,
     videoUploadDate: '2026-09-13T04:33:17-07:00',
     es: {
       title: 'Cómo ganar hasta $100/h en Micro1: Entrevista con Zara y Tarifas (Review)',
@@ -4420,6 +4452,7 @@ export const articles: Article[] = [
     updatedAt: '2026-09-16',
     readingTimeMinutes: 8,
     youtubeId: 'leagdUVAeWI',
+    showYoutubeComments: true,
     videoUploadDate: '2026-09-15T10:58:31-07:00',
     es: {
       title: 'La Verdad Sobre Ganar Dinero Por Internet: Encuestas, Sitios GPT y Cashback',
@@ -4553,6 +4586,7 @@ export const articles: Article[] = [
     updatedAt: '2026-09-19',
     readingTimeMinutes: 11,
     youtubeId: 'L4CTLVRdqso',
+    showYoutubeComments: true,
     videoUploadDate: '2026-09-18T15:28:49-07:00',
     es: {
       title: '10 plataformas para ganar dinero sin buscar clientes (Tier List)',
@@ -4742,6 +4776,7 @@ export const articles: Article[] = [
     updatedAt: '2026-09-21',
     readingTimeMinutes: 8,
     youtubeId: 'p9AnTSzeamw',
+    showYoutubeComments: true,
     videoUploadDate: '2026-09-20T10:00:29-07:00',
     es: {
       title: 'Este canal no me da dinero: así gano yo de verdad',
@@ -4885,6 +4920,7 @@ export const articles: Article[] = [
     updatedAt: '2026-09-23',
     readingTimeMinutes: 8,
     youtubeId: 'W97QUD5oslo',
+    showYoutubeComments: true,
     videoUploadDate: '2026-09-22T09:00:14-07:00',
     es: {
       title: 'Clickworker SIN TAREAS: Por qué tu panel está VACÍO (y cómo solucionarlo)',
@@ -5032,6 +5068,7 @@ export const articles: Article[] = [
     updatedAt: '2026-09-26',
     readingTimeMinutes: 6,
     youtubeId: 'K0U3PZZrRRE',
+    showYoutubeComments: true,
     videoUploadDate: '2026-09-25T09:00:24-07:00',
     es: {
       title: 'TopSurveys opiniones: ¿paga de verdad? Así funciona y cuánto tarda',
@@ -5222,6 +5259,7 @@ export const articles: Article[] = [
     updatedAt: '2026-10-01',
     readingTimeMinutes: 12,
     youtubeId: 'yaJjD9Hemrc',
+    showYoutubeComments: true,
     videoUploadDate: '2026-10-01T11:03:23-07:00',
     es: {
       title: 'Trabajo remoto de noche y fines de semana: 6 opciones reales',
@@ -5413,6 +5451,7 @@ export const articles: Article[] = [
     updatedAt: '2026-10-03',
     readingTimeMinutes: 10,
     youtubeId: 'm3mHe5TE7i8',
+    showYoutubeComments: true,
     videoUploadDate: '2026-10-03T08:35:43-07:00',
     es: {
       title: '7 Apps para Ganar Dinero con el Móvil (De Peor a Mejor)',
@@ -5670,6 +5709,7 @@ export const articles: Article[] = [
     updatedAt: '2026-10-06',
     readingTimeMinutes: 9,
     youtubeId: '-SzS9P_F2cA',
+    showYoutubeComments: true,
     videoUploadDate: '2026-10-05T12:47:23-07:00',
     es: {
       title: 'ATLAS CAPTURE: te PAGAN por LIMPIAR tu CASA (Cómo funciona)',
@@ -5853,6 +5893,7 @@ export const articles: Article[] = [
     updatedAt: '2026-10-10',
     readingTimeMinutes: 9,
     youtubeId: 'P0S8VviHo_0',
+    showYoutubeComments: true,
     videoUploadDate: '2026-10-08T12:17:48-07:00',
     es: {
       title: 'La mejor HORA para hacer Encuestas Pagadas (y por qué te descalifican)',
@@ -6054,6 +6095,7 @@ export const articles: Article[] = [
     updatedAt: '2026-10-11',
     readingTimeMinutes: 11,
     youtubeId: 'D3yDsPTr22E',
+    showYoutubeComments: true,
     videoUploadDate: '2026-10-10T07:41:06-07:00',
     es: {
       title: '6 Empresas para Trabajar Desde Casa: De CERO Experiencia a Sueldo Internacional',
@@ -6293,6 +6335,7 @@ export const articles: Article[] = [
     updatedAt: '2026-10-13',
     readingTimeMinutes: 12,
     youtubeId: 'Pyz4I4qsDNs',
+    showYoutubeComments: true,
     videoUploadDate: '2026-10-12T05:08:04-07:00',
     es: {
       title: 'La trampa del Dropshipping: Guía completa (IA y Proveedores)',
@@ -6450,6 +6493,7 @@ export const articles: Article[] = [
     updatedAt: '2026-10-16',
     readingTimeMinutes: 9,
     youtubeId: 'JMr3Inr59mE',
+    showYoutubeComments: true,
     videoUploadDate: '2026-10-15T11:11:41-07:00',
     es: {
       title: 'UserTesting un mes entero: cuánto gané de verdad (14 tests, 80 $)',
@@ -6703,6 +6747,7 @@ export const articles: Article[] = [
     updatedAt: '2026-10-18',
     readingTimeMinutes: 11,
     youtubeId: 'ZAiXNDq5zHY',
+    showYoutubeComments: true,
     videoUploadDate: '2026-10-17T05:06:23-07:00',
     es: {
       title: 'Meridial AI (Invisible Technologies): La VERDAD antes de aplicar',
@@ -6876,6 +6921,7 @@ export const articles: Article[] = [
     updatedAt: '2026-10-21',
     readingTimeMinutes: 11,
     youtubeId: '2ZmW3oZRUXg',
+    showYoutubeComments: true,
     videoUploadDate: '2026-10-20T11:07:38-07:00',
     es: {
       title: 'Trabajo Remoto de Atención al Cliente (Sin Experiencia): 6 Portales Ocultos',
@@ -7067,6 +7113,7 @@ export const articles: Article[] = [
     updatedAt: '2026-10-24',
     readingTimeMinutes: 11,
     youtubeId: 'QXIvMWB_XbQ',
+    showYoutubeComments: true,
     videoUploadDate: '2026-10-23T09:21:45-07:00',
     es: {
       title: 'CLIENTE MISTERIOSO: Las 3 apps que SÍ funcionan en español',
@@ -7278,6 +7325,7 @@ export const articles: Article[] = [
     updatedAt: '2026-10-26',
     readingTimeMinutes: 11,
     youtubeId: 'TQAjx35snCQ',
+    showYoutubeComments: true,
     videoUploadDate: '2026-10-25T15:10:44-07:00',
     es: {
       title: 'PRIME OPINION ¿paga de verdad? Retiré el dinero y os lo cuento',
@@ -7483,6 +7531,7 @@ export const articles: Article[] = [
     updatedAt: '2026-10-29',
     readingTimeMinutes: 11,
     youtubeId: 'z53kQgH6aXg',
+    showYoutubeComments: true,
     videoUploadDate: '2026-10-28T11:02:42-07:00',
     es: {
       title: 'PaidViewpoint Opiniones: Cuánto se Gana Realmente y el Truco del TraitScore (Análisis)',
@@ -7646,6 +7695,7 @@ export const articles: Article[] = [
     updatedAt: '2026-11-01',
     readingTimeMinutes: 10,
     youtubeId: 'sG6I5raPLZI',
+    showYoutubeComments: true,
     videoUploadDate: '2026-10-31T05:48:18-07:00',
     es: {
       title: 'Mercor AI Opiniones: ¿De verdad pagan 75$/h por trabajar en remoto?',
@@ -7789,6 +7839,7 @@ export const articles: Article[] = [
     updatedAt: '2026-11-04',
     readingTimeMinutes: 10,
     youtubeId: 'mpk0yxqLylY',
+    showYoutubeComments: true,
     videoUploadDate: '2026-11-03T13:49:57-08:00',
     es: {
       title: 'Por qué te DESCALIFICAN de las encuestas pagadas (y 7 trucos para evitarlo)',
@@ -7920,6 +7971,7 @@ export const articles: Article[] = [
     updatedAt: '2026-11-10',
     readingTimeMinutes: 9,
     youtubeId: 'fFJpMz07JtU',
+    showYoutubeComments: true,
     es: {
       title: 'Freecash: cómo funciona y cuánto se gana jugando (análisis completo 2026)',
       metaTitle: 'Freecash opiniones 2026: cómo funciona y cuánto paga',
@@ -8040,6 +8092,7 @@ export const articles: Article[] = [
     updatedAt: '2026-11-13',
     readingTimeMinutes: 10,
     youtubeId: '0MP8KTVQljY',
+    showYoutubeComments: true,
     es: {
       title: '5 trabajos remotos SIN hablar con nadie (perfectos si eres introvertido)',
       metaTitle: '5 trabajos remotos sin hablar con clientes (España/Latam)',

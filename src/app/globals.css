@@ -194,6 +194,19 @@ body {
     background-image: radial-gradient(circle, rgb(52 211 153 / 0.4) 1px, transparent 1px);
   }
 
+  /* Rejilla muy suave para el fondo de la web (líneas finas, no puntos). */
+  .bg-soft-grid {
+    background-image:
+      linear-gradient(to right, rgb(16 185 129 / 0.35) 1px, transparent 1px),
+      linear-gradient(to bottom, rgb(16 185 129 / 0.35) 1px, transparent 1px);
+    background-size: 44px 44px;
+  }
+  .dark .bg-soft-grid {
+    background-image:
+      linear-gradient(to right, rgb(52 211 153 / 0.3) 1px, transparent 1px),
+      linear-gradient(to bottom, rgb(52 211 153 / 0.3) 1px, transparent 1px);
+  }
+
   .animate-star-burst {
     animation: star-burst 0.65s cubic-bezier(0.22, 1, 0.36, 1) forwards;
     pointer-events: none;
@@ -229,3 +242,14 @@ body {
     color: transparent;
   }
 }
+
+/* ── Hormigas del fondo (AntTrail): vista cenital sobre una curva en S ── */
+.ant-trail { color: #059669; }
+.dark .ant-trail { color: #34d399; }
+.ant-trail .ant-path { opacity: 0.14; }
+.ant-trail .ant-item { opacity: 0.4; }
+.ant-legs-a, .ant-legs-b { transform-box: fill-box; transform-origin: 50% 50%; }
+.ant-legs-a { animation: ant-step 0.45s ease-in-out infinite; }
+.ant-legs-b { animation: ant-step 0.45s ease-in-out infinite reverse; }
+@keyframes ant-step { 0%, 100% { transform: skewY(-16deg); } 50% { transform: skewY(16deg); } }
+@media (prefers-reduced-motion: reduce) { .ant-trail { display: none; } }

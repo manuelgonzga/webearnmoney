@@ -53,14 +53,14 @@ function PrivacyEs() {
   return (
     <div className="prose prose-gray dark:prose-invert max-w-none">
       <h1 className="text-3xl font-bold text-gray-900 dark:text-gray-100 mb-2">Política de Privacidad</h1>
-      <p className="text-sm text-gray-500 dark:text-gray-400 mb-8">Última actualización: octubre 2026</p>
+      <p className="text-sm text-gray-500 dark:text-gray-400 mb-8">Última actualización: noviembre 2026</p>
 
       <Section title="1. Responsable del sitio">
         <p>Este sitio web, <strong>ExtraEarnings.co</strong>, es operado de forma independiente. Para cualquier consulta relacionada con privacidad puedes contactar a través del formulario de contacto del sitio.</p>
       </Section>
 
       <Section title="2. Datos que recopilamos">
-        <p>Solo recopilamos datos personales cuando tú nos los das voluntariamente (boletín y formulario de contacto, ver apartado 3). Además, los terceros mencionados a continuación pueden recopilar datos automáticamente cuando visitas el sitio:</p>
+        <p>Solo recopilamos datos personales cuando tú nos los das voluntariamente (boletín y formulario de contacto, ver apartado 3); los comentarios públicos de YouTube que mostramos se explican en el apartado 7. Además, los terceros mencionados a continuación pueden recopilar datos automáticamente cuando visitas el sitio:</p>
         <ul>
           <li><strong>Google Analytics:</strong> recopila datos de uso anónimos como páginas visitadas, tiempo de sesión y dispositivo.</li>
           <li><strong>CookieYes:</strong> gestiona el aviso de consentimiento y guarda tu elección sobre las cookies.</li>
@@ -92,11 +92,19 @@ function PrivacyEs() {
         <p>Algunos enlaces de este sitio son links de referido o afiliados. Si te registras o realizas una compra a través de ellos, podemos recibir una comisión sin coste adicional para ti. Esto no influye en nuestra valoración de los servicios.</p>
       </Section>
 
-      <Section title="7. Tus derechos (RGPD)">
-        <p>Si resides en la Unión Europea, tienes derecho a acceder, rectificar, suprimir y portar tus datos personales. Para ejercer estos derechos, contáctanos a través del sitio.</p>
+      <Section id="youtube-comments" title="7. Comentarios de YouTube">
+        <p>En algunos artículos mostramos comentarios públicos del vídeo de YouTube correspondiente. Los obtenemos a través de los <a href="https://developers.google.com/youtube/terms/api-services-terms-of-service" target="_blank" rel="noopener noreferrer" className="text-emerald-600 dark:text-emerald-400">Servicios de API de YouTube</a>, y al usarlos aceptas también los <a href="https://www.youtube.com/t/terms" target="_blank" rel="noopener noreferrer" className="text-emerald-600 dark:text-emerald-400">Términos de Servicio de YouTube</a>. Más información sobre cómo Google trata los datos en su <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer" className="text-emerald-600 dark:text-emerald-400">Política de Privacidad</a>.</p>
+        <p><strong>Qué mostramos.</strong> El nombre visible, la foto de perfil, el texto, la fecha y los &quot;me gusta&quot; del comentario, tal y como aparecen públicamente en YouTube. Los datos se obtienen de YouTube y se actualizan periódicamente (cada pocas horas); no los guardamos por otra vía ni los usamos con otro fin. En la versión en inglés, los comentarios escritos en otro idioma se traducen automáticamente con Google Cloud Translation; la traducción se indica claramente y el texto original está siempre disponible.</p>
+        <p><strong>Base legal.</strong> Nuestro interés legítimo en mostrar la opinión real de la audiencia sobre el contenido (art. 6.1.f RGPD).</p>
+        <p><strong>Retirar un comentario.</strong> Si has comentado en un vídeo y quieres que tu comentario deje de aparecer en este sitio, escríbenos desde el formulario de contacto indicando el artículo y tu nombre de usuario, y lo retiraremos en un plazo máximo de 7 días. Si lo borras directamente en YouTube, desaparece también de aquí en pocas horas. También puedes oponerte a este tratamiento o ejercer tus demás derechos (apartado 8).</p>
+        <p><strong>Revocar el acceso.</strong> Este sitio solo lee datos públicos y no accede a datos privados de tu cuenta de Google. Aun así, puedes revisar los permisos concedidos a aplicaciones en la <a href="https://myaccount.google.com/permissions" target="_blank" rel="noopener noreferrer" className="text-emerald-600 dark:text-emerald-400">configuración de seguridad de Google</a>.</p>
       </Section>
 
-      <Section title="8. Cambios en esta política">
+      <Section title="8. Tus derechos (RGPD)">
+        <p>Si resides en la Unión Europea, tienes derecho a acceder, rectificar, suprimir, oponerte y portar tus datos personales. Para ejercer estos derechos, contáctanos a través del sitio.</p>
+      </Section>
+
+      <Section title="9. Cambios en esta política">
         <p>Podemos actualizar esta política ocasionalmente. La fecha de última actualización aparece al inicio de esta página.</p>
       </Section>
     </div>
@@ -107,14 +115,14 @@ function PrivacyEn() {
   return (
     <div className="prose prose-gray dark:prose-invert max-w-none">
       <h1 className="text-3xl font-bold text-gray-900 dark:text-gray-100 mb-2">Privacy Policy</h1>
-      <p className="text-sm text-gray-500 dark:text-gray-400 mb-8">Last updated: October 2026</p>
+      <p className="text-sm text-gray-500 dark:text-gray-400 mb-8">Last updated: November 2026</p>
 
       <Section title="1. Site operator">
         <p>This website, <strong>ExtraEarnings.co</strong>, is independently operated. For any privacy-related inquiries, please use the contact form on the site.</p>
       </Section>
 
       <Section title="2. Data we collect">
-        <p>We only collect personal data that you voluntarily give us (newsletter and contact form, see section 3). In addition, the third parties listed below may automatically collect data when you visit the site:</p>
+        <p>We only collect personal data that you voluntarily give us (newsletter and contact form, see section 3); the public YouTube comments we display are explained in section 7. In addition, the third parties listed below may automatically collect data when you visit the site:</p>
         <ul>
           <li><strong>Google Analytics:</strong> collects anonymous usage data such as pages visited, session duration, and device type.</li>
           <li><strong>CookieYes:</strong> powers the consent notice and stores your cookie choice.</li>
@@ -146,20 +154,28 @@ function PrivacyEn() {
         <p>Some links on this site are referral or affiliate links. If you sign up or make a purchase through them, we may earn a commission at no additional cost to you. This does not influence our evaluation of the services.</p>
       </Section>
 
-      <Section title="7. Your rights (GDPR)">
-        <p>If you reside in the European Union, you have the right to access, rectify, erase, and port your personal data. To exercise these rights, please contact us through the site.</p>
+      <Section id="youtube-comments" title="7. YouTube comments">
+        <p>On some articles we display public comments from the matching YouTube video. We retrieve them through the <a href="https://developers.google.com/youtube/terms/api-services-terms-of-service" target="_blank" rel="noopener noreferrer" className="text-emerald-600 dark:text-emerald-400">YouTube API Services</a>, and by using them you also agree to the <a href="https://www.youtube.com/t/terms" target="_blank" rel="noopener noreferrer" className="text-emerald-600 dark:text-emerald-400">YouTube Terms of Service</a>. For more on how Google handles data, see the <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer" className="text-emerald-600 dark:text-emerald-400">Google Privacy Policy</a>.</p>
+        <p><strong>What we show.</strong> The display name, profile picture, text, date, and likes of the comment, exactly as they appear publicly on YouTube. The data comes from YouTube and is refreshed periodically (every few hours); we do not store it elsewhere or use it for any other purpose. On the English version, comments written in another language are machine-translated with Google Cloud Translation; the translation is clearly labeled and the original text is always available.</p>
+        <p><strong>Legal basis.</strong> Our legitimate interest in showing the audience&apos;s real opinion of the content (Art. 6(1)(f) GDPR).</p>
+        <p><strong>Removing a comment.</strong> If you commented on a video and want your comment to stop appearing on this site, write to us through the contact form with the article and your username, and we will remove it within 7 days at most. If you delete it directly on YouTube, it also disappears from here within a few hours. You can also object to this processing or exercise your other rights (section 8).</p>
+        <p><strong>Revoking access.</strong> This site only reads public data and does not access private data from your Google account. You can still review the permissions granted to apps in the <a href="https://myaccount.google.com/permissions" target="_blank" rel="noopener noreferrer" className="text-emerald-600 dark:text-emerald-400">Google security settings</a>.</p>
       </Section>
 
-      <Section title="8. Changes to this policy">
+      <Section title="8. Your rights (GDPR)">
+        <p>If you reside in the European Union, you have the right to access, rectify, erase, object to, and port your personal data. To exercise these rights, please contact us through the site.</p>
+      </Section>
+
+      <Section title="9. Changes to this policy">
         <p>We may update this policy occasionally. The last updated date appears at the top of this page.</p>
       </Section>
     </div>
   );
 }
 
-function Section({ title, children }: { title: string; children: React.ReactNode }) {
+function Section({ title, id, children }: { title: string; id?: string; children: React.ReactNode }) {
   return (
-    <section className="mb-8">
+    <section id={id} className="mb-8 scroll-mt-24">
       <h2 className="text-xl font-semibold text-gray-800 dark:text-gray-200 mb-3">{title}</h2>
       <div className="text-gray-600 dark:text-gray-400 leading-relaxed space-y-2">{children}</div>
     </section>

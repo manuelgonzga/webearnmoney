@@ -6,6 +6,7 @@ import { ArticleSchema } from '@/components/ArticleSchema';
 import { TrackedArticleBody } from '@/components/TrackedArticleBody';
 import ArticleToc from '@/components/ArticleToc';
 import ShareButtons from '@/components/ShareButtons';
+import { YoutubeComments } from '@/components/YoutubeComments';
 import { articles, getArticleBySlug } from '@/data/articles';
 import type { Metadata } from 'next';
 
@@ -127,6 +128,26 @@ export default async function ArticlePage({
             <div className="mt-4 px-3">
               <ShareButtons url={shareUrl} text={content.title} labels={shareLabels} />
             </div>
+            {article.youtubeId && article.showYoutubeComments && (
+              <a
+                href="#comentarios"
+                className="group mt-4 mx-3 flex items-start gap-2.5 rounded-xl border border-emerald-200/70 dark:border-emerald-800/40
+                  bg-emerald-50/70 dark:bg-emerald-950/20 p-3 transition-colors
+                  hover:border-emerald-300 dark:hover:border-emerald-700"
+              >
+                <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24"
+                  fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"
+                  className="mt-0.5 shrink-0 text-emerald-600 dark:text-emerald-400" aria-hidden="true">
+                  <path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z" />
+                </svg>
+                <span className="text-[13px] leading-snug text-gray-600 dark:text-gray-300">
+                  <span className="block font-bold text-gray-800 dark:text-gray-100">
+                    {isEs ? '¿Te ha servido?' : 'Did it help?'}
+                  </span>
+                  {isEs ? 'Cuéntamelo en los comentarios' : 'Tell me in the comments'}
+                </span>
+              </a>
+            )}
           </div>
         </aside>
 
@@ -310,6 +331,26 @@ export default async function ArticlePage({
           ))}
         </TrackedArticleBody>
 
+        {/* Back to blog */}
+        <div className="mt-12 text-center">
+          <a
+            href={`/${locale}/blog`}
+            className="inline-flex items-center gap-2 text-sm font-medium text-gray-500 dark:text-gray-400
+              hover:text-emerald-600 dark:hover:text-emerald-400 transition-colors"
+          >
+            <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24"
+              fill="none" stroke="currentColor" strokeWidth="2.5" strokeLinecap="round" strokeLinejoin="round">
+              <polyline points="15 18 9 12 15 6" />
+            </svg>
+            {isEs ? 'Volver al blog' : 'Back to blog'}
+          </a>
+        </div>
+
+        {/* YouTube comments (opt-in per article, shown untranslated in both languages) */}
+        {article.youtubeId && article.showYoutubeComments && (
+          <YoutubeComments videoId={article.youtubeId} locale={locale} />
+        )}
+
         {/* Share (screens without the right gutter) */}
         <div className="xl:hidden mt-12">
           <ShareButtons url={shareUrl} text={content.title} labels={shareLabels} centered />
@@ -328,21 +369,6 @@ export default async function ArticlePage({
             </div>
           </section>
         )}
-
-        {/* Back to blog */}
-        <div className="mt-12 text-center">
-          <a
-            href={`/${locale}/blog`}
-            className="inline-flex items-center gap-2 text-sm font-medium text-gray-500 dark:text-gray-400
-              hover:text-emerald-600 dark:hover:text-emerald-400 transition-colors"
-          >
-            <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24"
-              fill="none" stroke="currentColor" strokeWidth="2.5" strokeLinecap="round" strokeLinejoin="round">
-              <polyline points="15 18 9 12 15 6" />
-            </svg>
-            {isEs ? 'Volver al blog' : 'Back to blog'}
-          </a>
-        </div>
       </main>
 
       <Footer />

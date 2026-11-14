@@ -1,6 +1,6 @@
 /** Shared look for the four header buttons: identical size, fixed label, filled when active. */
 export function navButtonClass(active: boolean): string {
-  return `inline-flex items-center justify-center w-[92px] sm:w-[116px] whitespace-nowrap text-sm font-semibold py-1.5 rounded-lg border
+  return `inline-flex items-center justify-center flex-1 min-w-0 px-1 sm:flex-none sm:px-0 sm:w-[116px] whitespace-nowrap text-sm font-semibold py-1.5 rounded-lg border
     transition-all duration-200
     ${
       active
