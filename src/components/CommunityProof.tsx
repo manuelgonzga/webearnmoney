@@ -15,14 +15,6 @@ import type { ReactNode } from 'react';
 // Hasta este largo un comentario va en la cinta de píldoras; a partir de aquí, en la de tarjetas.
 const MAX_PILL_CHARS = 100;
 
-function tag(t: Testimonial, locale: string) {
-  return t.translated ? (
-    <span className="font-normal text-gray-400 dark:text-gray-500">
-      {locale === 'es' ? ' · traducido' : ' · auto-translated'}
-    </span>
-  ) : null;
-}
-
 /** Envoltorio clicable: lleva al artículo del vídeo donde se escribió el comentario. Las copias
  *  duplicadas de la cinta (hidden) no entran en el orden de tabulación. Si el vídeo no
  *  tiene artículo, se pinta igual pero sin enlace. */
@@ -63,7 +55,6 @@ function Pill({ t, locale, hidden }: { t: Testimonial; locale: string; hidden: b
         <blockquote className="text-sm text-gray-700 dark:text-gray-200">“{t.text}”</blockquote>
         <figcaption className="text-xs font-semibold text-emerald-700 dark:text-emerald-400">
           {t.author}
-          {tag(t, locale)}
         </figcaption>
       </figure>
     </Wrap>
@@ -88,7 +79,6 @@ function LongCard({ t, locale, hidden }: { t: Testimonial; locale: string; hidde
         </div>
         <figcaption className="mt-3 truncate text-xs font-semibold text-emerald-700 dark:text-emerald-400">
           {t.author}
-          {tag(t, locale)}
         </figcaption>
       </figure>
     </Wrap>
@@ -176,6 +166,7 @@ export async function CommunityProof({ locale }: { locale: string }) {
 
       <p className="mt-3 px-4 text-center text-[11px] leading-snug text-gray-400 dark:text-gray-500">
         {isEs ? 'Comentarios públicos de YouTube · ' : 'Public YouTube comments · '}
+        {!isEs && all.some((t) => t.translated) && 'auto-translated · '}
         <a
           href="https://www.youtube.com/t/terms"
           target="_blank"

@@ -3,6 +3,7 @@
 
 import { translateToEnglish } from '@/lib/youtubeTranslate';
 import { isHiddenComment } from '@/data/hiddenComments';
+import { TranslationScope } from './TranslationScope';
 
 interface YoutubeComment {
   id: string;
@@ -144,18 +145,20 @@ function CommentRow({
           )}
           <span className="text-xs text-gray-400 dark:text-gray-500">{dateFmt.format(new Date(c.publishedAt))}</span>
         </p>
-        <p className="mt-0.5 text-sm leading-relaxed text-gray-700 dark:text-gray-300 whitespace-pre-line break-words">
-          {c.translated ?? c.text}
-        </p>
-        {c.translated && (
-          <details className="mt-1 text-[11px] text-gray-400 dark:text-gray-500">
-            <summary className="cursor-pointer select-none hover:text-gray-600 dark:hover:text-gray-300">
-              Automatically translated · Show original
-            </summary>
-            <p className="mt-1 text-xs italic leading-relaxed text-gray-500 dark:text-gray-400 whitespace-pre-line break-words">
+        {c.translated ? (
+          // Los dos textos van en el HTML; TranslationScope (data-show-original) elige cuál se ve.
+          <>
+            <p className="c-translated mt-0.5 text-sm leading-relaxed text-gray-700 dark:text-gray-300 whitespace-pre-line break-words">
+              {c.translated}
+            </p>
+            <p className="c-original mt-0.5 text-sm leading-relaxed text-gray-700 dark:text-gray-300 whitespace-pre-line break-words">
               {c.text}
             </p>
-          </details>
+          </>
+        ) : (
+          <p className="mt-0.5 text-sm leading-relaxed text-gray-700 dark:text-gray-300 whitespace-pre-line break-words">
+            {c.text}
+          </p>
         )}
         {c.likes > 0 && (
           <p className="mt-1 flex items-center gap-1 text-xs text-gray-400 dark:text-gray-500">
@@ -183,7 +186,8 @@ export async function YoutubeComments({
   if (locale === 'en') await translateThreads(threads);
 
   const isEs = locale === 'es';
-  const creatorLabel = isEs ? 'Creador' : 'Creator';
+  const creatorLabel = 'GAMI';
+  const hasTranslations = threads.some((t) => t.translated || t.replies.some((r) => r.translated));
   const dateFmt = new Intl.DateTimeFormat(isEs ? 'es-ES' : 'en-US', {
     year: 'numeric',
     month: 'short',
@@ -218,20 +222,22 @@ export async function YoutubeComments({
           </p>
         </div>
       ) : (
-      <div className="rounded-2xl border border-gray-200/60 dark:border-gray-800/60 bg-gray-50/60 dark:bg-gray-900/30 divide-y divide-gray-200/70 dark:divide-gray-800/70">
-        {threads.map((t) => (
-          <div key={t.id} className="p-4">
-            <CommentRow c={t} size={36} creatorLabel={creatorLabel} dateFmt={dateFmt} />
-            {t.replies.length > 0 && (
-              <div className="mt-3 ml-12 space-y-3 border-l-2 border-gray-200 dark:border-gray-800 pl-4">
-                {t.replies.map((r) => (
-                  <CommentRow key={r.id} c={r} size={26} creatorLabel={creatorLabel} dateFmt={dateFmt} />
-                ))}
-              </div>
-            )}
-          </div>
-        ))}
-      </div>
+      <TranslationScope hasTranslations={hasTranslations}>
+        <div className="rounded-2xl border border-gray-200/60 dark:border-gray-800/60 bg-gray-50/60 dark:bg-gray-900/30 divide-y divide-gray-200/70 dark:divide-gray-800/70">
+          {threads.map((t) => (
+            <div key={t.id} className="p-4">
+              <CommentRow c={t} size={36} creatorLabel={creatorLabel} dateFmt={dateFmt} />
+              {t.replies.length > 0 && (
+                <div className="mt-3 ml-12 space-y-3 border-l-2 border-gray-200 dark:border-gray-800 pl-4">
+                  {t.replies.map((r) => (
+                    <CommentRow key={r.id} c={r} size={26} creatorLabel={creatorLabel} dateFmt={dateFmt} />
+                  ))}
+                </div>
+              )}
+            </div>
+          ))}
+        </div>
+      </TranslationScope>
       )}
 
       <p className="mt-3 text-[11px] leading-snug text-gray-400 dark:text-gray-500">

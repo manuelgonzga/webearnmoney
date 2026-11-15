@@ -268,3 +268,9 @@ body {
 .ant-legs-b { animation: ant-step 0.7s ease-in-out infinite reverse; }
 @keyframes ant-step { 0%, 100% { transform: skewY(-16deg); } 50% { transform: skewY(16deg); } }
 @media (prefers-reduced-motion: reduce) { .ant-trail { display: none; } }
+
+/* Comentarios de YouTube traducidos (EN): cada comentario lleva traducción y original;
+   TranslationScope pone data-show-original="true" para ver los originales de golpe. */
+.c-original { display: none; }
+[data-show-original="true"] .c-translated { display: none; }
+[data-show-original="true"] .c-original { display: block; }
