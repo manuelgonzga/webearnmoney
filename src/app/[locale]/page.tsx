@@ -7,7 +7,9 @@ import { LatestArticleCard } from '@/components/LatestArticleCard';
 import { articles } from '@/data/articles';
 import { getTranslations } from 'next-intl/server';
 import { SchemaMarkup, faqsEs, faqsEn } from '@/components/SchemaMarkup';
+import { CommunityProof } from '@/components/CommunityProof';
 import { categories } from '@/data/methods';
+import { canarina } from '@/lib/fonts';
 import type { Metadata } from 'next';
 
 const SITE_URL = process.env.NEXT_PUBLIC_SITE_URL ?? 'https://extraearnings.co';
@@ -87,6 +89,7 @@ export default async function HomePage({
     <>
       <SchemaMarkup locale={locale} />
       <Hero />
+      <CommunityProof locale={locale} />
       <main
         id="methods"
         className="relative scroll-mt-16 max-w-5xl mx-auto px-4 pb-20 xl:left-[var(--shift)]"
@@ -95,7 +98,7 @@ export default async function HomePage({
         style={{ '--shift': 'max(0px, calc(15rem - (100vw - 64rem) / 2))' } as React.CSSProperties}
       >
         {/* Sticky index of the sections in the left gutter (wide screens), like in articles */}
-        <aside className="hidden xl:block absolute z-10 right-full top-14 bottom-0 w-[max(15rem,calc((100vw-64rem)/2))] pl-4 pr-3">
+        <aside className="hidden xl:block absolute z-10 right-full top-[17rem] bottom-0 w-[max(15rem,calc((100vw-64rem)/2))] pl-4 pr-3">
           <div className="sticky top-20">
             <ArticleToc
               label={locale === 'es' ? 'Secciones' : 'Sections'}
@@ -105,12 +108,36 @@ export default async function HomePage({
         </aside>
         {/* Sticky "latest article" teaser in the right gutter (needs a wider screen than the index) */}
         {latestArticle && (
-          <aside className="hidden 2xl:block absolute z-10 left-full top-14 bottom-0 w-[calc((100vw-64rem)/2-1rem-var(--shift))] pl-4 pr-6">
+          <aside className="hidden 2xl:block absolute z-10 left-full top-[17rem] bottom-0 w-[calc((100vw-64rem)/2-1rem-var(--shift))] pl-4 pr-6">
             <div className="sticky top-20 ml-auto max-w-[17rem]">
               <LatestArticleCard article={latestArticle} locale={locale} />
             </div>
           </aside>
         )}
+        {/* General title for the sections below */}
+        <div className="pb-12 pt-10 text-center">
+          <p className="text-xs font-medium uppercase tracking-widest text-gray-400 dark:text-gray-500">
+            {locale === 'es' ? 'Todas las secciones' : 'All sections'}
+          </p>
+          <h2
+            className={`${canarina.className} mt-3 text-4xl leading-[1.1] text-gray-900 dark:text-gray-100 md:text-5xl`}
+          >
+            {locale === 'es' ? (
+              <>
+                Elige tu <span className="text-emerald-500">método</span>
+              </>
+            ) : (
+              <>
+                Pick your <span className="text-emerald-500">method</span>
+              </>
+            )}
+          </h2>
+          <p className="mx-auto mt-4 max-w-xl text-base text-gray-500 dark:text-gray-400">
+            {locale === 'es'
+              ? 'Encuestas, entrenar IA, trabajo remoto y mucho más. Cada método con apps probadas y pasos claros para empezar.'
+              : 'Surveys, AI training, remote work and much more. Every method with tested apps and clear steps to get started.'}
+          </p>
+        </div>
         {categories.map((category, index) => (
           <CategorySection
             key={category.id}

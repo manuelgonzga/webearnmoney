@@ -131,10 +131,25 @@ body {
   .animation-delay-300 { animation-delay: 300ms; }
 
   /* Endless logo strip: track holds the list twice, so -50% loops seamlessly */
-  .animate-marquee { animation: marquee 60s linear infinite; }
+  .animate-marquee { animation: marquee 120s linear infinite; }
   .marquee-pause:hover .animate-marquee { animation-play-state: paused; }
+  /* Comment strip: slower (it is meant to be read). */
+  .animate-marquee-slow { animation: marquee 220s linear infinite; }
+  .animate-marquee-slow-reverse { animation: marquee 220s linear infinite reverse; }
+  .animate-marquee-long { animation: marquee 230s linear infinite; }
+  /* Pause on hover only where hovering exists: on touch screens :hover sticks after a tap
+     and would leave the strip frozen; there the pause is "finger held down" (MarqueeHold). */
+  @media (hover: hover) {
+    .marquee-pause:hover .animate-marquee-slow,
+    .marquee-pause:hover .animate-marquee-slow-reverse,
+    .marquee-pause:hover .animate-marquee-long { animation-play-state: paused; }
+  }
+  .marquee-held .animate-marquee-slow,
+  .marquee-held .animate-marquee-slow-reverse,
+  .marquee-held .animate-marquee-long { animation-play-state: paused; }
   @media (prefers-reduced-motion: reduce) {
     .animate-marquee { animation: none; }
+    .animate-marquee-slow, .animate-marquee-slow-reverse, .animate-marquee-long { animation: none; }
   }
 
   /* Headline words rise in one after another (delay set inline per word) */
@@ -249,7 +264,7 @@ body {
 .ant-trail .ant-path { opacity: 0.14; }
 .ant-trail .ant-item { opacity: 0.4; }
 .ant-legs-a, .ant-legs-b { transform-box: fill-box; transform-origin: 50% 50%; }
-.ant-legs-a { animation: ant-step 0.45s ease-in-out infinite; }
-.ant-legs-b { animation: ant-step 0.45s ease-in-out infinite reverse; }
+.ant-legs-a { animation: ant-step 0.7s ease-in-out infinite; }
+.ant-legs-b { animation: ant-step 0.7s ease-in-out infinite reverse; }
 @keyframes ant-step { 0%, 100% { transform: skewY(-16deg); } 50% { transform: skewY(16deg); } }
 @media (prefers-reduced-motion: reduce) { .ant-trail { display: none; } }

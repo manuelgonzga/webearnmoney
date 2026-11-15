@@ -140,7 +140,7 @@ export function AntTrail() {
     layout();
     window.addEventListener('resize', layout);
 
-    const speed = 38; // px/s
+    const speed = 24; // px/s
     const laps: number[] = [];
     const rollCargo = (el: HTMLElement) => {
       const pick = Math.random() < CARRY_CHANCE ? CARRIES[Math.floor(Math.random() * CARRIES.length)] : null;

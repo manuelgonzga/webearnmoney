@@ -1,6 +1,9 @@
 /* Server component: fetches the public comments of a YouTube video at
  * build / revalidation time. The API key never reaches the browser. */
 
+import { translateToEnglish } from '@/lib/youtubeTranslate';
+import { isHiddenComment } from '@/data/hiddenComments';
+
 interface YoutubeComment {
   id: string;
   author: string;
@@ -18,31 +21,6 @@ interface YoutubeThread extends YoutubeComment {
 }
 
 const REVALIDATE_SECONDS = 60 * 60 * 6; // 6 h
-// Translations are cached per comment text so the same comment is never
-// translated twice (keeps Cloud Translation usage inside the free tier).
-// Kept well under the 30-day limit YouTube sets for stored API data.
-const TRANSLATION_REVALIDATE_SECONDS = 60 * 60 * 24 * 7; // 7 days
-
-/** Returns the English translation, or undefined if already English / on error. */
-async function translateToEnglish(text: string): Promise<string | undefined> {
-  const key = process.env.YOUTUBE_API_KEY;
-  if (!key || !text.trim()) return undefined;
-  try {
-    const res = await fetch(`https://translation.googleapis.com/language/translate/v2?key=${key}`, {
-      method: 'POST',
-      headers: { 'Content-Type': 'application/json' },
-      body: JSON.stringify({ q: text, target: 'en', format: 'text' }),
-      next: { revalidate: TRANSLATION_REVALIDATE_SECONDS },
-    });
-    if (!res.ok) return undefined;
-    const data = await res.json();
-    const t = data?.data?.translations?.[0];
-    if (!t || t.detectedSourceLanguage === 'en') return undefined;
-    return t.translatedText as string;
-  } catch {
-    return undefined;
-  }
-}
 
 async function translateThreads(threads: YoutubeThread[]): Promise<void> {
   const all: YoutubeComment[] = threads.flatMap((t) => [t, ...t.replies]);
@@ -106,9 +84,11 @@ async function fetchThreads(videoId: string): Promise<YoutubeThread[]> {
       const top = mapComment(item.snippet.topLevelComment, ownerChannelId);
       // The API does not expose the "pinned" flag; pinned comments are the
       // creator's own, so every top-level comment by the creator is skipped.
-      if (top.isOwner) continue;
+      // Also skip anything on the block list (removal requests, spam, offensive).
+      if (top.isOwner || isHiddenComment(top.id)) continue;
       const replies = (item.replies?.comments ?? [])
         .map((r) => mapComment(r, ownerChannelId))
+        .filter((r) => !isHiddenComment(r.id))
         .reverse(); // API returns newest first; show oldest first like YouTube
       threads.push({ ...top, replies });
     }
