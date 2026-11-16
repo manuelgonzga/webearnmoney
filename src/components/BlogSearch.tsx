@@ -19,7 +19,7 @@ type Props = {
 };
 
 type ReadingTime = 'any' | 'short' | 'medium' | 'long';
-type Recency = 'any' | '30d' | '90d';
+type Recency = 'any' | '7d' | '30d' | '90d';
 type Sort = 'new' | 'old' | 'short' | 'long';
 
 const DAY_MS = 24 * 60 * 60 * 1000;
@@ -256,7 +256,7 @@ export function BlogSearch({ articles, locale, filterMeta }: Props) {
       if (app && !meta?.apps.includes(app)) return false;
       if (!matchesReading(a.readingTimeMinutes, reading)) return false;
       if (recency !== 'any') {
-        const limit = (recency === '30d' ? 30 : 90) * DAY_MS;
+        const limit = (recency === '7d' ? 7 : recency === '30d' ? 30 : 90) * DAY_MS;
         const latest = Math.max(
           new Date(a.publishedAt).getTime(),
           new Date(a.updatedAt).getTime() || 0
@@ -334,6 +334,9 @@ export function BlogSearch({ articles, locale, filterMeta }: Props) {
       <FilterGroup title={t.recency}>
         <div className="flex flex-wrap gap-1.5">
           <Chip active={recency === 'any'} onClick={() => setRecency('any')}>{t.any}</Chip>
+          <Chip active={recency === '7d'} onClick={() => setRecency('7d')}>
+            {isEs ? 'Últimos 7 días' : 'Last 7 days'}
+          </Chip>
           <Chip active={recency === '30d'} onClick={() => setRecency('30d')}>
             {isEs ? 'Últimos 30 días' : 'Last 30 days'}
           </Chip>
@@ -370,7 +373,7 @@ export function BlogSearch({ articles, locale, filterMeta }: Props) {
   );
 
   return (
-    <section className="relative lg:grid lg:grid-cols-[14rem_minmax(0,1fr)] lg:gap-8 min-[1560px]:block">
+    <section className="relative lg:grid lg:grid-cols-[17rem_minmax(0,1fr)] lg:gap-8 min-[1560px]:block">
       {/* Wide screens: filters live in the left gutter, fixed while scrolling (same strip as the
           article index), so the article grid keeps its full width. */}
       <aside className="hidden min-[1560px]:block absolute z-10 right-full top-0 bottom-0 w-[calc((100vw-72rem)/2+10rem)] pl-8 pr-7">
