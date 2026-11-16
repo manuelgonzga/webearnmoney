@@ -118,7 +118,7 @@ export default async function ArticlePage({
       <main className="relative max-w-3xl mx-auto px-4 pt-8 pb-20">
         {/* Sticky table of contents + share buttons in the left gutter (wide screens) */}
         <aside className="hidden xl:block absolute z-10 right-full top-0 bottom-0 w-[calc((100vw-48rem)/2-1rem)] pl-8 pr-6">
-          <div className="sticky top-20">
+          <div className="sticky top-20 max-h-[calc(100vh-7rem)] overflow-y-auto [scrollbar-width:none] [&::-webkit-scrollbar]:hidden">
             {content.sections.length > 1 && (
               <ArticleToc
                 label={isEs ? 'Índice' : 'Contents'}

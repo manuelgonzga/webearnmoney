@@ -37,7 +37,7 @@ export default function ArticleToc({ items, label }: { items: TocItem[]; label: 
         className="absolute -inset-5 -z-10 bg-white/25 dark:bg-gray-950/25 backdrop-blur-md
           [mask-image:radial-gradient(ellipse_closest-side,black_55%,transparent_100%)]"
       />
-      <nav aria-label={label} className="max-h-[calc(100vh-8rem)] overflow-y-auto p-3 [scrollbar-width:none] [&::-webkit-scrollbar]:hidden">
+      <nav aria-label={label} className="p-3">
       <h2 className="text-[11px] font-semibold text-gray-400 dark:text-gray-500 uppercase tracking-widest mb-3">
         {label}
       </h2>
