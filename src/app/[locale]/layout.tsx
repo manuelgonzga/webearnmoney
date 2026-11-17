@@ -104,7 +104,7 @@ gtag('config', 'G-ZET0QTRY44');`,
         <script id="cookieyes" type="text/javascript" async src="https://cdn-cookieyes.com/client_data/24ea447f7a2493f805292af0a9787f5b/script.js" />
       </head>
       <body className={`${inter.variable} font-sans bg-white dark:bg-gray-950 antialiased relative`}>
-        <ThemeProvider attribute="class" defaultTheme="dark" enableSystem disableTransitionOnChange>
+        <ThemeProvider attribute="class" defaultTheme="dark" forcedTheme="dark" disableTransitionOnChange>
           <NextIntlClientProvider messages={messages}>
             {/* Ambient background — AI-generated loop as a soft color wash, plus a
                 faint line grid and grain on top, site-wide (fixed = follows scroll). */}

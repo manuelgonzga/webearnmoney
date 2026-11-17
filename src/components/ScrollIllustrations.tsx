@@ -384,12 +384,22 @@ function placeArt(layer: HTMLElement): Placed[] {
   return placed;
 }
 
+// Home route (just the locale segment, e.g. "/es" or "/en/"): the generic
+// filler drawings (coins, wallet, flying note…) are skipped there, keeping
+// only the per-method SectionDoodle art.
+const HOME_PATH = /^\/[a-z]{2}\/?$/;
+
 export function ScrollIllustrations() {
   const pathname = usePathname() ?? '';
+  const isHome = HOME_PATH.test(pathname);
   const layerRef = useRef<HTMLDivElement>(null);
   const [placed, setPlaced] = useState<Placed[]>([]);
 
   useEffect(() => {
+    if (isHome) {
+      setPlaced([]);
+      return;
+    }
     let frame = 0;
     const measure = () => {
       cancelAnimationFrame(frame);
@@ -411,7 +421,9 @@ export function ScrollIllustrations() {
       window.removeEventListener('load', measure);
       observer.disconnect();
     };
-  }, [pathname]);
+  }, [pathname, isHome]);
+
+  if (isHome) return null;
 
   return (
     <div

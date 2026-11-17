@@ -2,6 +2,7 @@ import { getTestimonials, getTotalComments, type Testimonial } from '@/lib/youtu
 import { CommentCounter } from './CommentCounter';
 import { MarqueeHold } from './MarqueeHold';
 import { canarina } from '@/lib/fonts';
+import Image from 'next/image';
 import type { ReactNode } from 'react';
 
 /**
@@ -115,39 +116,55 @@ export async function CommunityProof({ locale }: { locale: string }) {
       aria-label={isEs ? 'Comentarios de la comunidad' : 'Community comments'}
       className="relative overflow-hidden pb-4 pt-8"
     >
-      <h2
-        className={`${canarina.className} px-4 text-center text-xl leading-tight text-gray-900 dark:text-gray-100 sm:text-2xl`}
-      >
-        {count >= 10 ? (
-          <>
-            <span className="text-emerald-500">
-              +<CommentCounter value={count} />
-            </span>{' '}
-            {isEs ? 'comentarios de gente real' : 'comments from real people'}
-          </>
-        ) : isEs ? (
-          'Lo que dice la gente'
-        ) : (
-          'What people say'
-        )}
-      </h2>
+      {/* Franja de foto a todo lo ancho con el título y el texto sobrepuestos encima.
+          La foto es el fondo absoluto; el texto va en flujo normal con min-height,
+          así que en móvil (donde el párrafo ocupa más líneas) la franja crece en vez
+          de recortar el texto, y en pantallas anchas queda fina. */}
+      <div className="relative mb-6 min-h-28 w-full overflow-hidden sm:min-h-36 md:min-h-44">
+        <Image
+          src="https://images.unsplash.com/photo-1687360441027-27e70655b27e?w=1600&q=80&fit=crop&crop=faces,center"
+          alt={isEs ? 'Gente sonriendo mientras mira el móvil' : 'People smiling while looking at their phones'}
+          fill
+          className="object-cover"
+          sizes="100vw"
+        />
+        {/* Oscurece la foto para que el texto blanco encima se lea bien */}
+        <div className="absolute inset-0 bg-black/55" />
 
-      {/* Explica la mascota: las hormigas del fondo de la web somos nosotros */}
-      <p className="mx-auto mt-3 max-w-xl px-4 text-center text-sm leading-relaxed text-gray-500 dark:text-gray-400">
-        {isEs ? (
-          <>
-            Estas <span className="font-semibold text-emerald-600 dark:text-emerald-400">hormiguitas</span> que
-            caminan por la web somos todos nosotros: cada uno aporta su granito y entre todos hacemos camino. Gracias
-            por ser parte del hormiguero 🐜
-          </>
-        ) : (
-          <>
-            These little <span className="font-semibold text-emerald-600 dark:text-emerald-400">ants</span>{' '}
-            walking across the site are all of us: everyone adds their grain, and together we make a path. Thank you
-            for being part of the colony 🐜
-          </>
-        )}
-      </p>
+        <div className="relative z-10 flex flex-col items-center justify-center px-4 py-5 text-center">
+          <h2 className={`${canarina.className} text-lg leading-tight text-white sm:text-xl md:text-2xl`}>
+            {count >= 10 ? (
+              <>
+                <span className="text-emerald-400">
+                  +<CommentCounter value={count} />
+                </span>{' '}
+                {isEs ? 'comentarios de gente real' : 'comments from real people'}
+              </>
+            ) : isEs ? (
+              'Lo que dice la gente'
+            ) : (
+              'What people say'
+            )}
+          </h2>
+
+          {/* Explica la mascota: las hormigas del fondo de la web somos nosotros */}
+          <p className="mx-auto mt-2 max-w-xl text-xs leading-relaxed text-white/85 sm:text-sm">
+            {isEs ? (
+              <>
+                Estas <span className="font-semibold text-emerald-300">hormiguitas</span> que caminan por la web
+                somos todos nosotros: cada uno aporta su granito y entre todos hacemos camino. Gracias por ser parte
+                del hormiguero 🐜
+              </>
+            ) : (
+              <>
+                These little <span className="font-semibold text-emerald-300">ants</span> walking across the site
+                are all of us: everyone adds their grain, and together we make a path. Thank you for being part of
+                the colony 🐜
+              </>
+            )}
+          </p>
+        </div>
+      </div>
 
       <MarqueeHold className="marquee-pause mt-6 space-y-3 select-none [-webkit-touch-callout:none]">
         {/* Cortos: se mueven hacia la derecha */}

@@ -1,7 +1,6 @@
 import Link from 'next/link';
 import Image from 'next/image';
 import { getLocale, getTranslations } from 'next-intl/server';
-import { ThemeToggle } from './ThemeToggle';
 import { SectionsMenu } from './SectionsMenu';
 import { QuizNavButton } from './QuizNavButton';
 import { HomeNavLink } from './HomeNavLink';
@@ -78,7 +77,6 @@ export async function Navbar() {
             label={t('switchLang')}
             categoryPairs={categoryPairs}
           />
-          <ThemeToggle />
           <SectionsMenu
             items={menuItems}
             locale={locale}

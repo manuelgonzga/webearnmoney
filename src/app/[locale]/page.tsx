@@ -1,3 +1,4 @@
+import Image from 'next/image';
 import { Hero } from '@/components/Hero';
 import { CategorySection } from '@/components/CategorySection';
 import { FaqSection } from '@/components/FaqSection';
@@ -8,6 +9,7 @@ import { articles } from '@/data/articles';
 import { getTranslations } from 'next-intl/server';
 import { SchemaMarkup, faqsEs, faqsEn } from '@/components/SchemaMarkup';
 import { CommunityProof } from '@/components/CommunityProof';
+import { TopArticlesThisMonth } from '@/components/TopArticlesThisMonth';
 import { categories } from '@/data/methods';
 import { canarina } from '@/lib/fonts';
 import type { Metadata } from 'next';
@@ -90,6 +92,7 @@ export default async function HomePage({
       <SchemaMarkup locale={locale} />
       <Hero />
       <CommunityProof locale={locale} />
+      <TopArticlesThisMonth locale={locale} />
       <main
         id="methods"
         className="relative scroll-mt-16 max-w-5xl mx-auto px-4 pb-20 xl:left-[var(--shift)]"
@@ -114,29 +117,45 @@ export default async function HomePage({
             </div>
           </aside>
         )}
-        {/* General title for the sections below */}
-        <div className="pb-12 pt-10 text-center">
-          <p className="text-xs font-medium uppercase tracking-widest text-gray-400 dark:text-gray-500">
-            {locale === 'es' ? 'Todas las secciones' : 'All sections'}
-          </p>
-          <h2
-            className={`${canarina.className} mt-3 text-4xl leading-[1.1] text-gray-900 dark:text-gray-100 md:text-5xl`}
-          >
-            {locale === 'es' ? (
-              <>
-                Elige tu <span className="text-emerald-500">método</span>
-              </>
-            ) : (
-              <>
-                Pick your <span className="text-emerald-500">method</span>
-              </>
-            )}
-          </h2>
-          <p className="mx-auto mt-4 max-w-xl text-base text-gray-500 dark:text-gray-400">
-            {locale === 'es'
-              ? 'Encuestas, entrenar IA, trabajo remoto y mucho más. Cada método con apps probadas y pasos claros para empezar.'
-              : 'Surveys, AI training, remote work and much more. Every method with tested apps and clear steps to get started.'}
-          </p>
+        {/* General title for the sections below, superpuesto sobre una foto a todo el ancho de la pantalla.
+            La foto es el fondo absoluto; el texto va en flujo normal con min-height, así que en
+            móvil (donde el párrafo ocupa más líneas) la franja crece en vez de recortar el texto. */}
+        <div
+          className="relative mb-10 mt-4 min-h-28 overflow-hidden sm:min-h-36 md:min-h-44"
+          style={{ marginLeft: 'calc(50% - 50vw)', marginRight: 'calc(50% - 50vw)' }}
+        >
+          <Image
+            src="https://images.unsplash.com/photo-1771873437314-9dbadc707dcc?w=1600&q=80&fit=crop&crop=faces,center"
+            alt={locale === 'es' ? 'Persona trabajando cómodamente con el portátil en el sofá' : 'Person working comfortably with a laptop on the couch'}
+            fill
+            className="object-cover object-[center_75%]"
+            sizes="100vw"
+          />
+          <div className="absolute inset-0 bg-black/55" />
+
+          <div className="relative z-10 flex flex-col items-center justify-center px-4 py-6 text-center">
+            <p className="text-xs font-medium uppercase tracking-widest text-white/70">
+              {locale === 'es' ? 'Todas las secciones' : 'All sections'}
+            </p>
+            <h2
+              className={`${canarina.className} mt-2 text-2xl leading-[1.1] text-white sm:text-3xl md:text-4xl`}
+            >
+              {locale === 'es' ? (
+                <>
+                  Elige tu <span className="text-emerald-400">método</span>
+                </>
+              ) : (
+                <>
+                  Pick your <span className="text-emerald-400">method</span>
+                </>
+              )}
+            </h2>
+            <p className="mx-auto mt-2 max-w-xl text-xs text-white/85 sm:text-sm md:text-base">
+              {locale === 'es'
+                ? 'Encuestas, entrenar IA, trabajo remoto y mucho más. Cada método con apps probadas y pasos claros para empezar.'
+                : 'Surveys, AI training, remote work and much more. Every method with tested apps and clear steps to get started.'}
+            </p>
+          </div>
         </div>
         {categories.map((category, index) => (
           <CategorySection
