@@ -54,6 +54,9 @@ const UI = {
   },
 } as const;
 
+const PANEL_SHADOW =
+  '0 0 0 1px rgba(16,185,129,0.09), 0 32px 80px rgba(0,0,0,0.6), 0 0 120px -24px rgba(16,185,129,0.20)';
+
 type NotifData = { app: string; amount: string; time: { es: string; en: string } };
 
 const NOTIFICATIONS: NotifData[] = [
@@ -70,12 +73,14 @@ function NotificationStack({ lang }: { lang: Lang }) {
       {NOTIFICATIONS.map((n, i) => (
         <div
           key={n.app}
-          className="animate-notif-in flex items-center gap-2.5 px-3.5 py-2.5 text-left
+          className="animate-notif-in flex items-center gap-2.5 px-3.5 py-2.5 rounded-2xl text-left
             bg-white/90 dark:bg-white/[0.07]
-            border border-gray-200/60 dark:border-white/[0.08]"
+            border border-gray-200/60 dark:border-white/[0.08]
+            shadow-[0_8px_24px_rgba(0,0,0,0.10)] dark:shadow-[0_8px_24px_rgba(0,0,0,0.35)]
+            backdrop-blur-md"
           style={{ animationDelay: `${150 + i * 320}ms` }}
         >
-          <div className="flex-shrink-0 w-[30px] h-[30px] overflow-hidden">
+          <div className="flex-shrink-0 w-[30px] h-[30px] rounded-[8px] overflow-hidden">
             <AppLogo domain="paypal.com" name="PayPal" size={30} />
           </div>
           <div className="flex-1 min-w-0">
@@ -298,27 +303,29 @@ export function QuizModal() {
       <div
         ref={panelRef}
         className={`relative w-full sm:max-w-[448px]
-          bg-white dark:bg-gray-900
-          border border-gray-200 dark:border-gray-800
+          bg-white dark:bg-[#0d1117]
+          border border-gray-200/50 dark:border-white/[0.055]
+          rounded-t-[24px] sm:rounded-[20px]
           overflow-hidden
           transition-all duration-200 ease-[cubic-bezier(0.34,1.56,0.64,1)]
           ${visible
             ? 'translate-y-0 scale-100'
             : 'translate-y-8 scale-[0.9] sm:translate-y-0'}`}
-        style={{ maxHeight: 'calc(100dvh - 16px)' }}
+        style={{ maxHeight: 'calc(100dvh - 16px)', boxShadow: PANEL_SHADOW }}
       >
-        <div className="h-[2px] w-full bg-emerald-500" />
+        {/* Top accent gradient line */}
+        <div className="h-[2px] w-full bg-gradient-to-r from-transparent via-emerald-500/50 to-transparent" />
 
         {/* Header bar */}
         <div className="flex items-center justify-between px-5 pt-3.5 pb-3">
-          <div className="flex items-center gap-0.5 bg-gray-100 dark:bg-white/[0.05] p-0.5">
+          <div className="flex items-center gap-0.5 bg-gray-100 dark:bg-white/[0.05] rounded-lg p-0.5">
             {(['es', 'en'] as Lang[]).map((l) => (
               <button
                 key={l}
                 onClick={() => setLang(l)}
-                className={`px-2.5 py-1 text-[11px] font-bold tracking-wider transition-all duration-200
+                className={`px-2.5 py-1 rounded-md text-[11px] font-bold tracking-wider transition-all duration-200
                   ${lang === l
-                    ? 'bg-white dark:bg-white/10 text-gray-900 dark:text-white'
+                    ? 'bg-white dark:bg-white/10 text-gray-900 dark:text-white shadow-sm'
                     : 'text-gray-400 dark:text-white/25 hover:text-gray-600 dark:hover:text-white/50'}`}
               >
                 {l.toUpperCase()}
@@ -329,7 +336,7 @@ export function QuizModal() {
             onClick={handleClose}
             aria-hidden={!showClose}
             tabIndex={showClose ? 0 : -1}
-            className={`w-7 h-7 flex items-center justify-center text-gray-400 dark:text-white/20
+            className={`w-7 h-7 flex items-center justify-center rounded-lg text-gray-400 dark:text-white/20
               hover:text-gray-600 dark:hover:text-white/55 hover:bg-gray-100 dark:hover:bg-white/[0.06]
               transition-all duration-200
               ${showClose ? 'opacity-100' : 'opacity-0 pointer-events-none'}`}
@@ -342,9 +349,9 @@ export function QuizModal() {
         </div>
 
         {/* Progress bar */}
-        <div className="mx-5 h-[3px] bg-gray-100 dark:bg-white/[0.04] overflow-hidden">
+        <div className="mx-5 h-[3px] bg-gray-100 dark:bg-white/[0.04] rounded-full overflow-hidden">
           <div
-            className="h-full bg-emerald-500
+            className="h-full rounded-full bg-gradient-to-r from-emerald-500 to-teal-400
               transition-all duration-700 ease-[cubic-bezier(0.22,1,0.36,1)]"
             style={{ width: `${progress}%` }}
           />
@@ -375,9 +382,11 @@ export function QuizModal() {
               <div className="animate-notif-in" style={{ animationDelay: '1450ms' }}>
                 <button
                   onClick={() => { setScreen('question'); setAnimKey((k) => k + 1); }}
-                  className="w-full py-4 font-bold text-white text-[15px] tracking-[0.01em]
-                    border border-emerald-500 bg-emerald-500 hover:bg-emerald-400 hover:border-emerald-400
-                    transition-colors duration-200"
+                  className="w-full py-4 rounded-xl font-bold text-white text-[15px] tracking-[0.01em]
+                    bg-emerald-500 hover:bg-emerald-400 active:bg-emerald-600
+                    transition-all duration-200
+                    shadow-[0_4px_28px_rgba(16,185,129,0.45)] hover:shadow-[0_4px_36px_rgba(16,185,129,0.6)]
+                    hover:-translate-y-[1px] active:translate-y-0"
                 >
                   {t.cta}
                 </button>
@@ -412,7 +421,7 @@ export function QuizModal() {
                   {quizQuestions.map((_, i) => (
                     <div
                       key={i}
-                      className={`transition-all duration-500 ease-out
+                      className={`rounded-full transition-all duration-500 ease-out
                         ${i < currentQ ? 'w-4 h-1.5 bg-emerald-500/60'
                         : i === currentQ ? 'w-5 h-1.5 bg-emerald-500'
                         : 'w-1.5 h-1.5 bg-gray-200 dark:bg-white/[0.08]'}`}
@@ -446,19 +455,19 @@ export function QuizModal() {
                       key={opt.id}
                       onClick={() => isSingle ? handleSingleSelect(opt.id) : toggleMulti(opt.id)}
                       style={{ transitionDelay: `${i * 28}ms` }}
-                      className={`w-full text-left px-4 py-3.5 border
+                      className={`w-full text-left px-4 py-3.5 rounded-xl border
                         transition-all duration-200 ease-out
                         text-[13px] font-semibold leading-snug
                         ${isChecked
-                          ? 'border-emerald-500/60 bg-emerald-500/[0.07] dark:bg-emerald-500/[0.09] text-emerald-700 dark:text-emerald-300'
+                          ? 'border-emerald-500/60 bg-emerald-500/[0.07] dark:bg-emerald-500/[0.09] text-emerald-700 dark:text-emerald-300 shadow-[inset_0_0_0_1px_rgba(16,185,129,0.25),0_2px_10px_rgba(16,185,129,0.10)]'
                           : 'border-gray-200 dark:border-white/[0.065] bg-gray-50/70 dark:bg-white/[0.025] text-gray-700 dark:text-white/65 hover:border-emerald-400/45 dark:hover:border-emerald-500/25 hover:bg-emerald-50/50 dark:hover:bg-emerald-500/[0.05] hover:text-gray-900 dark:hover:text-white'}`}
                     >
                       <div className="flex items-center gap-3">
                         <span className={`flex-shrink-0 transition-all duration-200
                           ${q.type === 'multi'
-                            ? `w-[17px] h-[17px] border-[1.5px] flex items-center justify-center
+                            ? `w-[17px] h-[17px] rounded-[5px] border-[1.5px] flex items-center justify-center
                                ${isChecked ? 'border-emerald-500 bg-emerald-500' : 'border-gray-300 dark:border-white/18'}`
-                            : `w-[17px] h-[17px] border-[1.5px] flex items-center justify-center
+                            : `w-[17px] h-[17px] rounded-full border-[1.5px] flex items-center justify-center
                                ${isChecked ? 'border-emerald-500 bg-emerald-500' : 'border-gray-300 dark:border-white/18'}`}`}
                         >
                           {isChecked && (
@@ -479,10 +488,10 @@ export function QuizModal() {
                 <button
                   onClick={handleMultiContinue}
                   disabled={!canContinue}
-                  className={`mt-4 w-full py-3 font-bold text-[13px] tracking-[0.01em]
+                  className={`mt-4 w-full py-3 rounded-xl font-bold text-[13px] tracking-[0.01em]
                     transition-all duration-250
                     ${canContinue
-                      ? 'border border-emerald-500 bg-emerald-500 hover:bg-emerald-400 hover:border-emerald-400 text-white'
+                      ? 'bg-emerald-500 hover:bg-emerald-400 text-white shadow-[0_3px_16px_rgba(16,185,129,0.30)] hover:shadow-[0_3px_22px_rgba(16,185,129,0.44)] hover:-translate-y-[1px] active:translate-y-0 active:bg-emerald-600'
                       : 'bg-gray-100 dark:bg-white/[0.05] text-gray-400 dark:text-white/20 cursor-not-allowed'}`}
                 >
                   {t.continue}
@@ -543,18 +552,21 @@ export function QuizModal() {
                         trackReferralClick(recommendations[0].name);
                         window.open(recommendations[0].url, '_blank', 'noopener,noreferrer');
                       }}
-                      className="flex-1 py-3 font-bold text-white text-[13px]
-                        border border-emerald-500 bg-emerald-500 hover:bg-emerald-400 hover:border-emerald-400
-                        transition-colors duration-200"
+                      className="flex-1 py-3 rounded-xl font-bold text-white text-[13px]
+                        bg-gradient-to-r from-emerald-500 to-teal-500
+                        hover:from-emerald-400 hover:to-teal-400
+                        shadow-[0_4px_24px_rgba(16,185,129,0.4)] hover:shadow-[0_4px_32px_rgba(16,185,129,0.55)]
+                        hover:-translate-y-[1px] active:translate-y-0 transition-all duration-200"
                     >
                       {t.startFirst}
                     </button>
                   )}
                   <button
                     onClick={handleClose}
-                    className="flex-1 py-3 font-bold text-[13px]
-                      border border-gray-700 bg-gray-900 text-emerald-300 hover:border-emerald-500
-                      transition-colors duration-200"
+                    className="flex-1 py-3 rounded-xl font-bold text-[13px]
+                      bg-gray-100 dark:bg-white/[0.06] text-gray-700 dark:text-white/70
+                      hover:bg-gray-200 dark:hover:bg-white/[0.1]
+                      transition-all duration-200"
                   >
                     {t.close}
                   </button>
@@ -592,13 +604,14 @@ function ResultCard({
 
   return (
     <div
-      className={`group relative flex items-start gap-3 p-3.5 cursor-pointer
+      className={`group relative flex items-start gap-3 p-3.5 rounded-xl cursor-pointer
         border bg-white dark:bg-white/[0.025]
         ${idx === 0
-          ? 'border-emerald-500 mt-2'
+          ? 'border-emerald-400 dark:border-emerald-600 ring-1 ring-emerald-400/40 dark:ring-emerald-600/40 mt-2'
           : 'border-gray-200/70 dark:border-white/[0.055]'}
         hover:border-emerald-400/40 dark:hover:border-emerald-500/18
         hover:bg-emerald-50/40 dark:hover:bg-emerald-500/[0.04]
+        hover:shadow-[0_2px_20px_rgba(16,185,129,0.07)]
         transition-all duration-250 ease-out
         animate-fade-in-up ${delay}`}
       onClick={() => {
@@ -607,7 +620,7 @@ function ResultCard({
       }}
     >
       {idx === 0 && (
-        <span className="absolute -top-2.5 left-4 px-2.5 py-0.5 bg-emerald-500 text-white text-[10px] font-bold uppercase tracking-wide">
+        <span className="absolute -top-2.5 left-4 px-2.5 py-0.5 rounded-full bg-emerald-500 text-white text-[10px] font-bold uppercase tracking-wide shadow-sm">
           {lang === 'es' ? 'Recomendado' : 'Recommended'}
         </span>
       )}
@@ -628,10 +641,11 @@ function ResultCard({
               e.stopPropagation();
               trackReferralClick(app.name);
             }}
-            className="flex-shrink-0 inline-flex items-center gap-1 px-2.5 py-1
-              bg-emerald-500 hover:bg-emerald-400
+            className="flex-shrink-0 inline-flex items-center gap-1 px-2.5 py-1 rounded-lg
+              bg-emerald-500 hover:bg-emerald-400 active:bg-emerald-600
               text-white text-[10px] font-bold
-              transition-colors duration-150"
+              shadow-[0_2px_8px_rgba(16,185,129,0.24)] hover:shadow-[0_2px_14px_rgba(16,185,129,0.40)]
+              hover:-translate-y-px active:translate-y-0 transition-all duration-150"
           >
             {visitLabel}
             <svg width="9" height="9" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.5" strokeLinecap="round">
