@@ -242,7 +242,7 @@ export async function CategorySection({ category, index = 0, variant = 'preview'
       <SectionDoodle categoryId={category.id} index={index} />
       {/* ── Category header ── */}
       <div className="flex items-start gap-4 mb-6">
-        <span className="flex items-center justify-center w-11 h-11 rounded-xl bg-emerald-50 dark:bg-emerald-950/50 text-emerald-600 dark:text-emerald-400 border border-emerald-100 dark:border-emerald-900/50 shrink-0">
+        <span className="flex items-center justify-center w-11 h-11 bg-emerald-50 dark:bg-emerald-950/50 text-emerald-600 dark:text-emerald-400 border border-emerald-100 dark:border-emerald-900/50 shrink-0">
           {categoryIcons[category.id]}
         </span>
         {/* One link, two placements: pinned top-right from sm up, and flowing
@@ -330,14 +330,14 @@ export async function CategorySection({ category, index = 0, variant = 'preview'
         return (
           <a
             href={`/${locale}/comparativa/${comparison.slug}`}
-            className="group flex items-center gap-4 rounded-xl border border-gray-200 dark:border-gray-800 bg-white dark:bg-gray-900 hover:border-emerald-300 dark:hover:border-emerald-700 hover:shadow-md transition-all p-4"
+            className="group flex items-center gap-4 border border-gray-200 dark:border-gray-800 bg-white dark:bg-gray-900 hover:border-emerald-500 dark:hover:border-emerald-500 transition-colors p-4"
           >
             <div className="flex items-center gap-2 shrink-0">
-              <span className="w-9 h-9 rounded-xl bg-gray-50 dark:bg-gray-800 border border-gray-200 dark:border-gray-700 flex items-center justify-center overflow-hidden">
+              <span className="w-9 h-9 bg-gray-50 dark:bg-gray-800 border border-gray-200 dark:border-gray-700 flex items-center justify-center overflow-hidden">
                 <AppLogo domain={app1.iconDomain ?? app1.domain} iconUrl={app1.iconUrl} name={app1.name} size={28} />
               </span>
               <span className="text-xs font-black text-gray-300 dark:text-gray-600">VS</span>
-              <span className="w-9 h-9 rounded-xl bg-gray-50 dark:bg-gray-800 border border-gray-200 dark:border-gray-700 flex items-center justify-center overflow-hidden">
+              <span className="w-9 h-9 bg-gray-50 dark:bg-gray-800 border border-gray-200 dark:border-gray-700 flex items-center justify-center overflow-hidden">
                 <AppLogo domain={app2.iconDomain ?? app2.domain} iconUrl={app2.iconUrl} name={app2.name} size={28} />
               </span>
             </div>

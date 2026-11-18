@@ -64,13 +64,12 @@ export async function getTestimonials(locale: string): Promise<Testimonial[]> {
 }
 
 /**
- * Los 3 artículos cuyo vídeo, publicado en los últimos meses, tiene más visitas.
+ * Los 3 artículos cuyo vídeo, publicado en los últimos meses, tiene más likes.
  *
  * La API pública de YouTube (Data API v3, sin OAuth de propietario del canal) solo da el
- * contador de visitas acumulado de toda la vida del vídeo, no "visitas en los últimos 3
- * meses". Por eso se aproxima así: se cogen los vídeos publicados en la ventana más reciente
- * (empezando por 90 días y ampliando si hay menos de 3) y, de esos, los 3 con más visitas
- * totales — que en la práctica son los que más tirón han tenido últimamente.
+ * contador de likes acumulado de toda la vida del vídeo. Por eso se aproxima así: se cogen
+ * los vídeos publicados en la ventana más reciente (empezando por 90 días y ampliando si
+ * hay menos de 3) y, de esos, los 3 con más likes totales.
  */
 type ArticleWithVideo = Article & { youtubeId: string; videoUploadDate: string };
 
@@ -95,7 +94,7 @@ export async function getTopRecentArticles(): Promise<Article[]> {
   const videoIds = [...new Set(candidates.map((a) => a.youtubeId))];
 
   try {
-    const viewsById = new Map<string, number>();
+    const likesById = new Map<string, number>();
     for (let i = 0; i < videoIds.length; i += 50) {
       const url = new URL('https://www.googleapis.com/youtube/v3/videos');
       url.searchParams.set('part', 'statistics');
@@ -103,12 +102,12 @@ export async function getTopRecentArticles(): Promise<Article[]> {
       url.searchParams.set('key', key);
       const res = await fetch(url, { next: { revalidate: REVALIDATE_SECONDS } });
       if (!res.ok) return [];
-      const data: { items?: { id: string; statistics?: { viewCount?: string } }[] } = await res.json();
-      for (const item of data.items ?? []) viewsById.set(item.id, Number(item.statistics?.viewCount ?? 0));
+      const data: { items?: { id: string; statistics?: { likeCount?: string } }[] } = await res.json();
+      for (const item of data.items ?? []) likesById.set(item.id, Number(item.statistics?.likeCount ?? 0));
     }
 
     return [...candidates]
-      .sort((a, b) => (viewsById.get(b.youtubeId) ?? 0) - (viewsById.get(a.youtubeId) ?? 0))
+      .sort((a, b) => (likesById.get(b.youtubeId) ?? 0) - (likesById.get(a.youtubeId) ?? 0))
       .slice(0, 3);
   } catch {
     return [];

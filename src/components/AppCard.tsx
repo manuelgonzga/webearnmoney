@@ -139,15 +139,15 @@ export function AppCard({ name, domain, iconDomain, iconUrl, url, descriptionKey
         trackReferralClick(name);
         window.open(url, '_blank', 'noopener,noreferrer');
       }}
-      className={`group relative flex flex-col gap-4 rounded-2xl border
+      className={`group relative flex flex-col gap-4 border
         bg-white dark:bg-gray-900
-        p-5 hover:shadow-xl hover:shadow-emerald-500/10
-        hover:border-emerald-400 dark:hover:border-emerald-600
-        transition-all duration-300 hover:-translate-y-0.5 cursor-pointer
+        p-5
+        hover:border-emerald-500 dark:hover:border-emerald-500
+        transition-colors duration-200 cursor-pointer
         ${recBorder} ${className ?? ''}`}
     >
       {recommended && (
-        <span className={`absolute -top-2.5 left-4 px-2.5 py-0.5 rounded-full bg-emerald-500 text-white text-[10px] font-bold uppercase tracking-wide shadow-sm ${badgeVis}`}>
+        <span className={`absolute -top-2.5 left-4 px-2.5 py-0.5 bg-emerald-500 text-white text-[10px] font-bold uppercase tracking-wide ${badgeVis}`}>
           {t('ui.recommended')}
         </span>
       )}
@@ -155,7 +155,7 @@ export function AppCard({ name, domain, iconDomain, iconUrl, url, descriptionKey
       {/* ── Header: logo + name + short bonus badge ── */}
       <div className="flex items-center justify-between gap-2">
         <div className="flex items-center gap-3 min-w-0">
-          <div className="relative w-10 h-10 rounded-xl bg-gray-100 dark:bg-gray-800 border border-gray-100 dark:border-gray-700 flex items-center justify-center overflow-hidden shrink-0">
+          <div className="relative w-10 h-10 bg-gray-100 dark:bg-gray-800 border border-gray-100 dark:border-gray-700 flex items-center justify-center overflow-hidden shrink-0">
             {/* Si el icono no llega, la inicial es preferible a dejar el hueco
                 gris latiendo indefinidamente, que es lo que se veía al fallar. */}
             {imgError ? (
@@ -165,14 +165,14 @@ export function AppCard({ name, domain, iconDomain, iconUrl, url, descriptionKey
             ) : (
               <>
                 {!imgLoaded && (
-                  <div className="absolute inset-0 rounded-xl bg-gray-200 dark:bg-gray-700 animate-pulse" />
+                  <div className="absolute inset-0 bg-gray-200 dark:bg-gray-700 animate-pulse" />
                 )}
                 <Image
                   src={resolvedIconSrc}
                   alt={name}
                   width={32}
                   height={32}
-                  className={`rounded-lg object-contain transition-opacity duration-300 ${imgLoaded ? 'opacity-100' : 'opacity-0'}`}
+                  className={`object-contain transition-opacity duration-300 ${imgLoaded ? 'opacity-100' : 'opacity-0'}`}
                   {...imgProps}
                 />
               </>
@@ -183,7 +183,7 @@ export function AppCard({ name, domain, iconDomain, iconUrl, url, descriptionKey
           </span>
         </div>
 
-        <div className="flex items-center gap-1 px-2 py-1 rounded-full bg-emerald-50 dark:bg-emerald-950/40 border border-emerald-200 dark:border-emerald-800/60 text-emerald-700 dark:text-emerald-400 shrink-0">
+        <div className="flex items-center gap-1 px-2 py-1 bg-emerald-50 dark:bg-emerald-950/40 border border-emerald-200 dark:border-emerald-800/60 text-emerald-700 dark:text-emerald-400 shrink-0">
           <GiftIcon />
           <span className="text-[11px] font-bold uppercase tracking-wide">
             {t('ui.bonusTitle')}
@@ -250,7 +250,7 @@ export function AppCard({ name, domain, iconDomain, iconUrl, url, descriptionKey
             e.stopPropagation();
             trackReferralClick(name);
           }}
-          className="shrink-0 inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-emerald-500 hover:bg-emerald-600 active:bg-emerald-700 text-white text-xs font-bold shadow-sm shadow-emerald-500/30 hover:shadow-emerald-500/50 hover:-translate-y-px transition-all duration-150"
+          className="shrink-0 inline-flex items-center gap-1.5 px-3 py-1.5 bg-emerald-500 hover:bg-emerald-600 active:bg-emerald-700 text-white text-xs font-bold transition-colors duration-150"
         >
           {t('ui.clickToAccess')}
           <ExternalLinkIcon />

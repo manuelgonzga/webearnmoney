@@ -34,12 +34,10 @@ export function ArticleCard({ article, locale }: Props) {
   return (
     <Link
       href={`/${locale}/blog/${article.slug}`}
-      className="group flex flex-col rounded-3xl border border-gray-200/80 dark:border-gray-800/80
-        bg-white/80 dark:bg-gray-900/60 backdrop-blur-md
-        shadow-[0_4px_20px_-4px_rgba(0,0,0,0.05)] dark:shadow-[0_4px_20px_-4px_rgba(0,0,0,0.2)]
-        hover:shadow-[0_8px_30px_-4px_rgba(16,185,129,0.15)] dark:hover:shadow-[0_8px_30px_-4px_rgba(16,185,129,0.1)]
-        hover:-translate-y-1.5 hover:border-emerald-200 dark:hover:border-emerald-800/80
-        transition-all duration-300 overflow-hidden relative"
+      className="group flex flex-col border border-gray-200 dark:border-gray-800
+        bg-white dark:bg-gray-900/60
+        hover:border-emerald-500 dark:hover:border-emerald-500
+        transition-colors duration-200 overflow-hidden relative"
     >
       {/* Video Thumbnail Area */}
       {article.youtubeId ? (
@@ -51,16 +49,6 @@ export function ArticleCard({ article, locale }: Props) {
             className="object-cover group-hover:scale-105 transition-transform duration-500"
             sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 25vw"
           />
-          {/* Play button overlay */}
-          <div className="absolute inset-0 bg-black/20 group-hover:bg-black/10 transition-colors duration-300 flex items-center justify-center">
-            <div className="w-12 h-12 rounded-full bg-white/90 dark:bg-gray-900/90 shadow-lg flex items-center justify-center
-              group-hover:scale-110 group-hover:bg-emerald-500 group-hover:text-white transition-all duration-300 text-gray-900 dark:text-white">
-              <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="currentColor" stroke="none" className="ml-1">
-                <polygon points="5 3 19 12 5 21 5 3" />
-              </svg>
-            </div>
-          </div>
-
         </div>
       ) : (
         /* Fallback if no video */
