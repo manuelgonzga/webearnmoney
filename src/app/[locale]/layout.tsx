@@ -8,7 +8,6 @@ import { QuizModal } from '@/components/QuizModal';
 import { NewsletterBubble } from '@/components/NewsletterBubble';
 import { SparkleEffect } from '@/components/SparkleEffect';
 import { ScrollIllustrations } from '@/components/ScrollIllustrations';
-import { HeroOrb } from '@/components/HeroOrb';
 import { AntTrail } from '@/components/AntTrail';
 import { routing } from '@/i18n/routing';
 import { jsonLd } from '@/lib/jsonLd';
@@ -106,16 +105,6 @@ gtag('config', 'G-ZET0QTRY44');`,
       <body className={`${inter.variable} font-sans bg-white dark:bg-gray-950 antialiased relative`}>
         <ThemeProvider attribute="class" defaultTheme="dark" forcedTheme="dark" disableTransitionOnChange>
           <NextIntlClientProvider messages={messages}>
-            {/* Ambient background — AI-generated loop as a soft color wash, plus a
-                faint line grid and grain on top, site-wide (fixed = follows scroll). */}
-            <div className="pointer-events-none fixed inset-0 -z-10 overflow-hidden">
-              <HeroOrb className="absolute top-0 left-1/2 -translate-x-1/2 w-[130vw] max-w-[1400px] aspect-video blur-3xl opacity-60 dark:opacity-50" />
-              <div
-                className="absolute inset-0 bg-soft-grid opacity-30 dark:opacity-[0.14]
-                  [mask-image:radial-gradient(ellipse_80%_60%_at_50%_0%,black,transparent)]"
-              />
-              <div className="absolute inset-0 bg-grain opacity-[0.35] dark:opacity-25 mix-blend-overlay" />
-            </div>
             <AntTrail />
             <ScrollIllustrations />
             <Navbar />

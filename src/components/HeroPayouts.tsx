@@ -12,7 +12,7 @@ export type Payout = {
   amount: string;
 };
 
-const VISIBLE = 3;
+const VISIBLE = 2;
 const INTERVAL_MS = 2800;
 
 /**
@@ -45,16 +45,16 @@ export function HeroPayouts({
 
   return (
     <div
-      className="relative rounded-[2.25rem] border border-emerald-100 dark:border-emerald-900/40
-        bg-gradient-to-b from-white to-emerald-50/70 dark:from-gray-900 dark:to-emerald-950/40 py-5 pr-4 pl-8
+      className="relative border border-emerald-100 dark:border-emerald-900/40
+        bg-gradient-to-b from-white to-emerald-50/70 dark:from-gray-900 dark:to-emerald-950/40 p-4
         shadow-[0_2px_8px_rgba(16,185,129,0.08),0_18px_40px_-8px_rgba(16,185,129,0.22),0_36px_80px_-16px_rgba(0,0,0,0.18)]"
     >
-      <div className="mx-auto mb-4 h-1.5 w-16 rounded-full bg-gray-200 dark:bg-gray-700" />
-      <div className="flex items-center px-1 mb-4">
+      <div className="mx-auto mb-3 h-1.5 w-16 rounded-full bg-gray-200 dark:bg-gray-700" />
+      <div className="flex items-center px-1 mb-3">
         <p className="text-sm font-bold text-gray-900 dark:text-gray-100">{title}</p>
       </div>
 
-      <ul className="space-y-3 min-h-[clamp(10.5rem,27vh,15.5rem)]" aria-live="off">
+      <ul className="space-y-3 min-h-[clamp(6.5rem,17vh,11rem)]" aria-live="off">
         {visible.map(({ n, payout }, i) => (
           <li
             key={n}
@@ -62,7 +62,7 @@ export function HeroPayouts({
           >
             <a
               href={payout.href}
-              className="flex items-center gap-3 rounded-2xl bg-white/90 dark:bg-gray-800/70 border border-gray-100 dark:border-gray-700/60 px-3 py-2.5
+              className="flex items-center gap-3 bg-white/90 dark:bg-gray-800/70 border border-gray-100 dark:border-gray-700/60 px-3 py-2.5
                 shadow-sm hover:border-emerald-300 dark:hover:border-emerald-700 transition-colors"
             >
             <AppLogo
@@ -83,7 +83,7 @@ export function HeroPayouts({
         ))}
       </ul>
 
-      <p className="mt-4 text-center text-[11px] text-gray-400 dark:text-gray-500">{note}</p>
+      <p className="mt-3 text-center text-[11px] text-gray-400 dark:text-gray-500">{note}</p>
     </div>
   );
 }

@@ -1,20 +1,6 @@
-'use client';
+import { getTranslations } from 'next-intl/server';
 
-import { useState, useEffect } from 'react';
-import { useTranslations } from 'next-intl';
-import { getRecommendations, isCompleteAnswers, QUIZ_ANSWERS_KEY } from '@/data/quiz';
-import { trackReferralClick } from '@/lib/analytics';
-
-function hasStoredResults(): boolean {
-  try {
-    const stored = localStorage.getItem(QUIZ_ANSWERS_KEY);
-    return !!stored && isCompleteAnswers(JSON.parse(stored));
-  } catch {
-    return false;
-  }
-}
-
-function ArrowRightIcon() {
+function ArrowDownIcon() {
   return (
     <svg
       xmlns="http://www.w3.org/2000/svg"
@@ -27,56 +13,25 @@ function ArrowRightIcon() {
       strokeLinecap="round"
       strokeLinejoin="round"
     >
-      <line x1="5" y1="12" x2="19" y2="12" />
-      <polyline points="12 5 19 12 12 19" />
+      <line x1="12" y1="5" x2="12" y2="19" />
+      <polyline points="19 12 12 19 5 12" />
     </svg>
   );
 }
 
-export function HeroCta() {
-  const t = useTranslations('hero');
-  const [hasResults, setHasResults] = useState(false);
-
-  useEffect(() => {
-    function checkResults() {
-      try {
-        setHasResults(hasStoredResults());
-      } catch { /* ignore */ }
-    }
-    checkResults();
-    window.addEventListener('quiz:completed', checkResults);
-    return () => window.removeEventListener('quiz:completed', checkResults);
-  }, []);
-
-  function handleClick() {
-    if (hasResults) {
-      try {
-        const stored = localStorage.getItem(QUIZ_ANSWERS_KEY);
-        const answers: unknown = stored ? JSON.parse(stored) : null;
-        if (isCompleteAnswers(answers)) {
-          const recs = getRecommendations(answers);
-          if (recs[0]) {
-            trackReferralClick(recs[0].name);
-            window.open(recs[0].url, '_blank', 'noopener,noreferrer');
-            return;
-          }
-        }
-      } catch { /* ignore */ }
-    }
-    window.dispatchEvent(new CustomEvent('quiz:open', { detail: { screen: 'intro' } }));
-  }
+/** Botón principal del hero: desliza hasta la franja "Hola, soy Gami". */
+export async function HeroCta() {
+  const t = await getTranslations('hero');
 
   return (
-    <button
-      onClick={handleClick}
-      className="inline-flex items-center gap-3 px-8 py-4 rounded-2xl font-bold text-lg text-white
-        bg-gradient-to-r from-emerald-500 to-teal-500
-        hover:from-emerald-400 hover:to-teal-400
-        shadow-lg shadow-emerald-500/30 hover:shadow-emerald-500/50
-        transition-all duration-300 hover:-translate-y-0.5 hover:scale-105"
+    <a
+      href="#sobre-gami"
+      className="inline-flex items-center gap-3 px-8 py-3 font-bold text-lg text-white
+        border border-emerald-500 bg-emerald-500 hover:bg-emerald-400 hover:border-emerald-400
+        transition-colors duration-200"
     >
-      {hasResults ? t('ctaDone') : t('cta')}
-      <ArrowRightIcon />
-    </button>
+      {t('ctaDone')}
+      <ArrowDownIcon />
+    </a>
   );
 }

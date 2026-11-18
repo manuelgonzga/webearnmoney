@@ -2,10 +2,8 @@ import Link from 'next/link';
 import Image from 'next/image';
 import { getLocale, getTranslations } from 'next-intl/server';
 import { SectionsMenu } from './SectionsMenu';
-import { QuizNavButton } from './QuizNavButton';
 import { HomeNavLink } from './HomeNavLink';
 import { ArticlesNavLink } from './ArticlesNavLink';
-import { ToolsNavLink } from './ToolsNavLink';
 import { LocaleSwitchLink } from './LocaleSwitchLink';
 import { categories } from '@/data/methods';
 import { canarina } from '@/lib/fonts';
@@ -67,10 +65,8 @@ export async function Navbar() {
             <HomeNavLink locale={locale} />
           </div>
           <ArticlesNavLink locale={locale} />
-          <ToolsNavLink locale={locale} />
-          <div className="hidden sm:block">
-            <QuizNavButton />
-          </div>
+          {/* "Negocios" (ToolsNavLink) y "Tu app ideal" (QuizNavButton) quitados del header por ahora;
+              los componentes siguen en el repo, solo hay que volver a importarlos y renderizarlos. */}
           <LocaleSwitchLink
             locale={locale}
             otherLocale={otherLocale}

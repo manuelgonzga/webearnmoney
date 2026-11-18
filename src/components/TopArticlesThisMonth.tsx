@@ -39,8 +39,8 @@ export async function TopArticlesThisMonth({ locale }: { locale: string }) {
             </h2>
             <p className="mt-3 text-sm leading-relaxed text-gray-500 dark:text-gray-400">
               {isEs
-                ? 'El ranking real de los últimos 3 meses, según los likes que ha recibido cada artículo. Nada de opiniones mías: lo decidís vosotros.'
-                : 'The real ranking from the last 3 months, based on the likes each article has received. Not my opinion: you decide.'}
+                ? 'El ranking real de los últimos artículos, según los likes que ha recibido cada uno en YouTube. Nada de opiniones mías: lo decidís vosotros.'
+                : 'The real ranking of the latest articles, based on the likes each one has received on YouTube. Not my opinion: you decide.'}
             </p>
           </div>
 
@@ -75,16 +75,14 @@ export async function TopArticlesThisMonth({ locale }: { locale: string }) {
                       sizes="(max-width: 640px) 100vw, 33vw"
                     />
                   )}
-                  <span
-                    className={`${canarina.className} absolute left-0 top-0 flex h-8 w-8 items-center justify-center bg-emerald-500 text-sm text-white`}
-                  >
-                    {i + 1}
-                  </span>
                 </div>
                 <div className="flex flex-1 flex-col px-4 pb-3.5 pt-3.5">
-                  <h3 className="text-[15px] font-bold leading-snug text-gray-900 transition-colors duration-200 line-clamp-2 group-hover:text-emerald-600 dark:text-gray-100 dark:group-hover:text-emerald-400">
-                    {content.title}
-                  </h3>
+                  <div className="flex items-start gap-3">
+                    <span className={`${canarina.className} text-3xl leading-none text-emerald-500`}>{i + 1}</span>
+                    <h3 className="text-[15px] font-bold leading-snug text-gray-900 transition-colors duration-200 line-clamp-2 group-hover:text-emerald-600 dark:text-gray-100 dark:group-hover:text-emerald-400">
+                      {content.title}
+                    </h3>
+                  </div>
                   <p className="mt-2 flex-1 text-[13px] leading-relaxed text-gray-500 line-clamp-2 dark:text-gray-400">
                     {content.excerpt}
                   </p>

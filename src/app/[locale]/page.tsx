@@ -4,6 +4,7 @@ import { CategorySection } from '@/components/CategorySection';
 import { FaqSection } from '@/components/FaqSection';
 import { Footer } from '@/components/Footer';
 import ArticleToc from '@/components/ArticleToc';
+import { AboutGami } from '@/components/AboutGami';
 import { LatestArticleCard } from '@/components/LatestArticleCard';
 import { articles } from '@/data/articles';
 import { getTranslations } from 'next-intl/server';
@@ -91,6 +92,7 @@ export default async function HomePage({
     <>
       <SchemaMarkup locale={locale} />
       <Hero />
+      <AboutGami />
       <CommunityProof locale={locale} />
       <TopArticlesThisMonth locale={locale} />
       <main
