@@ -61,9 +61,7 @@ export async function Navbar() {
 
         {/* Right controls */}
         <div className="flex items-center gap-1 sm:gap-2 flex-1 min-w-0 sm:flex-none">
-          <div className="hidden sm:block">
-            <HomeNavLink locale={locale} />
-          </div>
+          <HomeNavLink locale={locale} />
           <ArticlesNavLink locale={locale} />
           {/* "Negocios" (ToolsNavLink) y "Tu app ideal" (QuizNavButton) quitados del header por ahora;
               los componentes siguen en el repo, solo hay que volver a importarlos y renderizarlos. */}

@@ -56,14 +56,15 @@ export async function TopArticlesThisMonth({ locale }: { locale: string }) {
           </a>
         </div>
 
-        <div className="grid flex-1 grid-cols-1 gap-6 sm:grid-cols-3 sm:gap-8">
+        {/* Móvil: carrusel horizontal con snap (sangra hasta los bordes); desde sm, 3 columnas. */}
+        <div className="-mx-6 flex flex-1 snap-x snap-mandatory gap-4 overflow-x-auto px-6 pb-2 [scrollbar-width:none] [&::-webkit-scrollbar]:hidden sm:mx-0 sm:grid sm:snap-none sm:grid-cols-3 sm:gap-8 sm:overflow-visible sm:px-0 sm:pb-0">
           {top.map((article, i) => {
             const content = isEs ? article.es : article.en;
             return (
               <Link
                 key={article.slug}
                 href={`/${locale}/blog/${article.slug}`}
-                className="group flex flex-col border border-gray-200 bg-white transition-colors duration-200 hover:border-emerald-500 dark:border-gray-800 dark:bg-gray-900/60 dark:hover:border-emerald-500"
+                className="group flex w-[78%] shrink-0 snap-start flex-col border border-gray-200 bg-white sm:w-auto sm:shrink transition-colors duration-200 hover:border-emerald-500 dark:border-gray-800 dark:bg-gray-900/60 dark:hover:border-emerald-500"
               >
                 <div className="relative aspect-video w-full overflow-hidden bg-gray-100 dark:bg-gray-800">
                   {article.youtubeId && (
