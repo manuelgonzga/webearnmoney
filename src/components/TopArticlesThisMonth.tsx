@@ -32,7 +32,7 @@ export async function TopArticlesThisMonth({ locale }: { locale: string }) {
                 </>
               ) : (
                 <>
-                  What's got <span className="text-emerald-500">everyone hooked</span>
+                  What&apos;s got <span className="text-emerald-500">everyone hooked</span>
                 </>
               )}
             </h2>
