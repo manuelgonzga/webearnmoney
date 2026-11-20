@@ -401,7 +401,7 @@ export const articles: Article[] = [
     slug: 'gemsloot-opiniones-cofres-y-pagos',
     category: 'guias',
     publishedAt: '2026-07-17',
-    updatedAt: '2026-07-17',
+    updatedAt: '2026-11-20',
     readingTimeMinutes: 7,
     youtubeId: 'p5WDtH6R76k',
     showYoutubeComments: true,
@@ -427,7 +427,7 @@ export const articles: Article[] = [
           subsections: [
             {
               heading: 'Cofres extra por mantenerte activo',
-              content: 'Lo interesante es que el sistema premia que sigas activo con una cadena de cofres adicionales:\n\nSi consigues ganar tu primer dólar en las primeras 48 horas, la plataforma te regala un segundo giro de cofre. Y si alcanzas los $10 en tus dos primeras semanas, desbloqueas otro cofre donde el premio máximo sube hasta los $500. Es un buen incentivo para no abandonar los primeros días, que suelen ser los más flojos.',
+              content: '<div class="not-prose rounded-xl border border-emerald-200 dark:border-emerald-800/40 bg-emerald-50 dark:bg-emerald-950/30 p-4 my-2"><p class="font-semibold text-emerald-800 dark:text-emerald-300 mb-1">El sistema premia que sigas activo</p><p class="text-sm text-emerald-900 dark:text-emerald-200/90">Si consigues ganar tu primer dólar en las primeras 48 horas, la plataforma te regala un segundo giro de cofre. Y si alcanzas los $10 en tus dos primeras semanas, desbloqueas otro cofre donde el premio máximo sube hasta los $500. Es un buen incentivo para no abandonar los primeros días, que suelen ser los más flojos.</p></div>',
             },
           ],
         },
@@ -437,31 +437,23 @@ export const articles: Article[] = [
           content: 'Para empezar a sumar saldo debes ir a la pestaña Earn (Ganar). Al principio, la interfaz puede resultar un poco abrumadora o caótica si eres principiante, así que aquí tienes el resumen de lo que vas a encontrar.',
           subsections: [
             {
-              heading: 'Ofertas destacadas',
-              content: 'Son los juegos y aplicaciones populares que suelen dar las mejores recompensas por el tiempo invertido. Es un buen punto de partida cuando aún no conoces la plataforma.',
-            },
-            {
-              heading: 'Muros de oferta',
-              content: 'Son paneles externos donde completas tareas de terceros. Un punto muy fuerte de Gemsloot es que a veces activan bonificaciones de hasta el 65% en ciertos muros, un porcentaje considerablemente más alto que el de muchas páginas competidoras.',
-            },
-            {
-              heading: 'Encuestas pagadas',
-              content: 'Cuentan con varios proveedores, y tu éxito aquí dependerá en buena parte de tu perfil demográfico. Cuanto más completo tengas el perfil, más y mejores encuestas te llegarán.',
-            },
-            {
-              heading: 'Lobby y torneos',
-              content: 'La sección de lobby es clave: la página organiza competiciones semanales y mensuales que suponen un empujón genial para ganar más si le dedicas tiempo.',
+              heading: 'Las 4 formas de ganar, de un vistazo',
+              content: '<ul class="list-disc pl-5 space-y-1.5 my-4"><li><strong>Ofertas destacadas:</strong> los juegos y aplicaciones populares que suelen dar las mejores recompensas por el tiempo invertido. Buen punto de partida si aún no conoces la plataforma.</li><li><strong>Muros de oferta:</strong> paneles externos con tareas de terceros. A veces activan bonificaciones de hasta el 65% en ciertos muros, bastante más alto que en muchas páginas competidoras.</li><li><strong>Encuestas pagadas:</strong> con varios proveedores; tu éxito depende en buena parte de tu perfil demográfico. Cuanto más completo lo tengas, más y mejores encuestas te llegarán.</li><li><strong>Lobby y torneos:</strong> la página organiza competiciones semanales y mensuales que suponen un empujón genial si le dedicas tiempo.</li></ul>',
             },
           ],
         },
         {
           id: 'como-cobrar',
           heading: 'Cómo se cobra: métodos, mínimos y comisiones',
-          content: 'Vamos a lo que de verdad interesa: cómo se cobra. Aquí Gemsloot ofrece una variedad de métodos muy sólida, aunque los procesadores exactos pueden variar según tu país:\n\n<strong>Criptomonedas:</strong> puedes sacar tu ganancia desde tan solo $0.50, y con Litecoin no hay comisión. Es el mínimo más bajo con diferencia.\n\n<strong>Tarjetas de regalo:</strong> de Amazon, Nintendo, Steam o Roblox, entre otras.\n\n<strong>PayPal:</strong> con un mínimo de retiro de $3.',
+          content: 'Vamos a lo que de verdad interesa: cómo se cobra. Aquí Gemsloot ofrece una variedad de métodos muy sólida, aunque los procesadores exactos pueden variar según tu país.',
           subsections: [
             {
+              heading: 'Métodos y mínimos de retiro',
+              content: '<div class="not-prose overflow-x-auto my-5 rounded-xl border border-gray-200 dark:border-gray-800"><table class="w-full text-sm border-collapse"><thead><tr class="bg-gray-50 dark:bg-gray-900/60 border-b border-gray-200 dark:border-gray-800"><th class="text-left py-2.5 px-3 font-semibold text-gray-900 dark:text-gray-100">Método</th><th class="text-left py-2.5 px-3 font-semibold text-gray-900 dark:text-gray-100">Mínimo</th><th class="text-left py-2.5 px-3 font-semibold text-gray-900 dark:text-gray-100">Nota</th></tr></thead><tbody><tr class="border-b border-gray-200 dark:border-gray-800"><td class="py-2.5 px-3 whitespace-normal font-semibold text-emerald-600 dark:text-emerald-400">Criptomonedas</td><td class="py-2.5 px-3 whitespace-normal font-semibold text-emerald-600 dark:text-emerald-400">$0,50</td><td class="py-2.5 px-3 whitespace-normal">Con Litecoin no hay comisión; el mínimo más bajo con diferencia</td></tr><tr class="border-b border-gray-200 dark:border-gray-800"><td class="py-2.5 px-3 whitespace-normal">Tarjetas de regalo</td><td class="py-2.5 px-3 whitespace-normal">Varía</td><td class="py-2.5 px-3 whitespace-normal">Amazon, Nintendo, Steam, Roblox, entre otras</td></tr><tr><td class="py-2.5 px-3 whitespace-normal">PayPal</td><td class="py-2.5 px-3 whitespace-normal">$3</td><td class="py-2.5 px-3 whitespace-normal">Con comisión (ver aviso debajo)</td></tr></tbody></table></div>',
+            },
+            {
               heading: 'Ojo con la comisión de PayPal',
-              content: 'El punto que siempre conviene mirar con lupa es el de las comisiones. Si decides cobrar por PayPal, la plataforma aplica una tasa del 5%, algo elevada comparada con otras webs que asumen ese coste.\n\nLo bueno es que Gemsloot incluye una calculadora en la sección de retiro que te desglosa de forma totalmente transparente cuánto vas a recibir antes de confirmar el pago. Si quieres evitar comisiones, la opción de criptomonedas es la más rentable.',
+              content: '<div class="not-prose rounded-xl border border-amber-200 dark:border-amber-800/40 bg-amber-50 dark:bg-amber-950/30 p-4 my-2"><p class="font-semibold text-amber-800 dark:text-amber-300 mb-1">La comisión de PayPal es alta</p><p class="text-sm text-amber-900 dark:text-amber-200/90">Si decides cobrar por PayPal, la plataforma aplica una tasa del 5%, elevada comparada con otras webs que asumen ese coste. Gemsloot incluye una calculadora en la sección de retiro que desglosa, de forma transparente, cuánto vas a recibir antes de confirmar. Si quieres evitar comisiones, la opción de criptomonedas es la más rentable.</p></div>',
             },
           ],
         },
@@ -478,7 +470,7 @@ export const articles: Article[] = [
         {
           id: 'conclusion',
           heading: 'Conclusión: ¿merece la pena?',
-          content: 'Gemsloot es una plataforma GPT bastante prometedora. Sus puntos fuertes son, sin duda, sus dinámicas exclusivas como los torneos y la lluvia del chat, sumadas a un mínimo de retiro bajísimo en criptomonedas.\n\nEn el lado negativo, la interfaz puede resultar algo confusa al principio y la comisión del 5% en PayPal es un poco elevada frente a otras webs que la asumen. Mi recomendación es que te lo tomes con calma al principio, explores qué paneles te funcionan mejor y elijas bien tu método de retiro para maximizar tus ganancias.\n\nSi quieres registrarte y empezar con ventaja, recuerda usar el código <strong>extra</strong> o <a href="https://gemsloot.com/?aff=extra" target="_blank" rel="noopener noreferrer sponsored" class="text-emerald-600 dark:text-emerald-400 font-semibold hover:underline">este enlace</a> para asegurarte tu cofre de bienvenida gratis.',
+          content: 'Gemsloot es una plataforma GPT bastante prometedora.\n\n<div class="not-prose grid sm:grid-cols-2 gap-4 my-5"><div class="rounded-xl border border-emerald-200 dark:border-emerald-800/40 bg-emerald-50 dark:bg-emerald-950/30 p-4"><p class="font-semibold text-emerald-800 dark:text-emerald-300 mb-2">A favor</p><ul class="list-disc pl-5 space-y-1.5 text-sm text-emerald-900 dark:text-emerald-200/90"><li>Mínimo de retiro de $0,50 en cripto, de los más bajos que existen</li><li>Cofre de bienvenida y cadena de cofres extra por mantenerte activo</li><li>Dinámicas exclusivas: torneos, tabla de clasificación y lluvia del chat cada 4 horas</li><li>Calculadora transparente antes de confirmar cualquier retiro</li></ul></div><div class="rounded-xl border border-amber-200 dark:border-amber-800/40 bg-amber-50 dark:bg-amber-950/30 p-4"><p class="font-semibold text-amber-800 dark:text-amber-300 mb-2">En contra</p><ul class="list-disc pl-5 space-y-1.5 text-sm text-amber-900 dark:text-amber-200/90"><li>Interfaz algo confusa al principio para quien no conoce este tipo de plataformas</li><li>Comisión del 5% si cobras por PayPal</li><li>El volumen real de tareas y ganancias varía mucho según tu país</li></ul></div></div>\n\nMi recomendación es que te lo tomes con calma al principio, explores qué paneles te funcionan mejor y elijas bien tu método de retiro para maximizar tus ganancias.\n\nSi quieres registrarte y empezar con ventaja, recuerda usar el código <strong>extra</strong> o <a href="https://gemsloot.com/?aff=extra" target="_blank" rel="noopener noreferrer sponsored" class="text-emerald-600 dark:text-emerald-400 font-semibold hover:underline">este enlace</a> para asegurarte tu cofre de bienvenida gratis.',
         },
       ],
     },
@@ -503,7 +495,7 @@ export const articles: Article[] = [
           subsections: [
             {
               heading: 'Extra cases for staying active',
-              content: 'What is interesting is that the system rewards you for staying active with a chain of additional cases:\n\nIf you manage to earn your first dollar within the first 48 hours, the platform gives you a second case spin. And if you reach $10 within your first two weeks, you unlock another case where the top prize rises to $500. It is a solid incentive not to quit during the early days, which are usually the slowest.',
+              content: '<div class="not-prose rounded-xl border border-emerald-200 dark:border-emerald-800/40 bg-emerald-50 dark:bg-emerald-950/30 p-4 my-2"><p class="font-semibold text-emerald-800 dark:text-emerald-300 mb-1">The system rewards you for staying active</p><p class="text-sm text-emerald-900 dark:text-emerald-200/90">If you manage to earn your first dollar within the first 48 hours, the platform gives you a second case spin. And if you reach $10 within your first two weeks, you unlock another case where the top prize rises to $500. It is a solid incentive not to quit during the early days, which are usually the slowest.</p></div>',
             },
           ],
         },
@@ -513,31 +505,23 @@ export const articles: Article[] = [
           content: 'To start building up your balance you need to go to the Earn tab. At first, the interface can feel a little overwhelming or chaotic if you are a beginner, so here is a summary of what you will find.',
           subsections: [
             {
-              heading: 'Featured offers',
-              content: 'These are the popular games and apps that usually give the best rewards for the time invested. It is a good starting point when you are not yet familiar with the platform.',
-            },
-            {
-              heading: 'Offerwalls',
-              content: 'These are external panels where you complete third-party tasks. A major strength of Gemsloot is that it sometimes activates bonuses of up to 65% on certain walls, a considerably higher percentage than that of many competing sites.',
-            },
-            {
-              heading: 'Paid surveys',
-              content: 'They feature several providers, and your success here will largely depend on your demographic profile. The more complete your profile is, the more and better surveys you will receive.',
-            },
-            {
-              heading: 'Lobby and tournaments',
-              content: 'The lobby section is key: the site organizes weekly and monthly competitions that provide a great boost to your earnings if you put in the time.',
+              heading: 'The 4 ways to earn, at a glance',
+              content: '<ul class="list-disc pl-5 space-y-1.5 my-4"><li><strong>Featured offers:</strong> popular games and apps that usually give the best rewards for the time invested. A good starting point if you are not yet familiar with the platform.</li><li><strong>Offerwalls:</strong> external panels with third-party tasks. Sometimes activates bonuses of up to 65% on certain walls, considerably higher than many competing sites.</li><li><strong>Paid surveys:</strong> several providers; your success largely depends on your demographic profile. The more complete it is, the more and better surveys you will get.</li><li><strong>Lobby and tournaments:</strong> the site organizes weekly and monthly competitions that give a great boost if you put in the time.</li></ul>',
             },
           ],
         },
         {
           id: 'how-to-cash-out',
           heading: 'How to cash out: methods, minimums, and fees',
-          content: 'Let us get to what really matters: how you get paid. Here Gemsloot offers a very solid variety of methods, although the exact processors may vary depending on your country:\n\n<strong>Cryptocurrency:</strong> you can withdraw your earnings from as little as $0.50, and with Litecoin there is no fee. It is by far the lowest minimum.\n\n<strong>Gift cards:</strong> Amazon, Nintendo, Steam, or Roblox, among others.\n\n<strong>PayPal:</strong> with a withdrawal minimum of $3.',
+          content: 'Let us get to what really matters: how you get paid. Here Gemsloot offers a very solid variety of methods, although the exact processors may vary depending on your country.',
           subsections: [
             {
+              heading: 'Methods and withdrawal minimums',
+              content: '<div class="not-prose overflow-x-auto my-5 rounded-xl border border-gray-200 dark:border-gray-800"><table class="w-full text-sm border-collapse"><thead><tr class="bg-gray-50 dark:bg-gray-900/60 border-b border-gray-200 dark:border-gray-800"><th class="text-left py-2.5 px-3 font-semibold text-gray-900 dark:text-gray-100">Method</th><th class="text-left py-2.5 px-3 font-semibold text-gray-900 dark:text-gray-100">Minimum</th><th class="text-left py-2.5 px-3 font-semibold text-gray-900 dark:text-gray-100">Note</th></tr></thead><tbody><tr class="border-b border-gray-200 dark:border-gray-800"><td class="py-2.5 px-3 whitespace-normal font-semibold text-emerald-600 dark:text-emerald-400">Cryptocurrency</td><td class="py-2.5 px-3 whitespace-normal font-semibold text-emerald-600 dark:text-emerald-400">$0.50</td><td class="py-2.5 px-3 whitespace-normal">No fee with Litecoin; by far the lowest minimum</td></tr><tr class="border-b border-gray-200 dark:border-gray-800"><td class="py-2.5 px-3 whitespace-normal">Gift cards</td><td class="py-2.5 px-3 whitespace-normal">Varies</td><td class="py-2.5 px-3 whitespace-normal">Amazon, Nintendo, Steam, Roblox, among others</td></tr><tr><td class="py-2.5 px-3 whitespace-normal">PayPal</td><td class="py-2.5 px-3 whitespace-normal">$3</td><td class="py-2.5 px-3 whitespace-normal">Comes with a fee (see note below)</td></tr></tbody></table></div>',
+            },
+            {
               heading: 'Watch out for the PayPal fee',
-              content: 'The point you should always examine closely is fees. If you decide to cash out via PayPal, the platform applies a 5% rate, which is somewhat high compared to other sites that absorb that cost.\n\nThe good news is that Gemsloot includes a calculator in the withdrawal section that breaks down completely transparently how much you will receive before you confirm the payment. If you want to avoid fees, the cryptocurrency option is the most profitable.',
+              content: '<div class="not-prose rounded-xl border border-amber-200 dark:border-amber-800/40 bg-amber-50 dark:bg-amber-950/30 p-4 my-2"><p class="font-semibold text-amber-800 dark:text-amber-300 mb-1">The PayPal fee is high</p><p class="text-sm text-amber-900 dark:text-amber-200/90">If you decide to cash out via PayPal, the platform applies a 5% rate, which is somewhat high compared to other sites that absorb that cost. Gemsloot includes a calculator in the withdrawal section that breaks down, completely transparently, how much you will receive before you confirm. If you want to avoid fees, the cryptocurrency option is the most profitable.</p></div>',
             },
           ],
         },
@@ -554,7 +538,7 @@ export const articles: Article[] = [
         {
           id: 'conclusion',
           heading: 'Conclusion: is it worth it?',
-          content: 'Gemsloot is a fairly promising GPT platform. Its strengths are, without a doubt, its exclusive mechanics like the tournaments and the chat rain, combined with an extremely low withdrawal minimum in crypto.\n\nOn the downside, the interface can feel a bit confusing at first, and the 5% PayPal fee is a little high compared to other sites that absorb it. My recommendation is to take it slow at the start, explore which panels work best for you, and choose your withdrawal method wisely to maximize your earnings.\n\nIf you want to sign up and start with an advantage, remember to use the code <strong>extra</strong> or <a href="https://gemsloot.com/?aff=extra" target="_blank" rel="noopener noreferrer sponsored" class="text-emerald-600 dark:text-emerald-400 font-semibold hover:underline">this link</a> to secure your free welcome case.',
+          content: 'Gemsloot is a fairly promising GPT platform.\n\n<div class="not-prose grid sm:grid-cols-2 gap-4 my-5"><div class="rounded-xl border border-emerald-200 dark:border-emerald-800/40 bg-emerald-50 dark:bg-emerald-950/30 p-4"><p class="font-semibold text-emerald-800 dark:text-emerald-300 mb-2">What works</p><ul class="list-disc pl-5 space-y-1.5 text-sm text-emerald-900 dark:text-emerald-200/90"><li>$0.50 crypto withdrawal minimum, one of the lowest around</li><li>Welcome case plus a chain of extra cases for staying active</li><li>Exclusive mechanics: tournaments, leaderboard, and chat rain every 4 hours</li><li>Transparent calculator before confirming any withdrawal</li></ul></div><div class="rounded-xl border border-amber-200 dark:border-amber-800/40 bg-amber-50 dark:bg-amber-950/30 p-4"><p class="font-semibold text-amber-800 dark:text-amber-300 mb-2">What to watch out for</p><ul class="list-disc pl-5 space-y-1.5 text-sm text-amber-900 dark:text-amber-200/90"><li>Somewhat confusing interface at first if you\'re new to this kind of platform</li><li>5% fee if you cash out via PayPal</li><li>Real task volume and earnings vary a lot depending on your country</li></ul></div></div>\n\nMy recommendation is to take it slow at the start, explore which panels work best for you, and choose your withdrawal method wisely to maximize your earnings.\n\nIf you want to sign up and start with an advantage, remember to use the code <strong>extra</strong> or <a href="https://gemsloot.com/?aff=extra" target="_blank" rel="noopener noreferrer sponsored" class="text-emerald-600 dark:text-emerald-400 font-semibold hover:underline">this link</a> to secure your free welcome case.',
         },
       ],
     },
@@ -4325,7 +4309,7 @@ export const articles: Article[] = [
     slug: 'micro1-entrevista-con-zara-y-tarifas',
     category: 'guias',
     publishedAt: '2026-09-13',
-    updatedAt: '2026-09-13',
+    updatedAt: '2026-11-20',
     readingTimeMinutes: 9,
     youtubeId: 'M78NbrbtD2g',
     showYoutubeComments: true,
@@ -4342,7 +4326,7 @@ export const articles: Article[] = [
         {
           id: 'la-tarifa-la-pones-tu',
           heading: 'La tarifa te la pones tú: el detalle que cambia las reglas',
-          content: 'En micro1 hay un detalle que cambia las reglas del juego y que casi nadie cuenta: la tarifa por hora a la que vas a trabajar te la pones tú mismo. Eres tú quien decide cuánto vales.\n\nAdemás, tienes que hacer una entrevista al registrarte, y tu puntuación en ella determina la tarifa que puedes pedir y a qué proyectos tienes acceso. No es exactamente un examen de aprobado o suspenso.\n\nPara que te hagas una idea de lo que está en juego: la tarifa media que se anuncia en la plataforma ronda los 70 dólares la hora, y el rango habitual va de 40 a 100 dólares. En esta guía te explico el proceso entero, cómo preparar la entrevista, y sobre todo cómo poner tu tarifa sin quedarte corto, que es donde la mayoría pierde dinero sin enterarse.',
+          content: 'En micro1 hay un detalle que cambia las reglas del juego y que casi nadie cuenta: la tarifa por hora a la que vas a trabajar te la pones tú mismo. Eres tú quien decide cuánto vales.\n\nAdemás, tienes que hacer una entrevista al registrarte, y tu puntuación en ella determina la tarifa que puedes pedir y a qué proyectos tienes acceso. No es exactamente un examen de aprobado o suspenso.\n\nPara que te hagas una idea de lo que está en juego: la tarifa media que se anuncia en la plataforma ronda los 70-72 dólares la hora. En esta guía te explico el proceso entero, cómo preparar la entrevista, y sobre todo cómo poner tu tarifa sin quedarte corto, que es donde la mayoría pierde dinero sin enterarse.',
         },
         {
           id: 'que-es-micro1-y-para-quien-es',
@@ -4352,7 +4336,13 @@ export const articles: Article[] = [
         {
           id: 'el-proceso-paso-a-paso',
           heading: 'El proceso paso a paso',
-          content: 'El recorrido completo, para que sepas exactamente lo que te espera.\n\nPrimero, creas tu cuenta para poder aplicar a oportunidades y tienes que verificar tu identidad con un documento oficial.\n\nUna vez verificado, haces la entrevista con <strong>Zara</strong>, su entrevistadora con inteligencia artificial. Para roles técnicos puede haber además una prueba de código aparte. Si pasas todo, recibes una certificación oficial de micro1 y entras en su bolsa de talento. Ya dentro, pones tu tarifa y empiezan a emparejarte con proyectos, aunque también puedes aplicar tú directamente a los que se publican.\n\nUn detalle práctico importante: la entrevista es asíncrona y grabada, no es una videollamada en directo con nadie. Así que la haces cuando quieras y a tu ritmo. Necesitas cámara y micrófono, y te van a pedir compartir la pantalla completa, así que prepárate el entorno antes de empezar.',
+          content: 'El recorrido completo, para que sepas exactamente lo que te espera:',
+          subsections: [
+            {
+              heading: 'Paso a paso',
+              content: '<ol class="list-decimal pl-5 space-y-2 my-4"><li>Creas tu cuenta para poder aplicar a oportunidades y verificas tu identidad con un documento oficial.</li><li>Haces la entrevista con <strong>Zara</strong>, su entrevistadora con inteligencia artificial. Para roles técnicos puede haber además una prueba de código aparte.</li><li>Si pasas todo, recibes una certificación oficial de micro1 y entras en su bolsa de talento.</li><li>Ya dentro, pones tu tarifa y empiezan a emparejarte con proyectos, aunque también puedes aplicar tú directamente a los que se publican.</li></ol><div class="not-prose rounded-xl border border-emerald-200 dark:border-emerald-800/40 bg-emerald-50 dark:bg-emerald-950/30 p-4 my-4"><p class="font-semibold text-emerald-800 dark:text-emerald-300 mb-1">Un detalle práctico importante</p><p class="text-sm text-emerald-900 dark:text-emerald-200/90">La entrevista es asíncrona y grabada, no es una videollamada en directo con nadie. Así que la haces cuando quieras y a tu ritmo. Necesitas cámara y micrófono, y te van a pedir compartir la pantalla completa, así que prepárate el entorno antes de empezar.</p></div>',
+            },
+          ],
         },
         {
           id: 'como-preparar-la-entrevista-con-zara',
@@ -4376,11 +4366,11 @@ export const articles: Article[] = [
         {
           id: 'como-poner-tu-tarifa',
           heading: 'Cómo poner tu tarifa sin quedarte corto',
-          content: 'Y ahora el momento en el que más gente pierde dinero sin enterarse: cuando toca decir cuánto cobras.\n\nEstos son los números reales para que tengas referencia y no te inventes una cifra a ciegas. En la plataforma, la tarifa media anunciada ronda los 70 dólares la hora, y el rango típico va de 40 a 105.',
+          content: 'Y ahora el momento en el que más gente pierde dinero sin enterarse: cuando toca decir cuánto cobras.\n\nEstos son los números de referencia para que no te inventes una cifra a ciegas, con datos cruzados de varias fuentes del sector además de la propia plataforma: la tarifa media ronda los 70-72 dólares la hora, aunque el abanico real es más ancho de lo que parece a primera vista.',
           subsections: [
             {
               heading: 'Tarifas orientativas por perfil',
-              content: 'Hablando de perfiles tecnológicos, que es lo que mejor conozco: un desarrollador full-stack de nivel medio se mueve en torno a los 50-65 dólares la hora. Un backend senior, entre 65 y 100. Los roles de ingeniería especializada pueden llegar a los 150. Y en el otro extremo, el trabajo de anotación más básico está alrededor de los 20, con algunas tareas de captura de datos aún más abajo.',
+              content: '<div class="not-prose overflow-x-auto my-5 rounded-xl border border-gray-200 dark:border-gray-800"><table class="w-full text-sm border-collapse"><thead><tr class="bg-gray-50 dark:bg-gray-900/60 border-b border-gray-200 dark:border-gray-800"><th class="text-left py-2.5 px-3 font-semibold text-gray-900 dark:text-gray-100">Perfil</th><th class="text-left py-2.5 px-3 font-semibold text-gray-900 dark:text-gray-100">Tarifa orientativa</th></tr></thead><tbody><tr class="border-b border-gray-200 dark:border-gray-800"><td class="py-2.5 px-3 whitespace-normal">Anotación básica / tareas sencillas</td><td class="py-2.5 px-3 whitespace-normal">12-20 $/h</td></tr><tr class="border-b border-gray-200 dark:border-gray-800"><td class="py-2.5 px-3 whitespace-normal">Full-stack nivel medio</td><td class="py-2.5 px-3 whitespace-normal">50-65 $/h</td></tr><tr class="border-b border-gray-200 dark:border-gray-800"><td class="py-2.5 px-3 whitespace-normal">Backend senior</td><td class="py-2.5 px-3 whitespace-normal">65-100 $/h</td></tr><tr><td class="py-2.5 px-3 whitespace-normal font-semibold text-emerald-600 dark:text-emerald-400">Especialidades muy demandadas (derecho, medicina, doctorados)</td><td class="py-2.5 px-3 whitespace-normal font-semibold text-emerald-600 dark:text-emerald-400">150-400 $/h en casos puntuales</td></tr></tbody></table></div><p class="text-xs text-gray-500 dark:text-gray-400 mt-2">Cifras de referencia de 2026 según listados públicos de proyectos y datos agregados del sector; tu tarifa final depende de tu puntuación en la entrevista y de la demanda del momento para tu perfil.</p>',
             },
             {
               heading: 'Las 3 reglas para no quedarte corto',
@@ -4401,7 +4391,7 @@ export const articles: Article[] = [
         {
           id: 'conclusion',
           heading: 'Conclusión: ¿merece la pena?',
-          content: 'micro1 es una de las plataformas mejor pagadas de todo este sector, y el proceso de entrada es de los más limpios que hay, con feedback incluido si te rechazan. Pero no es un grifo abierto: hay que tener una especialidad real que aportar y aceptar que puede haber esperas entre proyectos. Con esas expectativas, es de lo mejor que existe ahora mismo.\n\nPuedes registrarte <a href="https://refer.micro1.ai/referral/jobs?referralCode=99988a51-0054-42c1-ab1c-e0e3e126bab5&amp;utm_source=referral&amp;utm_medium=share&amp;utm_campaign=job_referral" target="_blank" rel="noopener noreferrer sponsored" class="text-emerald-600 dark:text-emerald-400 font-semibold hover:underline">directamente desde aquí</a>, y tienes el resto de plataformas que verificamos en el <a href="/es" class="text-emerald-600 dark:text-emerald-400 font-semibold hover:underline">directorio completo</a>.',
+          content: 'micro1 es una de las plataformas mejor pagadas de todo este sector, y el proceso de entrada es de los más limpios que hay, con feedback incluido si te rechazan.\n\n<div class="not-prose grid sm:grid-cols-2 gap-4 my-5"><div class="rounded-xl border border-emerald-200 dark:border-emerald-800/40 bg-emerald-50 dark:bg-emerald-950/30 p-4"><p class="font-semibold text-emerald-800 dark:text-emerald-300 mb-2">A favor</p><ul class="list-disc pl-5 space-y-1.5 text-sm text-emerald-900 dark:text-emerald-200/90"><li>Tú pones tu propia tarifa, no te la impone la plataforma</li><li>Tarifa media de las más altas del sector (70-72 $/h)</li><li>Si te rechazan, te dan feedback real de por qué</li><li>No hace falta ser programador: contratan cualquier especialidad seria</li></ul></div><div class="rounded-xl border border-amber-200 dark:border-amber-800/40 bg-amber-50 dark:bg-amber-950/30 p-4"><p class="font-semibold text-amber-800 dark:text-amber-300 mb-2">En contra</p><ul class="list-disc pl-5 space-y-1.5 text-sm text-amber-900 dark:text-amber-200/90"><li>El tiempo en el banquillo entre proyectos es real, sobre todo al empezar</li><li>Hay reportes de diferencias de tarifa según tu ubicación</li><li>Algunos países están excluidos; comprueba el tuyo antes de invertir tiempo</li><li>No es un grifo abierto: hace falta una especialidad real que aportar</li></ul></div></div>\n\nCon esas expectativas, es de lo mejor que existe ahora mismo.\n\nPuedes registrarte <a href="https://refer.micro1.ai/referral/jobs?referralCode=99988a51-0054-42c1-ab1c-e0e3e126bab5&amp;utm_source=referral&amp;utm_medium=share&amp;utm_campaign=job_referral" target="_blank" rel="noopener noreferrer sponsored" class="text-emerald-600 dark:text-emerald-400 font-semibold hover:underline">directamente desde aquí</a>, y tienes el resto de plataformas que verificamos en el <a href="/es" class="text-emerald-600 dark:text-emerald-400 font-semibold hover:underline">directorio completo</a>.',
         },
       ],
     },
@@ -4417,7 +4407,7 @@ export const articles: Article[] = [
         {
           id: 'you-set-your-own-rate',
           heading: 'You set your own rate: the detail that changes the rules',
-          content: 'On micro1 there is one detail that changes the rules of the game and that almost nobody mentions: you set your own hourly rate. You decide how much you are worth.\n\nOn top of that, you have to do an interview when you sign up, and your score in it determines the rate you can ask for and which projects you can access. It is not exactly a pass-or-fail exam.\n\nTo give you an idea of what is at stake: the average rate advertised on the platform is around 70 dollars an hour, and the usual range runs from 40 to 100 dollars. In this guide I walk you through the entire process, how to prepare for the interview, and above all how to set your rate without underselling yourself, which is where most people lose money without even realizing it.',
+          content: 'On micro1 there is one detail that changes the rules of the game and that almost nobody mentions: you set your own hourly rate. You decide how much you are worth.\n\nOn top of that, you have to do an interview when you sign up, and your score in it determines the rate you can ask for and which projects you can access. It is not exactly a pass-or-fail exam.\n\nTo give you an idea of what is at stake: the average rate advertised on the platform is around 70-72 dollars an hour. In this guide I walk you through the entire process, how to prepare for the interview, and above all how to set your rate without underselling yourself, which is where most people lose money without even realizing it.',
         },
         {
           id: 'what-is-micro1-and-who-its-for',
@@ -4427,7 +4417,13 @@ export const articles: Article[] = [
         {
           id: 'the-process-step-by-step',
           heading: 'The process, step by step',
-          content: 'The full journey, so you know exactly what to expect.\n\nFirst, you create your account so you can apply to opportunities, and you need to verify your identity with an official document.\n\nOnce verified, you do the interview with <strong>Zara</strong>, their AI interviewer. For technical roles there may also be a separate coding test. If you pass everything, you get an official micro1 certification and enter their talent pool. Once inside, you set your rate and they start matching you with projects, though you can also apply directly to the ones that get posted.\n\nAn important practical detail: the interview is asynchronous and recorded, not a live video call with anyone. So you do it whenever you want, at your own pace. You need a camera and microphone, and they will ask you to share your full screen, so prepare your setup beforehand.',
+          content: 'The full journey, so you know exactly what to expect:',
+          subsections: [
+            {
+              heading: 'Step by step',
+              content: '<ol class="list-decimal pl-5 space-y-2 my-4"><li>You create your account so you can apply to opportunities, and verify your identity with an official document.</li><li>You do the interview with <strong>Zara</strong>, their AI interviewer. For technical roles there may also be a separate coding test.</li><li>If you pass everything, you get an official micro1 certification and enter their talent pool.</li><li>Once inside, you set your rate and they start matching you with projects, though you can also apply directly to the ones that get posted.</li></ol><div class="not-prose rounded-xl border border-emerald-200 dark:border-emerald-800/40 bg-emerald-50 dark:bg-emerald-950/30 p-4 my-4"><p class="font-semibold text-emerald-800 dark:text-emerald-300 mb-1">An important practical detail</p><p class="text-sm text-emerald-900 dark:text-emerald-200/90">The interview is asynchronous and recorded, not a live video call with anyone. So you do it whenever you want, at your own pace. You need a camera and microphone, and they will ask you to share your full screen, so prepare your setup beforehand.</p></div>',
+            },
+          ],
         },
         {
           id: 'how-to-prep-the-zara-interview',
@@ -4451,11 +4447,11 @@ export const articles: Article[] = [
         {
           id: 'how-to-set-your-rate',
           heading: 'How to set your rate without underselling yourself',
-          content: 'And now the moment where most people lose money without realizing it: when it is time to say how much you charge.\n\nHere are the real numbers so you have a reference and do not pull a figure out of thin air. On the platform, the advertised average rate is around 70 dollars an hour, and the typical range runs from 40 to 105.',
+          content: 'And now the moment where most people lose money without realizing it: when it is time to say how much you charge.\n\nHere are reference numbers so you do not pull a figure out of thin air, cross-checked across several industry sources on top of the platform itself: the average rate sits around 70-72 dollars an hour, though the real range is wider than it looks at first glance.',
           subsections: [
             {
               heading: 'Rough rates by profile',
-              content: 'Talking about tech profiles, which is what I know best: a mid-level full-stack developer sits around 50-65 dollars an hour. A senior backend engineer, between 65 and 100. Specialized engineering roles can reach 150. And at the other end, basic annotation work sits around 20, with some data-capture tasks even lower.',
+              content: '<div class="not-prose overflow-x-auto my-5 rounded-xl border border-gray-200 dark:border-gray-800"><table class="w-full text-sm border-collapse"><thead><tr class="bg-gray-50 dark:bg-gray-900/60 border-b border-gray-200 dark:border-gray-800"><th class="text-left py-2.5 px-3 font-semibold text-gray-900 dark:text-gray-100">Profile</th><th class="text-left py-2.5 px-3 font-semibold text-gray-900 dark:text-gray-100">Ballpark rate</th></tr></thead><tbody><tr class="border-b border-gray-200 dark:border-gray-800"><td class="py-2.5 px-3 whitespace-normal">Basic annotation / simple tasks</td><td class="py-2.5 px-3 whitespace-normal">$12-20/h</td></tr><tr class="border-b border-gray-200 dark:border-gray-800"><td class="py-2.5 px-3 whitespace-normal">Mid-level full-stack</td><td class="py-2.5 px-3 whitespace-normal">$50-65/h</td></tr><tr class="border-b border-gray-200 dark:border-gray-800"><td class="py-2.5 px-3 whitespace-normal">Senior backend</td><td class="py-2.5 px-3 whitespace-normal">$65-100/h</td></tr><tr><td class="py-2.5 px-3 whitespace-normal font-semibold text-emerald-600 dark:text-emerald-400">High-demand specialties (law, medicine, PhDs)</td><td class="py-2.5 px-3 whitespace-normal font-semibold text-emerald-600 dark:text-emerald-400">$150-400/h in standout cases</td></tr></tbody></table></div><p class="text-xs text-gray-500 dark:text-gray-400 mt-2">2026 reference figures based on public project listings and aggregated industry data; your final rate depends on your interview score and current demand for your profile.</p>',
             },
             {
               heading: 'The 3 rules so you do not undersell yourself',
@@ -4476,7 +4472,7 @@ export const articles: Article[] = [
         {
           id: 'conclusion',
           heading: 'Conclusion: is it worth it?',
-          content: 'micro1 is one of the best-paid platforms in this entire sector, and the entry process is one of the cleanest out there, feedback included if you get rejected. But it is not an open tap: you need a real specialty to bring to the table, and you need to accept there can be gaps between projects. With those expectations in place, it is one of the best options out there right now.\n\nYou can sign up <a href="https://refer.micro1.ai/referral/jobs?referralCode=99988a51-0054-42c1-ab1c-e0e3e126bab5&amp;utm_source=referral&amp;utm_medium=share&amp;utm_campaign=job_referral" target="_blank" rel="noopener noreferrer sponsored" class="text-emerald-600 dark:text-emerald-400 font-semibold hover:underline">directly here</a>, and you have the rest of the platforms we verify in the <a href="/en" class="text-emerald-600 dark:text-emerald-400 font-semibold hover:underline">complete directory</a>.',
+          content: 'micro1 is one of the best-paid platforms in this entire sector, and the entry process is one of the cleanest out there, feedback included if you get rejected.\n\n<div class="not-prose grid sm:grid-cols-2 gap-4 my-5"><div class="rounded-xl border border-emerald-200 dark:border-emerald-800/40 bg-emerald-50 dark:bg-emerald-950/30 p-4"><p class="font-semibold text-emerald-800 dark:text-emerald-300 mb-2">What works</p><ul class="list-disc pl-5 space-y-1.5 text-sm text-emerald-900 dark:text-emerald-200/90"><li>You set your own rate, the platform doesn\'t impose it on you</li><li>One of the highest average rates in the sector ($70-72/h)</li><li>Real feedback on why you were rejected, if you are</li><li>No need to be a programmer: they hire any serious specialty</li></ul></div><div class="rounded-xl border border-amber-200 dark:border-amber-800/40 bg-amber-50 dark:bg-amber-950/30 p-4"><p class="font-semibold text-amber-800 dark:text-amber-300 mb-2">What to watch out for</p><ul class="list-disc pl-5 space-y-1.5 text-sm text-amber-900 dark:text-amber-200/90"><li>Gaps between projects are real, especially when you are starting out</li><li>There are reports of rate differences depending on your location</li><li>Some countries are excluded; check yours before investing time</li><li>Not an open tap: you need a real specialty to bring to the table</li></ul></div></div>\n\nWith those expectations in place, it is one of the best options out there right now.\n\nYou can sign up <a href="https://refer.micro1.ai/referral/jobs?referralCode=99988a51-0054-42c1-ab1c-e0e3e126bab5&amp;utm_source=referral&amp;utm_medium=share&amp;utm_campaign=job_referral" target="_blank" rel="noopener noreferrer sponsored" class="text-emerald-600 dark:text-emerald-400 font-semibold hover:underline">directly here</a>, and you have the rest of the platforms we verify in the <a href="/en" class="text-emerald-600 dark:text-emerald-400 font-semibold hover:underline">complete directory</a>.',
         },
       ],
     },
@@ -8466,6 +8462,230 @@ export const articles: Article[] = [
           id: 'resumen',
           heading: 'Summary: all seven, ranked',
           content: 'If you take just one table away from this article, make it this one:\n\n<div class="not-prose overflow-x-auto my-5 rounded-xl border border-gray-200 dark:border-gray-800"><table class="w-full text-sm border-collapse"><thead><tr class="bg-gray-50 dark:bg-gray-900/60 border-b border-gray-200 dark:border-gray-800"><th class="text-left py-2.5 px-3 font-semibold text-gray-900 dark:text-gray-100">Method</th><th class="text-left py-2.5 px-3 font-semibold text-gray-900 dark:text-gray-100">Speed</th><th class="text-left py-2.5 px-3 font-semibold text-gray-900 dark:text-gray-100">Approximate money</th></tr></thead><tbody><tr class="border-b border-gray-200 dark:border-gray-800"><td class="py-2.5 px-3 whitespace-normal">1. Reward apps</td><td class="py-2.5 px-3 whitespace-normal">Immediate</td><td class="py-2.5 px-3 whitespace-normal">A few dollars/week</td></tr><tr class="border-b border-gray-200 dark:border-gray-800"><td class="py-2.5 px-3 whitespace-normal">2. Prolific</td><td class="py-2.5 px-3 whitespace-normal">Days</td><td class="py-2.5 px-3 whitespace-normal">$8-12/hour of studies</td></tr><tr class="border-b border-gray-200 dark:border-gray-800"><td class="py-2.5 px-3 whitespace-normal">3. Testing websites/apps</td><td class="py-2.5 px-3 whitespace-normal">Variable (depends on availability)</td><td class="py-2.5 px-3 whitespace-normal">$10-60/test</td></tr><tr class="border-b border-gray-200 dark:border-gray-800"><td class="py-2.5 px-3 whitespace-normal">4. Delivery and errands</td><td class="py-2.5 px-3 whitespace-normal">Same day</td><td class="py-2.5 px-3 whitespace-normal">Depends on hours online</td></tr><tr class="border-b border-gray-200 dark:border-gray-800"><td class="py-2.5 px-3 whitespace-normal">5. Neighborhood services</td><td class="py-2.5 px-3 whitespace-normal">Same day</td><td class="py-2.5 px-3 whitespace-normal">Variable, with recurring-client potential</td></tr><tr class="border-b border-gray-200 dark:border-gray-800"><td class="py-2.5 px-3 whitespace-normal">6. Bottle deposit scheme</td><td class="py-2.5 px-3 whitespace-normal">Not yet (delayed)</td><td class="py-2.5 px-3 whitespace-normal">From €0.10/container once live</td></tr><tr><td class="py-2.5 px-3 whitespace-normal font-semibold text-emerald-600 dark:text-emerald-400">7. Car-cartel refund (Spain)</td><td class="py-2.5 px-3 whitespace-normal font-semibold text-emerald-600 dark:text-emerald-400">Weeks (closing window)</td><td class="py-2.5 px-3 whitespace-normal font-semibold text-emerald-600 dark:text-emerald-400">€300 – €3,000 depending on the car</td></tr></tbody></table></div>\n\nEveryone out there is trying to sell you an automated AI business that makes money while you sleep. That\'s fine, but if you have a bill due on the 30th, it won\'t help you today. What helps is this: claiming back what\'s already yours and trading a few hours for cash. Nothing more.\n\nOn <a href="/en" class="text-emerald-600 dark:text-emerald-400 font-semibold hover:underline">ExtraEarnings.co</a> you\'ll find plenty more ways analyzed one by one to make some extra money. If this article helped, also check out our guide on <a href="/en/blog/5-errores-que-impiden-ganar-dinero-online" class="text-emerald-600 dark:text-emerald-400 font-semibold hover:underline">mistakes that stop you from making money online</a> before diving into any of these seven.',
+        },
+      ],
+    },
+  },
+  {
+    slug: 'prolific-un-mes-entero-cuanto-se-gana',
+    category: 'guias',
+    publishedAt: '2026-11-20',
+    updatedAt: '2026-11-20',
+    readingTimeMinutes: 9,
+    youtubeId: 'Qqhp0LnlDLM',
+    showYoutubeComments: true,
+    videoUploadDate: '2026-11-19T09:20:34-08:00',
+    es: {
+      title: 'Prolific un mes entero: cuánto gané de verdad (77 estudios, la cifra real)',
+      metaTitle: 'Prolific: cuánto se gana en un mes (cifra real 2026)',
+      metaDescription: '¿Cuánto se gana en Prolific? Lo probé un mes: 77 estudios, 56 aprobados y esto es lo que cobré. Pago real por hora trabajada y por hora disponible.',
+      keywords: 'prolific cuánto se gana, prolific opiniones, prolific un mes, ganar dinero con prolific, prolific vale la pena, prolific experiencia real, prolific dólares la hora, estudios remunerados, prolific 2026',
+      excerpt: 'Un mes entero con Prolific abierta: 77 estudios, 56 aprobados, y las dos formas opuestas de calcular cuánto se gana de verdad (8 $/hora trabajada o 2 $/hora disponible).',
+      relatedArticleSlugs: ['prolific-opiniones-y-trucos', 'usertesting-un-mes-entero-cuanto-se-gana', 'top-5-plataformas-de-encuestas', 'mejor-hora-para-hacer-encuestas-pagadas'],
+      relatedAppSlugs: ['prolific'],
+      sections: [
+        {
+          id: 'resultado-un-mes-prolific',
+          heading: 'Cuánto gané con Prolific en un mes entero: resumen rápido',
+          content: 'Tuve <a href="https://www.prolific.com" target="_blank" rel="noopener noreferrer sponsored" class="text-emerald-600 dark:text-emerald-400 font-semibold hover:underline">Prolific</a> abierta <strong>un mes entero</strong> para ver cuánto se saca de verdad, y este es el resultado: <strong>77 estudios empezados, 56 aprobados</strong> y una cifra en la cuenta que te doy al final del artículo, porque si te la doy ahora te vas a quedar con el número y no con lo que de verdad importa: a cambio de qué.\n\nY te aviso de algo ya. Ese número se puede dividir de dos maneras completamente distintas, las dos ciertas a la vez, y una hace que Prolific parezca una ganga y la otra que parezca una tomadura de pelo. Esa es la parte que casi nadie cuenta.',
+          subsections: [
+            {
+              heading: 'Una aclaración antes de seguir',
+              content: 'Yo no me dedico a esto ocho horas al día. Tengo mi trabajo y mis cosas, así que lo que viene no es el techo de la plataforma, es <strong>lo que saca alguien con la agenda llena</strong>, que probablemente es tu caso también.',
+            },
+          ],
+        },
+        {
+          id: 'que-hace-distinta-a-prolific',
+          heading: 'Qué hace distinta a Prolific frente a una web de encuestas normal',
+          content: 'Prolific no es una web de encuestas de las de siempre, y la diferencia es importante. Aquí los estudios los ponen <strong>universidades y centros de investigación</strong>, no una marca intentando venderte algo por el camino. Hay gente que necesita datos para una investigación y paga por tu tiempo.\n\nEso tiene dos consecuencias que notas enseguida. La primera: están obligados a pagar un mínimo por hora, que son <strong>6 libras (unos 8 dólares)</strong>, y la propia Prolific recomienda 9 libras (unos 12 dólares). La segunda, para mí la mejor de todas: <strong>antes de entrar ya ves cuánto paga el estudio y cuánto dura</strong>. No hay sorpresas de llevar veinte minutos y descubrir que aquello valía treinta céntimos.',
+          subsections: [
+            {
+              heading: 'Aviso para Latinoamérica',
+              content: '<div class="not-prose rounded-xl border border-amber-200 dark:border-amber-800/40 bg-amber-50 dark:bg-amber-950/30 p-4 my-2"><p class="font-semibold text-amber-800 dark:text-amber-300 mb-1">Comprueba tu país antes de registrarte</p><p class="text-sm text-amber-900 dark:text-amber-200/90">Prolific sí está disponible en España, México, Chile y Brasil. No he encontrado Argentina ni Colombia en su lista de países soportados, así que compruébalo en su web antes de perder el rato con el registro.</p></div>',
+            },
+          ],
+        },
+        {
+          id: 'reglas-del-experimento-prolific',
+          heading: 'El experimento: cómo lo hice (sin esto, el número final no vale nada)',
+          content: 'No lo hice de forma continua. Fue en dos tandas: <strong>quince días a tope en junio</strong>, con la plataforma abierta un par de horas al día, y luego un parón de casi dos meses porque me lié con otras cosas. Después, <strong>otros quince días entre finales de agosto y principios de septiembre</strong>, con el mismo ritmo.\n\nAl final son <strong>treinta días de actividad real</strong>, repartidos en el tiempo. Y te cuento el parón a propósito, porque es exactamente lo que te va a pasar a ti: nadie es constante tres meses seguidos, y quiero que este número sea el de alguien normal, no el de alguien que vive delante del ordenador.',
+        },
+        {
+          id: 'como-funciona-por-dentro-prolific',
+          heading: 'Cómo funciona por dentro: la cola, el filtro y la velocidad',
+          content: 'Lo primero que choca es que esto no es abrir, elegir estudio y hacerlo. Lo que hay es una <strong>cola</strong>: aparece un estudio, lo abres, y lo primero son unas <strong>preguntas de filtro</strong> que deciden si encajas en el perfil que busca esa investigación. Las contestas y muchas veces sale que no encajas, sin cobrar nada por ese rato. Es tiempo que pones y que pocas veces se paga.\n\nLo segundo es la <strong>velocidad</strong>. Los estudios buenos vuelan: si te llega el aviso y tardas diez minutos en abrirlo, ya está cogido. No es que no te quieran, es que llegaste tarde. Esa es literalmente la diferencia entre mi resultado y el de alguien pendiente todo el día.\n\nLos estudios en sí son cómodos: unos <strong>veinte minutos de media</strong> contestando preguntas, viendo algo y diciendo qué te parece, o describiendo cómo haces algo. No hay que preparar nada ni saber de nada.',
+        },
+        {
+          id: 'el-embudo-de-verdad-prolific',
+          heading: 'El embudo real: 77 estudios, 56 aprobados, 7 de cada 10 en dinero',
+          content: 'Aquí están mis números reales del mes:',
+          subsections: [
+            {
+              heading: 'El embudo, de un vistazo',
+              content: '<div class="not-prose overflow-x-auto my-5 rounded-xl border border-gray-200 dark:border-gray-800"><table class="w-full text-sm border-collapse"><thead><tr class="bg-gray-50 dark:bg-gray-900/60 border-b border-gray-200 dark:border-gray-800"><th class="text-left py-2.5 px-3 font-semibold text-gray-900 dark:text-gray-100">Concepto</th><th class="text-left py-2.5 px-3 font-semibold text-gray-900 dark:text-gray-100">Cifra</th></tr></thead><tbody><tr class="border-b border-gray-200 dark:border-gray-800"><td class="py-2.5 px-3 whitespace-normal">Estudios empezados</td><td class="py-2.5 px-3 whitespace-normal">77</td></tr><tr class="border-b border-gray-200 dark:border-gray-800"><td class="py-2.5 px-3 whitespace-normal">Estudios aprobados</td><td class="py-2.5 px-3 whitespace-normal">56</td></tr><tr><td class="py-2.5 px-3 whitespace-normal font-semibold text-emerald-600 dark:text-emerald-400">Ratio real (entradas que acaban en dinero)</td><td class="py-2.5 px-3 whitespace-normal font-semibold text-emerald-600 dark:text-emerald-400">7 de cada 10</td></tr></tbody></table></div>\n\nLos otros veintiuno se quedaron por el camino, pero aquí hay que ser precisos porque esto se cuenta mal en todas partes: la mayoría no son estudios que me hayan rechazado por hacerlo mal, son <strong>estudios devueltos</strong>. Entraba, veía que no encajaba o que no me daba tiempo, y lo devolvía. Eso es exactamente lo que debes hacer tú si no vas a poder terminarlo en condiciones: <strong>devolver un estudio no penaliza, entregarlo mal sí</strong>.\n\nY comparado con las webs de encuestas de toda la vida, donde te echan a los ocho minutos una y otra vez, un 7 de cada 10 acabando en dinero es un cambio brutal.',
+            },
+          ],
+        },
+        {
+          id: 'tres-errores-prolific',
+          heading: 'Los 3 errores que cometí con Prolific (evítalos y tu resultado será mejor)',
+          content: 'Antes de darte la cifra, los tres fallos que cometí. Si los evitas, tu resultado va a ser mejor que el mío desde el primer día.',
+          subsections: [
+            {
+              heading: 'Error 1: no rellenar el perfil entero desde el principio',
+              content: 'El perfil es exactamente lo que usa el sistema para decidir a quién le manda cada estudio. Cuanto más completo lo tengas, <strong>en más investigaciones encajas de entrada</strong> y menos filtros te tumban. Prolific te va preguntando cosas nuevas cada poco: contéstalas todas, aunque parezcan tonterías, porque cada respuesta es una puerta más que se abre.',
+            },
+            {
+              heading: 'Error 2: no tener la extensión que avisa de estudios nuevos',
+              content: 'Si estás haciendo otra cosa no te enteras, y ya has visto que aquí diez minutos tarde es tarde del todo. <strong>Instala la extensión del navegador de Prolific</strong> sin falta.',
+            },
+            {
+              heading: 'Error 3 (el más importante): usarla sola',
+              content: 'Si vas a tener la plataforma abierta esperando de todas formas, lo lógico es <strong>tener dos o tres abiertas a la vez</strong>. El tiempo de espera es el mismo, pero las oportunidades se multiplican. Prolific junto a alguna plataforma de <a href="/es/pruebas-de-usabilidad" class="text-emerald-600 dark:text-emerald-400 font-semibold hover:underline">pruebas de usabilidad</a> como <a href="/es/blog/usertesting-un-mes-entero-cuanto-se-gana" class="text-emerald-600 dark:text-emerald-400 font-semibold hover:underline">UserTesting</a> funciona muy bien.',
+            },
+          ],
+        },
+        {
+          id: 'la-cifra-prolific',
+          heading: 'La cifra: lo que hay en mi cuenta y las dos formas de dividirla',
+          content: 'Un mes de actividad, 56 estudios aprobados, y esto es lo que hay en mi cuenta: <strong>84,19 libras y 35,74 dólares</strong>. Van en dos monedas porque cada estudio paga en la suya según de dónde venga la investigación. Al cambio del día que grabé el vídeo, son <strong>unos 130 dólares</strong>.\n\nSé que esperabas más. Pero ese número no significa nada hasta que lo divides, y se puede dividir de dos maneras:',
+          subsections: [
+            {
+              heading: 'Las dos cuentas, lado a lado',
+              content: '<div class="not-prose overflow-x-auto my-5 rounded-xl border border-gray-200 dark:border-gray-800"><table class="w-full text-sm border-collapse"><thead><tr class="bg-gray-50 dark:bg-gray-900/60 border-b border-gray-200 dark:border-gray-800"><th class="text-left py-2.5 px-3 font-semibold text-gray-900 dark:text-gray-100">Cómo lo divides</th><th class="text-left py-2.5 px-3 font-semibold text-gray-900 dark:text-gray-100">Horas</th><th class="text-left py-2.5 px-3 font-semibold text-gray-900 dark:text-gray-100">Resultado</th></tr></thead><tbody><tr class="border-b border-gray-200 dark:border-gray-800"><td class="py-2.5 px-3 whitespace-normal font-semibold text-emerald-600 dark:text-emerald-400">Entre horas trabajadas de verdad</td><td class="py-2.5 px-3 whitespace-normal">~16 h (contando los filtros que no pasé)</td><td class="py-2.5 px-3 whitespace-normal font-semibold text-emerald-600 dark:text-emerald-400">~8 $/hora</td></tr><tr><td class="py-2.5 px-3 whitespace-normal font-semibold text-amber-600 dark:text-amber-400">Entre horas con la plataforma abierta esperando</td><td class="py-2.5 px-3 whitespace-normal">~60 h</td><td class="py-2.5 px-3 whitespace-normal font-semibold text-amber-600 dark:text-amber-400">~2 $/hora</td></tr></tbody></table></div>\n\nEl mismo mes y el mismo dinero, y las dos cuentas son ciertas. <strong>Ocho dólares la hora trabajada</strong> es una muy buena tarifa para algo que no pide experiencia ni titulación y que haces en pijama. <strong>Dos dólares la hora disponible</strong> es una miseria. Porque Prolific no es un trabajo: es una lotería bien pagada que tienes abierta en una pestaña. Cuando sale, paga de verdad. Pero la mayor parte del tiempo no sale.',
+            },
+          ],
+        },
+        {
+          id: 'merece-la-pena-prolific',
+          heading: '¿Merece la pena Prolific? Mi conclusión',
+          content: 'La respuesta no es la misma para todo el mundo, así que te la doy partida en dos.',
+          subsections: [
+            {
+              heading: 'Resumen a favor y en contra',
+              content: '<div class="not-prose grid sm:grid-cols-2 gap-4 my-5"><div class="rounded-xl border border-emerald-200 dark:border-emerald-800/40 bg-emerald-50 dark:bg-emerald-950/30 p-4"><p class="font-semibold text-emerald-800 dark:text-emerald-300 mb-2">A favor</p><ul class="list-disc pl-5 space-y-1.5 text-sm text-emerald-900 dark:text-emerald-200/90"><li>Ves el pago y la duración antes de entrar, sin sorpresas</li><li>Mínimo por hora obligatorio (6-9 libras según el estudio)</li><li>Devolver un estudio no penaliza, a diferencia de entregarlo mal</li><li>Coste cero por tenerla abierta: no pide nada mientras esperas</li></ul></div><div class="rounded-xl border border-amber-200 dark:border-amber-800/40 bg-amber-50 dark:bg-amber-950/30 p-4"><p class="font-semibold text-amber-800 dark:text-amber-300 mb-2">En contra</p><ul class="list-disc pl-5 space-y-1.5 text-sm text-amber-900 dark:text-amber-200/90"><li>No puedes planificar ni presupuestar cuánto te va a entrar</li><li>Los estudios buenos se agotan en minutos si no estás pendiente</li><li>Las preguntas de filtro no se pagan, aunque les dediques tiempo</li><li>No está disponible en todos los países de Latinoamérica</li></ul></div></div>',
+            },
+            {
+              heading: 'Si buscas un ingreso con el que contar cada mes: no',
+              content: 'No puedes saber cuántos estudios te van a salir, ni cuándo, ni si el mes que viene habrá el doble o la mitad. Eso no se planifica.',
+            },
+            {
+              heading: 'Si buscas algo que de vez en cuando suelte un rato bien pagado: sí',
+              content: 'El coste de tenerla es cero: no pide tiempo, no hay que mantener nada, simplemente está ahí. Y cuando salta, cobras bien por veinte minutos de contestar preguntas.',
+            },
+            {
+              heading: 'Qué hacer ahora',
+              content: 'Si quieres probarla, puedes registrarte directamente en <a href="https://www.prolific.com" target="_blank" rel="noopener noreferrer sponsored" class="text-emerald-600 dark:text-emerald-400 font-semibold hover:underline">Prolific</a>. Tienes la guía completa pestaña por pestaña en <a href="/es/blog/prolific-opiniones-y-trucos" class="text-emerald-600 dark:text-emerald-400 font-semibold hover:underline">Prolific: opiniones y trucos</a>, y el resto de plataformas verificadas de pago por tiempo en el <a href="/es" class="text-emerald-600 dark:text-emerald-400 font-semibold hover:underline">directorio completo</a>.\n\nSi la has usado, cuéntame en los comentarios cuánto sacaste, pero dime también cuánto tiempo la tenías abierta al día: es el dato que le da sentido a todos los demás.',
+            },
+          ],
+        },
+      ],
+    },
+    en: {
+      title: 'Prolific for a Full Month: What I Really Earned (77 Studies, the Real Number)',
+      metaTitle: 'How Much Does Prolific Pay? My 1-Month Test (Real Number)',
+      metaDescription: 'How much does Prolific pay? I tried it for a month: 77 studies, 56 approved, and this is what I earned. Real pay per hour worked and per hour available.',
+      keywords: 'how much does prolific pay, prolific review, prolific one month, make money with prolific, is prolific worth it, prolific real experience, prolific dollars per hour, paid research studies, prolific 2026',
+      excerpt: 'A full month with Prolific open: 77 studies, 56 approved, and the two opposite ways to work out what you really earn ($8/h worked or $2/h available).',
+      relatedArticleSlugs: ['prolific-opiniones-y-trucos', 'usertesting-un-mes-entero-cuanto-se-gana', 'top-5-plataformas-de-encuestas', 'mejor-hora-para-hacer-encuestas-pagadas'],
+      relatedAppSlugs: ['prolific'],
+      sections: [
+        {
+          id: 'prolific-one-month-result',
+          heading: 'What I earned with Prolific in a full month: quick summary',
+          content: 'I kept <a href="https://www.prolific.com" target="_blank" rel="noopener noreferrer sponsored" class="text-emerald-600 dark:text-emerald-400 font-semibold hover:underline">Prolific</a> open for <strong>a full month</strong> to see how much you really make, and here is the result: <strong>77 studies started, 56 approved</strong>, and a number in my account that I will give you at the end of this article, because if I gave it to you now you would fixate on the number and miss what actually matters: in exchange for what.\n\nOne heads-up already. That number can be divided in two completely different ways, both true at once, and one makes Prolific look like a bargain while the other makes it look like a waste of time. That is the part almost nobody explains.',
+          subsections: [
+            {
+              heading: 'One clarification before going on',
+              content: 'I do not do this eight hours a day. I work, I have my own things going on, so what follows is not the ceiling of the platform, it is <strong>what someone with a busy day can earn</strong>, which is probably your case too.',
+            },
+          ],
+        },
+        {
+          id: 'what-makes-prolific-different',
+          heading: 'What makes Prolific different from a normal survey site',
+          content: 'Prolific is not a normal survey website, and the difference matters. Studies here are posted by <strong>universities and research institutes</strong>, not a brand trying to sell you something along the way. There are people who need data for research and pay for your time.\n\nThat has two consequences you notice right away. First: they are required to pay a minimum hourly rate, which is <strong>£6 (about $8)</strong>, and Prolific itself recommends £9 (about $12). Second, and the best one for me: <strong>you see the pay and the duration before joining</strong>. No surprises of spending twenty minutes and finding out it was worth thirty cents.',
+          subsections: [
+            {
+              heading: 'Heads-up for Latin America',
+              content: '<div class="not-prose rounded-xl border border-amber-200 dark:border-amber-800/40 bg-amber-50 dark:bg-amber-950/30 p-4 my-2"><p class="font-semibold text-amber-800 dark:text-amber-300 mb-1">Check your country before signing up</p><p class="text-sm text-amber-900 dark:text-amber-200/90">Prolific is available in Spain, Mexico, Chile, and Brazil. I did not find Argentina or Colombia on its list of supported countries, so check on its site before spending time on sign-up.</p></div>',
+            },
+          ],
+        },
+        {
+          id: 'the-experiment-rules-prolific',
+          heading: 'The experiment: how I did it (without this, the final number means nothing)',
+          content: 'I did not do it continuously. It happened in two bursts: <strong>fifteen full-on days in June</strong>, with the platform open a couple of hours a day, then a break of nearly two months because I got caught up with other things. Then <strong>another fifteen days between late August and early September</strong>, at the same pace.\n\nIn the end that is <strong>thirty days of real activity</strong>, spread out over time. I am telling you about the break on purpose, because it is exactly what will happen to you too: nobody is consistent for three months straight, and I want this number to belong to a normal person, not someone who lives in front of the computer.',
+        },
+        {
+          id: 'how-it-works-inside-prolific',
+          heading: 'How it works inside: the queue, the screener, and speed',
+          content: 'The first thing that surprises you is that this is not log in, pick a study, do it. What you get is a <strong>queue</strong>: a study shows up, you open it, and the first thing you hit are <strong>screener questions</strong> that decide whether you fit the profile that research is looking for. You answer them and often find out you do not fit, with nothing paid for that time. That is time you spend that is rarely paid.\n\nThe second thing is <strong>speed</strong>. Good studies fly: if the alert arrives and you take ten minutes to open it, it is already taken. It is not that they did not want you, you were too late. That is literally the difference between my result and that of someone glued to the screen all day.\n\nThe studies themselves are easy: about <strong>twenty minutes on average</strong> answering questions, watching something and saying what you think, or describing how you do something. Nothing to prepare, nothing you need to know.',
+        },
+        {
+          id: 'the-real-funnel-prolific',
+          heading: 'The real funnel: 77 studies, 56 approved, 7 out of 10 end in money',
+          content: 'Here are my real numbers for the month:',
+          subsections: [
+            {
+              heading: 'The funnel, at a glance',
+              content: '<div class="not-prose overflow-x-auto my-5 rounded-xl border border-gray-200 dark:border-gray-800"><table class="w-full text-sm border-collapse"><thead><tr class="bg-gray-50 dark:bg-gray-900/60 border-b border-gray-200 dark:border-gray-800"><th class="text-left py-2.5 px-3 font-semibold text-gray-900 dark:text-gray-100">Figure</th><th class="text-left py-2.5 px-3 font-semibold text-gray-900 dark:text-gray-100">Value</th></tr></thead><tbody><tr class="border-b border-gray-200 dark:border-gray-800"><td class="py-2.5 px-3 whitespace-normal">Studies started</td><td class="py-2.5 px-3 whitespace-normal">77</td></tr><tr class="border-b border-gray-200 dark:border-gray-800"><td class="py-2.5 px-3 whitespace-normal">Studies approved</td><td class="py-2.5 px-3 whitespace-normal">56</td></tr><tr><td class="py-2.5 px-3 whitespace-normal font-semibold text-emerald-600 dark:text-emerald-400">Real ratio (entries that end in money)</td><td class="py-2.5 px-3 whitespace-normal font-semibold text-emerald-600 dark:text-emerald-400">7 out of 10</td></tr></tbody></table></div>\n\nThe other twenty-one fell by the wayside, but I need to be precise here because this gets reported wrong everywhere: most of those are not studies I got rejected from for doing them badly, they are <strong>returned studies</strong>. I would go in, see I did not fit or did not have time, and return it. That is exactly what you should do if you cannot finish it properly: <strong>returning a study does not penalize you, submitting it badly does</strong>.\n\nAnd compared to old-school survey sites, where you get kicked out at the eight-minute mark over and over, 7 out of 10 ending in money is a massive change.',
+            },
+          ],
+        },
+        {
+          id: 'three-prolific-mistakes',
+          heading: 'The 3 mistakes I made with Prolific (avoid them for a better result)',
+          content: 'Before giving you the number, the three mistakes I made. If you avoid them, your result will be better than mine from day one.',
+          subsections: [
+            {
+              heading: 'Mistake 1: not filling in the whole profile from the start',
+              content: 'The profile is exactly what the system uses to decide who gets sent each study. The more complete it is, <strong>the more studies you fit from the start</strong> and the fewer screeners knock you out. Prolific keeps asking new questions every so often: answer all of them, even the ones that seem trivial, because every answer is one more door that opens.',
+            },
+            {
+              heading: 'Mistake 2: not having the extension that alerts you to new studies',
+              content: 'If you are doing something else, you miss it, and you have already seen that here ten minutes late means too late. <strong>Install Prolific\'s browser extension</strong> without fail.',
+            },
+            {
+              heading: 'Mistake 3 (the most important): using it on its own',
+              content: 'If you are going to keep the platform open waiting anyway, the logical thing is to <strong>keep two or three open at once</strong>. The waiting time is the same, but the opportunities multiply. Prolific alongside a <a href="/en/usability-testing" class="text-emerald-600 dark:text-emerald-400 font-semibold hover:underline">usability testing</a> platform like <a href="/en/blog/usertesting-un-mes-entero-cuanto-se-gana" class="text-emerald-600 dark:text-emerald-400 font-semibold hover:underline">UserTesting</a> works very well together.',
+            },
+          ],
+        },
+        {
+          id: 'the-number-prolific',
+          heading: 'The number: what is in my account and the two ways to divide it',
+          content: 'A month of activity, 56 approved studies, and this is what is in my account: <strong>£84.19 and $35.74</strong>. It comes in two currencies because each study pays in whichever currency the research comes from. At the exchange rate on the day I recorded this, that is <strong>about $130</strong>.\n\nI know you expected more. But that number means nothing until you divide it, and it can be divided in two ways:',
+          subsections: [
+            {
+              heading: 'The two calculations, side by side',
+              content: '<div class="not-prose overflow-x-auto my-5 rounded-xl border border-gray-200 dark:border-gray-800"><table class="w-full text-sm border-collapse"><thead><tr class="bg-gray-50 dark:bg-gray-900/60 border-b border-gray-200 dark:border-gray-800"><th class="text-left py-2.5 px-3 font-semibold text-gray-900 dark:text-gray-100">How you divide it</th><th class="text-left py-2.5 px-3 font-semibold text-gray-900 dark:text-gray-100">Hours</th><th class="text-left py-2.5 px-3 font-semibold text-gray-900 dark:text-gray-100">Result</th></tr></thead><tbody><tr class="border-b border-gray-200 dark:border-gray-800"><td class="py-2.5 px-3 whitespace-normal font-semibold text-emerald-600 dark:text-emerald-400">By hours actually worked</td><td class="py-2.5 px-3 whitespace-normal">~16 h (including the screeners I failed)</td><td class="py-2.5 px-3 whitespace-normal font-semibold text-emerald-600 dark:text-emerald-400">~$8/hour</td></tr><tr><td class="py-2.5 px-3 whitespace-normal font-semibold text-amber-600 dark:text-amber-400">By hours with the platform open waiting</td><td class="py-2.5 px-3 whitespace-normal">~60 h</td><td class="py-2.5 px-3 whitespace-normal font-semibold text-amber-600 dark:text-amber-400">~$2/hour</td></tr></tbody></table></div>\n\nSame month, same money, and both calculations are true. <strong>Eight dollars an hour worked</strong> is a very good rate for something that asks for no experience, no degree, and that you can do in your pyjamas. <strong>Two dollars an hour available</strong> is a pittance. Because Prolific is not a job: it is a well-paid lottery ticket you keep open in a tab. When it hits, it really pays. But most of the time it does not hit.',
+            },
+          ],
+        },
+        {
+          id: 'is-prolific-worth-it',
+          heading: 'Is Prolific worth it? My conclusion',
+          content: 'The answer is not the same for everyone, so here it is split in two.',
+          subsections: [
+            {
+              heading: 'What works and what to watch out for',
+              content: '<div class="not-prose grid sm:grid-cols-2 gap-4 my-5"><div class="rounded-xl border border-emerald-200 dark:border-emerald-800/40 bg-emerald-50 dark:bg-emerald-950/30 p-4"><p class="font-semibold text-emerald-800 dark:text-emerald-300 mb-2">What works</p><ul class="list-disc pl-5 space-y-1.5 text-sm text-emerald-900 dark:text-emerald-200/90"><li>You see the pay and duration before joining, no surprises</li><li>Mandatory minimum hourly rate (£6-9 depending on the study)</li><li>Returning a study doesn\'t penalize you, unlike submitting it badly</li><li>Zero cost to keep it open: it asks for nothing while you wait</li></ul></div><div class="rounded-xl border border-amber-200 dark:border-amber-800/40 bg-amber-50 dark:bg-amber-950/30 p-4"><p class="font-semibold text-amber-800 dark:text-amber-300 mb-2">What to watch out for</p><ul class="list-disc pl-5 space-y-1.5 text-sm text-amber-900 dark:text-amber-200/90"><li>You can\'t plan or budget how much is going to come in</li><li>Good studies sell out in minutes if you\'re not paying attention</li><li>Screener questions aren\'t paid, even if you spend time on them</li><li>Not available in every Latin American country</li></ul></div></div>',
+            },
+            {
+              heading: 'If you want income you can count on every month: no',
+              content: 'You cannot know how many studies will come your way, when, or whether next month there will be double or half. That cannot be planned.',
+            },
+            {
+              heading: "If you want something that occasionally drops a well-paid hour: yes",
+              content: 'The cost of keeping it is zero: it does not ask for your time, there is nothing to maintain, it is simply there. And when it hits, you get paid well for twenty minutes of answering questions.',
+            },
+            {
+              heading: 'What to do now',
+              content: 'If you want to try it, you can sign up directly on <a href="https://www.prolific.com" target="_blank" rel="noopener noreferrer sponsored" class="text-emerald-600 dark:text-emerald-400 font-semibold hover:underline">Prolific</a>. You have the full tab-by-tab guide in <a href="/en/blog/prolific-opiniones-y-trucos" class="text-emerald-600 dark:text-emerald-400 font-semibold hover:underline">Prolific: review and tricks</a>, and the rest of the verified pay-for-time platforms in the <a href="/en" class="text-emerald-600 dark:text-emerald-400 font-semibold hover:underline">complete directory</a>.\n\nIf you have used it, tell me in the comments how much you made, but also tell me how many hours a day you had it open: that is the detail that gives all the others meaning.',
+            },
+          ],
         },
       ],
     },
