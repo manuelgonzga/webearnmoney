@@ -586,49 +586,6 @@ export const comparisons: Comparison[] = [
     },
   },
 
-  /* ── CRYPTO: Ember (4★) vs Kryptex (5★) → Kryptex 4-3 empates 2 ── */
-  {
-    slug: 'ember-vs-kryptex',
-    app1Slug: 'ember',
-    app2Slug: 'kryptex',
-    es: {
-      title: 'Ember vs Kryptex: ¿cuál es mejor para ganar Bitcoin desde casa?',
-      intro: 'Ember y Kryptex son dos formas muy distintas de ganar Bitcoin. Ember es una app móvil de recompensas: entras una vez al día, pulsas un botón y acumulas pequeñas cantidades de satoshis sin necesidad de ningún hardware especial. Kryptex, en cambio, es un software para PC que usa la potencia real de tu GPU o CPU para minar criptomonedas. Son enfoques completamente diferentes: uno es accesible para cualquiera con un móvil, el otro requiere un ordenador con buena tarjeta gráfica pero puede generar ingresos realmente significativos.',
-      criteria: [
-        { label: 'Accesibilidad', app1: 'Máxima. Solo necesitas un móvil y una cuenta. Sin configuración, sin hardware, sin conocimientos.', app2: 'Requiere un PC con GPU o CPU y la instalación del software. Más sencillo que otras alternativas, pero más exigente que Ember.', winner: 'app1' },
-        { label: 'Dispositivo necesario', app1: 'Smartphone (iOS o Android). No consume recursos del teléfono de forma significativa.', app2: 'Ordenador con Windows. Cuanto mejor sea la GPU, más se genera.', winner: 'app1' },
-        { label: 'Potencial de ingresos', app1: 'Muy bajo. Son pequeñas recompensas en satoshis. No esperes ingresos significativos.', app2: 'Significativamente mayor. Con una buena GPU, los ingresos mensuales pueden ser notables.', winner: 'app2' },
-        { label: 'Esfuerzo diario', app1: 'Mínimo: solo un toque al día para activar el temporizador de acumulación.', app2: 'Casi ninguno: se instala una vez y corre en segundo plano automáticamente.', winner: 'app2' },
-        { label: 'Consumo eléctrico', app1: 'Ninguno. No usa el hardware del móvil para minar.', app2: 'Consume electricidad real. En tarifas altas, reduce el beneficio neto.', winner: 'app1' },
-        { label: 'Métodos de retiro', app1: 'Bitcoin. Algunos satoshis requieren usarse en juegos o torneos antes de poder retirarse.', app2: 'Bitcoin, dólares y PayPal directo. Mayor flexibilidad para quien prefiere moneda fiat.', winner: 'app2' },
-        { label: 'Funcionalidades extra', app1: 'Torneos, juegos y predicciones deportivas para ganar satoshis adicionales.', app2: 'Estadísticas detalladas, selección automática de la cripto más rentable.', winner: 'tie' },
-        { label: 'Reputación y comunidad', app1: 'Plataforma en crecimiento con buena valoración en las tiendas de apps.', app2: 'Plataforma consolidada con años de actividad y comunidad activa. Mayor historial verificable.', winner: 'app2' },
-        { label: 'Ideal para', app1: 'Cualquiera que quiera empezar con Bitcoin sin invertir nada ni necesitar ningún hardware.', app2: 'Quien tiene un PC potente y quiere convertir el tiempo inactivo del ordenador en ingresos reales.', winner: 'tie' },
-      ],
-      verdict: 'Kryptex gana por poco. Ember y Kryptex son complementarios, no rivales directos. Ember es la opción perfecta para quien quiere una intro al mundo Bitcoin sin ningún requisito: solo un móvil y un toque diario. Las ganancias serán mínimas pero la barrera de entrada es cero. Kryptex, en cambio, es para quien tiene un PC con buena GPU y quiere sacarle partido económico real a ese hardware en sus horas de inactividad. Kryptex se lleva la victoria por ingresos, retiro más flexible, trayectoria y por no requerir ni el toque diario. Si no tienes un ordenador potente, Ember es la mejor forma de ganar algo de Bitcoin gratis.',
-      bestFor1: 'Quien quiere ganar pequeñas recompensas en Bitcoin desde el móvil sin ningún hardware ni inversión.',
-      bestFor2: 'Quien tiene un PC con buena GPU y quiere convertir el tiempo inactivo del ordenador en ingresos reales.',
-    },
-    en: {
-      title: 'Ember vs Kryptex: which is better for earning Bitcoin from home?',
-      intro: 'Ember and Kryptex are two very different ways to earn Bitcoin. Ember is a mobile rewards app: open it once a day, tap a button, and earn small amounts of satoshis with no special hardware needed. Kryptex, on the other hand, is a PC software that uses the real power of your GPU or CPU to mine cryptocurrencies. These are completely different approaches: one is accessible to anyone with a smartphone, the other requires a computer with a good graphics card but can generate genuinely meaningful income.',
-      criteria: [
-        { label: 'Accessibility', app1: 'Maximum. You only need a smartphone and an account. No setup, no hardware, no technical knowledge.', app2: 'Requires a PC with a GPU or CPU and software installation. Simpler than most alternatives, but more demanding than Ember.', winner: 'app1' },
-        { label: 'Device required', app1: 'Smartphone (iOS or Android). Does not meaningfully consume phone resources.', app2: 'Windows PC. The better the GPU, the more you earn.', winner: 'app1' },
-        { label: 'Earning potential', app1: 'Very low. These are small satoshi rewards. Do not expect significant income.', app2: 'Significantly higher. With a good GPU, monthly earnings can be meaningful.', winner: 'app2' },
-        { label: 'Daily effort', app1: 'Minimal: just one tap a day to activate the accumulation timer.', app2: 'Almost none: install once and it runs automatically in the background.', winner: 'app2' },
-        { label: 'Electricity consumption', app1: 'None. Does not use phone hardware for actual mining.', app2: 'Consumes real electricity. At high energy rates, reduces net profit.', winner: 'app1' },
-        { label: 'Withdrawal methods', app1: 'Bitcoin. Some satoshis require spending in games or tournaments before they can be withdrawn.', app2: 'Bitcoin, dollars, and direct PayPal. More flexibility for those who prefer fiat currency.', winner: 'app2' },
-        { label: 'Extra features', app1: 'Tournaments, games, and sports predictions to earn additional satoshis.', app2: 'Detailed statistics, automatic selection of the most profitable crypto.', winner: 'tie' },
-        { label: 'Reputation and community', app1: 'Growing platform with strong app store ratings.', app2: 'Established platform with years of activity and an active community. More verifiable track record.', winner: 'app2' },
-        { label: 'Best for', app1: 'Anyone who wants to get started with Bitcoin without investing anything or needing any hardware.', app2: 'Anyone with a powerful PC who wants to turn idle computer time into real income.', winner: 'tie' },
-      ],
-      verdict: 'Kryptex wins by a narrow margin. Ember and Kryptex are complementary rather than direct rivals. Ember is the perfect option for anyone who wants a Bitcoin introduction with zero requirements: just a smartphone and one daily tap. Earnings will be minimal but the barrier to entry is zero. Kryptex, on the other hand, is for those with a powerful PC who want to make real economic use of that hardware during idle hours. Kryptex takes the win on income, more flexible withdrawals, track record, and not even needing a daily tap. If you do not have a powerful computer, Ember is the best way to earn some free Bitcoin.',
-      bestFor1: 'Anyone who wants to earn small Bitcoin rewards from their phone with no hardware or investment.',
-      bestFor2: 'Anyone with a powerful GPU PC who wants to turn idle computer time into real income.',
-    },
-  },
-
   /* ── WEB TESTING: SerpClix (4★) vs UserTesting (5★) → UserTesting 4-3 empates 2 ── */
   {
     slug: 'serpclix-vs-usertesting',

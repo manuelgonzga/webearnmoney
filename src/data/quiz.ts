@@ -294,17 +294,6 @@ const CATEGORY_TRAITS: Record<string, Traits> = {
       en: 'Interviews are usually in English and there are not studies every day.',
     },
   },
-  fintech: {
-    devices: ['iphone', 'android'], mode: 0, minutes: 2, ceiling: 0, speed: 0, skill: 0, english: 0, requires: ['crypto'],
-    pitch: {
-      es: 'Acumula satoshis de Bitcoin con un toque al día desde el móvil.',
-      en: 'Stack Bitcoin satoshis with one tap a day from your phone.',
-    },
-    caveat: {
-      es: 'Es un extra simbólico; no esperes ingresos relevantes.',
-      en: 'It is a symbolic extra; do not expect meaningful income.',
-    },
-  },
   microtasks: {
     devices: ['iphone'], mode: 1, minutes: 30, ceiling: 1, speed: 2, skill: 0, english: 1, requires: ['film'],
     pitch: {

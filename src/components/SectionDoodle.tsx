@@ -167,27 +167,6 @@ function FreelanceLaptop() {
   );
 }
 
-function FintechCard() {
-  return (
-    <svg width="106" viewBox="0 0 115 95" aria-hidden="true">
-      {/* card */}
-      <g transform="rotate(-6 57 50)">
-        <rect x="12" y="26" width="90" height="56" rx="9" fill="#4F6BD8" />
-        <rect x="12" y="38" width="90" height="11" fill="#3B54B8" />
-        <rect x="20" y="58" width="26" height="7" rx="3.5" fill="#ECFDF5" />
-        <circle cx="86" cy="64" r="7" fill="#FFC93D" opacity="0.9" />
-        <circle cx="76" cy="64" r="7" fill="#F28CA8" opacity="0.9" />
-      </g>
-      {/* floating coins */}
-      <circle cx="88" cy="16" r="10" fill="#E8A820" />
-      <circle cx="88" cy="16" r="8" fill="#FFC93D" />
-      <text x="88" y="20" textAnchor="middle" fontSize="9" fontWeight="800" fill="#B97E10" fontFamily="system-ui, sans-serif">€</text>
-      <circle cx="66" cy="8" r="6.5" fill="#E8A820" />
-      <circle cx="66" cy="8" r="5" fill="#FFC93D" />
-    </svg>
-  );
-}
-
 function BrowserTest() {
   return (
     <svg width="108" viewBox="0 0 115 100" aria-hidden="true">
@@ -342,25 +321,6 @@ function Briefcase() {
         <path d="M82 60 L98 60 L104 68 L98 76 L82 76 Z" fill="#F28CA8" />
         <circle cx="97" cy="68" r="2.5" fill="#fff" />
       </g>
-    </svg>
-  );
-}
-
-function PhoneChart() {
-  return (
-    <svg width="80" viewBox="0 0 85 130" aria-hidden="true">
-      <rect x="8" y="4" width="66" height="122" rx="14" fill="#1F2937" />
-      <rect x="14" y="12" width="54" height="106" rx="8" fill="#ECFDF5" />
-      {/* rising line chart */}
-      <path d="M22 78 L34 64 L44 70 L60 44" stroke="#10B981" strokeWidth="4.5" fill="none" strokeLinecap="round" strokeLinejoin="round" />
-      <path d="M52 42 L61 42.5 L59 51" stroke="#10B981" strokeWidth="4.5" fill="none" strokeLinecap="round" strokeLinejoin="round" />
-      <circle cx="22" cy="78" r="3.5" fill="#0B8A62" />
-      {/* coin at top */}
-      <circle cx="41" cy="26" r="9" fill="#E8A820" />
-      <circle cx="41" cy="26" r="7" fill="#FFC93D" />
-      <text x="41" y="30" textAnchor="middle" fontSize="8.5" fontWeight="800" fill="#B97E10" fontFamily="system-ui, sans-serif">€</text>
-      {/* bottom bar */}
-      <rect x="26" y="98" width="30" height="8" rx="4" fill="#D1FAE5" />
     </svg>
   );
 }
@@ -601,7 +561,6 @@ const ART_BY_CATEGORY: Record<string, () => React.ReactNode> = {
   microtasks: TaskPuzzle,
   cashback: CashbackBag,
   freelance: FreelanceLaptop,
-  fintech: FintechCard,
   webTesting: BrowserTest,
   languages: TutorHeadset,
 };
@@ -618,7 +577,6 @@ const SECOND_ART_BY_CATEGORY: Record<string, () => React.ReactNode> = {
   microtasks: ClickButton,
   cashback: Receipt,
   freelance: Briefcase,
-  fintech: PhoneChart,
   webTesting: DartTarget,
   languages: LanguageBubbles,
 };

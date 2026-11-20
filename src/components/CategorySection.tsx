@@ -16,7 +16,6 @@ const CATEGORY_KEYWORDS: Record<string, Record<string, string[]>> = {
   cashback: { es: ['cashback'], en: ['cashback'] },
   gaming: { es: ['dinero'], en: ['rewards'] },
   research: { es: ['investigación'], en: ['research'] },
-  fintech: { es: ['criptomonedas'], en: ['crypto'] },
   microtasks: { es: ['microtareas'], en: ['microtasks'] },
   freelance: { es: ['freelance'], en: ['freelance'] },
   webTesting: { es: ['tester', 'probar'], en: ['testing', 'test'] },
@@ -91,16 +90,6 @@ function FreelanceIcon() {
       fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round">
       <rect x="2" y="7" width="20" height="14" rx="2" />
       <path d="M16 7V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v2" />
-    </svg>
-  );
-}
-
-function FintechIcon() {
-  return (
-    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24"
-      fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round">
-      <polyline points="22 7 13.5 15.5 8.5 10.5 2 17" />
-      <polyline points="16 7 22 7 22 13" />
     </svg>
   );
 }
@@ -207,7 +196,6 @@ const categoryIcons: Record<string, React.ReactNode> = {
   microtasks: <MicrotasksIcon />,
   languages: <LanguagesIcon />,
   freelance: <FreelanceIcon />,
-  fintech: <FintechIcon />,
   cashback: <CashbackIcon />,
   photography: <PhotographyIcon />,
   bandwidth: <BandwidthIcon />,

@@ -536,16 +536,6 @@ const copy: Record<Locale, Copy> = {
             ],
           },
           {
-            heading: 'Kryptex: si tienes un ordenador potente',
-            paragraphs: [
-              'Kryptex hace **minería de criptomonedas** con tu ordenador: mina automáticamente la que más compensa según tu hardware, y puedes cobrar en Bitcoin, dólares o por PayPal.',
-              '**Solo compensa si tu ordenador es potente.** Y ten en cuenta el gasto de luz que supone, porque minar hace trabajar a tu equipo al máximo. Si no tienes un equipo potente, no te molestes.',
-            ],
-            apps: [
-              { slug: 'kryptex', desc: 'Minería de criptomonedas automática según tu hardware. Cobras en Bitcoin, dólares o por PayPal.' },
-            ],
-          },
-          {
             heading: 'Preply: si tienes buen nivel de inglés y puedes dar clases',
             paragraphs: [
               'Preply es una de las plataformas de **clases online** más grandes del mundo. Tú defines tu tarifa por hora, tu disponibilidad y el idioma que enseñas, y la plataforma te asigna alumnos y se encarga de los pagos, los recordatorios y la sala de clase virtual.',
@@ -1040,16 +1030,6 @@ const copy: Record<Locale, Copy> = {
             ],
             apps: [
               { slug: 'atlas-capture', desc: 'Record everyday tasks with your iPhone to train AI. Each task shows its pay before you start.' },
-            ],
-          },
-          {
-            heading: 'Kryptex: if you have a powerful computer',
-            paragraphs: [
-              'Kryptex does **cryptocurrency mining** with your computer: it automatically mines the one that pays best for your hardware, and you can cash out in Bitcoin, dollars or via PayPal.',
-              "**It only pays off if your computer is powerful.** And keep in mind the electricity cost, because mining pushes your machine to the limit. If you don't have a powerful machine, don't bother.",
-            ],
-            apps: [
-              { slug: 'kryptex', desc: 'Automatic cryptocurrency mining based on your hardware. Cash out in Bitcoin, dollars or via PayPal.' },
             ],
           },
           {

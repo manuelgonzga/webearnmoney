@@ -6,6 +6,9 @@ import { categories, getCategoryBySlug } from '@/data/methods';
 import type { Metadata } from 'next';
 import { defaultOgImage } from '@/lib/seo';
 import { jsonLd } from '@/lib/jsonLd';
+import { articles } from '@/data/articles';
+import { getTopRecentArticles } from '@/lib/youtubeCommunity';
+import { LatestArticleCard } from '@/components/LatestArticleCard';
 
 const SITE_URL = process.env.NEXT_PUBLIC_SITE_URL ?? 'https://extraearnings.co';
 
@@ -86,6 +89,13 @@ export default async function CategoryPage({
 
   const otherCategories = categories.filter((c) => c.id !== cat.id);
 
+  // Laterales (solo pantallas muy anchas, como en la home): a la derecha el último artículo
+  // publicado y a la izquierda el favorito, el nº 1 en likes de YouTube de los últimos meses.
+  const latestArticle = [...articles].sort(
+    (a, b) => new Date(b.publishedAt).getTime() - new Date(a.publishedAt).getTime()
+  )[0];
+  const favoriteArticle = (await getTopRecentArticles())[0];
+
   const breadcrumbSchema = {
     '@context': 'https://schema.org',
     '@type': 'BreadcrumbList',
@@ -124,7 +134,21 @@ export default async function CategoryPage({
         </a>
       </div>
 
-      <main className="max-w-5xl mx-auto px-4 pb-20">
+      <main className="relative max-w-5xl mx-auto px-4 pb-20">
+        {favoriteArticle && (
+          <aside className="hidden 2xl:block absolute z-10 right-full top-14 bottom-0 w-[calc((100vw-64rem)/2-1rem)] pl-6 pr-4">
+            <div className="sticky top-20 max-w-[17rem]">
+              <LatestArticleCard article={favoriteArticle} locale={locale} variant="favorite" />
+            </div>
+          </aside>
+        )}
+        {latestArticle && (
+          <aside className="hidden 2xl:block absolute z-10 left-full top-14 bottom-0 w-[calc((100vw-64rem)/2-1rem)] pl-4 pr-6">
+            <div className="sticky top-20 ml-auto max-w-[17rem]">
+              <LatestArticleCard article={latestArticle} locale={locale} />
+            </div>
+          </aside>
+        )}
         <CategorySection category={cat} variant="full" />
 
         {/* Other categories */}
@@ -152,7 +176,6 @@ export default async function CategoryPage({
                   {other.id === 'languages' && (isEs ? 'Clases particulares' : 'Private Tutoring')}
                   {other.id === 'freelance' && (isEs ? 'Freelance' : 'Freelance')}
                   {other.id === 'cashback' && (isEs ? 'Cashback' : 'Cashback')}
-                  {other.id === 'fintech' && (isEs ? 'Criptomonedas' : 'Crypto')}
                   {other.id === 'webTesting' && (isEs ? 'Tester web' : 'Web Testing')}
                   {other.id === 'remoteJobs' && (isEs ? 'Trabajos remotos' : 'Remote Jobs')}
                   {other.id === 'mysteryShopping' && (isEs ? 'Cliente misterioso' : 'Mystery Shopping')}

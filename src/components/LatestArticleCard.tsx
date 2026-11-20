@@ -6,7 +6,16 @@ import type { Article } from '@/data/articles';
  * Compact "latest article" teaser meant for a sticky side gutter: video
  * thumbnail, title, date + reading time and a clear CTA.
  */
-export function LatestArticleCard({ article, locale }: { article: Article; locale: string }) {
+export function LatestArticleCard({
+  article,
+  locale,
+  variant = 'latest',
+}: {
+  article: Article;
+  locale: string;
+  /** `latest`: último publicado (punto pulsante). `favorite`: el más querido por los lectores (likes). */
+  variant?: 'latest' | 'favorite';
+}) {
   const isEs = locale === 'es';
   const content = isEs ? article.es : article.en;
   const date = new Date(article.publishedAt).toLocaleDateString(isEs ? 'es-ES' : 'en-US', {
@@ -18,11 +27,17 @@ export function LatestArticleCard({ article, locale }: { article: Article; local
   return (
     <div>
       <p className="mb-3 flex items-center gap-2 text-[11px] font-semibold uppercase tracking-widest text-gray-400 dark:text-gray-500">
-        <span className="relative flex h-1.5 w-1.5">
-          <span className="absolute inline-flex h-full w-full rounded-full bg-emerald-400 opacity-60 animate-ping" />
-          <span className="relative inline-flex h-1.5 w-1.5 rounded-full bg-emerald-500" />
-        </span>
-        {isEs ? 'Último artículo' : 'Latest article'}
+        {variant === 'favorite' ? (
+          <span aria-hidden className="text-emerald-500">★</span>
+        ) : (
+          <span className="relative flex h-1.5 w-1.5">
+            <span className="absolute inline-flex h-full w-full rounded-full bg-emerald-400 opacity-60 animate-ping" />
+            <span className="relative inline-flex h-1.5 w-1.5 rounded-full bg-emerald-500" />
+          </span>
+        )}
+        {variant === 'favorite'
+          ? isEs ? 'Favorito de los lectores' : 'Reader favorite'
+          : isEs ? 'Último artículo' : 'Latest article'}
       </p>
 
       <Link

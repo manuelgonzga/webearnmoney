@@ -54,7 +54,7 @@ export async function Hero() {
   const fmt = {
     format: (n: number) => (locale === 'es' ? usd.format(n).replace('.', ',') : usd.format(n)),
   };
-  // The 14 recommended apps (first app of each category), each with a modest example
+  // The 13 recommended apps (first app of each category), each with a modest example
   // payment in line with what that app actually pays out — nothing inflated.
   const PAYOUTS: [string, number][] = [
     ['prime-opinion', 5],
@@ -65,7 +65,6 @@ export async function Hero() {
     ['topcashback', 8.4],
     ['gemsloot', 3.5],
     ['prolific', 4.2],
-    ['kryptex', 1.85],
     ['atlas-capture', 12],
     ['fiverr', 15],
     ['preply', 14],

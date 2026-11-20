@@ -126,13 +126,6 @@
             "metaTitle": "Trabajo freelance: dónde conseguir clientes | Gami",
             "tip": "Upwork funciona mejor para proyectos de mayor envergadura y clientes recurrentes; Fiverr es ideal para servicios concretos y empezar a construir reputación rápido. Muchos freelancers usan las dos: Fiverr para atraer los primeros clientes y Upwork para escalar los ingresos."
         },
-        "fintech": {
-            "title": "Minería de criptomonedas",
-            "description": "Gana criptomonedas usando la potencia de tu ordenador mientras no lo estás usando. Estas plataformas instalan un software de minería que aprovecha tu GPU o CPU para generar ingresos pasivos de forma automática. Sin conocimientos técnicos: instalas, activas y empiezas a acumular.",
-            "metaDescription": "Minería de criptomonedas con tu PC: gana cripto con la GPU o CPU cuando no la usas. Sin conocimientos técnicos: instalas, activas y acumulas.",
-            "metaTitle": "Minar criptomonedas con tu PC: plataformas probadas | Gami",
-            "tip": "Ember es una app móvil donde acumulas satoshis de Bitcoin pulsando un botón cada día, sin hardware ni conocimientos técnicos. Kryptex sí es minería real de PC con GPU, con ingresos mayores pero que requieren un ordenador potente. Perfectamente compatibles: usa Ember desde el móvil y Kryptex en el ordenador."
-        },
         "photography": {
             "title": "Venta de fotos",
             "description": "Si tienes buena cámara o sabes crear imágenes digitales con herramientas de diseño o inteligencia artificial, puedes venderlas como recursos de stock en las principales plataformas del mundo. Cada descarga te genera una comisión automática y tus archivos siguen trabajando por ti aunque no estés activo.",
@@ -318,16 +311,6 @@
             "description": "Marketplace donde publicas tus servicios como 'gigs' con precio fijo desde $5 en adelante. Ideal para servicios concretos y repetibles: logos, traducciones, textos, edición de vídeo, voz en off, SEO y mucho más. Tú defines el servicio, el precio y los extras.",
             "bonus": "acceso directo y gratuito para crear tu cuenta y publicar tu primer gig.",
             "monthlyEarnings": "$100–$500/mes"
-        },
-        "ember": {
-            "description": "App móvil de recompensas en Bitcoin disponible para iOS y Android. Su mecánica es sencilla: entras una vez al día, pulsas el botón de 'minería' y acumulas pequeñas cantidades de satoshis automáticamente. Sin hardware, sin configuración, sin conocimientos técnicos. Incluye además torneos, juegos y predicciones deportivas para ganar satoshis extra.",
-            "bonus": "un aumento en tu velocidad de minado base de Bitcoin (satoshis).",
-            "monthlyEarnings": "$5–$20/mes"
-        },
-        "kryptex": {
-            "description": "Una de las apps de minería de criptomonedas más veteranas y reconocidas del mercado. Kryptex mina automáticamente la criptomoneda más rentable en cada momento según tu hardware, maximizando los ingresos sin que tengas que configurar nada. Puedes cobrar en Bitcoin, dólares o directamente a PayPal.",
-            "bonus": "acceso directo a la plataforma de minería.",
-            "monthlyEarnings": "$10–$40/mes"
         },
         "topcashback": {
             "description": "Una de las plataformas de cashback con las comisiones más altas del mercado. Más de 4.000 tiendas asociadas incluyendo Amazon, Booking, Nike, El Corte Inglés y cientos más. El cashback se acredita automáticamente y puedes retirar por PayPal, transferencia bancaria o gift cards.",

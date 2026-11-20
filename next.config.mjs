@@ -97,6 +97,11 @@ const nextConfig = {
       // cualquier materia, no solo idiomas). El slug cambió con ella.
       { source: '/es/clases-de-idiomas', destination: '/es/clases-online', permanent: true },
       { source: '/en/language-tutoring', destination: '/en/online-tutoring', permanent: true },
+      // La categoría "minería de criptomonedas" (Kryptex y Ember) se retiró del sitio.
+      { source: '/es/mineria-cripto', destination: '/es', permanent: true },
+      { source: '/en/crypto-mining', destination: '/en', permanent: true },
+      { source: '/es/comparativa/ember-vs-kryptex', destination: '/es', permanent: true },
+      { source: '/en/comparativa/ember-vs-kryptex', destination: '/en', permanent: true },
     ];
   },
   images: {
