@@ -18,8 +18,8 @@ function buildPath(w: number, h: number) {
   );
 }
 
-type Carry = 'usd' | 'eur' | 'note' | 'gem' | 'gift';
-const CARRIES: Carry[] = ['usd', 'note', 'gem', 'eur', 'gift'];
+type Carry = 'usd' | 'note' | 'gem' | 'gift';
+const CARRIES: Carry[] = ['usd', 'note', 'gem', 'gift'];
 
 // Lo que lleva la hormiga por delante (centrado en x=94).
 function Cargo({ kind }: { kind: Carry }) {
@@ -31,7 +31,6 @@ function Cargo({ kind }: { kind: Carry }) {
     </g>
   );
   if (kind === 'usd') return coin('$');
-  if (kind === 'eur') return coin('€');
   if (kind === 'note')
     return (
       <g stroke="none">

@@ -11,14 +11,13 @@
     },
     "hero": {
         "headline": "Pruebo cada app que dice pagar. Aquí solo están las que lo hacen.",
-        "subheadline": "Apps para ganar dinero desde casa, con pagos comprobados y guías claras: cuál encaja contigo, cuánto puedes sacar y cómo cobrar cuanto antes.",
+        "subheadline": "Apps para sacarte un extra desde casa, con pagos comprobados y guías claras: cuál encaja contigo, cuánto puedes sacar y cómo cobrar cuanto antes.",
         "cta": "Ver métodos",
         "ctaDone": "Empezar ahora",
         "badge1": "Sin inversión inicial",
         "badge2": "Métodos verificados",
         "badge3": "Actualizado 2026",
-        "stat1Value": "20+",
-        "stat1Label": "Apps verificadas",
+        "stat1Label": "Apps analizadas",
         "stat2Value": "Gana más",
         "stat2Label": "desde casa",
         "stat3Value": "100%",
@@ -32,7 +31,7 @@
         "secondaryCta": "Ver todas las apps",
         "mascotSays": "¡Yo las pruebo por ti!",
         "aboutTitle": "Hola, soy Gami",
-        "aboutP1": "Ingeniero informático, y como todo el mundo, un día busqué cómo sacarme un dinero extra. Encontré mil vídeos prometiendo cientos de euros al día y muy pocos contando la verdad.",
+        "aboutP1": "Ingeniero informático, y como todo el mundo, un día busqué cómo sacarme un dinero extra. Encontré mil vídeos prometiendo cientos de dólares al día y muy pocos contando la verdad.",
         "aboutP2": "Así que empecé a probar las plataformas yo mismo. Aquí encontrarás análisis honestos de apps, webs y métodos, con lo bueno y lo malo: cuánto se gana de verdad, la letra pequeña y para quién merece la pena.",
         "aboutP3": "⚠️ No hay fórmula mágica para dejar tu trabajo hoy. Pero sí hay formas reales de sacar un dinero en tus ratos libres, y aquí te ahorro el tiempo de descubrir cuáles funcionan.",
         "scrollLabel": "Bajar"
@@ -40,6 +39,7 @@
     "ui": {
         "starsTooltip": "Potencial de ingresos estimado dentro de esta categoría y calidad del sitio. Más estrellas significa mayor rentabilidad.",
         "clickToAccess": "Visitar sitio",
+        "viewReviews": "Opiniones",
         "tipLabel": "Consejo",
         "showMore": "Ver más",
         "showLess": "Ver menos",
@@ -64,7 +64,7 @@
     "categories": {
         "surveys": {
             "title": "Encuestas remuneradas",
-            "description": "La forma más sencilla de empezar a ganar dinero online. Sin experiencia ni inversión: completa encuestas desde casa o desde el móvil y cobra por PayPal o gift cards. Con solo 20 o 30 minutos al día puedes construir un ingreso extra constante sin complicaciones.",
+            "description": "La forma más sencilla de empezar a generar un extra online. Sin experiencia ni inversión: completa encuestas desde casa o desde el móvil y cobra por PayPal o gift cards. Con solo 20 o 30 minutos al día puedes construir un ingreso extra constante sin complicaciones.",
             "metaDescription": "Encuestas remuneradas para ganar dinero desde casa o el móvil, sin experiencia ni inversión. Cobra por PayPal o gift cards con 20-30 min al día.",
             "metaTitle": "Mejores encuestas remuneradas 2026: apps que sí pagan | Gami",
             "tip": "Regístrate en las dos para tener siempre encuestas disponibles. Attapoll va perfecta para el móvil; Prime Opinion te da puntos incluso cuando te descartan de una encuesta. Con constancia el dinero se acumula antes de lo que crees."
@@ -92,7 +92,7 @@
         },
         "bandwidth": {
             "title": "Alquila tu conexión",
-            "description": "Gana dinero de forma completamente pasiva compartiendo el ancho de banda que no utilizas. Instala la app, déjala activa en segundo plano y recibe pagos automáticos cada mes sin hacer nada más. No consume datos visibles ni afecta a tu conexión habitual.",
+            "description": "Genera ingresos de forma completamente pasiva compartiendo el ancho de banda que no utilizas. Instala la app, déjala activa en segundo plano y recibe pagos automáticos cada mes sin hacer nada más. No consume datos visibles ni afecta a tu conexión habitual.",
             "metaDescription": "Ingresos pasivos con tu conexión: comparte el ancho de banda que no usas, deja la app en segundo plano y cobra cada mes sin hacer nada más.",
             "metaTitle": "Ingresos pasivos con tu internet: apps que pagan | Gami",
             "h1": "Ingresos pasivos con tu conexión",
@@ -230,12 +230,12 @@
             "bonus": "$1.00 de bienvenida gratis en tu saldo nada más registrarte."
         },
         "honeygain": {
-            "description": "Instala la app, déjala activa en segundo plano y gana dinero mientras tu conexión a internet trabaja por ti. Honeygain utiliza tu ancho de banda no usado para redes de inteligencia empresarial y CDN. Sin configuración, sin tareas: solo ingresos pasivos mes a mes.",
+            "description": "Instala la app, déjala activa en segundo plano y genera ingresos mientras tu conexión a internet trabaja por ti. Honeygain utiliza tu ancho de banda no usado para redes de inteligencia empresarial y CDN. Sin configuración, sin tareas: solo ingresos pasivos mes a mes.",
             "bonus": "$3.00 de bienvenida gratis en tu saldo nada más registrarte.",
             "monthlyEarnings": "$5–$20/mes"
         },
         "pawnsapp": {
-            "description": "Comparte tu ancho de banda sobrante y gana dinero de forma automática cada mes. Pawns.app ofrece además encuestas opcionales para aumentar tus ingresos si lo deseas. Compatible con Windows, Mac, Linux, Android e iOS.",
+            "description": "Comparte tu ancho de banda sobrante y genera ingresos de forma automática cada mes. Pawns.app ofrece además encuestas opcionales para aumentar tus ingresos si lo deseas. Compatible con Windows, Mac, Linux, Android e iOS.",
             "bonus": "$3.00 de bienvenida gratis en tu saldo nada más registrarte.",
             "monthlyEarnings": "$5–$20/mes"
         },
@@ -320,7 +320,7 @@
         "igraal": {
             "description": "Plataforma de cashback muy popular en España y Francia con más de 1.800 tiendas asociadas. Especialmente fuerte en moda, viajes y supermercados online. Tiene extensión de navegador que te avisa automáticamente cuando estás en una tienda con cashback disponible.",
             "bonus": "3,00 € de bienvenida automáticos en tu saldo tras verificar la cuenta.",
-            "monthlyEarnings": "5€–25€/mes"
+            "monthlyEarnings": "$5–$25/mes"
         },
         "beruby": {
             "description": "Plataforma de cashback, cupones y códigos descuento con más de 1.000 tiendas asociadas, sobre todo de viajes, moda y tecnología. Ves el porcentaje de cashback de cada tienda antes de comprar y el dinero se retira como dinero real, por transferencia bancaria o PayPal, sin puntos ni vales. Tiene app para móvil y extensión de navegador.",

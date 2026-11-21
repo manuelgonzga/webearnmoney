@@ -1,4 +1,5 @@
 import { getAppBySlug } from '@/data/methods';
+import { hasReviewPage } from '@/data/appReviews';
 import { AppLogo } from './AppLogo';
 import { TrackedAffiliateLink } from './TrackedAffiliateLink';
 import { canarina } from '@/lib/fonts';
@@ -1070,7 +1071,7 @@ const hollowButton =
   'text-emerald-600 dark:text-emerald-400 transition-all duration-200 ' +
   'hover:bg-emerald-500 hover:text-white dark:hover:bg-emerald-500 dark:hover:text-white hover:border-transparent';
 
-function AppCard({ slug, desc, createAccount }: { slug: string; desc: string; createAccount: (n: string) => string }) {
+function AppCard({ slug, desc, createAccount, locale }: { slug: string; desc: string; createAccount: (n: string) => string; locale: Locale }) {
   const found = getAppBySlug(slug);
   if (!found) return null;
   const { app } = found;
@@ -1083,6 +1084,14 @@ function AppCard({ slug, desc, createAccount }: { slug: string; desc: string; cr
         <TrackedAffiliateLink href={app.url} appName={app.name} className={hollowButton}>
           {createAccount(app.name)}
         </TrackedAffiliateLink>
+        {hasReviewPage(slug) && (
+          <a
+            href={`/${locale}/opiniones/${slug}`}
+            className="mt-3 block text-sm font-semibold text-emerald-600 underline-offset-2 hover:underline dark:text-emerald-400"
+          >
+            {locale === 'es' ? `Opiniones de usuarios de ${app.name}` : `${app.name} user reviews`} →
+          </a>
+        )}
       </div>
     </div>
   );
@@ -1177,7 +1186,7 @@ export function GuideSteps({ locale }: { locale: Locale }) {
                 </ul>
               )}
               {s.apps?.map((a) => (
-                <AppCard key={a.slug} slug={a.slug} desc={a.desc} createAccount={t.createAccount} />
+                <AppCard key={a.slug} slug={a.slug} desc={a.desc} createAccount={t.createAccount} locale={locale} />
               ))}
               {s.after?.map((p, k) => (
                 <p key={k} className="mt-4 text-gray-700 dark:text-gray-300 leading-relaxed">

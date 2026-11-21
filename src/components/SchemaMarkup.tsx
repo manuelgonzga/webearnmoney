@@ -6,7 +6,7 @@ const SITE_URL = process.env.NEXT_PUBLIC_SITE_URL ?? 'https://extraearnings.co';
 export const faqsEs = [
   {
     question: '¿Son gratis estas plataformas?',
-    answer: 'Sí, todas las plataformas listadas son completamente gratuitas. No necesitas pagar nada para registrarte ni para empezar a ganar dinero. Cualquier plataforma que te pida dinero por adelantado para desbloquear ingresos no es de fiar.',
+    answer: 'Sí, todas las plataformas listadas son completamente gratuitas. No necesitas pagar nada para registrarte ni para empezar. Cualquier plataforma que te pida dinero por adelantado para desbloquear ingresos no es de fiar.',
   },
   {
     question: '¿Cuánto dinero puedo ganar al mes?',
@@ -53,7 +53,7 @@ export const faqsEs = [
     answer: 'Algunas plataformas utilizan una pequeña parte del ancho de banda que no estás usando para servicios de distribución de contenido e inteligencia empresarial. Tú no haces nada: instalas la app y generas ingresos en segundo plano. En la práctica, la mayoría de usuarios no nota ningún impacto en la velocidad de su conexión.',
   },
   {
-    question: '¿Puedo ganar dinero si domino un idioma?',
+    question: '¿Puedo sacarme un extra si domino un idioma?',
     answer: 'Sí. Si tienes un nivel avanzado en cualquier idioma puedes registrarte como tutor en plataformas de clases online y cobrar por hora desde casa. No necesitas titulación oficial para empezar como tutor comunitario. El inglés es el más demandado, pero hay alumnos buscando profesores de español, francés, alemán, chino y muchos más.',
   },
   {
@@ -136,7 +136,7 @@ export const faqsEn = [
     answer: 'Some platforms use a small portion of your unused internet bandwidth for content delivery services and business intelligence. You do not have to do anything: install the app and it generates income in the background. In practice, most users notice no impact at all on their connection speed.',
   },
   {
-    question: 'Can I earn money if I speak a language well?',
+    question: 'Can I earn extra income if I speak a language well?',
     answer: 'Yes. If you have an advanced level in any language you can register as a tutor on online tutoring platforms and charge by the hour from home. No official teaching qualification is required to start as a community tutor. English is the most in demand, but students are looking for teachers in Spanish, French, German, Chinese, and many others.',
   },
   {
@@ -186,8 +186,8 @@ export function SchemaMarkup({ locale }: Props) {
     alternateName: 'ExtraEarnings',
     url: SITE_URL,
     description: isEs
-      ? 'Métodos verificados para ganar dinero desde casa sin inversión ni engaños'
-      : 'Verified methods to earn money from home with no investment and no scams',
+      ? 'Métodos verificados para sacarte un extra desde casa, sin inversión ni engaños'
+      : 'Verified methods for extra income from home, with no investment and no scams',
     inLanguage: isEs ? 'es' : 'en',
   };
 
@@ -195,8 +195,8 @@ export function SchemaMarkup({ locale }: Props) {
     '@context': 'https://schema.org',
     '@type': 'ItemList',
     name: isEs
-      ? 'Las mejores plataformas para ganar dinero desde casa en 2026'
-      : 'Best platforms to earn money from home in 2026',
+      ? 'Las mejores plataformas para sacarte un extra desde casa en 2026'
+      : 'Best platforms for extra income from home in 2026',
     description: isEs
       ? `${allApps.length} plataformas verificadas para generar ingresos extra online sin inversión`
       : `${allApps.length} verified platforms to generate extra income online with no investment`,

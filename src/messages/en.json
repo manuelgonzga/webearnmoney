@@ -11,14 +11,13 @@
     },
     "hero": {
         "headline": "I test every app that claims to pay. Only those that do are listed.",
-        "subheadline": "Apps to earn money from home, with verified payouts and clear guides: which one fits you, what you can make, and how to cash out fast.",
+        "subheadline": "Apps for extra income from home, with verified payouts and clear guides: which one fits you, what you can make, and how to cash out fast.",
         "cta": "View methods",
         "ctaDone": "Start now",
         "badge1": "No investment required",
         "badge2": "Verified methods",
         "badge3": "Updated 2026",
-        "stat1Value": "20+",
-        "stat1Label": "Verified apps",
+        "stat1Label": "Apps reviewed",
         "stat2Value": "Earn extra",
         "stat2Label": "from home",
         "stat3Value": "100%",
@@ -40,6 +39,7 @@
     "ui": {
         "starsTooltip": "Estimated earnings potential within this category and site quality. More stars means higher income.",
         "clickToAccess": "Visit site",
+        "viewReviews": "Reviews",
         "tipLabel": "Tip",
         "showMore": "Show more",
         "showLess": "Show less",
@@ -64,7 +64,7 @@
     "categories": {
         "surveys": {
             "title": "Paid Surveys",
-            "description": "The easiest way to start making money online. No experience needed, no money upfront. Fill out surveys from home or your phone and get paid through PayPal or gift cards. Twenty to thirty minutes a day is all it takes to build a small but steady extra income.",
+            "description": "The easiest way to start earning extra income online. No experience needed, no money upfront. Fill out surveys from home or your phone and get paid through PayPal or gift cards. Twenty to thirty minutes a day is all it takes to build a small but steady extra income.",
             "metaDescription": "Paid surveys to make money from home or your phone, no experience or investment. Get paid by PayPal or gift cards with 20-30 minutes a day.",
             "metaTitle": "Best Paid Survey Apps 2026: Sites That Really Pay | Gami",
             "tip": "Sign up for both so you always have surveys available. Attapoll works great on your phone; Prime Opinion pays you points even when you get screened out of a survey. Stay consistent and the money adds up faster than you'd expect."
@@ -92,7 +92,7 @@
         },
         "bandwidth": {
             "title": "Rent Your Connection",
-            "description": "Earn money completely passively by sharing the bandwidth you are not using. Install the app, leave it running in the background, and receive automatic payments every month without doing anything else. It does not noticeably affect your connection or consume visible data.",
+            "description": "Generate income completely passively by sharing the bandwidth you are not using. Install the app, leave it running in the background, and receive automatic payments every month without doing anything else. It does not noticeably affect your connection or consume visible data.",
             "metaDescription": "Passive income from your connection: share the bandwidth you do not use, leave the app running in the background and get paid every month.",
             "metaTitle": "Passive Income by Sharing Internet: Apps That Pay | Gami",
             "h1": "Passive Income From Your Connection",
@@ -230,7 +230,7 @@
             "bonus": "$1.00 welcome credit added to your balance the moment you sign up."
         },
         "honeygain": {
-            "description": "Install the app, leave it running in the background, and earn money while your internet connection does the work. Honeygain uses your unused bandwidth for business intelligence networks and CDN. No setup, no tasks: just passive income month after month.",
+            "description": "Install the app, leave it running in the background, and generate income while your internet connection does the work. Honeygain uses your unused bandwidth for business intelligence networks and CDN. No setup, no tasks: just passive income month after month.",
             "bonus": "$3.00 welcome credit added to your balance the moment you sign up.",
             "monthlyEarnings": "$5–$20/month"
         },
@@ -320,7 +320,7 @@
         "igraal": {
             "description": "A very popular cashback platform in Spain and France with over 1,800 partner stores. Particularly strong in fashion, travel, and online supermarkets. Has a browser extension that alerts you automatically when you land on a store with available cashback.",
             "bonus": "a €3.00 welcome bonus automatically added to your balance after verifying your account.",
-            "monthlyEarnings": "€5–€25/month"
+            "monthlyEarnings": "$5–$25/month"
         },
         "beruby": {
             "description": "Cashback, coupons, and discount codes platform with over 1,000 partner stores, especially in travel, fashion, and tech. You see each store's cashback percentage before buying and the money is paid out as real cash by bank transfer or PayPal, with no points or vouchers. Has a mobile app and a browser extension.",

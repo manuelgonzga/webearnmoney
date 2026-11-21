@@ -17,6 +17,8 @@ type Props = {
   tagKeys: string[];
   bonusKey: string;
   guideHref?: string;
+  /** Ficha de opiniones de la app (si la tiene): botón a la izquierda de "Visitar sitio". */
+  reviewsHref?: string;
   publicRating: {
     score: number;
     count: string;
@@ -107,7 +109,7 @@ function ChevronUpIcon() {
   );
 }
 
-export function AppCard({ name, domain, iconDomain, iconUrl, url, descriptionKey, bonusKey, guideHref, publicRating, recommended, className }: Props) {
+export function AppCard({ name, domain, iconDomain, iconUrl, url, descriptionKey, bonusKey, guideHref, reviewsHref, publicRating, recommended, className }: Props) {
   const t = useTranslations();
   const { loaded: imgLoaded, failed: imgError, imgProps } = useImageReady();
   const [expanded, setExpanded] = useState(false);
@@ -236,25 +238,37 @@ export function AppCard({ name, domain, iconDomain, iconUrl, url, descriptionKey
             <a
               href={guideHref}
               onClick={(e) => e.stopPropagation()}
-              className="text-xs font-semibold text-emerald-600 dark:text-emerald-400 hover:text-emerald-500 transition-colors"
+              className="text-xs font-semibold text-emerald-600 dark:text-emerald-400 hover:text-emerald-500 underline-offset-2 hover:underline transition-colors"
             >
               {t('ui.viewFullGuide')} →
             </a>
           )}
         </div>
-        <a
-          href={url}
-          target="_blank"
-          rel="noopener noreferrer sponsored"
-          onClick={(e) => {
-            e.stopPropagation();
-            trackReferralClick(name);
-          }}
-          className="shrink-0 inline-flex items-center gap-1.5 px-3 py-1.5 bg-emerald-500 hover:bg-emerald-600 active:bg-emerald-700 text-white text-xs font-bold transition-colors duration-150"
-        >
-          {t('ui.clickToAccess')}
-          <ExternalLinkIcon />
-        </a>
+        <div className="flex shrink-0 items-center gap-2">
+          {reviewsHref && (
+            <a
+              href={reviewsHref}
+              onClick={(e) => e.stopPropagation()}
+              className="inline-flex items-center px-3 py-1.5 border border-gray-300 dark:border-gray-700 bg-white dark:bg-gray-900 text-emerald-700 dark:text-emerald-300 hover:border-emerald-500 dark:hover:border-emerald-500 text-xs font-bold transition-colors duration-150"
+            >
+              {t('ui.viewReviews')}
+              <span className="sr-only"> {name}</span>
+            </a>
+          )}
+          <a
+            href={url}
+            target="_blank"
+            rel="noopener noreferrer sponsored"
+            onClick={(e) => {
+              e.stopPropagation();
+              trackReferralClick(name);
+            }}
+            className="inline-flex items-center gap-1.5 px-3 py-1.5 bg-emerald-500 hover:bg-emerald-600 active:bg-emerald-700 text-white text-xs font-bold transition-colors duration-150"
+          >
+            {t('ui.clickToAccess')}
+            <ExternalLinkIcon />
+          </a>
+        </div>
       </div>
     </div>
   );

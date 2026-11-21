@@ -1,5 +1,6 @@
 import { notFound } from 'next/navigation';
 import { Footer } from '@/components/Footer';
+import { ReviewPageLinks } from '@/components/ReviewPageLinks';
 import { AppLogo } from '@/components/AppLogo';
 import { TrackedAffiliateLink } from '@/components/TrackedAffiliateLink';
 import { ArticleCard } from '@/components/ArticleCard';
@@ -293,6 +294,8 @@ export default async function ComparisonPage({
         })()}
 
         {/* Related articles about the compared apps */}
+        <ReviewPageLinks slugs={[comparison.app1Slug, comparison.app2Slug]} locale={locale} />
+
         {related.length > 0 && (
           <section className="mt-14 pt-10 border-t border-gray-200 dark:border-gray-800">
             <h2 className="text-xl font-bold text-gray-900 dark:text-gray-100 mb-6">

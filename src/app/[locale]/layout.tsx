@@ -6,7 +6,6 @@ import { Inter } from 'next/font/google';
 import { Navbar } from '@/components/Navbar';
 import { QuizModal } from '@/components/QuizModal';
 import { NewsletterBubble } from '@/components/NewsletterBubble';
-import { SparkleEffect } from '@/components/SparkleEffect';
 import { ScrollIllustrations } from '@/components/ScrollIllustrations';
 import { AntTrail } from '@/components/AntTrail';
 import { routing } from '@/i18n/routing';
@@ -109,7 +108,6 @@ gtag('config', 'G-ZET0QTRY44');`,
             <ScrollIllustrations />
             <Navbar />
             <QuizModal />
-            <SparkleEffect />
             {children}
             <NewsletterBubble />
           </NextIntlClientProvider>

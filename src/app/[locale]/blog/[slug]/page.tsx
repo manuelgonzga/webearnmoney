@@ -7,6 +7,7 @@ import { TrackedArticleBody } from '@/components/TrackedArticleBody';
 import ArticleToc from '@/components/ArticleToc';
 import ShareButtons from '@/components/ShareButtons';
 import { YoutubeComments } from '@/components/YoutubeComments';
+import { ReviewPageLinks } from '@/components/ReviewPageLinks';
 import { articles, getArticleBySlug } from '@/data/articles';
 import type { Metadata } from 'next';
 
@@ -330,6 +331,9 @@ export default async function ArticlePage({
             </section>
           ))}
         </TrackedArticleBody>
+
+        {/* Enlace a la ficha de opiniones de las apps del artículo que la tengan */}
+        <ReviewPageLinks slugs={content.relatedAppSlugs} locale={locale} />
 
         {/* Back to blog */}
         <div className="mt-12 text-center">

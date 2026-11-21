@@ -80,8 +80,8 @@ export const quizQuestions: QuizQuestion[] = [
     question: { es: '¿Qué esperas ganar al mes de forma realista?', en: 'What do you realistically expect to earn per month?' },
     options: [
       { id: 'symbolic', label: { es: 'Algo simbólico: un café, una suscripción', en: 'Something symbolic: a coffee, a subscription' } },
-      { id: 'supplement', label: { es: 'Un complemento real, de 50 € a 200 €', en: 'A real supplement, €50 to €200' } },
-      { id: 'serious', label: { es: 'Ingresos serios, más de 200 €', en: 'Serious income, over €200' } },
+      { id: 'supplement', label: { es: 'Un complemento real, de 50 $ a 200 $', en: 'A real supplement, $50 to $200' } },
+      { id: 'serious', label: { es: 'Ingresos serios, más de 200 $', en: 'Serious income, over $200' } },
     ],
   },
   {

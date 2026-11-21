@@ -2,6 +2,7 @@ import type { MetadataRoute } from 'next';
 import { categories, getAppBySlug } from '@/data/methods';
 import { comparisons } from '@/data/comparisons';
 import { articles } from '@/data/articles';
+import { reviewEnabledApps } from '@/data/appReviews';
 
 const SITE_URL = process.env.NEXT_PUBLIC_SITE_URL ?? 'https://extraearnings.co';
 
@@ -80,6 +81,16 @@ export default function sitemap(): MetadataRoute.Sitemap {
     { url: `${SITE_URL}/en/blog/${article.slug}`, alternates: alt(`/es/blog/${article.slug}`, `/en/blog/${article.slug}`), lastModified: new Date(article.updatedAt) },
   ]);
 
+  // Páginas de opiniones de usuarios: solo las apps habilitadas en appReviews.ts.
+  const reviewIndexPages: MetadataRoute.Sitemap = [
+    { url: `${SITE_URL}/es/opiniones`, alternates: alt(`/es/opiniones`, `/en/opiniones`), lastModified: CONTENT_REVISED },
+    { url: `${SITE_URL}/en/opiniones`, alternates: alt(`/es/opiniones`, `/en/opiniones`), lastModified: CONTENT_REVISED },
+  ];
+  const reviewPages: MetadataRoute.Sitemap = reviewEnabledApps.flatMap((slug) => [
+    { url: `${SITE_URL}/es/opiniones/${slug}`, alternates: alt(`/es/opiniones/${slug}`, `/en/opiniones/${slug}`), lastModified: CONTENT_REVISED },
+    { url: `${SITE_URL}/en/opiniones/${slug}`, alternates: alt(`/es/opiniones/${slug}`, `/en/opiniones/${slug}`), lastModified: CONTENT_REVISED },
+  ]);
+
   const toolsPages: MetadataRoute.Sitemap = [
     { url: `${SITE_URL}/es/herramientas`, alternates: alt(`/es/herramientas`, `/en/herramientas`), lastModified: CONTENT_REVISED },
     { url: `${SITE_URL}/en/herramientas`, alternates: alt(`/es/herramientas`, `/en/herramientas`), lastModified: CONTENT_REVISED },
@@ -94,5 +105,5 @@ export default function sitemap(): MetadataRoute.Sitemap {
     { url: `${SITE_URL}/en/privacy`, alternates: alt(`/es/privacy`, `/en/privacy`), lastModified: CONTENT_REVISED },
   ];
 
-  return [...homePages, ...startGuidePages, ...categoryPages, ...comparisonPages, ...blogIndexPages, ...blogArticlePages, ...toolsPages, ...staticPages];
+  return [...homePages, ...startGuidePages, ...categoryPages, ...comparisonPages, ...blogIndexPages, ...blogArticlePages, ...reviewIndexPages, ...reviewPages, ...toolsPages, ...staticPages];
 }

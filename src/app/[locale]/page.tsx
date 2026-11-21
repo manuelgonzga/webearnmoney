@@ -27,16 +27,16 @@ export async function generateMetadata({
   const pageUrl = `${SITE_URL}/${locale}`;
 
   const title = isEs
-    ? 'Apps para ganar dinero desde casa | Gami · ExtraEarnings'
-    : 'Apps to Earn Money From Home | Gami · ExtraEarnings';
+    ? 'Apps para sacarte un extra desde casa | Gami · ExtraEarnings'
+    : 'Apps for Extra Income From Home | Gami · ExtraEarnings';
 
   const description = isEs
     ? 'Pruebo cada app que dice pagar y solo listo las que lo hacen: encuestas, microtareas, cashback, IA y más. Sin inversión. Pagos reales, 2026.'
     : 'I test every app that claims to pay and list only those that do: surveys, microtasks, cashback, AI work and more. No investment. Real payouts, 2026.';
 
   const keywords = isEs
-    ? 'ganar dinero desde casa, encuestas remuneradas, trabajo remoto, ganar dinero online, ganar dinero sin inversión, apps para ganar dinero, attapoll, swagbucks, prolific, freecash'
-    : 'earn money from home, paid surveys, remote work, make money online, earn money without investment, apps to make money, attapoll, swagbucks, prolific, freecash';
+    ? 'ingresos extra desde casa, encuestas remuneradas, trabajo remoto, ingresos online, extra sin inversión, apps de ingresos extra, attapoll, swagbucks, prolific, freecash'
+    : 'extra income from home, paid surveys, remote work, online income, extra income without investment, extra income apps, attapoll, swagbucks, prolific, freecash';
 
   return {
     title,

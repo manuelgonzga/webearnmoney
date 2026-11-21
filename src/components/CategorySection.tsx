@@ -7,6 +7,7 @@ import { SectionDoodle } from './SectionDoodle';
 import { canarina } from '@/lib/fonts';
 import { HighlightedText } from './HighlightedText';
 import { AppCarousel } from './AppCarousel';
+import { hasReviewPage } from '@/data/appReviews';
 
 /** The one word in each category title that actually carries the benefit. */
 const CATEGORY_KEYWORDS: Record<string, Record<string, string[]>> = {
@@ -278,6 +279,7 @@ export async function CategorySection({ category, index = 0, variant = 'preview'
                   key={app.name}
                   {...app}
                   guideHref={`/${locale}/blog?q=${encodeURIComponent(app.name)}&slug=${encodeURIComponent(app.slug)}`}
+                  reviewsHref={hasReviewPage(app.slug) ? `/${locale}/opiniones/${app.slug}` : undefined}
                   recommended={recommended}
                   className="h-full"
                 />
@@ -300,6 +302,7 @@ export async function CategorySection({ category, index = 0, variant = 'preview'
                 key={app.name}
                 {...app}
                 guideHref={`/${locale}/blog?q=${encodeURIComponent(app.name)}&slug=${encodeURIComponent(app.slug)}`}
+                reviewsHref={hasReviewPage(app.slug) ? `/${locale}/opiniones/${app.slug}` : undefined}
                 recommended={recommended}
               />
             );

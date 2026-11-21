@@ -57,12 +57,12 @@ const UI = {
 const PANEL_SHADOW =
   '0 0 0 1px rgba(16,185,129,0.09), 0 32px 80px rgba(0,0,0,0.6), 0 0 120px -24px rgba(16,185,129,0.20)';
 
-type NotifData = { app: string; amount: string; time: { es: string; en: string } };
+type NotifData = { app: string; amount: { es: string; en: string }; time: { es: string; en: string } };
 
 const NOTIFICATIONS: NotifData[] = [
-  { app: 'Swagbucks', amount: '12,50 €', time: { es: 'ahora', en: 'now' } },
-  { app: 'Honeygain', amount: '8,40 €', time: { es: 'hace 2 min', en: '2 min ago' } },
-  { app: 'TopCashback', amount: '23,10 €', time: { es: 'hace 1 h', en: '1 h ago' } },
+  { app: 'Swagbucks', amount: { es: '12,50 $', en: '$12.50' }, time: { es: 'ahora', en: 'now' } },
+  { app: 'Honeygain', amount: { es: '8,40 $', en: '$8.40' }, time: { es: 'hace 2 min', en: '2 min ago' } },
+  { app: 'TopCashback', amount: { es: '23,10 $', en: '$23.10' }, time: { es: 'hace 1 h', en: '1 h ago' } },
 ];
 
 // Lock-screen-style PayPal payment notifications dropping in one by one —
@@ -90,8 +90,8 @@ function NotificationStack({ lang }: { lang: Lang }) {
             </div>
             <p className="text-[12px] text-gray-600 dark:text-white/60 leading-tight truncate">
               {lang === 'es'
-                ? <>Has recibido <span className="font-bold text-emerald-600 dark:text-emerald-400">{n.amount}</span> de {n.app}</>
-                : <>You received <span className="font-bold text-emerald-600 dark:text-emerald-400">{n.amount}</span> from {n.app}</>}
+                ? <>Has recibido <span className="font-bold text-emerald-600 dark:text-emerald-400">{n.amount.es}</span> de {n.app}</>
+                : <>You received <span className="font-bold text-emerald-600 dark:text-emerald-400">{n.amount.en}</span> from {n.app}</>}
             </p>
           </div>
         </div>

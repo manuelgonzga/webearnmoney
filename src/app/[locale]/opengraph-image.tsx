@@ -11,7 +11,7 @@ export default async function Image({ params }: { params: Promise<{ locale: stri
   return renderOgImage({
     kicker: isEs ? 'Apps verificadas · Sin engaños' : 'Verified apps · No scams',
     title: isEs
-      ? 'Apps verificadas para ganar dinero desde casa'
-      : 'Verified apps to earn money from home',
+      ? 'Apps verificadas para sacarte un extra desde casa'
+      : 'Verified apps for extra income from home',
   });
 }

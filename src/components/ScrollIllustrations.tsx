@@ -53,7 +53,7 @@ function CoinLifter({ width = 110 }: { width?: number }) {
       <circle cx="65" cy="33" r="28" fill="#E8A820" />
       <circle cx="65" cy="33" r="22.5" fill="#FFC93D" />
       <path d="M65 5 A28 28 0 0 1 93 33 A22.5 22.5 0 0 0 65 10.5 Z" fill="#FFD966" />
-      <text x="65" y="42" textAnchor="middle" fontSize="24" fontWeight="800" fill="#B97E10" fontFamily="system-ui, sans-serif">€</text>
+      <text x="65" y="42" textAnchor="middle" fontSize="24" fontWeight="800" fill="#B97E10" fontFamily="system-ui, sans-serif">$</text>
       <rect x="32" y="48" width="17" height="52" rx="8.5" fill="#4F6BD8" transform="rotate(20 40 74)" />
       <rect x="81" y="48" width="17" height="52" rx="8.5" fill="#4F6BD8" transform="rotate(-20 90 74)" />
       <circle cx="46" cy="52" r="6.5" fill="#F2BE9A" />
@@ -96,7 +96,7 @@ function CoinStack({ width = 110 }: { width?: number }) {
       <circle cx="84" cy="40" r="27" fill="#E8A820" />
       <circle cx="84" cy="40" r="21.5" fill="#FFC93D" />
       <path d="M84 13 A27 27 0 0 1 111 40 A21.5 21.5 0 0 0 84 18.5 Z" fill="#FFD966" />
-      <text x="84" y="49" textAnchor="middle" fontSize="24" fontWeight="800" fill="#B97E10" fontFamily="system-ui, sans-serif">€</text>
+      <text x="84" y="49" textAnchor="middle" fontSize="24" fontWeight="800" fill="#B97E10" fontFamily="system-ui, sans-serif">$</text>
       <g>
         <rect x="14" y="76" width="60" height="16" rx="8" fill="#E8A820" />
         <ellipse cx="44" cy="76" rx="30" ry="10" fill="#FFC93D" />
@@ -118,7 +118,7 @@ function PhoneCash({ width = 78 }: { width?: number }) {
       <rect x="36" y="8" width="18" height="3.5" rx="1.75" fill="#111827" />
       <circle cx="45" cy="48" r="17" fill="#E8A820" />
       <circle cx="45" cy="48" r="13.5" fill="#FFC93D" />
-      <text x="45" y="54" textAnchor="middle" fontSize="15" fontWeight="800" fill="#B97E10" fontFamily="system-ui, sans-serif">€</text>
+      <text x="45" y="54" textAnchor="middle" fontSize="15" fontWeight="800" fill="#B97E10" fontFamily="system-ui, sans-serif">$</text>
       <rect x="22" y="76" width="46" height="27" rx="6" fill="#ffffff" />
       <circle cx="32" cy="89.5" r="6" fill="#10B981" />
       <path d="M29.5 89.5 L31.5 91.5 L35 87.5" stroke="#ffffff" strokeWidth="1.8" fill="none" strokeLinecap="round" strokeLinejoin="round" />
@@ -139,7 +139,7 @@ function FlyingNote({ width = 132 }: { width?: number }) {
         <rect x="34" y="20" width="88" height="44" rx="6" fill="#10B981" />
         <rect x="39" y="25" width="78" height="34" rx="4" fill="#34D399" />
         <circle cx="78" cy="42" r="13" fill="#ECFDF5" />
-        <text x="78" y="47" textAnchor="middle" fontSize="14" fontWeight="800" fill="#0B8A62" fontFamily="system-ui, sans-serif">€</text>
+        <text x="78" y="47" textAnchor="middle" fontSize="14" fontWeight="800" fill="#0B8A62" fontFamily="system-ui, sans-serif">$</text>
         <rect x="44" y="30" width="8" height="5" rx="1.5" fill="#0B8A62" />
         <rect x="104" y="49" width="8" height="5" rx="1.5" fill="#0B8A62" />
       </g>
@@ -161,7 +161,7 @@ function Wallet({ width = 112 }: { width?: number }) {
       <circle cx="95" cy="66" r="5.5" fill="#FFC93D" />
       <circle cx="26" cy="84" r="14" fill="#E8A820" />
       <circle cx="26" cy="84" r="11" fill="#FFC93D" />
-      <text x="26" y="89" textAnchor="middle" fontSize="12" fontWeight="800" fill="#B97E10" fontFamily="system-ui, sans-serif">€</text>
+      <text x="26" y="89" textAnchor="middle" fontSize="12" fontWeight="800" fill="#B97E10" fontFamily="system-ui, sans-serif">$</text>
     </svg>
   );
 }
@@ -179,7 +179,7 @@ function MoneyPlant({ width = 100 }: { width?: number }) {
       {/* coin "fruit" */}
       <circle cx="55" cy="34" r="12" fill="#E8A820" />
       <circle cx="55" cy="34" r="9.5" fill="#FFC93D" />
-      <text x="55" y="38.5" textAnchor="middle" fontSize="11" fontWeight="800" fill="#B97E10" fontFamily="system-ui, sans-serif">€</text>
+      <text x="55" y="38.5" textAnchor="middle" fontSize="11" fontWeight="800" fill="#B97E10" fontFamily="system-ui, sans-serif">$</text>
       <circle cx="34" cy="44" r="9" fill="#E8A820" />
       <circle cx="34" cy="44" r="7" fill="#FFC93D" />
       <circle cx="77" cy="37" r="9" fill="#E8A820" />
@@ -228,7 +228,7 @@ function Trophy({ width = 88 }: { width?: number }) {
       {/* cup */}
       <path d="M26 16 L74 16 C74 40 68 58 50 58 C32 58 26 40 26 16 Z" fill="#FFC93D" />
       <path d="M26 16 L74 16 L74 22 L26 22 Z" fill="#FFD966" />
-      <text x="50" y="44" textAnchor="middle" fontSize="18" fontWeight="800" fill="#B97E10" fontFamily="system-ui, sans-serif">€</text>
+      <text x="50" y="44" textAnchor="middle" fontSize="18" fontWeight="800" fill="#B97E10" fontFamily="system-ui, sans-serif">$</text>
       {/* stem + base */}
       <rect x="44" y="58" width="12" height="14" fill="#E8A820" />
       <rect x="32" y="72" width="36" height="9" rx="4" fill="#FFC93D" />

@@ -54,7 +54,7 @@ function StudyBook() {
       {/* coin above */}
       <circle cx="88" cy="14" r="10" fill="#E8A820" />
       <circle cx="88" cy="14" r="8" fill="#FFC93D" />
-      <text x="88" y="18" textAnchor="middle" fontSize="9" fontWeight="800" fill="#B97E10" fontFamily="system-ui, sans-serif">€</text>
+      <text x="88" y="18" textAnchor="middle" fontSize="9" fontWeight="800" fill="#B97E10" fontFamily="system-ui, sans-serif">$</text>
     </svg>
   );
 }
@@ -76,7 +76,7 @@ function GamePad() {
       {/* coin popping out */}
       <circle cx="60" cy="10" r="9" fill="#E8A820" />
       <circle cx="60" cy="10" r="7" fill="#FFC93D" />
-      <text x="60" y="14" textAnchor="middle" fontSize="8.5" fontWeight="800" fill="#B97E10" fontFamily="system-ui, sans-serif">€</text>
+      <text x="60" y="14" textAnchor="middle" fontSize="8.5" fontWeight="800" fill="#B97E10" fontFamily="system-ui, sans-serif">$</text>
     </svg>
   );
 }
@@ -156,7 +156,7 @@ function FreelanceLaptop() {
       <rect x="36" y="42" width="16" height="5" rx="2.5" fill="#CBD5E1" />
       <circle cx="77" cy="34" r="10" fill="#E8A820" />
       <circle cx="77" cy="34" r="8" fill="#FFC93D" />
-      <text x="77" y="38" textAnchor="middle" fontSize="9" fontWeight="800" fill="#B97E10" fontFamily="system-ui, sans-serif">€</text>
+      <text x="77" y="38" textAnchor="middle" fontSize="9" fontWeight="800" fill="#B97E10" fontFamily="system-ui, sans-serif">$</text>
       {/* base */}
       <path d="M14 62 L106 62 L100 74 C99 77 96 78 93 78 L27 78 C24 78 21 77 20 74 Z" fill="#374151" />
       <rect x="50" y="64" width="20" height="5" rx="2.5" fill="#1F2937" />
@@ -229,7 +229,7 @@ function InterviewCall() {
       {/* coin */}
       <circle cx="93" cy="66" r="9" fill="#E8A820" />
       <circle cx="93" cy="66" r="7" fill="#FFC93D" />
-      <text x="93" y="70" textAnchor="middle" fontSize="8" fontWeight="800" fill="#B97E10" fontFamily="system-ui, sans-serif">€</text>
+      <text x="93" y="70" textAnchor="middle" fontSize="8" fontWeight="800" fill="#B97E10" fontFamily="system-ui, sans-serif">$</text>
     </svg>
   );
 }
@@ -261,7 +261,7 @@ function CloudSync() {
       {/* coin dropping out */}
       <circle cx="90" cy="78" r="10" fill="#E8A820" />
       <circle cx="90" cy="78" r="8" fill="#FFC93D" />
-      <text x="90" y="82" textAnchor="middle" fontSize="9" fontWeight="800" fill="#B97E10" fontFamily="system-ui, sans-serif">€</text>
+      <text x="90" y="82" textAnchor="middle" fontSize="9" fontWeight="800" fill="#B97E10" fontFamily="system-ui, sans-serif">$</text>
     </svg>
   );
 }
@@ -276,7 +276,7 @@ function ClickButton() {
       {/* button */}
       <rect x="8" y="26" width="74" height="40" rx="20" fill="#10B981" />
       <rect x="8" y="26" width="74" height="14" rx="7" fill="#34D399" />
-      <text x="45" y="53" textAnchor="middle" fontSize="20" fontWeight="800" fill="#fff" fontFamily="system-ui, sans-serif">€</text>
+      <text x="45" y="53" textAnchor="middle" fontSize="20" fontWeight="800" fill="#fff" fontFamily="system-ui, sans-serif">$</text>
       {/* cursor */}
       <path d="M62 56 L80 74 L70 75.5 L74.5 86 L68.5 88.5 L64 78 L56 84 Z" fill="#1F2937" />
     </svg>
@@ -409,7 +409,7 @@ function TutorHeadset() {
       {/* coin */}
       <circle cx="18" cy="18" r="10" fill="#E8A820" />
       <circle cx="18" cy="18" r="8" fill="#FFC93D" />
-      <text x="18" y="22" textAnchor="middle" fontSize="9" fontWeight="800" fill="#B97E10" fontFamily="system-ui, sans-serif">€</text>
+      <text x="18" y="22" textAnchor="middle" fontSize="9" fontWeight="800" fill="#B97E10" fontFamily="system-ui, sans-serif">$</text>
     </svg>
   );
 }

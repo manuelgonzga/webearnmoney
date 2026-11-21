@@ -3,8 +3,9 @@ import { HeroCta } from './HeroCta';
 import Image from 'next/image';
 import { LogoMarquee } from './LogoMarquee';
 import { HeroPayouts, type Payout } from './HeroPayouts';
-import { getAppBySlug } from '@/data/methods';
+import { categories, getAppBySlug } from '@/data/methods';
 import { canarina } from '@/lib/fonts';
+import { plusCount } from '@/lib/plusCount';
 
 function ArrowDownIcon() {
   return (
@@ -79,7 +80,8 @@ export async function Hero() {
   });
 
   const stats = [
-    { value: t('stat1Value'), label: t('stat1Label') },
+    // Se cuenta solo: cada app que se añada o quite del catálogo cambia la cifra.
+    { value: plusCount(categories.reduce((n, c) => n + c.apps.length, 0)), label: t('stat1Label') },
     { value: t('stat2Value'), label: t('stat2Label') },
     { value: t('stat3Value'), label: t('stat3Label') },
   ];
