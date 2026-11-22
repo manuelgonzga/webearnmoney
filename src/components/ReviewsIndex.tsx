@@ -54,6 +54,7 @@ const copy = {
     autoTranslated: 'Traducido automáticamente',
     mentions: (q: string) => `Opiniones que mencionan «${q}»`,
     clear: 'Quitar filtros',
+    loadMore: 'Cargar más',
     noReviews: 'Sin opiniones aún',
     reviews: (n: number) => (n === 1 ? 'opinión' : 'opiniones'),
     see: 'Ver opiniones',
@@ -77,6 +78,7 @@ const copy = {
     autoTranslated: 'Auto-translated',
     mentions: (q: string) => `Reviews mentioning "${q}"`,
     clear: 'Clear filters',
+    loadMore: 'Load more',
     noReviews: 'No reviews yet',
     reviews: (n: number) => (n === 1 ? 'review' : 'reviews'),
     see: 'See reviews',
@@ -118,6 +120,8 @@ export function ReviewsIndex({
   const [query, setQuery] = useState('');
   const [category, setCategory] = useState('all');
   const [sort, setSort] = useState<Sort>('default');
+  // Fichas visibles: 9 de inicio en pantallas medianas y grandes, 3 en móvil; cada "Cargar más" añade otro bloque.
+  const [chunks, setChunks] = useState(0);
 
   const categories = useMemo(() => {
     const seen = new Map<string, string>();
@@ -145,6 +149,15 @@ export function ReviewsIndex({
   }, [apps, category, q, sort, locale]);
 
   const liveApps = useMemo(() => shownApps.filter((a) => a.href), [shownApps]);
+
+  useEffect(() => {
+    setChunks(0);
+  }, [q, category, sort]);
+
+  const DESKTOP_PAGE = 9;
+  const MOBILE_PAGE = 3;
+  const desktopMore = liveApps.length > DESKTOP_PAGE * (chunks + 1);
+  const mobileMore = liveApps.length > MOBILE_PAGE * (chunks + 1);
 
   const shownSnippets = useMemo(
     () => (q.length >= 2 ? snippets.filter((s) => norm(`${s.comment} ${s.original ?? ''} ${s.name}`).includes(q)).slice(0, 6) : []),
@@ -392,8 +405,12 @@ export function ReviewsIndex({
         {shownApps.length === 0 && shownSnippets.length === 0 ? (
           <p className="border border-gray-800 bg-gray-900/60 p-6 text-sm text-gray-400">{t.nothing}</p>
         ) : liveApps.length === 0 ? null : (
+          <>
           <ul className="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
-            {liveApps.map((app) => {
+            {liveApps.map((app, idx) => {
+              const onDesktop = idx < DESKTOP_PAGE * (chunks + 1);
+              const onMobile = idx < MOBILE_PAGE * (chunks + 1);
+              const visibility = onMobile ? '' : onDesktop ? 'hidden sm:block' : 'hidden';
               const inner = (
                 <>
                   <div className="flex items-start gap-4">
@@ -433,7 +450,7 @@ export function ReviewsIndex({
               );
 
               return (
-                <li key={app.slug}>
+                <li key={app.slug} className={visibility}>
                   <a
                     href={app.href}
                     className="group flex h-full flex-col border border-gray-800 bg-gray-900/60 p-5 transition-colors hover:border-emerald-500"
@@ -444,6 +461,18 @@ export function ReviewsIndex({
               );
             })}
           </ul>
+          {(mobileMore || desktopMore) && (
+            <div className={`mt-6 text-center ${mobileMore ? '' : 'hidden'} ${desktopMore ? 'sm:block' : 'sm:hidden'}`}>
+              <button
+                type="button"
+                onClick={() => setChunks((c) => c + 1)}
+                className="border border-gray-700 bg-gray-900 px-8 py-3 font-semibold text-emerald-300 transition-colors hover:border-emerald-500"
+              >
+                {t.loadMore}
+              </button>
+            </div>
+          )}
+          </>
         )}
       </section>
 

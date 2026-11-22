@@ -240,7 +240,7 @@ export function AppCard({ name, domain, iconDomain, iconUrl, url, descriptionKey
               onClick={(e) => e.stopPropagation()}
               className="text-xs font-semibold text-emerald-600 dark:text-emerald-400 hover:text-emerald-500 underline-offset-2 hover:underline transition-colors"
             >
-              {t('ui.viewFullGuide')} →
+              {t('ui.viewFullGuide')}
             </a>
           )}
         </div>

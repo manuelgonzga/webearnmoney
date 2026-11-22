@@ -6,6 +6,7 @@ import { Inter } from 'next/font/google';
 import { Navbar } from '@/components/Navbar';
 import { QuizModal } from '@/components/QuizModal';
 import { NewsletterBubble } from '@/components/NewsletterBubble';
+import { ReferralNudge } from '@/components/ReferralNudge';
 import { ScrollIllustrations } from '@/components/ScrollIllustrations';
 import { AntTrail } from '@/components/AntTrail';
 import { routing } from '@/i18n/routing';
@@ -110,6 +111,7 @@ gtag('config', 'G-ZET0QTRY44');`,
             <QuizModal />
             {children}
             <NewsletterBubble />
+            <ReferralNudge />
           </NextIntlClientProvider>
         </ThemeProvider>
       </body>

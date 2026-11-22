@@ -29,6 +29,8 @@ const copy = {
     alternatives: (app: string) => `Alternativas a ${app}`,
     alternativesNote: 'Aplicaciones de la misma categoría. La lista no implica ninguna recomendación.',
     sources: 'Fuentes',
+    fix: '¿Algún dato incorrecto o quieres que se corrija o retire algo de esta ficha? Escribe a',
+    fixTail: 'y lo revisamos en un plazo máximo de 7 días.',
     checked: (d: string) => `Información de las páginas oficiales de la app, comprobada el ${d}. Sus condiciones pueden cambiar: consúltalas antes de registrarte.`,
     dateLocale: 'es-ES',
   },
@@ -49,6 +51,8 @@ const copy = {
     alternatives: (app: string) => `Alternatives to ${app}`,
     alternativesNote: "Apps in the same category. The list doesn't imply any recommendation.",
     sources: 'Sources',
+    fix: 'Spotted an incorrect detail, or want something on this page corrected or removed? Write to',
+    fixTail: 'and we will review it within 7 days at most.',
     checked: (d: string) => `Information from the app's official pages, checked on ${d}. Its terms may change: check them before signing up.`,
     dateLocale: 'en-US',
   },
@@ -155,6 +159,13 @@ export function AppInfoSections({
           </div>
         </div>
         <p className="mt-4 text-xs leading-relaxed text-gray-500">{t.checked(checkedDate)}</p>
+        <p className="mt-2 text-xs leading-relaxed text-gray-500">
+          {t.fix}{' '}
+          <a href="mailto:contactomglezg@gmail.com" className="underline-offset-2 hover:text-emerald-300 hover:underline">
+            contactomglezg@gmail.com
+          </a>{' '}
+          {t.fixTail}
+        </p>
         <p className="mt-2 text-xs text-gray-500">
           {t.sources}:{' '}
           {sources.map((s, i) => (

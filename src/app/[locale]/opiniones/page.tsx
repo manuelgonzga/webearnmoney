@@ -194,17 +194,8 @@ export default async function ReviewsIndexPage({ params }: { params: Promise<{ l
           </div>
         }
         bannerCommunity={
-          <div className="flex flex-wrap items-center gap-x-4 gap-y-3 border-l-2 border-emerald-500/60 pl-4">
-            {people.length > 0 && (
-              <ul className="flex -space-x-2" aria-hidden>
-                {people.slice(0, 6).map((p, i) => (
-                  <li key={i} className="border-2 border-gray-950" title={p.name}>
-                    <ReviewAvatar avatar={p.avatar} name={p.name} className="h-9 w-9" />
-                  </li>
-                ))}
-              </ul>
-            )}
-            <p className="min-w-0 flex-1 text-sm leading-relaxed text-gray-300">
+          <div className="border-l-2 border-emerald-500/60 pl-4">
+            <p className="text-sm leading-relaxed text-gray-300">
               <strong className="text-gray-100">{isEs ? 'Esto lo hacemos entre todos.' : 'We build this together.'}</strong>{' '}
               {totalReviews > 0 ? (
                 <>
@@ -222,6 +213,19 @@ export default async function ReviewsIndexPage({ params }: { params: Promise<{ l
                 ? 'Cada opinión ayuda a que la próxima persona decida mejor.'
                 : 'Every review helps the next person decide better.'}
             </p>
+            {people.length > 0 && (
+              <div className="mt-3 flex flex-wrap items-center gap-2">
+                <span className="text-xs text-gray-400">{isEs ? 'Últimas opiniones de' : 'Latest reviews from'}</span>
+                {people.slice(0, 3).map((person, i) => (
+                  <span
+                    key={i}
+                    className="max-w-[10rem] truncate border border-gray-700 bg-gray-900/70 px-2.5 py-1 text-xs font-semibold text-gray-100"
+                  >
+                    {person.name}
+                  </span>
+                ))}
+              </div>
+            )}
           </div>
         }
         intro={
@@ -266,7 +270,12 @@ export default async function ReviewsIndexPage({ params }: { params: Promise<{ l
                   </li>
                 ))}
               </ul>
-              <p className="mt-6 text-sm leading-relaxed text-gray-500">
+              <p className="mt-6 text-xs leading-relaxed text-gray-500">
+                {isEs
+                  ? 'Confirmar el correo comprueba que existe y es de quien opina; no demuestra que la persona haya usado la app. '
+                  : 'Confirming the email checks that it exists and belongs to the reviewer; it does not prove the person has used the app. '}
+              </p>
+              <p className="mt-2 text-sm leading-relaxed text-gray-500">
                 {isEs ? (
                   <>
                     ¿Ves una opinión que te parezca sospechosa? Escríbeme desde la página de{' '}

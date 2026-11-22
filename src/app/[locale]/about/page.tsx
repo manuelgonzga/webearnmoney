@@ -93,6 +93,10 @@ export default async function AboutPage() {
             <p className="text-gray-700 dark:text-gray-300 leading-relaxed mb-4">
               Si tienes alguna pregunta, quieres sugerir una plataforma o has encontrado algún error, escríbeme directamente.
             </p>
+            <p className="mb-4 text-sm text-gray-500 dark:text-gray-400 leading-relaxed">
+              Titular del sitio: Gami, persona física que lo opera de forma independiente. Más información sobre tus datos en la{' '}
+              <Link href={`/${locale}/privacy`} className="underline-offset-2 hover:underline">política de privacidad</Link>.
+            </p>
             <a
               href="mailto:contactomglezg@gmail.com"
               className="inline-flex items-center gap-2 text-sm font-semibold text-emerald-600 dark:text-emerald-400 hover:underline"
@@ -168,6 +172,10 @@ export default async function AboutPage() {
           <h2 className="text-lg font-bold text-gray-900 dark:text-gray-100 mb-3">Contact</h2>
           <p className="text-gray-700 dark:text-gray-300 leading-relaxed mb-4">
             If you have a question, want to suggest a platform, or found an error, write to me directly.
+          </p>
+          <p className="mb-4 text-sm text-gray-500 dark:text-gray-400 leading-relaxed">
+            Site owner: Gami, an individual who operates it independently. More about your data in the{' '}
+            <Link href={`/${locale}/privacy`} className="underline-offset-2 hover:underline">privacy policy</Link>.
           </p>
           <a
             href="mailto:contactomglezg@gmail.com"

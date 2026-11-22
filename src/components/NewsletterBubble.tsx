@@ -9,7 +9,7 @@ import { HighlightedText } from './HighlightedText';
 
 const SESSION_START_KEY = 'newsletter_session_start';
 const AUTO_SHOWN_KEY = 'newsletter_auto_shown';
-const AUTO_OPEN_MS = 30_000;
+const AUTO_OPEN_MS = 60_000;
 
 const copy = {
   es: {
@@ -47,7 +47,7 @@ function readFlag(): boolean {
 }
 
 // Time left until the auto-open, counted from the first page load of the session
-// so that navigating between pages doesn't restart the 30 s.
+// so that navigating between pages doesn't restart the 60 s.
 function autoOpenDelay(): number | null {
   try {
     if (sessionStorage.getItem(AUTO_SHOWN_KEY)) return null;
