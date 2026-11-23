@@ -1,9 +1,9 @@
 import { AppLogo } from './AppLogo';
-import { categories } from '@/data/methods';
+import { categories, listedApps } from '@/data/methods';
 
 /** Slow, endless strip with every listed app's logo. Pauses on hover. */
 export function LogoMarquee({ label, locale }: { label: string; locale: string }) {
-  const apps = categories.flatMap((c) => c.apps);
+  const apps = categories.flatMap((c) => listedApps(c.apps));
   const row = (hidden: boolean) =>
     apps.map((app) => (
       <a

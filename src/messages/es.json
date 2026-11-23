@@ -380,6 +380,14 @@
         "meridial": {
             "description": "Mercado de Invisible Technologies que conecta a expertos de cualquier campo (medicina, derecho, programación, idiomas) con laboratorios de IA que necesitan su criterio para entrenar modelos. El proceso de entrada es de los más largos del sector, con evaluación de inglés de un solo intento y verificación de identidad estricta, pero cada proyecto publica su tarifa por adelantado y paga cada dos semanas.",
             "bonus": "acceso directo al formulario de solicitud."
+        },
+        "appen": {
+            "description": "Una de las empresas de datos para IA más veteranas, con más de 20 años de trayectoria. Su portal de colaboradores, antes Appen Connect y CrowdGen, publica proyectos de anotación, evaluación y recogida de datos, muchos de nivel de entrada. El trabajo va por proyectos con altibajos, no es continuo, y la valoración pública de la empresa entre sus colaboradores es baja, sobre todo por pagos y soporte.",
+            "bonus": "acceso directo al registro como colaborador."
+        },
+        "smsprofit": {
+            "description": "App solo para Android que paga por recibir mensajes SMS de prueba que operadores y proveedores usan para comprobar rutas internacionales. No está en Google Play: se instala desde un APK de su web y pide acceso a funciones de SMS. Los cobros son pequeños y los mensajes escasos, y su valoración pública está dividida.",
+            "bonus": "acceso directo a la descarga oficial."
         }
     },
     "tags": {

@@ -1869,7 +1869,7 @@ export const articles: Article[] = [
     slug: 'pawns-app-opiniones-y-cuanto-se-gana',
     category: 'guias',
     publishedAt: '2026-08-06',
-    updatedAt: '2026-08-06',
+    updatedAt: '2026-11-23',
     readingTimeMinutes: 9,
     youtubeId: 'UlsRsy8ZVT8',
     showYoutubeComments: true,
@@ -1896,18 +1896,24 @@ export const articles: Article[] = [
         {
           id: 'via-1-ancho-de-banda',
           heading: 'Vía 1: compartir ancho de banda (el ingreso pasivo)',
-          content: 'La primera forma de ganar es la original y la más cómoda: compartir el ancho de banda de internet que no usas.\n\nEl concepto es sencillo: tu conexión casi nunca va al máximo, y hay empresas que necesitan acceder a internet desde IP residenciales de distintos países para verificar anuncios, comparar precios o hacer estudios de mercado. Pawns te alquila ese excedente y te paga por él. Activas el interruptor y la app empieza a trabajar sola en segundo plano.\n\nLos números reales, sin adornos: la tarifa ronda los <strong>20 céntimos de dólar por cada gigabyte</strong> compartido. Es decir, unos 5 GB equivalen aproximadamente a 1 dólar. La propia empresa estima en torno a 5 dólares al mes teniendo la app activa muchas horas al día con una sola dirección IP.',
+          content: 'La primera forma de ganar es la original y la más cómoda: compartir el ancho de banda de internet que no usas.\n\nEl concepto es sencillo: tu conexión casi nunca va al máximo, y hay empresas que necesitan acceder a internet desde IP residenciales de distintos países para verificar anuncios, comparar precios o hacer estudios de mercado. Pawns te alquila ese excedente y te paga por él. Activas el interruptor y la app empieza a trabajar sola en segundo plano.',
           subsections: [
             {
-              heading: 'El truco: lo que multiplica es el número de IPs',
-              content: 'El consejo más importante, que se repite en todos los foros: lo que multiplica tus ganancias no son las horas, son las <strong>direcciones IP distintas</strong>. Puedes instalarla en un número ilimitado de dispositivos, así que si la pones en el ordenador, en un móvil viejo con otra conexión o en casa de familiares, cada IP suma por separado. Con un solo dispositivo esto va lento, no te voy a engañar.\n\nUn aviso honesto que se lee mucho en comentarios: no tiene sentido encender un ordenador solo para esto, porque en España la electricidad te costará más que lo que genera. Solo compensa aprovechando dispositivos que ya ibas a tener encendidos de todas formas. Y comprueba en la app que la función esté generando en tu zona: si no genera nada, no es un fallo tuyo, es que ahora mismo no hay demanda para tu región.',
+              heading: 'Los números reales, sin adornos',
+              content: '<div class="not-prose overflow-x-auto my-5 rounded-xl border border-gray-200 dark:border-gray-800"><table class="w-full text-sm border-collapse"><thead><tr class="bg-gray-50 dark:bg-gray-900/60 border-b border-gray-200 dark:border-gray-800"><th class="text-left py-2.5 px-3 font-semibold text-gray-900 dark:text-gray-100">Concepto</th><th class="text-left py-2.5 px-3 font-semibold text-gray-900 dark:text-gray-100">Cifra</th></tr></thead><tbody><tr class="border-b border-gray-200 dark:border-gray-800"><td class="py-2.5 px-3 whitespace-normal">Tarifa por GB compartido</td><td class="py-2.5 px-3 whitespace-normal">$0,20 (~5 GB = 1 $)</td></tr><tr><td class="py-2.5 px-3 whitespace-normal font-semibold text-emerald-600 dark:text-emerald-400">Estimación oficial con una sola IP</td><td class="py-2.5 px-3 whitespace-normal font-semibold text-emerald-600 dark:text-emerald-400">~$5/mes</td></tr></tbody></table></div>\n\n<div class="not-prose rounded-xl border border-emerald-200 dark:border-emerald-800/40 bg-emerald-50 dark:bg-emerald-950/30 p-4 my-4"><p class="font-semibold text-emerald-800 dark:text-emerald-300 mb-1">El truco: lo que multiplica es el número de IPs</p><p class="text-sm text-emerald-900 dark:text-emerald-200/90">El consejo más importante, que se repite en todos los foros: lo que multiplica tus ganancias no son las horas, son las <strong>direcciones IP distintas</strong>. Puedes instalarla en un número ilimitado de dispositivos, así que si la pones en el ordenador, en un móvil viejo con otra conexión o en casa de familiares, cada IP suma por separado. Con un solo dispositivo esto va lento, no te voy a engañar.</p></div>\n\nUn aviso honesto que se lee mucho en comentarios: no tiene sentido encender un ordenador solo para esto, porque en España la electricidad te costará más que lo que genera. Solo compensa aprovechando dispositivos que ya ibas a tener encendidos de todas formas. Y comprueba en la app que la función esté generando en tu zona: si no genera nada, no es un fallo tuyo, es que ahora mismo no hay demanda para tu región.',
             },
           ],
         },
         {
           id: 'via-2-encuestas',
           heading: 'Vía 2: las encuestas (el ingreso activo)',
-          content: 'Aquí Pawns tiene algo que se agradece mucho y que la diferencia de la mayoría: <strong>no usa sistema de puntos</strong>. Nada de convertir cinco mil puntos en no sabes cuántos euros. Terminas una encuesta y el dinero se suma directamente a tu saldo, en dólares. Transparencia total.\n\nLas encuestas son cortas, de unos minutos, y pagan alrededor de un dólar de media, aunque también hay más largas y mejor pagadas. Los temas son variados: deportes, coches, mascotas, tecnología.\n\nLa parte honesta, porque en las reseñas hay quejas concretas: la disponibilidad de encuestas varía muchísimo según el país. Hay usuarios de Latinoamérica que reportan que, de cada cinco encuestas que abren, solo pueden completar una, porque el resto los descalifica o directamente no carga. La empresa responde que la disponibilidad depende de la demanda de sus socios en cada región (una explicación razonable), pero el resultado para el usuario es el mismo: en un país con poca demanda, esta sección te va a frustrar un poco. Mi consejo: prueba las encuestas la primera semana y mira qué volumen te aparece a ti. Si salen pocas, céntrate en las otras dos vías.',
+          content: 'Aquí Pawns tiene algo que se agradece mucho y que la diferencia de la mayoría: <strong>no usa sistema de puntos</strong>. Nada de convertir cinco mil puntos en no sabes cuántos euros. Terminas una encuesta y el dinero se suma directamente a tu saldo, en dólares. Transparencia total.\n\nLas encuestas son cortas, de unos minutos, y pagan alrededor de un dólar de media, aunque también hay más largas y mejor pagadas. Los temas son variados: deportes, coches, mascotas, tecnología.',
+          subsections: [
+            {
+              heading: 'La parte honesta: varía mucho según el país',
+              content: '<div class="not-prose rounded-xl border border-amber-200 dark:border-amber-800/40 bg-amber-50 dark:bg-amber-950/30 p-4 my-2"><p class="font-semibold text-amber-800 dark:text-amber-300 mb-1">La disponibilidad depende de tu país</p><p class="text-sm text-amber-900 dark:text-amber-200/90">Hay usuarios de Latinoamérica que reportan que, de cada cinco encuestas que abren, solo pueden completar una, porque el resto los descalifica o directamente no carga. La empresa responde que la disponibilidad depende de la demanda de sus socios en cada región (una explicación razonable), pero el resultado para el usuario es el mismo: en un país con poca demanda, esta sección te va a frustrar un poco.</p></div>\n\nMi consejo: prueba las encuestas la primera semana y mira qué volumen te aparece a ti. Si salen pocas, céntrate en las otras dos vías.',
+            },
+          ],
         },
         {
           id: 'via-3-juegos-tareas',
@@ -1926,14 +1932,14 @@ export const articles: Article[] = [
           subsections: [
             {
               heading: 'Ojo con la comisión del procesador de pago',
-              content: 'Algo que aparece en varias quejas y conviene saber antes: al retirar se aplican comisiones del procesador de pago. La empresa aclara que esas comisiones las cobra el proveedor de pago, no ellos, pero el efecto en tu bolsillo es el mismo. Y cuando hablamos de retiros de 5 dólares, una comisión fija se nota muchísimo en porcentaje.\n\nEl mismo consejo que doy siempre: haz el primer retiro pronto, al mínimo, para comprobar con tus propios ojos que la app paga. Pero a partir de ahí, deja acumular un poco más antes de cada retiro, porque cuanto mayor sea la cantidad, menos te pesa la comisión en proporción.',
+              content: '<div class="not-prose rounded-xl border border-amber-200 dark:border-amber-800/40 bg-amber-50 dark:bg-amber-950/30 p-4 my-2"><p class="font-semibold text-amber-800 dark:text-amber-300 mb-1">Hay comisión, aunque no sea de Pawns</p><p class="text-sm text-amber-900 dark:text-amber-200/90">Algo que aparece en varias quejas y conviene saber antes: al retirar se aplican comisiones del procesador de pago, algo que la propia app confirma en su página oficial de cobros. La empresa aclara que esas comisiones las cobra el proveedor de pago, no ellos, pero el efecto en tu bolsillo es el mismo. Y cuando hablamos de retiros de 5 dólares, una comisión fija se nota muchísimo en porcentaje.</p></div>\n\nEl mismo consejo que doy siempre: haz el primer retiro pronto, al mínimo, para comprobar con tus propios ojos que la app paga. Pero a partir de ahí, deja acumular un poco más antes de cada retiro, porque cuanto mayor sea la cantidad, menos te pesa la comisión en proporción.',
             },
           ],
         },
         {
           id: 'conclusion',
           heading: 'Conclusión: ¿para quién sí y para quién no?',
-          content: 'Pawns es para ti si tienes varios dispositivos y quieres rentabilizarlos sin hacer nada, y si te gusta la idea de tener varias formas de ganar en una sola app sin andar registrándote en cinco sitios distintos.\n\nLa conclusión de siempre, que es la que importa: esto no es un sueldo ni se le parece. Es dinero de bolsillo generado con recursos que ya tienes. Si vas con esa expectativa, te va a gustar; si vas esperando otra cosa, te vas a decepcionar.\n\nSi quieres compararla con su gran alternativa de ancho de banda, tienes el análisis de <a href="/es/blog/honeygain-tutorial-cuanto-se-gana" class="text-emerald-600 dark:text-emerald-400 font-semibold hover:underline">Honeygain y cuánto se gana</a>, y el resto de opciones verificadas en el <a href="/es" class="text-emerald-600 dark:text-emerald-400 font-semibold hover:underline">directorio completo</a>.',
+          content: 'Pawns es para ti si tienes varios dispositivos y quieres rentabilizarlos sin hacer nada, y si te gusta la idea de tener varias formas de ganar en una sola app sin andar registrándote en cinco sitios distintos.\n\n<div class="not-prose grid sm:grid-cols-2 gap-4 my-5"><div class="rounded-xl border border-emerald-200 dark:border-emerald-800/40 bg-emerald-50 dark:bg-emerald-950/30 p-4"><p class="font-semibold text-emerald-800 dark:text-emerald-300 mb-2">A favor</p><ul class="list-disc pl-5 space-y-1.5 text-sm text-emerald-900 dark:text-emerald-200/90"><li>Tres formas de ganar en la misma cuenta: ancho de banda, encuestas y tareas</li><li>Mínimo de retiro de solo $5, de los más bajos del sector</li><li>Sin sistema de puntos en las encuestas: dinero directo al saldo</li><li>Referidos con 10% continuo, sin quitarle nada a tu invitado</li></ul></div><div class="rounded-xl border border-amber-200 dark:border-amber-800/40 bg-amber-50 dark:bg-amber-950/30 p-4"><p class="font-semibold text-amber-800 dark:text-amber-300 mb-2">En contra</p><ul class="list-disc pl-5 space-y-1.5 text-sm text-amber-900 dark:text-amber-200/90"><li>Comisión del procesador de pago, más notable en retiros pequeños</li><li>Disponibilidad de encuestas muy desigual según el país</li><li>Con un solo dispositivo, el ancho de banda genera muy poco</li></ul></div></div>\n\nLa conclusión de siempre, que es la que importa: esto no es un sueldo ni se le parece. Es dinero de bolsillo generado con recursos que ya tienes. Si vas con esa expectativa, te va a gustar; si vas esperando otra cosa, te vas a decepcionar.\n\nSi quieres compararla con su gran alternativa de ancho de banda, tienes el análisis de <a href="/es/blog/honeygain-tutorial-cuanto-se-gana" class="text-emerald-600 dark:text-emerald-400 font-semibold hover:underline">Honeygain y cuánto se gana</a>, y el resto de opciones verificadas en el <a href="/es" class="text-emerald-600 dark:text-emerald-400 font-semibold hover:underline">directorio completo</a>.',
         },
       ],
     },
@@ -1959,18 +1965,24 @@ export const articles: Article[] = [
         {
           id: 'way-1-bandwidth',
           heading: 'Way 1: sharing bandwidth (the passive income)',
-          content: 'The first way to earn is the original and most convenient: sharing the internet bandwidth you do not use.\n\nThe concept is simple: your connection almost never runs at full capacity, and there are companies that need to access the internet from residential IPs in different countries to verify ads, compare prices, or run market research. Pawns rents them that surplus and pays you for it. You flip the switch and the app starts working on its own in the background.\n\nThe real numbers, no frills: the rate is around <strong>20 cents per gigabyte</strong> shared. That is, about 5 GB equals roughly 1 dollar. The company itself estimates around 5 dollars a month with the app active many hours a day on a single IP address.',
+          content: 'The first way to earn is the original and most convenient: sharing the internet bandwidth you do not use.\n\nThe concept is simple: your connection almost never runs at full capacity, and there are companies that need to access the internet from residential IPs in different countries to verify ads, compare prices, or run market research. Pawns rents them that surplus and pays you for it. You flip the switch and the app starts working on its own in the background.',
           subsections: [
             {
-              heading: 'The trick: what multiplies is the number of IPs',
-              content: 'The most important tip, repeated on every forum: what multiplies your earnings is not the hours, it is the number of <strong>different IP addresses</strong>. You can install it on an unlimited number of devices, so if you put it on your computer, on an old phone with a different connection, or at relatives houses, each IP adds up separately. With a single device this goes slowly, I will not lie to you.\n\nAn honest warning often seen in comments: it makes no sense to turn on a computer just for this, because in many countries the electricity will cost you more than it generates. It only pays off by taking advantage of devices you were going to have on anyway. And check in the app that the feature is actually generating in your area: if it generates nothing, it is not your fault, it is just that there is no demand for your region right now.',
+              heading: 'The real numbers, no frills',
+              content: '<div class="not-prose overflow-x-auto my-5 rounded-xl border border-gray-200 dark:border-gray-800"><table class="w-full text-sm border-collapse"><thead><tr class="bg-gray-50 dark:bg-gray-900/60 border-b border-gray-200 dark:border-gray-800"><th class="text-left py-2.5 px-3 font-semibold text-gray-900 dark:text-gray-100">Figure</th><th class="text-left py-2.5 px-3 font-semibold text-gray-900 dark:text-gray-100">Value</th></tr></thead><tbody><tr class="border-b border-gray-200 dark:border-gray-800"><td class="py-2.5 px-3 whitespace-normal">Rate per GB shared</td><td class="py-2.5 px-3 whitespace-normal">$0.20 (~5 GB = $1)</td></tr><tr><td class="py-2.5 px-3 whitespace-normal font-semibold text-emerald-600 dark:text-emerald-400">Official estimate with one IP</td><td class="py-2.5 px-3 whitespace-normal font-semibold text-emerald-600 dark:text-emerald-400">~$5/month</td></tr></tbody></table></div>\n\n<div class="not-prose rounded-xl border border-emerald-200 dark:border-emerald-800/40 bg-emerald-50 dark:bg-emerald-950/30 p-4 my-4"><p class="font-semibold text-emerald-800 dark:text-emerald-300 mb-1">The trick: what multiplies is the number of IPs</p><p class="text-sm text-emerald-900 dark:text-emerald-200/90">The most important tip, repeated on every forum: what multiplies your earnings is not the hours, it is the number of <strong>different IP addresses</strong>. You can install it on an unlimited number of devices, so if you put it on your computer, on an old phone with a different connection, or at relatives\' houses, each IP adds up separately. With a single device this goes slowly, I will not lie to you.</p></div>\n\nAn honest warning often seen in comments: it makes no sense to turn on a computer just for this, because in many countries the electricity will cost you more than it generates. It only pays off by taking advantage of devices you were going to have on anyway. And check in the app that the feature is actually generating in your area: if it generates nothing, it is not your fault, it is just that there is no demand for your region right now.',
             },
           ],
         },
         {
           id: 'way-2-surveys',
           heading: 'Way 2: surveys (the active income)',
-          content: 'Here Pawns has something very welcome that sets it apart from most: it <strong>does not use a points system</strong>. No converting five thousand points into who-knows-how-many euros. You finish a survey and the money is added directly to your balance, in dollars. Total transparency.\n\nThe surveys are short, a few minutes, and pay around a dollar on average, though there are also longer, better-paid ones. The topics are varied: sports, cars, pets, technology.\n\nThe honest part, because reviews have specific complaints: survey availability varies enormously by country. Some Latin American users report that out of every five surveys they open, they can only complete one, because the rest disqualify them or simply do not load. The company responds that availability depends on the demand from its partners in each region (a reasonable explanation), but the result for the user is the same: in a country with little demand, this section will frustrate you a bit. My advice: try the surveys the first week and see what volume shows up for you. If few appear, focus on the other two ways.',
+          content: 'Here Pawns has something very welcome that sets it apart from most: it <strong>does not use a points system</strong>. No converting five thousand points into who-knows-how-many euros. You finish a survey and the money is added directly to your balance, in dollars. Total transparency.\n\nThe surveys are short, a few minutes, and pay around a dollar on average, though there are also longer, better-paid ones. The topics are varied: sports, cars, pets, technology.',
+          subsections: [
+            {
+              heading: 'The honest part: it varies a lot by country',
+              content: '<div class="not-prose rounded-xl border border-amber-200 dark:border-amber-800/40 bg-amber-50 dark:bg-amber-950/30 p-4 my-2"><p class="font-semibold text-amber-800 dark:text-amber-300 mb-1">Availability depends on your country</p><p class="text-sm text-amber-900 dark:text-amber-200/90">Some Latin American users report that out of every five surveys they open, they can only complete one, because the rest disqualify them or simply do not load. The company responds that availability depends on the demand from its partners in each region (a reasonable explanation), but the result for the user is the same: in a country with little demand, this section will frustrate you a bit.</p></div>\n\nMy advice: try the surveys the first week and see what volume shows up for you. If few appear, focus on the other two ways.',
+            },
+          ],
         },
         {
           id: 'way-3-games-tasks',
@@ -1989,14 +2001,14 @@ export const articles: Article[] = [
           subsections: [
             {
               heading: 'Watch out for the payment processor fee',
-              content: 'Something that appears in several complaints and is worth knowing beforehand: when you withdraw, payment processor fees apply. The company clarifies that those fees are charged by the payment provider, not them, but the effect on your pocket is the same. And when we are talking about 5-dollar withdrawals, a fixed fee is very noticeable as a percentage.\n\nThe same advice I always give: make your first withdrawal early, at the minimum, to confirm with your own eyes that the app pays. But from there, let a bit more accumulate before each withdrawal, because the larger the amount, the less the fee weighs in proportion.',
+              content: '<div class="not-prose rounded-xl border border-amber-200 dark:border-amber-800/40 bg-amber-50 dark:bg-amber-950/30 p-4 my-2"><p class="font-semibold text-amber-800 dark:text-amber-300 mb-1">There is a fee, even if it is not Pawns\'s own</p><p class="text-sm text-amber-900 dark:text-amber-200/90">Something that appears in several complaints and is worth knowing beforehand: when you withdraw, payment processor fees apply, something the app itself confirms on its official cash-out page. The company clarifies that those fees are charged by the payment provider, not them, but the effect on your pocket is the same. And when we are talking about 5-dollar withdrawals, a fixed fee is very noticeable as a percentage.</p></div>\n\nThe same advice I always give: make your first withdrawal early, at the minimum, to confirm with your own eyes that the app pays. But from there, let a bit more accumulate before each withdrawal, because the larger the amount, the less the fee weighs in proportion.',
             },
           ],
         },
         {
           id: 'conclusion',
           heading: 'Conclusion: who is it for and who is it not for?',
-          content: 'Pawns is for you if you have several devices and want to make them pay off without doing anything, and if you like the idea of having several ways to earn in a single app without signing up on five different sites.\n\nThe usual conclusion, which is the one that matters: this is not a salary and nothing like it. It is pocket money generated with resources you already have. If you go in with that expectation, you will like it; if you go in expecting something else, you will be disappointed.\n\nIf you want to compare it with its big bandwidth alternative, you have the review of <a href="/en/blog/honeygain-tutorial-cuanto-se-gana" class="text-emerald-600 dark:text-emerald-400 font-semibold hover:underline">Honeygain and how much you earn</a>, and the rest of the verified options in the <a href="/en" class="text-emerald-600 dark:text-emerald-400 font-semibold hover:underline">complete directory</a>.',
+          content: 'Pawns is for you if you have several devices and want to make them pay off without doing anything, and if you like the idea of having several ways to earn in a single app without signing up on five different sites.\n\n<div class="not-prose grid sm:grid-cols-2 gap-4 my-5"><div class="rounded-xl border border-emerald-200 dark:border-emerald-800/40 bg-emerald-50 dark:bg-emerald-950/30 p-4"><p class="font-semibold text-emerald-800 dark:text-emerald-300 mb-2">What works</p><ul class="list-disc pl-5 space-y-1.5 text-sm text-emerald-900 dark:text-emerald-200/90"><li>Three ways to earn in the same account: bandwidth, surveys, and tasks</li><li>Withdrawal minimum of just $5, one of the lowest in the sector</li><li>No points system on surveys: money goes straight to your balance</li><li>Referrals with an ongoing 10%, without taking anything from your friend</li></ul></div><div class="rounded-xl border border-amber-200 dark:border-amber-800/40 bg-amber-50 dark:bg-amber-950/30 p-4"><p class="font-semibold text-amber-800 dark:text-amber-300 mb-2">What to watch out for</p><ul class="list-disc pl-5 space-y-1.5 text-sm text-amber-900 dark:text-amber-200/90"><li>Payment processor fee, more noticeable on small withdrawals</li><li>Survey availability varies a lot by country</li><li>With a single device, bandwidth generates very little</li></ul></div></div>\n\nThe usual conclusion, which is the one that matters: this is not a salary and nothing like it. It is pocket money generated with resources you already have. If you go in with that expectation, you will like it; if you go in expecting something else, you will be disappointed.\n\nIf you want to compare it with its big bandwidth alternative, you have the review of <a href="/en/blog/honeygain-tutorial-cuanto-se-gana" class="text-emerald-600 dark:text-emerald-400 font-semibold hover:underline">Honeygain and how much you earn</a>, and the rest of the verified options in the <a href="/en" class="text-emerald-600 dark:text-emerald-400 font-semibold hover:underline">complete directory</a>.',
         },
       ],
     },
@@ -6776,7 +6788,7 @@ export const articles: Article[] = [
     slug: 'meridial-ai-opiniones-cuanto-paga',
     category: 'guias',
     publishedAt: '2026-10-18',
-    updatedAt: '2026-10-18',
+    updatedAt: '2026-11-23',
     readingTimeMinutes: 11,
     youtubeId: 'ZAiXNDq5zHY',
     showYoutubeComments: true,
@@ -6803,8 +6815,12 @@ export const articles: Article[] = [
         {
           id: 'como-se-entra-las-6-puertas',
           heading: 'Cómo se entra: las 6 puertas (y la del intento único)',
-          content: 'El proceso de entrada es largo, y conviene saberlo antes de empezar. Son básicamente seis puertas: la solicitud con tu currículum, una prueba inicial de aptitudes, una evaluación de inglés, la prueba concreta del proyecto al que te presentes, la verificación de identidad y domicilio, y por último la firma del documento de trabajo. Algunas de esas pruebas son supervisadas, con la cámara y el micrófono encendidos y compartiendo pantalla. Que no te pille por sorpresa.',
+          content: 'El proceso de entrada es largo, y conviene saberlo antes de empezar.',
           subsections: [
+            {
+              heading: 'Las 6 puertas, una a una',
+              content: '<ol class="list-decimal pl-5 space-y-2 my-4"><li>La solicitud con tu currículum.</li><li>Una prueba inicial de aptitudes.</li><li>Una evaluación de inglés (solo un intento, lee el aviso debajo).</li><li>La prueba concreta del proyecto al que te presentes.</li><li>La verificación de identidad y domicilio.</li><li>La firma del documento de trabajo.</li></ol><p>Algunas de esas pruebas son supervisadas, con la cámara y el micrófono encendidos y compartiendo pantalla. Que no te pille por sorpresa.</p>',
+            },
             {
               heading: 'La evaluación de inglés: solo tienes un intento',
               content: 'Esto no es un mero trámite: el nivel que saques ahí determina a qué proyectos te van a aceptar y a cuáles no. Hay gente que al sacar un nivel intermedio bajo se ha encontrado con que no le admitía ninguno, y lo peor de todo, no te deja repetirlo.\n\nAsí que escucha esto bien: ese examen no es algo que hagas un martes por la noche mientras cenas. Es la puerta que decide todo lo que viene después y solo tienes una oportunidad. Hazlo descansado, con tiempo y en un sitio tranquilo.\n\nY si tu inglés ahora mismo es regular, la recomendación sincera es que no lo hagas todavía. Mejóralo unos meses y entra después, porque entrar con un nivel bajo te deja marcado con ese nivel y sin poder cambiarlo.',
@@ -6848,7 +6864,7 @@ export const articles: Article[] = [
         {
           id: 'la-parte-honesta',
           heading: 'La parte honesta: por qué tiene tan mala nota',
-          content: 'Si buscas opiniones de Meridial por internet vas a encontrar una nota malísima, de las peores que existen entre plataformas de este tipo. Y antes de pensar que es una estafa y cerrar la pestaña, hay que leer esas reseñas con atención.\n\nLa inmensa mayoría de esas quejas son de gente que nunca llegó a trabajar. Son quejas del proceso de entrada: que si es larguísimo, que si se quedaron atascados en la verificación, que si llevan semanas esperando y nadie les dice nada, que si abrieron un ticket y se cerró solo sin que les contestara una persona.\n\nTodas esas quejas son reales y legítimas, que quede claro. El proceso de entrada de esta plataforma es un infierno, por eso le hemos dedicado un bloque entero. Pero son quejas de alguien intentando entrar, no de alguien al que no le han pagado. Y esas dos cosas son muy distintas; la gente las mezcla constantemente.\n\nLa lectura honesta es esta: el riesgo aquí no es que trabajes y no cobres. El riesgo es que inviertas un montón de tiempo en el proceso de entrada y no llegues a entrar nunca. Y eso hay que saberlo antes de empezar, porque ese tiempo no te lo paga nadie.',
+          content: 'Si buscas opiniones de Meridial por internet vas a encontrar una nota malísima, de las peores que existen entre plataformas de este tipo. Y antes de pensar que es una estafa y cerrar la pestaña, hay que leer esas reseñas con atención.\n\n<div class="not-prose rounded-xl border border-amber-200 dark:border-amber-800/40 bg-amber-50 dark:bg-amber-950/30 p-4 my-4"><p class="font-semibold text-amber-800 dark:text-amber-300 mb-1">Verificado: la nota pública es realmente mala</p><p class="text-sm text-amber-900 dark:text-amber-200/90">En Trustpilot ronda entre 2,3 y 2,5 sobre 5, con la gran mayoría de reseñas de una sola estrella. No es una exageración del guion: es la cifra real a día de hoy.</p></div>\n\nLa inmensa mayoría de esas quejas son de gente que nunca llegó a trabajar. Son quejas del proceso de entrada: que si es larguísimo, que si se quedaron atascados en la verificación, que si llevan semanas esperando y nadie les dice nada, que si abrieron un ticket y se cerró solo sin que les contestara una persona.\n\nTodas esas quejas son reales y legítimas, que quede claro. El proceso de entrada de esta plataforma es un infierno, por eso le hemos dedicado un bloque entero. Pero son quejas de alguien intentando entrar, no de alguien al que no le han pagado. Y esas dos cosas son muy distintas; la gente las mezcla constantemente.\n\nLa lectura honesta es esta: el riesgo aquí no es que trabajes y no cobres. El riesgo es que inviertas un montón de tiempo en el proceso de entrada y no llegues a entrar nunca. Y eso hay que saberlo antes de empezar, porque ese tiempo no te lo paga nadie.',
           subsections: [
             {
               heading: 'Tres cosas más que casi nadie dice',
@@ -6859,7 +6875,7 @@ export const articles: Article[] = [
         {
           id: 'para-quien-si-y-para-quien-no',
           heading: 'Para quién sí y para quién no',
-          content: 'Entonces, ¿para quién es esto? Te lo digo separado, que es lo justo.\n\nSi estás empezando de cero, sin ninguna especialidad y con un inglés regular, esta no es tu plataforma. No te lo digo para desanimarte, te lo digo para que no pierdas tres semanas en un proceso de entrada que probablemente no vas a pasar. Para ese punto de partida hay plataformas mucho más accesibles, con sus análisis en la <a href="/es/blog/mejores-plataformas-entrenar-ia" class="text-emerald-600 dark:text-emerald-400 font-semibold hover:underline">comparativa de mejores plataformas para entrenar IA</a>.\n\nPero si tienes una especialidad de verdad, da igual cuál, y además te defiendes bien en inglés, entonces esto es de lo mejor que hay ahora mismo. Estás cobrando por saber lo que ya sabes, con un documento firmado delante que dice la tarifa, y con pagos cada dos semanas.\n\nEl consejo final, el que de verdad cambia el resultado: que tu especialidad sea lo primero que se lee en tu perfil, y no tu interés por la inteligencia artificial, que ya te digo que da un poco igual.\n\nSi quieres comparar con otras plataformas del mismo sector, tienes <a href="/es/blog/micro1-entrevista-con-zara-y-tarifas" class="text-emerald-600 dark:text-emerald-400 font-semibold hover:underline">micro1</a> y <a href="/es/blog/dataannotation-como-aprobar-la-prueba" class="text-emerald-600 dark:text-emerald-400 font-semibold hover:underline">DataAnnotation</a> analizadas a fondo, y el resto de plataformas sin tener que buscar clientes en <a href="/es/blog/plataformas-ganar-dinero-sin-buscar-clientes" class="text-emerald-600 dark:text-emerald-400 font-semibold hover:underline">10 plataformas para ganar dinero sin buscar clientes</a>.',
+          content: 'Entonces, ¿para quién es esto? Te lo digo separado, que es lo justo.\n\n<div class="not-prose grid sm:grid-cols-2 gap-4 my-5"><div class="rounded-xl border border-emerald-200 dark:border-emerald-800/40 bg-emerald-50 dark:bg-emerald-950/30 p-4"><p class="font-semibold text-emerald-800 dark:text-emerald-300 mb-2">A favor</p><ul class="list-disc pl-5 space-y-1.5 text-sm text-emerald-900 dark:text-emerald-200/90"><li>Tarifa publicada antes de aceptar ningún proyecto, sin sorpresas</li><li>Documento firmado con la tarifa, no una promesa verbal</li><li>El tiempo de formación e incorporación cuenta como pagado</li><li>Pagos cada dos semanas una vez estás dentro de un proyecto</li></ul></div><div class="rounded-xl border border-amber-200 dark:border-amber-800/40 bg-amber-50 dark:bg-amber-950/30 p-4"><p class="font-semibold text-amber-800 dark:text-amber-300 mb-2">En contra</p><ul class="list-disc pl-5 space-y-1.5 text-sm text-amber-900 dark:text-amber-200/90"><li>Proceso de entrada larguísimo, con 6 puertas y sin garantía de pasar</li><li>Nota pública muy baja (2,3-2,5/5 en Trustpilot)</li><li>Entrar no garantiza que te asignen un proyecto</li><li>La tarifa depende de tu ubicación, y eso no se puede negociar</li></ul></div></div>\n\nSi estás empezando de cero, sin ninguna especialidad y con un inglés regular, esta no es tu plataforma. No te lo digo para desanimarte, te lo digo para que no pierdas tres semanas en un proceso de entrada que probablemente no vas a pasar. Para ese punto de partida hay plataformas mucho más accesibles, con sus análisis en la <a href="/es/blog/mejores-plataformas-entrenar-ia" class="text-emerald-600 dark:text-emerald-400 font-semibold hover:underline">comparativa de mejores plataformas para entrenar IA</a>.\n\nPero si tienes una especialidad de verdad, da igual cuál, y además te defiendes bien en inglés, entonces esto es de lo mejor que hay ahora mismo. Estás cobrando por saber lo que ya sabes, con un documento firmado delante que dice la tarifa, y con pagos cada dos semanas.\n\nEl consejo final, el que de verdad cambia el resultado: que tu especialidad sea lo primero que se lee en tu perfil, y no tu interés por la inteligencia artificial, que ya te digo que da un poco igual.\n\nSi quieres comparar con otras plataformas del mismo sector, tienes <a href="/es/blog/micro1-entrevista-con-zara-y-tarifas" class="text-emerald-600 dark:text-emerald-400 font-semibold hover:underline">micro1</a> y <a href="/es/blog/dataannotation-como-aprobar-la-prueba" class="text-emerald-600 dark:text-emerald-400 font-semibold hover:underline">DataAnnotation</a> analizadas a fondo, y el resto de plataformas sin tener que buscar clientes en <a href="/es/blog/plataformas-ganar-dinero-sin-buscar-clientes" class="text-emerald-600 dark:text-emerald-400 font-semibold hover:underline">10 plataformas para ganar dinero sin buscar clientes</a>.',
         },
       ],
     },
@@ -6885,8 +6901,12 @@ export const articles: Article[] = [
         {
           id: 'how-to-get-in-the-6-gates',
           heading: 'How to get in: the 6 gates (and the one-shot one)',
-          content: 'The application process is long, and it is worth knowing that before you start. There are basically six gates: the application with your résumé, an initial aptitude test, an English assessment, the specific test for the project you apply to, identity and address verification, and finally signing the work agreement. Some of these tests are proctored, with your camera and microphone on and your screen shared. Do not let it catch you off guard.',
+          content: 'The application process is long, and it is worth knowing that before you start.',
           subsections: [
+            {
+              heading: 'The 6 gates, one by one',
+              content: '<ol class="list-decimal pl-5 space-y-2 my-4"><li>The application with your résumé.</li><li>An initial aptitude test.</li><li>An English assessment (one shot only, see the warning below).</li><li>The specific test for the project you apply to.</li><li>Identity and address verification.</li><li>Signing the work agreement.</li></ol><p>Some of these tests are proctored, with your camera and microphone on and your screen shared. Do not let it catch you off guard.</p>',
+            },
             {
               heading: 'The English assessment: you only get one shot',
               content: "This is not just a formality: the level you score there determines which projects you get accepted into and which ones you do not. Some people who scored a lower-intermediate level ended up not qualifying for a single one, and worse still, you cannot retake it.\n\nSo listen carefully to this: that test is not something you do on a Tuesday night while eating dinner. It is the gate that decides everything that comes after, and you only get one shot. Do it rested, with time to spare, somewhere quiet.\n\nAnd if your English is just so-so right now, the honest recommendation is: do not take it yet. Spend a few months improving it and apply afterward, because going in at a low level locks you in at that level with no way to change it.",
@@ -6930,7 +6950,7 @@ export const articles: Article[] = [
         {
           id: 'the-honest-part',
           heading: 'The honest part: why it has such a bad rating',
-          content: "If you search for Meridial reviews online, you will find a terrible rating, one of the worst among platforms of this kind. And before you decide it is a scam and close the tab, those reviews need a careful read.\n\nThe vast majority of those complaints come from people who never actually got to work. They are complaints about the application process: that it takes forever, that they got stuck in verification, that they have been waiting weeks with no word, that they opened a ticket and it got closed automatically with no human ever responding.\n\nAll of those complaints are real and legitimate, to be clear. The application process on this platform is brutal, which is why we gave it an entire section. But those are complaints from someone trying to get in, not from someone who did not get paid. And those are two very different things that people constantly mix up.\n\nThe honest read is this: the risk here is not that you work and do not get paid. The risk is that you sink a lot of time into the application process and never actually get in. And you need to know that before you start, because nobody pays you for that time.",
+          content: "If you search for Meridial reviews online, you will find a terrible rating, one of the worst among platforms of this kind. And before you decide it is a scam and close the tab, those reviews need a careful read.\n\n<div class=\"not-prose rounded-xl border border-amber-200 dark:border-amber-800/40 bg-amber-50 dark:bg-amber-950/30 p-4 my-4\"><p class=\"font-semibold text-amber-800 dark:text-amber-300 mb-1\">Verified: the public rating really is bad</p><p class=\"text-sm text-amber-900 dark:text-amber-200/90\">On Trustpilot it sits around 2.3 to 2.5 out of 5, with the vast majority of reviews at one star. This is not an exaggeration from the script: it is the real figure as of today.</p></div>\n\nThe vast majority of those complaints come from people who never actually got to work. They are complaints about the application process: that it takes forever, that they got stuck in verification, that they have been waiting weeks with no word, that they opened a ticket and it got closed automatically with no human ever responding.\n\nAll of those complaints are real and legitimate, to be clear. The application process on this platform is brutal, which is why we gave it an entire section. But those are complaints from someone trying to get in, not from someone who did not get paid. And those are two very different things that people constantly mix up.\n\nThe honest read is this: the risk here is not that you work and do not get paid. The risk is that you sink a lot of time into the application process and never actually get in. And you need to know that before you start, because nobody pays you for that time.",
           subsections: [
             {
               heading: 'Three more things almost nobody mentions',
@@ -6941,7 +6961,7 @@ export const articles: Article[] = [
         {
           id: 'who-its-for-and-who-its-not',
           heading: "Who it is for, and who it is not",
-          content: 'So who is this for? I will split it fairly, because that is the honest way to do it.\n\nIf you are starting completely from scratch, with no specialty and so-so English, this is not your platform. I am not saying that to discourage you, I am saying it so you do not waste three weeks on an application process you will probably not pass. For that starting point there are much more accessible platforms, covered in the <a href="/en/blog/mejores-plataformas-entrenar-ia" class="text-emerald-600 dark:text-emerald-400 font-semibold hover:underline">best platforms to train AI comparison</a>.\n\nBut if you have a genuine specialty, whatever it is, and you can hold your own in English, then this is one of the best options out there right now. You get paid for knowing what you already know, with a signed document in front of you stating the rate, and payments every two weeks.\n\nThe final piece of advice, the one that actually changes the outcome: make your specialty the first thing anyone reads on your profile, not your interest in artificial intelligence, which honestly matters very little here.\n\nIf you want to compare with other platforms in the same space, you have <a href="/en/blog/micro1-entrevista-con-zara-y-tarifas" class="text-emerald-600 dark:text-emerald-400 font-semibold hover:underline">micro1</a> and <a href="/en/blog/dataannotation-como-aprobar-la-prueba" class="text-emerald-600 dark:text-emerald-400 font-semibold hover:underline">DataAnnotation</a> covered in depth, and the rest of the no-client-hunting platforms in <a href="/en/blog/plataformas-ganar-dinero-sin-buscar-clientes" class="text-emerald-600 dark:text-emerald-400 font-semibold hover:underline">10 platforms to make money without finding clients</a>.',
+          content: 'So who is this for? I will split it fairly, because that is the honest way to do it.\n\n<div class="not-prose grid sm:grid-cols-2 gap-4 my-5"><div class="rounded-xl border border-emerald-200 dark:border-emerald-800/40 bg-emerald-50 dark:bg-emerald-950/30 p-4"><p class="font-semibold text-emerald-800 dark:text-emerald-300 mb-2">What works</p><ul class="list-disc pl-5 space-y-1.5 text-sm text-emerald-900 dark:text-emerald-200/90"><li>Published rate before you accept any project, no surprises</li><li>A signed document with the rate, not a verbal promise</li><li>Training and onboarding time counts as paid time</li><li>Payments every two weeks once you are on a project</li></ul></div><div class="rounded-xl border border-amber-200 dark:border-amber-800/40 bg-amber-50 dark:bg-amber-950/30 p-4"><p class="font-semibold text-amber-800 dark:text-amber-300 mb-2">What to watch out for</p><ul class="list-disc pl-5 space-y-1.5 text-sm text-amber-900 dark:text-amber-200/90"><li>Very long application process, 6 gates with no guarantee of passing</li><li>Very low public rating (2.3-2.5/5 on Trustpilot)</li><li>Getting in does not guarantee you get assigned a project</li><li>Your rate depends on location, and that is not negotiable</li></ul></div></div>\n\nIf you are starting completely from scratch, with no specialty and so-so English, this is not your platform. I am not saying that to discourage you, I am saying it so you do not waste three weeks on an application process you will probably not pass. For that starting point there are much more accessible platforms, covered in the <a href="/en/blog/mejores-plataformas-entrenar-ia" class="text-emerald-600 dark:text-emerald-400 font-semibold hover:underline">best platforms to train AI comparison</a>.\n\nBut if you have a genuine specialty, whatever it is, and you can hold your own in English, then this is one of the best options out there right now. You get paid for knowing what you already know, with a signed document in front of you stating the rate, and payments every two weeks.\n\nThe final piece of advice, the one that actually changes the outcome: make your specialty the first thing anyone reads on your profile, not your interest in artificial intelligence, which honestly matters very little here.\n\nIf you want to compare with other platforms in the same space, you have <a href="/en/blog/micro1-entrevista-con-zara-y-tarifas" class="text-emerald-600 dark:text-emerald-400 font-semibold hover:underline">micro1</a> and <a href="/en/blog/dataannotation-como-aprobar-la-prueba" class="text-emerald-600 dark:text-emerald-400 font-semibold hover:underline">DataAnnotation</a> covered in depth, and the rest of the no-client-hunting platforms in <a href="/en/blog/plataformas-ganar-dinero-sin-buscar-clientes" class="text-emerald-600 dark:text-emerald-400 font-semibold hover:underline">10 platforms to make money without finding clients</a>.',
         },
       ],
     },
@@ -8686,6 +8706,200 @@ export const articles: Article[] = [
               content: 'If you want to try it, you can sign up directly on <a href="https://www.prolific.com" target="_blank" rel="noopener noreferrer sponsored" class="text-emerald-600 dark:text-emerald-400 font-semibold hover:underline">Prolific</a>. You have the full tab-by-tab guide in <a href="/en/blog/prolific-opiniones-y-trucos" class="text-emerald-600 dark:text-emerald-400 font-semibold hover:underline">Prolific: review and tricks</a>, and the rest of the verified pay-for-time platforms in the <a href="/en" class="text-emerald-600 dark:text-emerald-400 font-semibold hover:underline">complete directory</a>.\n\nIf you have used it, tell me in the comments how much you made, but also tell me how many hours a day you had it open: that is the detail that gives all the others meaning.',
             },
           ],
+        },
+      ],
+    },
+  },
+  {
+    slug: '4-plataformas-entrenar-ia-sin-experiencia',
+    category: 'guias',
+    publishedAt: '2026-11-23',
+    updatedAt: '2026-11-23',
+    readingTimeMinutes: 10,
+    youtubeId: 'bD5FO6JO89c',
+    showYoutubeComments: true,
+    videoUploadDate: '2026-11-22T09:39:24-08:00',
+    es: {
+      title: 'Entrena IA desde casa sin experiencia: 4 plataformas reales (y una de la que desconfiar)',
+      metaTitle: 'Entrenar IA sin experiencia: 4 plataformas reales (2026)',
+      metaDescription: 'Appen, TELUS Digital AI, Sigma AI y DataForce: 4 plataformas reales para entrenar IA desde casa sin experiencia, con la que hay que tener cuidado y por qué.',
+      keywords: 'entrenar ia sin experiencia, appen opiniones, telus digital ai opiniones, sigma ai trabajo, dataforce transperfect, ganar dinero entrenando ia, trabajo remoto sin experiencia, anotación de datos',
+      excerpt: 'Cuatro plataformas reales para entrenar IA desde casa sin experiencia previa: Appen, TELUS Digital AI, Sigma AI y DataForce, con la que hay que tener cuidado antes de registrarte y por qué.',
+      relatedArticleSlugs: ['mejores-plataformas-entrenar-ia', 'clickworker-opiniones-vale-la-pena', 'dataannotation-como-aprobar-la-prueba', 'certificaciones-ia-gratis-cuales-sirven'],
+      relatedAppSlugs: [],
+      sections: [
+        {
+          id: 'intro-entrenar-ia',
+          heading: 'El sector que está contratando a saco (y que casi nadie cuenta bien)',
+          content: 'Hay un sector que está contratando a saco ahora mismo: el de entrenar inteligencias artificiales. Y lo mejor es que la mayoría de estos puestos son de nivel de entrada. No piden carrera, no piden experiencia previa y no hay que hablar con nadie.\n\nAquí tienes cuatro plataformas, todas comprobadas una a una. Y también te digo de cuál desconfiar, porque una de las cuatro tiene un problema gordo que necesitas saber antes de registrarte.',
+        },
+        {
+          id: 'en-que-consiste-el-trabajo',
+          heading: 'En qué consiste el trabajo (el nombre confunde a mucha gente)',
+          content: 'Empiezo explicando qué es esto exactamente, porque el nombre no ayuda nada y mucha gente lo descarta pensando que es programar. No tiene nada que ver.\n\nUna inteligencia artificial aprende a base de que una persona le diga qué está bien y qué está mal, millones de veces. Y esa persona puedes ser tú. Lo que la mayoría de estas plataformas requieren es leerse las instrucciones que te den y seguirlas al pie de la letra, y ya está. Por eso es de los pocos sitios donde de verdad se puede entrar sin experiencia.',
+          subsections: [
+            {
+              heading: 'La parte honesta, para que no haya sorpresas',
+              content: '<div class="not-prose rounded-xl border border-amber-200 dark:border-amber-800/40 bg-amber-50 dark:bg-amber-950/30 p-4 my-2"><p class="font-semibold text-amber-800 dark:text-amber-300 mb-1">Esto no son empleos con nómina, son proyectos</p><p class="text-sm text-amber-900 dark:text-amber-200/90">Duran unas semanas, pagan bien por hora mientras duran, y se acaban. La manera de que esto funcione es estar apuntado en varias plataformas a la vez, no en una sola.</p></div>',
+            },
+          ],
+        },
+        {
+          id: 'appen',
+          heading: '1. Appen: la más grande y la más fácil de entrar',
+          content: 'Appen lleva más de veinte años en esto y trabaja para las empresas de tecnología más grandes del mundo. Tienen proyectos abiertos constantemente y de todos los tamaños. El trabajo es de todo tipo, y la mayoría de los proyectos de nivel de entrada no piden experiencia previa de nada.',
+          subsections: [
+            {
+              heading: 'El motivo por el que no puede ser tu única plataforma',
+              content: 'La cantidad de trabajo es inconsistente. Puedes tener tres semanas con tareas todos los días y luego un mes entero sin que te llegue nada, y no porque lo hayas hecho mal, sino porque ese proyecto se terminó.\n\nAppen es un buen sitio para empezar y para aprender cómo va esto, pero tenla como una de varias y no como la única.',
+            },
+          ],
+        },
+        {
+          id: 'telus-digital-ai',
+          heading: '2. TELUS Digital AI: la grande de la que hay que desconfiar un poco',
+          content: 'La segunda es TELUS Digital AI, y es la que tiene un problema que hay que escuchar entero antes de decidir.\n\nPrimero lo bueno, porque lo tiene: es enorme, dicen tener más de un millón de colaboradores, y publican puestos nuevos constantemente. Algunos de los que se ven rondan los 9 dólares la hora. El trabajo es parecido al de Appen.',
+          subsections: [
+            {
+              heading: 'El aviso',
+              content: '<div class="not-prose rounded-xl border border-amber-200 dark:border-amber-800/40 bg-amber-50 dark:bg-amber-950/30 p-4 my-2"><p class="font-semibold text-amber-800 dark:text-amber-300 mb-1">Su valoración pública está por los suelos</p><p class="text-sm text-amber-900 dark:text-amber-200/90">Las quejas se repiten mucho: pruebas de acceso larguísimas que no se pagan y que acaban en rechazo, gente que aprueba y luego no recibe ni una sola tarea, y correos sin contestar. Hay que dar la otra cara también, porque sería injusto: en esas reseñas se mezcla gente que es cliente de telefonía de TELUS y gente que trabajó en sus centros de llamadas, así que no todas son de colaboradores de inteligencia artificial.</p></div>\n\n¿Entonces qué hacer con esto? Ni descartarla ni ponerla la primera. Si te apuntas, apúntate sabiendo que la prueba de acceso puede llevarte horas y que no te la van a pagar. Y si eso te parece mal, que es razonable, empieza por las otras tres.',
+            },
+          ],
+        },
+        {
+          id: 'sigma-ai',
+          heading: '3. Sigma AI: la que no es una plataforma, es una empresa',
+          content: 'La tercera es la que más sorprende encontrar, porque aquí casi nadie la nombra y lleva décadas dedicándose a esto.\n\nSe llama Sigma AI, y la diferencia con las otras tres es la más importante del artículo. Las otras son plataformas donde te registras y esperas. Esta es una empresa de verdad, con sus oficinas y su gente, que lleva décadas preparando datos para empresas de tecnología. Publican ofertas nuevas constantemente: anotación de datos, transcripción, proyectos concretos de cliente. Algunas son para ir a su sede y otras son en remoto, así que lo que tienes que mirar son las de remoto.',
+          subsections: [
+            {
+              heading: 'Por qué esta gusta especialmente, aunque no sea la que más paga',
+              content: 'Porque entras por un proceso de selección normal y tienes delante a una empresa. Cuando entras en un proyecto hay alguien a quien escribir si algo va mal, y eso en este sector no es poca cosa, como ya has visto con TELUS.\n\nLo que no se puede decir es cuánto pagan, porque no lo publican en las ofertas. Eso hay que preguntarlo en el proceso de selección, y pregúntalo pronto y sin vergüenza, que es lo primero que se pregunta.',
+            },
+          ],
+        },
+        {
+          id: 'dataforce',
+          heading: '4. DataForce (TransPerfect): la que sí publica proyectos variados',
+          content: 'Y llegamos a la última, que es DataForce, de TransPerfect. Lo bueno de esta es quién hay detrás: TransPerfect es una de las empresas de traducción y datos para inteligencia artificial más grandes del mundo, así que no es la típica plataforma rara que aparece hoy y desaparece mañana.\n\nAquí los proyectos son muy variados y van rotando constantemente. Puede tocarte algo de grabar audios o validar transcripciones en español, o algo de etiquetar imágenes o entrenar modelos de IA. Algunos piden un perfil muy concreto y otros no piden experiencia previa.',
+          subsections: [
+            {
+              heading: 'El otro lado, porque también lo tiene',
+              content: 'DataForce no es un sitio donde te metas todos los días y tengas tareas infinitas. Funciona por proyectos puntuales que se abren, duran unas horas o unos días, y cuando se llenan o se acaban, se cierran.\n\nLa manera de usarla es registrarte en su comunidad, rellenar bien el perfil con tus idiomas y tu disponibilidad, y estar atento a lo que vaya saliendo. Cuando te encaje un proyecto, te apuntas; y cuando no haya nada, a otra cosa.',
+            },
+          ],
+        },
+        {
+          id: 'comparativa-4-plataformas',
+          heading: 'Las 4, de un vistazo',
+          content: '<div class="not-prose overflow-x-auto my-5 rounded-xl border border-gray-200 dark:border-gray-800"><table class="w-full text-sm border-collapse"><thead><tr class="bg-gray-50 dark:bg-gray-900/60 border-b border-gray-200 dark:border-gray-800"><th class="text-left py-2.5 px-3 font-semibold text-gray-900 dark:text-gray-100">Plataforma</th><th class="text-left py-2.5 px-3 font-semibold text-gray-900 dark:text-gray-100">Qué es</th><th class="text-left py-2.5 px-3 font-semibold text-gray-900 dark:text-gray-100">Lo que hay que saber</th></tr></thead><tbody><tr class="border-b border-gray-200 dark:border-gray-800"><td class="py-2.5 px-3 whitespace-normal font-semibold">Appen</td><td class="py-2.5 px-3 whitespace-normal">Plataforma, +20 años en el sector</td><td class="py-2.5 px-3 whitespace-normal">Fácil de entrar; disponibilidad de proyectos inconsistente</td></tr><tr class="border-b border-gray-200 dark:border-gray-800"><td class="py-2.5 px-3 whitespace-normal font-semibold text-amber-600 dark:text-amber-400">TELUS Digital AI</td><td class="py-2.5 px-3 whitespace-normal">Plataforma, +1 millón de colaboradores</td><td class="py-2.5 px-3 whitespace-normal">Valoración pública muy baja; prueba de acceso larga y sin pagar</td></tr><tr class="border-b border-gray-200 dark:border-gray-800"><td class="py-2.5 px-3 whitespace-normal font-semibold">Sigma AI</td><td class="py-2.5 px-3 whitespace-normal">Empresa real, no plataforma</td><td class="py-2.5 px-3 whitespace-normal">No publica tarifas; hay que preguntarlas en el proceso</td></tr><tr><td class="py-2.5 px-3 whitespace-normal font-semibold">DataForce</td><td class="py-2.5 px-3 whitespace-normal">Comunidad de TransPerfect</td><td class="py-2.5 px-3 whitespace-normal">Proyectos puntuales; hay que estar atento a cuándo se abren</td></tr></tbody></table></div>',
+        },
+        {
+          id: 'lo-que-decide-si-os-cogen',
+          heading: 'Lo que decide si te cogen: la prueba de acceso y el inglés',
+          content: 'Casi todas las plataformas de este tipo tienen una prueba de acceso antes de dejarte trabajar, y en la mayoría esa prueba no se paga. Te puede llevar entre una y tres horas, y si la suspendes muchas veces no te dejan repetirla. Así que hazla descansado, con tiempo y leyendo las instrucciones enteras dos veces.\n\nY lo último, el inglés. No hace falta hablarlo bien, pero las instrucciones de casi todos los proyectos vienen en inglés. Si te defiendes leyendo, te vale.',
+          subsections: [
+            {
+              heading: 'Mi recomendación honesta',
+              content: 'Me registraría en las cuatro, porque el registro es gratis y lo que cuesta de verdad es el tiempo de rellenar los perfiles, y ese tiempo lo aprovechas mucho mejor haciéndolo todo seguido.\n\nY luego la clave de todo esto, que es la paciencia. Esto no funciona como un trabajo donde entras y cobras. Funciona como estar en varias listas a la vez, y cuando sale un proyecto de lo tuyo, cobras bien durante unas semanas.',
+            },
+          ],
+        },
+        {
+          id: 'conclusion-4-plataformas',
+          heading: 'Conclusión: por dónde empezar',
+          content: '<div class="not-prose grid sm:grid-cols-2 gap-4 my-5"><div class="rounded-xl border border-emerald-200 dark:border-emerald-800/40 bg-emerald-50 dark:bg-emerald-950/30 p-4"><p class="font-semibold text-emerald-800 dark:text-emerald-300 mb-2">A favor (las 4)</p><ul class="list-disc pl-5 space-y-1.5 text-sm text-emerald-900 dark:text-emerald-200/90"><li>No piden carrera ni experiencia previa en la mayoría de proyectos</li><li>Registro gratis en todas</li><li>Trabajo 100% remoto, con tu propio horario</li><li>Compatibles entre sí: puedes estar apuntado en las cuatro a la vez</li></ul></div><div class="rounded-xl border border-amber-200 dark:border-amber-800/40 bg-amber-50 dark:bg-amber-950/30 p-4"><p class="font-semibold text-amber-800 dark:text-amber-300 mb-2">En contra (las 4)</p><ul class="list-disc pl-5 space-y-1.5 text-sm text-amber-900 dark:text-amber-200/90"><li>Son proyectos, no empleos fijos: duran semanas y se acaban</li><li>Pruebas de acceso que casi nunca se pagan</li><li>Instrucciones casi siempre en inglés</li><li>TELUS Digital AI tiene una valoración pública muy baja</li></ul></div></div>\n\nSi quieres más plataformas de este estilo, en <a href="/es/blog/mejores-plataformas-entrenar-ia" class="text-emerald-600 dark:text-emerald-400 font-semibold hover:underline">mi tier list de las 6 mejores plataformas para entrenar IA</a> tienes las que mejor pagan analizadas una por una, con lo bueno y lo malo de cada una.\n\nSi te ha servido, cuéntame en los comentarios en cuál de las cuatro te has registrado primero.',
+        },
+      ],
+    },
+    en: {
+      title: 'Train AI From Home With No Experience: 4 Real Platforms (and One to Be Wary Of)',
+      metaTitle: 'Train AI With No Experience: 4 Real Platforms (2026)',
+      metaDescription: 'Appen, TELUS Digital AI, Sigma AI, and DataForce: 4 real platforms to train AI from home with no experience, plus the one to be careful with and why.',
+      keywords: 'train ai no experience, appen review, telus digital ai review, sigma ai jobs, dataforce transperfect, make money training ai, remote work no experience, data annotation jobs',
+      excerpt: 'Four real platforms to train AI from home with no prior experience: Appen, TELUS Digital AI, Sigma AI, and DataForce, plus the one to be careful with before signing up and why.',
+      relatedArticleSlugs: ['mejores-plataformas-entrenar-ia', 'clickworker-opiniones-vale-la-pena', 'dataannotation-como-aprobar-la-prueba', 'certificaciones-ia-gratis-cuales-sirven'],
+      relatedAppSlugs: [],
+      sections: [
+        {
+          id: 'intro-train-ai',
+          heading: 'The sector that is hiring like crazy (and that almost nobody explains well)',
+          content: 'There is a sector hiring like crazy right now: training artificial intelligence. And the best part is that most of these positions are entry-level. No degree required, no prior experience, and you never have to talk to anyone.\n\nHere are four platforms, all checked out one by one. And I will also tell you which one to be wary of, because one of the four has a serious problem you need to know about before signing up.',
+        },
+        {
+          id: 'what-the-job-actually-is',
+          heading: 'What the job actually is (the name confuses a lot of people)',
+          content: 'Let me start by explaining what this actually is, because the name does not help at all and a lot of people write it off thinking it means programming. It has nothing to do with that.\n\nAn AI learns from a person telling it what is right and what is wrong, millions of times over. And that person can be you. What most of these platforms require is reading the instructions you are given and following them to the letter, and that is it. That is why it is one of the few places you can genuinely get in with no experience.',
+          subsections: [
+            {
+              heading: 'The honest part, so there are no surprises',
+              content: '<div class="not-prose rounded-xl border border-amber-200 dark:border-amber-800/40 bg-amber-50 dark:bg-amber-950/30 p-4 my-2"><p class="font-semibold text-amber-800 dark:text-amber-300 mb-1">These are not salaried jobs, they are projects</p><p class="text-sm text-amber-900 dark:text-amber-200/90">They last a few weeks, pay well per hour while they last, and then end. The way to make this work is being signed up on several platforms at once, not just one.</p></div>',
+            },
+          ],
+        },
+        {
+          id: 'appen-en',
+          heading: '1. Appen: the biggest and the easiest to get into',
+          content: 'Appen has been doing this for over twenty years and works for the biggest tech companies in the world. They have projects open constantly, of all sizes. The work covers all kinds of tasks, and most entry-level projects do not ask for any prior experience.',
+          subsections: [
+            {
+              heading: 'Why it cannot be your only platform',
+              content: 'The amount of work is inconsistent. You can have three weeks with daily tasks and then an entire month with nothing coming in, not because you did anything wrong, but because that project ended.\n\nAppen is a good place to start and to learn how this works, but keep it as one of several, not your only one.',
+            },
+          ],
+        },
+        {
+          id: 'telus-digital-ai-en',
+          heading: '2. TELUS Digital AI: the big one to be a bit wary of',
+          content: 'The second one is TELUS Digital AI, and it is the one with a problem you need to hear in full before deciding.\n\nFirst the good part, because it has one: it is huge, they claim over a million contributors, and they post new roles constantly. Some listings I have seen were around $9 an hour. The work is similar to Appen\'s.',
+          subsections: [
+            {
+              heading: 'The warning',
+              content: '<div class="not-prose rounded-xl border border-amber-200 dark:border-amber-800/40 bg-amber-50 dark:bg-amber-950/30 p-4 my-2"><p class="font-semibold text-amber-800 dark:text-amber-300 mb-1">Its public rating is in the gutter</p><p class="text-sm text-amber-900 dark:text-amber-200/90">The complaints repeat a lot: very long qualification tests that are not paid and end in rejection, people who pass and then never get a single task, and unanswered emails. To be fair, those reviews mix TELUS phone customers with people who worked in their call centers, so not all of them come from AI contributors.</p></div>\n\nSo what should you do with this? Neither write it off nor put it first. If you sign up, do it knowing the qualification test can take hours and will not be paid. And if that bothers you, which is fair, start with the other three.',
+            },
+          ],
+        },
+        {
+          id: 'sigma-ai-en',
+          heading: '3. Sigma AI: the one that is not a platform, it is a company',
+          content: 'The third one is the most surprising find, because almost nobody mentions it and it has been doing this for decades.\n\nIt is called Sigma AI, and the difference with the other three is the most important one in this article. The other three are platforms where you sign up and wait. This is a real company, with offices and staff, that has spent decades preparing data for tech companies. They post new openings constantly: data annotation, transcription, specific client projects. Some are on-site and others remote, so remote is what you should be looking for.',
+          subsections: [
+            {
+              heading: 'Why I especially like this one, even if it does not pay the most',
+              content: 'Because you go through a normal hiring process and you have an actual company on the other side. Once you are on a project, there is someone to write to if something goes wrong, and in this sector that is no small thing, as you just saw with TELUS.\n\nWhat cannot be said is how much they pay, because it is not published in the listings. You need to ask during the hiring process, and ask early and without embarrassment, since that is the first thing people ask.',
+            },
+          ],
+        },
+        {
+          id: 'dataforce-en',
+          heading: '4. DataForce (TransPerfect): the one with the widest variety of projects',
+          content: 'And we get to the last one, DataForce, by TransPerfect. The good thing about this one is who is behind it: TransPerfect is one of the biggest translation and AI-data companies in the world, so it is not the typical sketchy platform that shows up today and vanishes tomorrow.\n\nProjects here are very varied and keep rotating. You might get something like recording audio or validating transcriptions in Spanish, or image labeling or AI model training. Some require a very specific profile and others ask for no prior experience.',
+          subsections: [
+            {
+              heading: 'The other side, because it has one too',
+              content: 'DataForce is not a place where you log in daily and have endless tasks. It works through one-off projects that open, last a few hours or days, and close once they fill up or finish.\n\nThe way to use it is to register with their community, fill in your profile properly with your languages and availability, and keep an eye on what comes up. When a project fits you, sign up; when nothing fits, move on to something else.',
+            },
+          ],
+        },
+        {
+          id: 'four-platforms-at-a-glance',
+          heading: 'All 4, at a glance',
+          content: '<div class="not-prose overflow-x-auto my-5 rounded-xl border border-gray-200 dark:border-gray-800"><table class="w-full text-sm border-collapse"><thead><tr class="bg-gray-50 dark:bg-gray-900/60 border-b border-gray-200 dark:border-gray-800"><th class="text-left py-2.5 px-3 font-semibold text-gray-900 dark:text-gray-100">Platform</th><th class="text-left py-2.5 px-3 font-semibold text-gray-900 dark:text-gray-100">What it is</th><th class="text-left py-2.5 px-3 font-semibold text-gray-900 dark:text-gray-100">What to know</th></tr></thead><tbody><tr class="border-b border-gray-200 dark:border-gray-800"><td class="py-2.5 px-3 whitespace-normal font-semibold">Appen</td><td class="py-2.5 px-3 whitespace-normal">Platform, 20+ years in the sector</td><td class="py-2.5 px-3 whitespace-normal">Easy to join; inconsistent project availability</td></tr><tr class="border-b border-gray-200 dark:border-gray-800"><td class="py-2.5 px-3 whitespace-normal font-semibold text-amber-600 dark:text-amber-400">TELUS Digital AI</td><td class="py-2.5 px-3 whitespace-normal">Platform, 1M+ contributors claimed</td><td class="py-2.5 px-3 whitespace-normal">Very low public rating; long unpaid qualification test</td></tr><tr class="border-b border-gray-200 dark:border-gray-800"><td class="py-2.5 px-3 whitespace-normal font-semibold">Sigma AI</td><td class="py-2.5 px-3 whitespace-normal">Real company, not a platform</td><td class="py-2.5 px-3 whitespace-normal">Does not publish rates; ask during the process</td></tr><tr><td class="py-2.5 px-3 whitespace-normal font-semibold">DataForce</td><td class="py-2.5 px-3 whitespace-normal">TransPerfect community</td><td class="py-2.5 px-3 whitespace-normal">One-off projects; keep an eye on when they open</td></tr></tbody></table></div>',
+        },
+        {
+          id: 'what-decides-if-you-get-in',
+          heading: 'What decides if you get in: the qualification test and English',
+          content: 'Almost all platforms of this kind have a qualification test before they let you work, and most of the time that test is unpaid. It can take between one and three hours, and if you fail it, many will not let you retake it. So do it well-rested, with time to spare, and read the full instructions twice.\n\nAnd lastly, English. You do not need to speak it well, but the instructions for almost every project come in English. If you can get by reading it, you are fine.',
+          subsections: [
+            {
+              heading: 'My honest recommendation',
+              content: 'I would sign up for all four, because registration is free and what actually costs you is the time spent filling in the profiles, and that time is much better spent doing it all in one sitting.\n\nAnd then the key to all of this: patience. This does not work like a job where you clock in and get paid. It works like being on several lists at once, and when a project in your area comes up, you get paid well for a few weeks.',
+            },
+          ],
+        },
+        {
+          id: 'conclusion-four-platforms',
+          heading: 'Conclusion: where to start',
+          content: '<div class="not-prose grid sm:grid-cols-2 gap-4 my-5"><div class="rounded-xl border border-emerald-200 dark:border-emerald-800/40 bg-emerald-50 dark:bg-emerald-950/30 p-4"><p class="font-semibold text-emerald-800 dark:text-emerald-300 mb-2">What works (all 4)</p><ul class="list-disc pl-5 space-y-1.5 text-sm text-emerald-900 dark:text-emerald-200/90"><li>No degree or prior experience required for most projects</li><li>Free registration on all of them</li><li>100% remote work, on your own schedule</li><li>They stack: you can sign up on all four at once</li></ul></div><div class="rounded-xl border border-amber-200 dark:border-amber-800/40 bg-amber-50 dark:bg-amber-950/30 p-4"><p class="font-semibold text-amber-800 dark:text-amber-300 mb-2">What to watch out for (all 4)</p><ul class="list-disc pl-5 space-y-1.5 text-sm text-amber-900 dark:text-amber-200/90"><li>These are projects, not permanent jobs: they last weeks and end</li><li>Qualification tests that are almost never paid</li><li>Instructions are almost always in English</li><li>TELUS Digital AI has a very low public rating</li></ul></div></div>\n\nIf you want more platforms like this, my <a href="/en/blog/mejores-plataformas-entrenar-ia" class="text-emerald-600 dark:text-emerald-400 font-semibold hover:underline">tier list of the 6 best AI-training platforms</a> breaks down the best-paying ones one by one, with the good and the bad of each.\n\nIf this helped, tell me in the comments which of the four you signed up for first.',
         },
       ],
     },

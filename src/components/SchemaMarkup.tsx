@@ -1,4 +1,4 @@
-import { categories } from '@/data/methods';
+import { categories, listedApps } from '@/data/methods';
 import { jsonLd } from '@/lib/jsonLd';
 
 const SITE_URL = process.env.NEXT_PUBLIC_SITE_URL ?? 'https://extraearnings.co';
@@ -176,7 +176,7 @@ type Props = {
 export function SchemaMarkup({ locale }: Props) {
   const isEs = locale === 'es';
   const pageUrl = `${SITE_URL}/${locale}`;
-  const allApps = categories.flatMap((c) => c.apps);
+  const allApps = categories.flatMap((c) => listedApps(c.apps));
   const faqs = isEs ? faqsEs : faqsEn;
 
   const websiteSchema = {

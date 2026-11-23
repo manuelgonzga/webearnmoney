@@ -4644,6 +4644,283 @@ export const reviewApps: Record<string, AppReviewConfig> = {
       },
     },
   },
+  appen: {
+    checkedAt: '2026-11-23',
+    sources: [
+      { label: 'Pagos: preguntas frecuentes (Appen Experts)', url: 'https://appenexperts.com/faq/payments/general-payments-faq/' },
+      { label: 'Opciones de cobro y comisiones (Appen Experts)', url: 'https://appenexperts.com/faq/payments/flexible-payout-options-with-dots/' },
+      { label: 'Normas para colaboradores (Appen Experts)', url: 'https://appenexperts.com/faq/general-onboarding/getting-started/appen-experts-contributor-standards-what-appen-experts-expects-from/' },
+      { label: 'Qué esperar de la plataforma (Appen Experts)', url: 'https://appenexperts.com/faq/general-onboarding/getting-started/what-you-can-expect-from-appen-experts/' },
+      { label: 'Desde dónde puedes trabajar (Appen Experts)', url: 'https://appenexperts.com/faq/general-onboarding/getting-started/where-am-i-allowed-to-work-from/' },
+      { label: 'Términos de servicio (Appen Experts)', url: 'https://appenexperts.com/terms-of-service/' },
+      { label: 'Declaración de privacidad (Appen)', url: 'https://www.appen.com/legal-policies/privacy-statement' },
+    ],
+    es: {
+      description:
+        'Appen es una empresa de datos para inteligencia artificial con más de 20 años de trayectoria. Su portal de colaboradores, que antes se llamaba Appen Connect y CrowdGen y hoy figura como Appen Experts, publica proyectos de anotación, evaluación y recogida de datos en los que trabajas como contratista independiente.',
+      needs: [
+        'Ser mayor de 18 años: sus términos de uso indican que el sitio solo puede usarse a partir de esa edad.',
+        'Crear una cuenta de colaborador (solo se permite una cuenta activa) y completar las cualificaciones que pida cada proyecto, que debes hacer tú mismo y sin ayuda.',
+        'Trabajar siempre desde el país (y el estado, en EE. UU.) de residencia que figura en tu perfil, salvo que el proyecto permita otra cosa.',
+        'Un método de cobro disponible en tu país: PayPal, transferencia bancaria local, Payoneer, Airtm, SWIFT o tarjeta regalo, según el caso.',
+      ],
+      consider: [
+        'El trabajo no está garantizado: no imponen horarios ni cantidad de tareas, y los proyectos abren y cierran según la demanda de sus clientes.',
+        'Algunos proyectos tienen requisitos de perfil, de idioma o de ubicación, que se indican en la descripción de cada uno.',
+        'Las horas se declaran tú mismo: hay que enviarlas antes del día 2 de cada mes (18:00, hora del Pacífico) y el pago se procesa a partir del día 14.',
+        'La empresa dice que no cobra comisiones, pero los proveedores de pago sí pueden cobrarlas, y retienen el pago cuando es inferior a esas comisiones. El mínimo de cobro no figura en las páginas consultadas.',
+        'Falsear la ubicación, usar bots o colaborar con otros colaboradores en las cualificaciones son motivos de sanción, y pueden limitar o cerrar tu cuenta a su criterio.',
+        'Sus términos limitan su responsabilidad a 10 $ y fijan arbitraje vinculante en Washington, con renuncia a demandas colectivas.',
+      ],
+      faq: [
+        {
+          q: '¿Qué es Appen y cómo funciona?',
+          a: 'Una empresa que prepara datos para entrenar inteligencia artificial. Te registras en su portal de colaboradores, completas las cualificaciones de los proyectos que te interesan y, si te aceptan, trabajas en ellos y declaras tus horas. Eres contratista independiente, no empleado.',
+        },
+        {
+          q: '¿Cuánto se paga?',
+          a: 'Las tarifas dependen de cada proyecto y no figuran en las páginas generales. Dicen que su objetivo es pagar por encima del salario mínimo en cada mercado donde operan, pero lo presentan como un objetivo, no como una garantía.',
+        },
+        {
+          q: '¿Cómo y cuándo se cobra?',
+          a: 'Según su calendario habitual, el procesamiento empieza el día 14 de cada mes y los fondos suelen llegar entre el 14 y el 20. Los métodos (PayPal, transferencia local, Payoneer, Airtm, SWIFT, tarjeta regalo) dependen del país. En EE. UU., PayPal es gratis un pago al mes y después cuesta 0,25 $; Payoneer cobra 0,75 $ más sus propias comisiones.',
+        },
+        {
+          q: '¿Hay garantía de trabajo?',
+          a: 'No. Dicen que no imponen horarios de trabajo, y sus términos rechazan garantías. La cantidad de tareas depende de los proyectos abiertos en cada momento.',
+        },
+        {
+          q: '¿Puedo trabajar desde otro país o con VPN?',
+          a: 'Debes trabajar desde el país de residencia que figura en tu perfil, salvo que el proyecto permita otro. Falsear la ubicación está prohibido y se piden verificaciones de ubicación. Sobre el uso de VPN no encontré una regla concreta en las páginas consultadas, así que consúltala en tu proyecto.',
+        },
+        {
+          q: '¿Puedo tener más de una cuenta?',
+          a: 'No: solo se permite una cuenta activa. Las cualificaciones deben completarse de forma independiente, y usar bots o colaborar con otros está prohibido.',
+        },
+        {
+          q: '¿Qué pasa con los impuestos?',
+          a: 'Sus términos indican que las partes son independientes y no hay relación de empleo, así que gestionas tus propias obligaciones fiscales. Para colaboradores de EE. UU. con más de 600 $ en 2026 mencionan un formulario 1099.',
+        },
+        {
+          q: '¿Cómo borro mi cuenta y mis datos?',
+          a: 'Su declaración de privacidad reconoce derechos de acceso, corrección, supresión, portabilidad, oposición y limitación. Se ejercen desde la opción de gestionar mis datos de su web o escribiendo a dpo@appen.com, y piden verificar tu identidad.',
+        },
+      ],
+      security: {
+        says: [
+          'Su declaración de privacidad dice que Appen Limited y sus filiales actúan como responsables del tratamiento y que no venden, alquilan ni comparten información que te identifique con terceros ajenos para su uso independiente.',
+          'Indica que conserva los datos solo el tiempo razonablemente necesario, sin fijar plazos concretos.',
+          'Reconoce derechos de acceso, corrección, supresión, portabilidad, oposición y limitación, y que puedes reclamar ante la autoridad de control local.',
+        ],
+        know: [
+          'Recoge datos de contacto, identificación, información laboral, IP, ubicación del dispositivo y cookies, y más datos de selección si te presentas a un puesto.',
+          'Puede compartir datos con empresas del grupo, proveedores de servicios y autoridades cuando la ley lo exija, y transferirlos fuera de tu país.',
+          'Los términos del portal los fija Appen AI Inc., mientras que la declaración de privacidad nombra a Appen Limited: son entidades distintas.',
+          'Sus términos le dan la propiedad de los datos de uso no identificables, permiten terminar la relación en cualquier momento y suspender la cuenta con o sin aviso si sospechan un incumplimiento.',
+          'Exigen mantener confidencial la información de los proyectos según tu contrato de colaborador independiente, que no figura en las páginas consultadas: léelo antes de aceptarlo.',
+        ],
+      },
+    },
+    en: {
+      description:
+        'Appen is an AI data company with over 20 years in the field. Its contributor portal, formerly Appen Connect and CrowdGen and now listed as Appen Experts, publishes annotation, evaluation and data-collection projects that you work on as an independent contractor.',
+      needs: [
+        'Being over 18: its website terms say the site may only be used from that age.',
+        'Creating a contributor account (only one active account is allowed) and completing the qualifications each project asks for, which you must do independently and without help.',
+        'Always working from the country (and state, in the US) of residence on your profile, unless the project allows otherwise.',
+        'A payout method available in your country: PayPal, local bank transfer, Payoneer, Airtm, SWIFT or gift card, depending on the case.',
+      ],
+      consider: [
+        'Work is not guaranteed: they do not set schedules or task volumes, and projects open and close with their customers\' demand.',
+        'Some projects have profile, language or location requirements, stated in each project description.',
+        'You report your own hours: they must be submitted by the 2nd of each month (6:00 PM Pacific) and payment processing starts on the 14th.',
+        'The company says it does not charge fees, but payment providers may, and payment is held when it is lower than those fees. The cash-out minimum is not stated in the pages checked.',
+        'Falsifying your location, using bots or colluding with other contributors on qualifications are grounds for sanctions, and they may limit or close your account at their discretion.',
+        'Its terms cap its liability at $10 and set binding arbitration in Washington with a class action waiver.',
+      ],
+      faq: [
+        {
+          q: 'What is Appen and how does it work?',
+          a: 'A company that prepares data to train artificial intelligence. You sign up on its contributor portal, complete the qualifications for the projects you are interested in and, if accepted, work on them and report your hours. You are an independent contractor, not an employee.',
+        },
+        {
+          q: 'How much does it pay?',
+          a: 'Rates depend on each project and are not on its general pages. They say their goal is to pay above minimum wage in every market where they operate, but present it as a goal, not a guarantee.',
+        },
+        {
+          q: 'How and when do you get paid?',
+          a: 'On their standard schedule, processing starts on the 14th of each month and funds usually arrive between the 14th and the 20th. Methods (PayPal, local transfer, Payoneer, Airtm, SWIFT, gift card) depend on the country. In the US, PayPal is free for one payment a month and then costs $0.25; Payoneer charges $0.75 plus its own fees.',
+        },
+        {
+          q: 'Is work guaranteed?',
+          a: 'No. They say they do not impose work schedules, and their terms disclaim warranties. The amount of tasks depends on the projects open at any time.',
+        },
+        {
+          q: 'Can I work from another country or with a VPN?',
+          a: 'You must work from the country of residence on your profile unless the project allows another. Falsifying location is prohibited and location checks are required. I did not find a specific VPN rule in the pages checked, so confirm it on your project.',
+        },
+        {
+          q: 'Can I have more than one account?',
+          a: 'No: only one active account is allowed. Qualifications must be completed independently, and using bots or colluding with others is prohibited.',
+        },
+        {
+          q: 'What about taxes?',
+          a: 'Its terms say the parties are independent and there is no employment relationship, so you manage your own tax obligations. For US contributors earning over $600 in 2026 they mention a 1099 form.',
+        },
+        {
+          q: 'How do I delete my account and data?',
+          a: 'Its privacy statement recognises rights of access, correction, erasure, portability, objection and restriction. You exercise them through the manage my data option on its website or by writing to dpo@appen.com, and they ask you to verify your identity.',
+        },
+      ],
+      security: {
+        says: [
+          'Its privacy statement says Appen Limited and its affiliates act as data controllers and that they do not sell, rent or otherwise share information that identifies you with unaffiliated third parties for their independent use.',
+          'It says it keeps data only as long as reasonably necessary, without setting specific periods.',
+          'It recognises rights of access, correction, erasure, portability, objection and restriction, and that you can complain to your local supervisory authority.',
+        ],
+        know: [
+          'It collects contact details, identification, employment information, IP, device location and cookies, plus extra screening data if you apply for a role.',
+          'It may share data with group companies, service providers and authorities where the law requires, and transfer it outside your country.',
+          'The portal terms are set by Appen AI Inc., while the privacy statement names Appen Limited: these are different entities.',
+          'Its terms give it ownership of non-identifiable usage data, allow ending the relationship at any time and suspending the account with or without notice if a breach is suspected.',
+          'They require keeping project information confidential under your independent contributor agreement, which is not in the pages checked: read it before accepting.',
+        ],
+      },
+    },
+  },
+  'sms-profit': {
+    checkedAt: '2026-11-23',
+    operatingSystem: 'Android',
+    sources: [
+      { label: 'Web oficial, FAQ y descarga (SMS Profit)', url: 'https://smsprofit.net/' },
+      { label: 'Política de privacidad (SMS Profit)', url: 'https://www.iubenda.com/privacy-policy/59821103' },
+      { label: 'Valoraciones públicas (Trustpilot)', url: 'https://www.trustpilot.com/review/smsprofit.net' },
+    ],
+    es: {
+      description:
+        'SMS Profit es una aplicación para Android que paga por recibir mensajes SMS de prueba. Según su web, operadores y proveedores de SMS necesitan enviar mensajes de prueba a otros países para comprobar que sus rutas funcionan, y la app los recibe en segundo plano.',
+      needs: [
+        'Un móvil Android 5.1 o superior: no hay versión para iPhone.',
+        'Instalar el APK desde su web y permitir la instalación de apps de origen desconocido: no está en Google Play.',
+        'Registrarte con un correo, introducir y verificar un número de teléfono y dejar la app funcionando.',
+        'Una cuenta de PayPal o una cartera USDT para cobrar: no pagan a tarjeta, banco ni saldo móvil.',
+      ],
+      consider: [
+        'Su web no publica la tarifa por SMS ni el mínimo de retiro: solo dice que puedes pedir el pago al alcanzar el saldo mínimo. Consúltalo dentro de la app antes de contar con ello.',
+        'Ofrecen 0,5 $ por registrarte y dicen que, si estás conectado, recibirás normalmente al menos un SMS cada 24 horas.',
+        'Dicen que el pago llega "en unos días" y que en PayPal tienes que aceptarlo. Algunas reseñas en Trustpilot mencionan retrasos y un mínimo de retiro que cambia tras el primer cobro, algo que su web no recoge.',
+        'Las pruebas pueden contener enlaces: su propia FAQ pide ignorar todos los SMS de prueba y no responder a ninguno.',
+        'El sistema puede bloquear tu cuenta si usas el mismo correo de pago o número de teléfono en varias cuentas, o si cambias de correo a menudo con los mismos números.',
+        'Recibir SMS internacionales puede tener coste según tu operador y tu plan: compruébalo antes.',
+      ],
+      faq: [
+        {
+          q: '¿Qué es SMS Profit y cómo funciona?',
+          a: 'Una app de Android que recibe mensajes SMS de prueba enviados desde otros países. Los mensajes llevan un identificador con letras y números, se procesan y se devuelven a su sistema, y cobras por cada SMS recibido. Instalas la app, verificas tu número y la dejas funcionando en segundo plano.',
+        },
+        {
+          q: '¿Cuánto se paga?',
+          a: 'Su web no indica la tarifa por SMS. Dicen que, si estás conectado, recibirás normalmente al menos un SMS cada 24 horas, y ofrecen 0,5 $ por el registro. Para mejores condiciones invitan a contactar con ellos.',
+        },
+        {
+          q: '¿Cómo y cuándo se cobra?',
+          a: 'Por PayPal o USDT; no hacen transferencias a móvil, tarjeta ni banco por las altas comisiones. Pides el retiro al alcanzar el saldo mínimo, que su web no especifica, y dicen que el dinero llega en unos días.',
+        },
+        {
+          q: '¿Está en Google Play y es seguro instalarla?',
+          a: 'No está en Google Play: dicen que necesita funciones de SMS que la tienda ya no permite, y que el sistema puede mostrar un aviso de seguridad al instalarla, lo que consideran normal. Su web no lista los permisos concretos que pide. Dicen que el contenido de tus mensajes privados no se envía a sus servidores, solo los mensajes de prueba con su identificador.',
+        },
+        {
+          q: '¿Puedo usar varios dispositivos o varios números?',
+          a: 'Dicen que con una cuenta puedes usar todos los dispositivos que quieras, incluido doble SIM, y verificar varios números. Lo que puede bloquear la cuenta es repetir el mismo correo de pago o número en cuentas distintas.',
+        },
+        {
+          q: '¿Cómo borro mi cuenta?',
+          a: 'En la sección Cuenta de la app, con la opción Eliminar cuenta. Dicen que después no podrás volver a iniciar sesión ni registrarte con ese correo. Su política de privacidad reconoce además derechos de acceso, rectificación, supresión, portabilidad y oposición, con respuesta en un mes.',
+        },
+        {
+          q: '¿Qué valoración tiene?',
+          a: 'En Trustpilot tiene 4,2 sobre 5 con 71 reseñas, con un 47 % de cinco estrellas y un 28 % de una estrella. La propia plataforma avisa de que la empresa no ha invitado a sus clientes a valorar últimamente, así que las reseñas pueden no ser representativas.',
+        },
+      ],
+      security: {
+        says: [
+          'Dicen que no reenvían información de tus mensajes privados a sus servidores: la app solo envía los mensajes de prueba que contienen su identificador único.',
+          'Indican que las pruebas son un servicio real para operadores y proveedores de SMS que verifican rutas de entrega.',
+          'Su política de privacidad reconoce derechos de acceso, rectificación, supresión, portabilidad y oposición, y dice responder en un mes.',
+        ],
+        know: [
+          'La app no está en Google Play y requiere instalar un APK, con el aviso de seguridad que muestra Android.',
+          'Su web habla de acceso a "ciertas funciones de SMS", pero no detalla los permisos exactos ni se ha publicado una auditoría independiente.',
+          'Los mensajes de prueba pueden contener enlaces: no hay que abrirlos ni responder.',
+          'Quien trata los datos es SMS Profit, con sede en Ras Al Khaimah (Emiratos Árabes Unidos). Su política no fija plazos de conservación ni lista con quién comparte los datos.',
+          'No se encontraron términos de uso, reglas sobre VPN, edad mínima, países admitidos, ni qué pasa con el saldo si cierran tu cuenta: pregúntalo por correo a support@smsprofit.net antes de depender de ello.',
+        ],
+      },
+    },
+    en: {
+      description:
+        'SMS Profit is an Android app that pays for receiving test SMS messages. According to its website, SMS providers and mobile operators need to send test messages to other countries to check that their routes work, and the app receives them in the background.',
+      needs: [
+        'An Android 5.1 or later phone: there is no iPhone version.',
+        'Installing the APK from its website and allowing installation of apps from unknown sources: it is not on Google Play.',
+        'Registering with an email, entering and verifying a phone number and leaving the app running.',
+        'A PayPal account or a USDT wallet to get paid: they do not pay to a card, bank or mobile balance.',
+      ],
+      consider: [
+        'Its website does not publish the rate per SMS or the withdrawal minimum: it only says you can request payment once you reach the minimum balance. Check it inside the app before counting on it.',
+        'They offer $0.5 for registering and say that, if you are online, you will normally get at least one SMS every 24 hours.',
+        'They say payment arrives "in a few days" and that on PayPal you have to accept it. Some Trustpilot reviews mention delays and a withdrawal minimum that changes after the first payout, which its website does not mention.',
+        'The tests may contain links: its own FAQ asks you to ignore all test SMS and not reply to any of them.',
+        'The system may block your account if you use the same payment email or phone number on several accounts, or if you often change emails with the same numbers.',
+        'Receiving international SMS may carry a cost depending on your carrier and plan: check before using it.',
+      ],
+      faq: [
+        {
+          q: 'What is SMS Profit and how does it work?',
+          a: 'An Android app that receives test SMS messages sent from other countries. The messages carry an ID of letters and numbers, are processed and sent back to its system, and you get paid for each SMS received. You install the app, verify your number and leave it running in the background.',
+        },
+        {
+          q: 'How much does it pay?',
+          a: 'Its website does not state the rate per SMS. They say that, if you are online, you will normally receive at least one SMS every 24 hours, and they offer $0.5 for registering. For better terms they invite you to contact them.',
+        },
+        {
+          q: 'How and when do you get paid?',
+          a: 'By PayPal or USDT; they do not transfer to a phone, card or bank because of high fees. You request the withdrawal once you reach the minimum balance, which its website does not specify, and they say the money arrives in a few days.',
+        },
+        {
+          q: 'Is it on Google Play and is it safe to install?',
+          a: 'It is not on Google Play: they say it needs SMS functions the store no longer allows, and that the system may show a security warning when installing it, which they call normal. Its website does not list the specific permissions it asks for. They say the content of your private messages is not sent to their servers, only the test messages with their ID.',
+        },
+        {
+          q: 'Can I use several devices or several numbers?',
+          a: 'They say one account can use as many devices as you want, including dual SIM, and verify several numbers. What can get the account blocked is repeating the same payment email or number across different accounts.',
+        },
+        {
+          q: 'How do I delete my account?',
+          a: 'In the Account section of the app, with the Delete Account option. They say you will not be able to log in or register again with that email afterwards. Its privacy policy also recognises rights of access, rectification, erasure, portability and objection, with a reply within one month.',
+        },
+        {
+          q: 'What rating does it have?',
+          a: 'On Trustpilot it has 4.2 out of 5 from 71 reviews, with 47% five-star and 28% one-star. The platform itself warns that the company has not invited customers to review recently, so the reviews may not be representative.',
+        },
+      ],
+      security: {
+        says: [
+          'They say they do not forward information about your private messages to their servers: the app only sends the test messages that contain their unique ID.',
+          'They state the tests are a real service for operators and SMS providers that verify delivery routes.',
+          'Its privacy policy recognises rights of access, rectification, erasure, portability and objection, and says it replies within one month.',
+        ],
+        know: [
+          'The app is not on Google Play and requires installing an APK, with the security warning Android shows.',
+          'Its website talks about access to "certain SMS functions" but does not detail the exact permissions, and no independent audit has been published.',
+          'Test messages may contain links: do not open them or reply.',
+          'The data is handled by SMS Profit, based in Ras Al Khaimah (United Arab Emirates). Its policy sets no retention periods and does not list who it shares data with.',
+          'No terms of use, VPN rules, minimum age, supported countries or what happens to your balance if your account is closed were found: ask by email at support@smsprofit.net before relying on it.',
+        ],
+      },
+    },
+  },
   premise: {
     checkedAt: '2026-11-22',
     operatingSystem: 'iOS, Android',

@@ -380,6 +380,14 @@
         "meridial": {
             "description": "A marketplace run by Invisible Technologies that connects experts from any field (medicine, law, programming, languages) with AI labs that need their judgment to train models. The application process is one of the longest in the sector, with a one-shot English assessment and strict identity verification, but every project lists its rate upfront and pays every two weeks.",
             "bonus": "direct access to the application form."
+        },
+        "appen": {
+            "description": "One of the longest-running AI data companies, with over 20 years in the field. Its contributor portal, formerly Appen Connect and CrowdGen, lists annotation, evaluation and data-collection projects, many of them entry level. Work comes in projects with ups and downs rather than steadily, and the company's public rating among contributors is low, mainly over payments and support.",
+            "bonus": "direct access to contributor sign-up."
+        },
+        "smsprofit": {
+            "description": "An Android-only app that pays for receiving test SMS messages that carriers and providers use to check international routes. It is not on Google Play: it is installed from an APK on its website and asks for access to SMS functions. Payouts are small, messages are scarce and its public rating is divided.",
+            "bonus": "direct access to the official download."
         }
     },
     "tags": {

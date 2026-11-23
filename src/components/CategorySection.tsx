@@ -1,7 +1,7 @@
 import { getTranslations, getLocale } from 'next-intl/server';
 import { AppCard } from './AppCard';
 import { AppLogo } from './AppLogo';
-import type { Category } from '@/data/methods';
+import { listedApps, type Category } from '@/data/methods';
 import { getComparisonByApps } from '@/data/comparisons';
 import { SectionDoodle } from './SectionDoodle';
 import { canarina } from '@/lib/fonts';
@@ -218,10 +218,11 @@ export async function CategorySection({ category, index = 0, variant = 'preview'
   // nombre corto de la home (campo `h1` opcional en los mensajes).
   const h1Key = `categories.${category.id}.h1`;
   const headingText = isFull && t.has(h1Key as never) ? t(h1Key as never) : t(category.titleKey as never);
-  const displayApps = isFull ? category.apps : category.apps.slice(0, 2);
+  const listed = listedApps(category.apps);
+  const displayApps = isFull ? listed : listed.slice(0, 2);
   // Two cards already fill the row on desktop, so a carousel would have nothing
   // left to reveal — only paginate once there is a third app to reach.
-  const useCarousel = isFull && category.apps.length > 2;
+  const useCarousel = isFull && listed.length > 2;
 
   return (
     <section

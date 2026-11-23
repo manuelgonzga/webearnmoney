@@ -9,7 +9,7 @@ import { ReviewForm } from '@/components/ReviewForm';
 import { ReviewStatusBanner } from '@/components/ReviewStatusBanner';
 import { TrackedAffiliateLink } from '@/components/TrackedAffiliateLink';
 import { getAppConfig, hasReviewPage, reviewEnabledApps } from '@/data/appReviews';
-import { getAppBySlug } from '@/data/methods';
+import { getAppBySlug, listedApps } from '@/data/methods';
 import { canarina } from '@/lib/fonts';
 import { jsonLd } from '@/lib/jsonLd';
 import { defaultOgImage } from '@/lib/seo';
@@ -93,7 +93,7 @@ export default async function AppReviewPage({
   // En la versión en inglés, los comentarios escritos en español se traducen automáticamente.
   const reviews = isEs ? approved : await translateComments(approved);
 
-  const alternatives: AppAlternative[] = category.apps
+  const alternatives: AppAlternative[] = listedApps(category.apps)
     .filter((a) => a.slug !== slug)
     .slice(0, 4)
     .map((a) => ({

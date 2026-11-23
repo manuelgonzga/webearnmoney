@@ -35,7 +35,18 @@ export type App = {
    * a la regla por defecto (primera app de la categoría).
    */
   recommendedOn?: 'mobile' | 'desktop';
+  /**
+   * Solo tiene página de opiniones (`/opiniones/[slug]`): no aparece como tarjeta
+   * en las secciones de categoría, ni en el carrusel de logos, ni en las
+   * alternativas de otras fichas. Sigue registrada aquí porque la ficha la busca.
+   */
+  reviewOnly?: boolean;
 };
+
+/** Apps que se muestran como tarjeta/listado (excluye las `reviewOnly`). */
+export function listedApps(apps: App[]): App[] {
+  return apps.filter((a) => !a.reviewOnly);
+}
 
 export type Category = {
   id: string;
@@ -200,6 +211,19 @@ export const categories: Category[] = [
         bonusKey: 'apps.meridial.bonus',
         publicRating: { score: 3.7, count: '49', source: 'Glassdoor' },
       },
+      {
+        name: 'Appen',
+        slug: 'appen',
+        domain: 'appen.com',
+        // TODO: sustituir por el enlace de referido propio (si existe).
+        url: 'https://appenexperts.com/',
+        descriptionKey: 'apps.appen.description',
+        tagKeys: [],
+        stars: 3,
+        bonusKey: 'apps.appen.bonus',
+        publicRating: { score: 1.5, count: '367', source: 'Trustpilot' },
+        reviewOnly: true,
+      },
     ],
   },
   {
@@ -331,6 +355,18 @@ export const categories: Category[] = [
         bonusKey: 'apps.pawnsapp.bonus',
         publicRating: { score: 4.4, count: '8.4K', source: 'Trustpilot' },
         monthlyEarningsKey: 'apps.pawnsapp.monthlyEarnings',
+      },
+      {
+        name: 'SMS Profit',
+        slug: 'sms-profit',
+        domain: 'smsprofit.net',
+        url: 'https://smsprofit.net/',
+        descriptionKey: 'apps.smsprofit.description',
+        tagKeys: [],
+        stars: 2,
+        bonusKey: 'apps.smsprofit.bonus',
+        publicRating: { score: 4.2, count: '71', source: 'Trustpilot' },
+        reviewOnly: true,
       },
     ],
   },
