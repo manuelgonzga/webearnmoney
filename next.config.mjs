@@ -82,16 +82,11 @@ const nextConfig = {
       // páginas de categoría: todas pasan a fallar con DYNAMIC_SERVER_USAGE.
       { source: '/es/guia/:slug*', destination: '/es/blog', permanent: true },
       { source: '/en/guia/:slug*', destination: '/en/blog', permanent: true },
-      {
-        source: '/es/comparativa/serpclix-vs-testio',
-        destination: '/es/comparativa/serpclix-vs-usertesting',
-        permanent: true,
-      },
-      {
-        source: '/en/comparativa/serpclix-vs-testio',
-        destination: '/en/comparativa/serpclix-vs-usertesting',
-        permanent: true,
-      },
+      // Comparativa SerpClix retirada (SerpClix pasó a ser solo ficha de opinión).
+      { source: '/es/comparativa/serpclix-vs-testio', destination: '/es/pruebas-de-usabilidad', permanent: true },
+      { source: '/en/comparativa/serpclix-vs-testio', destination: '/en/usability-testing', permanent: true },
+      { source: '/es/comparativa/serpclix-vs-usertesting', destination: '/es/pruebas-de-usabilidad', permanent: true },
+      { source: '/en/comparativa/serpclix-vs-usertesting', destination: '/en/usability-testing', permanent: true },
       // La categoría "clases de idiomas" pasó a ser "clases online" genérica
       // (se sumaron Superprof, Classgap y TusClasesParticulares, que cubren
       // cualquier materia, no solo idiomas). El slug cambió con ella.

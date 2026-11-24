@@ -664,13 +664,15 @@ export const categories: Category[] = [
         name: 'SerpClix',
         slug: 'serpclix',
         domain: 'serpclix.com',
-        url: 'https://serpclix.com/users/referrals/UGWN2CTTWXLK7551EIQGHJRXE',
+        url: 'https://www.serpclix.com/',
         descriptionKey: 'apps.serpclix.description',
         tagKeys: [],
         stars: 4,
         bonusKey: 'apps.serpclix.bonus',
         publicRating: { score: 4.0, count: '1.1K', source: 'Trustpilot' },
         monthlyEarningsKey: 'apps.serpclix.monthlyEarnings',
+        // Vende clics para manipular el CTR en Google: no la recomendamos, solo ficha informativa.
+        reviewOnly: true,
       },
       {
         name: 'Testio',
