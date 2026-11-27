@@ -2,26 +2,8 @@
  * build / revalidation time. The API key never reaches the browser. */
 
 import { translateToEnglish } from '@/lib/youtubeTranslate';
-import { isHiddenComment } from '@/data/hiddenComments';
+import { fetchThreads, type YoutubeComment, type YoutubeThread } from '@/lib/youtubeThreads';
 import { TranslationScope } from './TranslationScope';
-
-interface YoutubeComment {
-  id: string;
-  author: string;
-  avatar: string;
-  text: string;
-  likes: number;
-  publishedAt: string;
-  isOwner: boolean;
-  /** English machine translation (only set on the EN site, for non-English comments). */
-  translated?: string;
-}
-
-interface YoutubeThread extends YoutubeComment {
-  replies: YoutubeComment[];
-}
-
-const REVALIDATE_SECONDS = 60 * 60 * 6; // 6 h
 
 async function translateThreads(threads: YoutubeThread[]): Promise<void> {
   const all: YoutubeComment[] = threads.flatMap((t) => [t, ...t.replies]);
@@ -30,73 +12,6 @@ async function translateThreads(threads: YoutubeThread[]): Promise<void> {
       c.translated = await translateToEnglish(c.text);
     })
   );
-}
-
-/** Minimal shape of the YouTube Data API v3 `commentThreads.list` response. */
-interface ApiComment {
-  id: string;
-  snippet: {
-    authorDisplayName: string;
-    authorProfileImageUrl: string;
-    authorChannelId?: { value: string };
-    textDisplay: string;
-    likeCount?: number;
-    publishedAt: string;
-  };
-}
-
-interface ApiThread {
-  snippet: { channelId: string; topLevelComment: ApiComment };
-  replies?: { comments: ApiComment[] };
-}
-
-function mapComment(c: ApiComment, ownerChannelId: string): YoutubeComment {
-  const s = c.snippet;
-  return {
-    id: c.id as string,
-    author: s.authorDisplayName as string,
-    avatar: s.authorProfileImageUrl as string,
-    text: s.textDisplay as string,
-    likes: (s.likeCount as number) ?? 0,
-    publishedAt: s.publishedAt as string,
-    isOwner: s.authorChannelId?.value === ownerChannelId,
-  };
-}
-
-async function fetchThreads(videoId: string): Promise<YoutubeThread[]> {
-  const key = process.env.YOUTUBE_API_KEY;
-  if (!key) return [];
-
-  const url = new URL('https://www.googleapis.com/youtube/v3/commentThreads');
-  url.searchParams.set('part', 'snippet,replies');
-  url.searchParams.set('videoId', videoId);
-  url.searchParams.set('maxResults', '50');
-  url.searchParams.set('order', 'relevance');
-  url.searchParams.set('textFormat', 'plainText');
-  url.searchParams.set('key', key);
-
-  try {
-    const res = await fetch(url, { next: { revalidate: REVALIDATE_SECONDS } });
-    if (!res.ok) return [];
-    const data: { items?: ApiThread[] } = await res.json();
-    const threads: YoutubeThread[] = [];
-    for (const item of data.items ?? []) {
-      const ownerChannelId = item.snippet.channelId;
-      const top = mapComment(item.snippet.topLevelComment, ownerChannelId);
-      // The API does not expose the "pinned" flag; pinned comments are the
-      // creator's own, so every top-level comment by the creator is skipped.
-      // Also skip anything on the block list (removal requests, spam, offensive).
-      if (top.isOwner || isHiddenComment(top.id)) continue;
-      const replies = (item.replies?.comments ?? [])
-        .map((r) => mapComment(r, ownerChannelId))
-        .filter((r) => !isHiddenComment(r.id))
-        .reverse(); // API returns newest first; show oldest first like YouTube
-      threads.push({ ...top, replies });
-    }
-    return threads;
-  } catch {
-    return [];
-  }
 }
 
 function Avatar({ src, size }: { src: string; size: number }) {
@@ -182,7 +97,7 @@ export async function YoutubeComments({
   videoId: string;
   locale: string;
 }) {
-  const threads = await fetchThreads(videoId);
+  const threads = await fetchThreads(videoId, process.env.YOUTUBE_API_KEY);
   if (locale === 'en') await translateThreads(threads);
 
   const isEs = locale === 'es';

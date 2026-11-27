@@ -2,7 +2,7 @@
 // Cada traducción se cachea por texto, así el mismo comentario no se traduce dos
 // veces (mantiene el uso dentro de la capa gratuita). Se mantiene muy por debajo
 // de los 30 días que YouTube marca como máximo para datos almacenados de su API.
-const TRANSLATION_REVALIDATE_SECONDS = 60 * 60 * 24 * 7; // 7 días
+const TRANSLATION_REVALIDATE_SECONDS = 60 * 60 * 24 * 28; // 28 días
 
 /** Devuelve la traducción al inglés, o undefined si ya está en inglés o hay un error. */
 export async function translateToEnglish(text: string): Promise<string | undefined> {
