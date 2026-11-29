@@ -299,7 +299,7 @@ export const articles: Article[] = [
     slug: '5-errores-que-impiden-ganar-dinero-online',
     category: 'guias',
     publishedAt: '2026-07-16',
-    updatedAt: '2026-07-16',
+    updatedAt: '2026-11-29',
     readingTimeMinutes: 5,
     youtubeId: 'DZQDmm_nxxY',
     showYoutubeComments: true,
@@ -317,31 +317,67 @@ export const articles: Article[] = [
           id: 'introduccion',
           heading: 'Por qué casi nadie gana dinero por internet (y no es por lo que crees)',
           content: 'Hay una serie de patrones y errores que se repiten una y otra vez, y son exactamente los que impiden que la mayoría de la gente gane un solo céntimo por internet. La buena noticia es que casi todos son perfectamente evitables.\n\nEn esta guía analizamos cinco cosas que jamás debes hacer si de verdad quieres tener éxito con los microtrabajos online. Evitarlas te va a poner de inmediato por delante de la inmensa mayoría de personas que empiezan en este mundillo.',
+          subsections: [
+            {
+              heading: 'Los 5 errores, de un vistazo',
+              content: '<ul class="list-disc pl-5 space-y-1.5 my-4"><li><strong>Error 1:</strong> esperar que el dinero caiga del cielo</li><li><strong>Error 2:</strong> confiar ciegamente en los influencers del sector</li><li><strong>Error 3:</strong> creer que la IA lo hará todo por ti</li><li><strong>Error 4:</strong> poner todos los huevos en la misma cesta</li><li><strong>Error 5:</strong> pagar dinero para que te dejen trabajar</li></ul>',
+            },
+          ],
         },
         {
           id: 'esperar-dinero-facil',
           heading: 'Error 1: esperar que el dinero caiga del cielo',
-          content: 'Este es, de lejos, el error más común, y es culpa de la exageración que hay en las redes. Mucha gente asume que se puede ganar muchísimo dinero sin ningún esfuerzo. En el mundo físico nadie espera que le paguen un sueldo sin trabajar; sin embargo, en internet parece que existe esa ilusión.\n\nHablemos de la realidad. Con las <a href="/es/encuestas-remuneradas" class="text-emerald-600 dark:text-emerald-400 font-semibold hover:underline">plataformas de encuestas pagadas</a> o de tareas sencillas sí puedes empezar a ganar dinero desde el primer día: eso es totalmente real. Pero entender qué plataforma se adapta mejor a tu perfil y cómo exprimir su potencial requiere tiempo y constancia.\n\nMucha gente se registra en una página, pasa 15 o 20 minutos, gana unos pocos céntimos o es descalificada, y decide que todo es una estafa. Es el equivalente a ir a una sola entrevista de trabajo, que no te contraten, y concluir que los trabajos no existen. Estos métodos gratuitos son fantásticos para sacar un dinero extra, pero no son un sueldo a tiempo completo. Ve con expectativas realistas y, sobre todo, dale tiempo.',
+          content: 'Este es, de lejos, el error más común, y es culpa de la exageración que hay en las redes. Mucha gente asume que se puede ganar muchísimo dinero sin ningún esfuerzo. En el mundo físico nadie espera que le paguen un sueldo sin trabajar; sin embargo, en internet parece que existe esa ilusión.\n\nHablemos de la realidad. Con las <a href="/es/encuestas-remuneradas" class="text-emerald-600 dark:text-emerald-400 font-semibold hover:underline">plataformas de encuestas pagadas</a> o de tareas sencillas sí puedes empezar a ganar dinero desde el primer día: eso es totalmente real. Pero entender qué plataforma se adapta mejor a tu perfil y cómo exprimir su potencial requiere tiempo y constancia.\n\nMucha gente se registra en una página, pasa 15 o 20 minutos, gana unos pocos céntimos o es descalificada, y decide que todo es una estafa. Es el equivalente a ir a una sola entrevista de trabajo, que no te contraten, y concluir que los trabajos no existen.',
+          subsections: [
+            {
+              heading: 'Expectativa vs. realidad',
+              content: '<div class="not-prose overflow-x-auto my-5 rounded-xl border border-gray-200 dark:border-gray-800"><table class="w-full text-sm border-collapse"><thead><tr class="bg-gray-50 dark:bg-gray-900/60 border-b border-gray-200 dark:border-gray-800"><th class="text-left py-2.5 px-3 font-semibold text-gray-900 dark:text-gray-100">Lo que esperas</th><th class="text-left py-2.5 px-3 font-semibold text-gray-900 dark:text-gray-100">Lo que pasa de verdad</th></tr></thead><tbody><tr class="border-b border-gray-200 dark:border-gray-800"><td class="py-2.5 px-3 whitespace-normal">Cientos de euros el primer día</td><td class="py-2.5 px-3 whitespace-normal">Unos pocos céntimos o euros mientras aprendes a moverte</td></tr><tr class="border-b border-gray-200 dark:border-gray-800"><td class="py-2.5 px-3 whitespace-normal">Una sola app te da un sueldo completo</td><td class="py-2.5 px-3 whitespace-normal">Un extra real, que crece si combinas varias plataformas</td></tr><tr><td class="py-2.5 px-3 whitespace-normal">Si una tarea no sale bien, es estafa</td><td class="py-2.5 px-3 whitespace-normal">Las descalificaciones por perfil son normales y no indican fraude</td></tr></tbody></table></div>\n\nEstos métodos gratuitos son fantásticos para sacar un dinero extra, pero no son un sueldo a tiempo completo. Ve con expectativas realistas y, sobre todo, dale tiempo.',
+            },
+          ],
         },
         {
           id: 'influencers',
           heading: 'Error 2: confiar ciegamente en los influencers del sector',
-          content: 'El mundo de los creadores de contenido sobre finanzas e ingresos online está lleno de trampas. Muchos te van a recomendar aplicaciones o plataformas que jamás han probado, simplemente porque tienen un programa de afiliados que les paga una comisión por cada persona que se registra.\n\nSeguro que has visto miniaturas prometiendo cosas absurdas como "gana 100 € al día respondiendo encuestas" o "hazte rico jugando 10 minutos". Nada de eso es realista y solo genera frustración: cuando la gente lo intenta y ve que la realidad es muy distinta, acaba pensando que todo el ecosistema de ingresos online es un fraude.\n\nMi consejo es que solo sigas a creadores que sean honestos sobre los puntos negativos y las limitaciones de cada método.',
+          content: 'El mundo de los creadores de contenido sobre finanzas e ingresos online está lleno de trampas. Muchos te van a recomendar aplicaciones o plataformas que jamás han probado, simplemente porque tienen un programa de afiliados que les paga una comisión por cada persona que se registra.\n\nSeguro que has visto miniaturas prometiendo cosas absurdas como "gana 100 € al día respondiendo encuestas" o "hazte rico jugando 10 minutos". Nada de eso es realista y solo genera frustración: cuando la gente lo intenta y ve que la realidad es muy distinta, acaba pensando que todo el ecosistema de ingresos online es un fraude.',
+          subsections: [
+            {
+              heading: 'Señales de que un creador no es de fiar',
+              content: '<div class="not-prose rounded-xl border border-amber-200 dark:border-amber-800/40 bg-amber-50 dark:bg-amber-950/30 p-4 my-2"><p class="font-semibold text-amber-800 dark:text-amber-300 mb-1">Red flags habituales</p><ul class="list-disc pl-5 space-y-1.5 text-sm text-amber-900 dark:text-amber-200/90"><li>Promete cifras exactas y altísimas ("500 € al mes seguro")</li><li>Nunca menciona límites, descalificaciones ni tiempos de espera</li><li>Solo enlaza con su código de afiliado, sin explicar alternativas</li><li>No muestra capturas reales de pagos, solo cifras en pantalla</li></ul></div>\n\nMi consejo es que solo sigas a creadores que sean honestos sobre los puntos negativos y las limitaciones de cada método.',
+            },
+          ],
         },
         {
           id: 'inteligencia-artificial',
           heading: 'Error 3: creer que la inteligencia artificial lo hará todo por ti',
-          content: 'En todas partes nos bombardean con el "nuevo ingreso sencillo con IA" que promete dinero pasivo en piloto automático. Y ojo, soy el primero en defender que hay que aprender a usar la inteligencia artificial: es una herramienta increíblemente útil que no va a desaparecer. Pero hay una diferencia enorme entre usarla bien y ser perezoso.\n\nLos que de verdad van a ganar dinero en los próximos años son quienes usan la IA como un asistente para ahorrar tiempo y optimizar las tareas pesadas, pero manteniendo el pensamiento crítico. El error que se ve a diario es el de personas que copian y pegan lo que genera una IA sin revisarlo, sin adaptarlo y sin aportar valor humano, y luego se preguntan por qué su blog, su canal o su tienda no funciona.\n\nLa IA es potentísima, pero necesita un cerebro humano detrás que dirija el barco.',
+          content: 'En todas partes nos bombardean con el "nuevo ingreso sencillo con IA" que promete dinero pasivo en piloto automático. Y ojo, soy el primero en defender que hay que aprender a usar la inteligencia artificial: es una herramienta increíblemente útil que no va a desaparecer. Pero hay una diferencia enorme entre usarla bien y ser perezoso.',
+          subsections: [
+            {
+              heading: 'Usarla bien vs. usarla mal',
+              content: '<div class="not-prose grid sm:grid-cols-2 gap-4 my-5"><div class="rounded-xl border border-emerald-200 dark:border-emerald-800/40 bg-emerald-50 dark:bg-emerald-950/30 p-4"><p class="font-semibold text-emerald-800 dark:text-emerald-300 mb-2">Usarla bien</p><ul class="list-disc pl-5 space-y-1.5 text-sm text-emerald-900 dark:text-emerald-200/90"><li>La usas para ahorrar tiempo en tareas pesadas</li><li>Revisas y adaptas todo lo que genera</li><li>Aportas tu propio criterio y valor humano encima</li></ul></div><div class="rounded-xl border border-amber-200 dark:border-amber-800/40 bg-amber-50 dark:bg-amber-950/30 p-4"><p class="font-semibold text-amber-800 dark:text-amber-300 mb-2">Usarla mal</p><ul class="list-disc pl-5 space-y-1.5 text-sm text-amber-900 dark:text-amber-200/90"><li>Copias y pegas sin revisar ni una línea</li><li>Esperas que genere ingresos sola, sin tu intervención</li><li>No aportas nada que la IA no pudiera hacer sin ti</li></ul></div></div>\n\nLos que de verdad van a ganar dinero en los próximos años son quienes usan la IA como un asistente para ahorrar tiempo y optimizar las tareas pesadas, pero manteniendo el pensamiento crítico. La IA es potentísima, pero necesita un cerebro humano detrás que dirija el barco.',
+            },
+          ],
         },
         {
           id: 'diversificar',
           heading: 'Error 4: poner todos los huevos en la misma cesta',
-          content: 'Muchos principiantes se registran en una sola aplicación de tareas, de juegos o de encuestas y esperan que esa única plataforma les resuelva el mes. Pero la realidad de internet es que los flujos de tareas suben y bajan: habrá días en los que una app esté llena de oportunidades y otros en los que no haya prácticamente nada. Si solo usas una, te vas a frustrar facilísimo.\n\nLa clave que siempre recomiendo es la diversificación. Ten siempre en mente tres, cuatro o cinco opciones fiables a la vez: por ejemplo, combinar <a href="/es/encuestas-remuneradas" class="text-emerald-600 dark:text-emerald-400 font-semibold hover:underline">encuestas remuneradas</a> con <a href="/es/microtareas-online" class="text-emerald-600 dark:text-emerald-400 font-semibold hover:underline">microtareas</a> e <a href="/es/ingresos-pasivos-internet" class="text-emerald-600 dark:text-emerald-400 font-semibold hover:underline">ingresos pasivos</a>. Así, cuando una flojee, las otras compensan tus ganancias.',
+          content: 'Muchos principiantes se registran en una sola aplicación de tareas, de juegos o de encuestas y esperan que esa única plataforma les resuelva el mes. Pero la realidad de internet es que los flujos de tareas suben y bajan: habrá días en los que una app esté llena de oportunidades y otros en los que no haya prácticamente nada. Si solo usas una, te vas a frustrar facilísimo.',
+          subsections: [
+            {
+              heading: 'Cómo diversificar en la práctica',
+              content: '<div class="not-prose rounded-xl border border-emerald-200 dark:border-emerald-800/40 bg-emerald-50 dark:bg-emerald-950/30 p-4 my-2"><p class="font-semibold text-emerald-800 dark:text-emerald-300 mb-1">Ten siempre 3-5 opciones fiables a la vez</p><p class="text-sm text-emerald-900 dark:text-emerald-200/90">Combina, por ejemplo, <a href="/es/encuestas-remuneradas" class="underline">encuestas remuneradas</a> con <a href="/es/microtareas-online" class="underline">microtareas</a> e <a href="/es/ingresos-pasivos-internet" class="underline">ingresos pasivos</a>. Así, cuando una flojee, las otras compensan tus ganancias.</p></div>',
+            },
+          ],
         },
         {
           id: 'pagar-por-trabajar',
           heading: 'Error 5: pagar dinero para que te dejen trabajar',
-          content: 'Este es uno de los más peligrosos. A diario aparecen anuncios sospechosos en redes sociales que prometen sueldos increíbles por rellenar datos o transcribir textos, pero te dicen que, para empezar, debes pagar una pequeña tarifa de registro, comprar un kit de inicio o pagar un curso obligatorio.\n\nGrábate esto a fuego: los métodos de ingresos extra reales nunca te van a pedir dinero por adelantado. Si te piden pagar para trabajar, huye de ahí inmediatamente. Las únicas opciones que merecen la pena son aquellas donde registrarse y empezar es 100% gratis.',
+          content: 'Este es uno de los más peligrosos. A diario aparecen anuncios sospechosos en redes sociales que prometen sueldos increíbles por rellenar datos o transcribir textos, pero te dicen que, para empezar, debes pagar una pequeña tarifa de registro, comprar un kit de inicio o pagar un curso obligatorio.',
+          subsections: [
+            {
+              heading: 'La regla que no tiene excepción',
+              content: '<div class="not-prose rounded-xl border border-amber-200 dark:border-amber-800/40 bg-amber-50 dark:bg-amber-950/30 p-4 my-2"><p class="font-semibold text-amber-800 dark:text-amber-300 mb-1">Los métodos reales nunca piden dinero por adelantado</p><p class="text-sm text-amber-900 dark:text-amber-200/90">Si te piden pagar una tarifa de registro, un kit de inicio o un curso "obligatorio" para empezar a trabajar, huye de ahí inmediatamente. Las únicas opciones que merecen la pena son aquellas donde registrarse y empezar es 100% gratis.</p></div>',
+            },
+          ],
         },
         {
           id: 'conclusion',
@@ -363,31 +399,67 @@ export const articles: Article[] = [
           id: 'introduction',
           heading: 'Why almost nobody earns money online (and not for the reason you think)',
           content: 'There is a set of patterns and mistakes that repeat over and over, and they are exactly what stops most people from earning a single cent online. The good news is that almost all of them are perfectly avoidable.\n\nIn this guide, we analyze five things you should never do if you genuinely want to succeed with online microtasks. Avoiding them will immediately put you ahead of the vast majority of people who start out in this field.',
+          subsections: [
+            {
+              heading: 'The 5 mistakes, at a glance',
+              content: '<ul class="list-disc pl-5 space-y-1.5 my-4"><li><strong>Mistake 1:</strong> expecting money to fall from the sky</li><li><strong>Mistake 2:</strong> blindly trusting influencers in the niche</li><li><strong>Mistake 3:</strong> believing AI will do everything for you</li><li><strong>Mistake 4:</strong> putting all your eggs in one basket</li><li><strong>Mistake 5:</strong> paying money to be allowed to work</li></ul>',
+            },
+          ],
         },
         {
           id: 'expecting-easy-money',
           heading: 'Mistake 1: expecting money to fall from the sky',
-          content: 'This is by far the most common mistake, and it is the fault of all the hype on social media. Many people assume you can earn a lot of money with no effort at all. In the physical world, nobody expects to be paid a salary without working; yet online, that illusion somehow persists.\n\nLet us talk about reality. With <a href="/en/paid-surveys" class="text-emerald-600 dark:text-emerald-400 font-semibold hover:underline">paid survey platforms</a> or simple task platforms, you really can start earning money from day one: that part is completely real. But understanding which platform fits your profile best and how to squeeze out its potential takes time and consistency.\n\nMany people sign up on a site, spend 15 or 20 minutes on it, earn a few cents or get disqualified, and decide the whole thing is a scam. That is the equivalent of going to a single job interview, not getting hired, and concluding that jobs do not exist. These free methods are great for pulling in extra money, but they are not a full-time salary. Go in with realistic expectations and, above all, give it time.',
+          content: 'This is by far the most common mistake, and it is the fault of all the hype on social media. Many people assume you can earn a lot of money with no effort at all. In the physical world, nobody expects to be paid a salary without working; yet online, that illusion somehow persists.\n\nLet us talk about reality. With <a href="/en/paid-surveys" class="text-emerald-600 dark:text-emerald-400 font-semibold hover:underline">paid survey platforms</a> or simple task platforms, you really can start earning money from day one: that part is completely real. But understanding which platform fits your profile best and how to squeeze out its potential takes time and consistency.\n\nMany people sign up on a site, spend 15 or 20 minutes on it, earn a few cents or get disqualified, and decide the whole thing is a scam. That is the equivalent of going to a single job interview, not getting hired, and concluding that jobs do not exist.',
+          subsections: [
+            {
+              heading: 'Expectation vs. reality',
+              content: '<div class="not-prose overflow-x-auto my-5 rounded-xl border border-gray-200 dark:border-gray-800"><table class="w-full text-sm border-collapse"><thead><tr class="bg-gray-50 dark:bg-gray-900/60 border-b border-gray-200 dark:border-gray-800"><th class="text-left py-2.5 px-3 font-semibold text-gray-900 dark:text-gray-100">What you expect</th><th class="text-left py-2.5 px-3 font-semibold text-gray-900 dark:text-gray-100">What actually happens</th></tr></thead><tbody><tr class="border-b border-gray-200 dark:border-gray-800"><td class="py-2.5 px-3 whitespace-normal">Hundreds of dollars on day one</td><td class="py-2.5 px-3 whitespace-normal">A few cents or dollars while you learn the ropes</td></tr><tr class="border-b border-gray-200 dark:border-gray-800"><td class="py-2.5 px-3 whitespace-normal">One app gives you a full salary</td><td class="py-2.5 px-3 whitespace-normal">A real side income that grows if you combine several platforms</td></tr><tr><td class="py-2.5 px-3 whitespace-normal">A task going wrong means it is a scam</td><td class="py-2.5 px-3 whitespace-normal">Profile-based disqualifications are normal and not a sign of fraud</td></tr></tbody></table></div>\n\nThese free methods are great for pulling in extra money, but they are not a full-time salary. Go in with realistic expectations and, above all, give it time.',
+            },
+          ],
         },
         {
           id: 'influencers',
           heading: 'Mistake 2: blindly trusting influencers in the niche',
-          content: 'The world of content creators around finance and online income is full of traps. Many will recommend apps or platforms they have never even tried, simply because they have an affiliate program that pays them a commission for every person who signs up.\n\nYou have surely seen thumbnails promising absurd things like "earn $100 a day answering surveys" or "get rich playing for 10 minutes". None of that is realistic and it only breeds frustration: when people try it and see that reality is very different, they end up thinking the entire online income ecosystem is a fraud.\n\nMy advice is to only follow creators who are honest about the downsides and limitations of each method.',
+          content: 'The world of content creators around finance and online income is full of traps. Many will recommend apps or platforms they have never even tried, simply because they have an affiliate program that pays them a commission for every person who signs up.\n\nYou have surely seen thumbnails promising absurd things like "earn $100 a day answering surveys" or "get rich playing for 10 minutes". None of that is realistic and it only breeds frustration: when people try it and see that reality is very different, they end up thinking the entire online income ecosystem is a fraud.',
+          subsections: [
+            {
+              heading: 'Signs a creator is not trustworthy',
+              content: '<div class="not-prose rounded-xl border border-amber-200 dark:border-amber-800/40 bg-amber-50 dark:bg-amber-950/30 p-4 my-2"><p class="font-semibold text-amber-800 dark:text-amber-300 mb-1">Common red flags</p><ul class="list-disc pl-5 space-y-1.5 text-sm text-amber-900 dark:text-amber-200/90"><li>Promises exact, sky-high figures ("$500 a month guaranteed")</li><li>Never mentions limits, disqualifications, or waiting times</li><li>Only links to their affiliate code, with no alternatives explained</li><li>Never shows real payout screenshots, just numbers on screen</li></ul></div>\n\nMy advice is to only follow creators who are honest about the downsides and limitations of each method.',
+            },
+          ],
         },
         {
           id: 'artificial-intelligence',
           heading: 'Mistake 3: believing artificial intelligence will do everything for you',
-          content: 'Everywhere we are bombarded with the "new easy income with AI" that promises passive money on autopilot. And to be clear, I am the first to argue that you have to learn to use artificial intelligence: it is an incredibly useful tool that is not going away. But there is a huge difference between using it well and being lazy.\n\nThe people who will genuinely earn money in the coming years are those who use AI as an assistant to save time and streamline heavy tasks, while keeping their critical thinking. The mistake we see every day is people copying and pasting whatever an AI generates without reviewing it, without adapting it, and without adding any human value, and then wondering why their blog, channel, or store is not working.\n\nAI is extremely powerful, but it needs a human brain behind it steering the ship.',
+          content: 'Everywhere we are bombarded with the "new easy income with AI" that promises passive money on autopilot. And to be clear, I am the first to argue that you have to learn to use artificial intelligence: it is an incredibly useful tool that is not going away. But there is a huge difference between using it well and being lazy.',
+          subsections: [
+            {
+              heading: 'Using it well vs. using it badly',
+              content: '<div class="not-prose grid sm:grid-cols-2 gap-4 my-5"><div class="rounded-xl border border-emerald-200 dark:border-emerald-800/40 bg-emerald-50 dark:bg-emerald-950/30 p-4"><p class="font-semibold text-emerald-800 dark:text-emerald-300 mb-2">Using it well</p><ul class="list-disc pl-5 space-y-1.5 text-sm text-emerald-900 dark:text-emerald-200/90"><li>You use it to save time on heavy, repetitive tasks</li><li>You review and adapt everything it generates</li><li>You add your own judgment and human value on top</li></ul></div><div class="rounded-xl border border-amber-200 dark:border-amber-800/40 bg-amber-50 dark:bg-amber-950/30 p-4"><p class="font-semibold text-amber-800 dark:text-amber-300 mb-2">Using it badly</p><ul class="list-disc pl-5 space-y-1.5 text-sm text-amber-900 dark:text-amber-200/90"><li>You copy and paste without reviewing a single line</li><li>You expect it to generate income on its own, with no input from you</li><li>You add nothing the AI could not have done without you</li></ul></div></div>\n\nThe people who will genuinely earn money in the coming years are those who use AI as an assistant to save time and streamline heavy tasks, while keeping their critical thinking. AI is extremely powerful, but it needs a human brain behind it steering the ship.',
+            },
+          ],
         },
         {
           id: 'diversify',
           heading: 'Mistake 4: putting all your eggs in one basket',
-          content: 'Many beginners sign up for a single task, gaming, or survey app and expect that one platform to cover their whole month. But the reality of the internet is that task flows go up and down: some days an app will be full of opportunities and others there will be practically nothing. If you only use one, you will get frustrated extremely fast.\n\nThe key I always recommend is diversification. Always keep three, four, or five reliable options in mind at once: for example, combining <a href="/en/paid-surveys" class="text-emerald-600 dark:text-emerald-400 font-semibold hover:underline">paid surveys</a> with <a href="/en/online-microtasks" class="text-emerald-600 dark:text-emerald-400 font-semibold hover:underline">microtasks</a> and <a href="/en/passive-internet-income" class="text-emerald-600 dark:text-emerald-400 font-semibold hover:underline">passive income</a>. That way, when one runs dry, the others make up for your earnings.',
+          content: 'Many beginners sign up for a single task, gaming, or survey app and expect that one platform to cover their whole month. But the reality of the internet is that task flows go up and down: some days an app will be full of opportunities and others there will be practically nothing. If you only use one, you will get frustrated extremely fast.',
+          subsections: [
+            {
+              heading: 'How to diversify in practice',
+              content: '<div class="not-prose rounded-xl border border-emerald-200 dark:border-emerald-800/40 bg-emerald-50 dark:bg-emerald-950/30 p-4 my-2"><p class="font-semibold text-emerald-800 dark:text-emerald-300 mb-1">Always keep 3-5 reliable options at once</p><p class="text-sm text-emerald-900 dark:text-emerald-200/90">Combine, for example, <a href="/en/paid-surveys" class="underline">paid surveys</a> with <a href="/en/online-microtasks" class="underline">microtasks</a> and <a href="/en/passive-internet-income" class="underline">passive income</a>. That way, when one runs dry, the others make up for your earnings.</p></div>',
+            },
+          ],
         },
         {
           id: 'paying-to-work',
           heading: 'Mistake 5: paying money to be allowed to work',
-          content: 'This is one of the most dangerous ones. Every day, suspicious ads pop up on social media promising incredible salaries for filling in data or transcribing texts, but they tell you that to get started you must pay a small registration fee, buy a starter kit, or pay for a mandatory course.\n\nBurn this into your memory: real extra-income methods will never ask you for money up front. If they ask you to pay in order to work, run away immediately. The only options worth your time are the ones where signing up and getting started is 100% free.',
+          content: 'This is one of the most dangerous ones. Every day, suspicious ads pop up on social media promising incredible salaries for filling in data or transcribing texts, but they tell you that to get started you must pay a small registration fee, buy a starter kit, or pay for a mandatory course.',
+          subsections: [
+            {
+              heading: 'The rule with no exceptions',
+              content: '<div class="not-prose rounded-xl border border-amber-200 dark:border-amber-800/40 bg-amber-50 dark:bg-amber-950/30 p-4 my-2"><p class="font-semibold text-amber-800 dark:text-amber-300 mb-1">Real methods never ask for money up front</p><p class="text-sm text-amber-900 dark:text-amber-200/90">If they ask you to pay a registration fee, buy a starter kit, or take a "mandatory" course before you can start working, run away immediately. The only options worth your time are the ones where signing up and getting started is 100% free.</p></div>',
+            },
+          ],
         },
         {
           id: 'conclusion',
@@ -547,7 +619,7 @@ export const articles: Article[] = [
     slug: 'ganar-dinero-solo-con-el-movil',
     category: 'guias',
     publishedAt: '2026-07-18',
-    updatedAt: '2026-07-18',
+    updatedAt: '2026-11-29',
     readingTimeMinutes: 7,
     youtubeId: 'ZejmOwqN9GU',
     showYoutubeComments: true,
@@ -564,27 +636,51 @@ export const articles: Article[] = [
         {
           id: 'se-puede-ganar-dinero-con-el-movil',
           heading: '¿Se puede ganar dinero solo con el móvil?',
-          content: 'Hay muchísima gente que solo tiene un teléfono móvil y se pregunta si de verdad se puede ganar dinero online con él, o si es obligatorio tener un ordenador portátil para empezar a ver un solo céntimo.\n\nLlevo cinco años probando y analizando métodos para ganar dinero en internet, y te puedo asegurar que la situación para quien solo usa el móvil es muchísimo mejor de lo que la mayoría espera. De hecho, hay varias áreas donde el teléfono te da incluso más ventaja que un ordenador, situaciones exclusivas que en PC ni siquiera existen.\n\nAsí que vamos a ser totalmente honestos, sin falsas promesas de hacerte rico en dos minutos, y vamos a desglosar las cinco formas reales de generar ingresos con tu móvil, todo desde tu pantalla táctil.',
+          content: 'Hay muchísima gente que solo tiene un teléfono móvil y se pregunta si de verdad se puede ganar dinero online con él, o si es obligatorio tener un ordenador portátil para empezar a ver un solo céntimo.\n\nLlevo años probando y analizando métodos para ganar dinero en internet, y te puedo asegurar que la situación para quien solo usa el móvil es muchísimo mejor de lo que la mayoría espera. De hecho, hay varias áreas donde el teléfono te da incluso más ventaja que un ordenador, situaciones exclusivas que en PC ni siquiera existen.\n\nAsí que vamos a ser totalmente honestos, sin falsas promesas de hacerte rico en dos minutos, y vamos a desglosar las cinco formas reales de generar ingresos con tu móvil, todo desde tu pantalla táctil.',
+          subsections: [
+            {
+              heading: 'Las 5 formas, de un vistazo',
+              content: '<ul class="list-disc pl-5 space-y-1.5 my-4"><li><strong>1. Encuestas y tareas:</strong> apps nativas, ingreso bajo pero inmediato</li><li><strong>2. Juegos que pagan:</strong> exclusivo del móvil, requiere tiempo</li><li><strong>3. Encargos locales:</strong> el potencial económico más alto de la lista</li><li><strong>4. Contenido en redes:</strong> arranca con la cámara que ya tienes</li><li><strong>5. Freelance y negocio propio:</strong> gestión 100% desde el móvil</li></ul>',
+            },
+          ],
         },
         {
           id: 'encuestas-y-tareas',
           heading: '1. Páginas de encuestas y plataformas de tareas',
-          content: 'En estos sitios ganas dinero rellenando encuestas, viendo vídeos cortos o haciendo microtareas online. Lo bueno es que las <a href="/es/encuestas-remuneradas" class="text-emerald-600 dark:text-emerald-400 font-semibold hover:underline">plataformas de encuestas remuneradas</a> más potentes tienen sus propias aplicaciones nativas para iPhone y Android, como <a href="/es/blog/attapoll-como-funciona-y-cuanto-paga" class="text-emerald-600 dark:text-emerald-400 font-semibold hover:underline">AttaPoll</a> o <a href="https://pawns.app/?r=19788865" target="_blank" rel="noopener noreferrer sponsored" class="text-emerald-600 dark:text-emerald-400 font-semibold hover:underline">Pawns</a>.\n\nLa verdadera ventaja es que muchas empresas pagan a estas plataformas para que los usuarios se descarguen una app y la prueben unos días: son tareas pensadas al 100% para dispositivos móviles. Si entras desde un ordenador, ni siquiera te van a aparecer.\n\nEso sí, seamos claros: las encuestas no te van a dar un sueldo. Y la queja principal de la gente es que a veces respondes tres preguntas y te descalifican porque no eres el perfil de consumidor que buscan. Es molesto y pasa, así que la clave está en usar plataformas fiables para no perder el tiempo.',
+          content: 'En estos sitios ganas dinero rellenando encuestas, viendo vídeos cortos o haciendo microtareas online. Lo bueno es que las <a href="/es/encuestas-remuneradas" class="text-emerald-600 dark:text-emerald-400 font-semibold hover:underline">plataformas de encuestas remuneradas</a> más potentes tienen sus propias aplicaciones nativas para iPhone y Android, como <a href="/es/blog/attapoll-como-funciona-y-cuanto-paga" class="text-emerald-600 dark:text-emerald-400 font-semibold hover:underline">AttaPoll</a> o <a href="https://pawns.app/?r=19788865" target="_blank" rel="noopener noreferrer sponsored" class="text-emerald-600 dark:text-emerald-400 font-semibold hover:underline">Pawns</a>.\n\nLa verdadera ventaja es que muchas empresas pagan a estas plataformas para que los usuarios se descarguen una app y la prueben unos días: son tareas pensadas al 100% para dispositivos móviles. Si entras desde un ordenador, ni siquiera te van a aparecer.',
+          subsections: [
+            {
+              heading: 'Lo que hay que saber antes de empezar',
+              content: '<div class="not-prose rounded-xl border border-amber-200 dark:border-amber-800/40 bg-amber-50 dark:bg-amber-950/30 p-4 my-2"><p class="font-semibold text-amber-800 dark:text-amber-300 mb-1">No te van a dar un sueldo</p><p class="text-sm text-amber-900 dark:text-amber-200/90">La queja principal de la gente es que a veces respondes tres preguntas y te descalifican porque no eres el perfil de consumidor que buscan. Es molesto y pasa, así que la clave está en usar plataformas fiables para no perder el tiempo.</p></div>',
+            },
+          ],
         },
         {
           id: 'apps-de-juegos-pagadas',
           heading: '2. Aplicaciones de juegos que pagan',
           content: 'Aquí el móvil es el rey indiscutible, porque hay plataformas que te pagan exclusivamente por jugar a juegos de móvil y cumplir ciertos retos o alcanzar niveles dentro del juego. La gran mayoría de estos juegos ni siquiera tienen versión de PC.\n\nPlataformas como <a href="https://freecash.com/r/2OIQHA" target="_blank" rel="noopener noreferrer sponsored" class="text-emerald-600 dark:text-emerald-400 font-semibold hover:underline">Freecash</a> o <a href="/es/blog/gemsloot-opiniones-cofres-y-pagos" class="text-emerald-600 dark:text-emerald-400 font-semibold hover:underline">Gemsloot</a> funcionan así: te descargas el juego a través de ellas, juegas y, a medida que avanzas o completas desafíos, se te van sumando puntos que luego canjeas por dinero real. Si solo tienes un teléfono, tienes acceso directo a todo un sector de ganancias que los usuarios de ordenador simplemente no pueden tocar. Puedes ver todas las opciones en nuestra categoría de <a href="/es/ganar-jugando" class="text-emerald-600 dark:text-emerald-400 font-semibold hover:underline">ganar dinero jugando</a>.\n\nPero sé consciente: nadie te va a pagar 50 € por jugar 5 minutos. Los retos que mejor pagan suelen requerir tiempo y subir bastante de nivel. Ahora bien, si de todas formas ya pasas ratos libres jugando con el móvil, no hay mejor manera de hacerlo que con una app que al menos te recompense por ese tiempo.',
+          subsections: [
+            {
+              heading: 'Aviso sobre Freecash',
+              content: '<div class="not-prose rounded-xl border border-amber-200 dark:border-amber-800/40 bg-amber-50 dark:bg-amber-950/30 p-4 my-2"><p class="font-semibold text-amber-800 dark:text-amber-300 mb-1">Tuvo un bache en 2026, pero sigue operativa</p><p class="text-sm text-amber-900 dark:text-amber-200/90">En abril de 2026, Apple retiró temporalmente Freecash de la App Store por sus prácticas de marketing; volvió a Google Play en mayo y a la App Store en junio del mismo año. Sigue pagando con normalidad, pero es un buen ejemplo de por qué conviene diversificar y no depender de una sola plataforma.</p></div>',
+            },
+          ],
         },
         {
           id: 'apps-de-encargos-locales',
           heading: '3. Aplicaciones de encargos y trabajos locales',
-          content: 'Esta opción es brutal porque es una categoría de ingresos que se gestiona en su totalidad desde el teléfono: un ordenador no te sirve absolutamente para nada. Aceptas los trabajos, haces el seguimiento de tu jornada, te comunicas con el cliente y cobras, todo desde el bolsillo.\n\nSi estás en España, tienes opciones que funcionan genial a pie de calle. Para reparto, aplicaciones como Glovo o Uber Eats si quieres trabajar en bici, moto o coche. Para transporte de pasajeros, plataformas como Uber o Cabify si cuentas con vehículo y licencias. Y secciones como las de Milanuncios para ofrecer servicios en tu ciudad: desde ayudar con una mudanza, pintar una habitación o pasear perros, hasta montar un mueble de IKEA.\n\nAquí el potencial económico es el más alto de toda la lista y los ingresos pueden ser inmediatos. Depende al 100% de las ganas, el tiempo y el esfuerzo físico que le eches, pudiendo sacar desde un extra muy potente hasta un sueldo completo.',
+          content: 'Esta opción es brutal porque es una categoría de ingresos que se gestiona en su totalidad desde el teléfono: un ordenador no te sirve absolutamente para nada. Aceptas los trabajos, haces el seguimiento de tu jornada, te comunicas con el cliente y cobras, todo desde el bolsillo.\n\nSi estás en España, tienes opciones que funcionan genial a pie de calle. Para reparto, aplicaciones como Glovo o Uber Eats si quieres trabajar en bici, moto o coche. Para transporte de pasajeros, plataformas como Uber o Cabify si cuentas con vehículo y licencias. Y secciones como las de Milanuncios para ofrecer servicios en tu ciudad: desde ayudar con una mudanza, pintar una habitación o pasear perros, hasta montar un mueble de IKEA.\n\n<div class="not-prose rounded-xl border border-emerald-200 dark:border-emerald-800/40 bg-emerald-50 dark:bg-emerald-950/30 p-4 my-2"><p class="font-semibold text-emerald-800 dark:text-emerald-300 mb-1">El potencial más alto de toda la lista</p><p class="text-sm text-emerald-900 dark:text-emerald-200/90">Los ingresos pueden ser inmediatos y dependen al 100% de las ganas, el tiempo y el esfuerzo físico que le eches, pudiendo sacar desde un extra muy potente hasta un sueldo completo.</p></div>',
         },
         {
           id: 'creacion-de-contenido',
           heading: '4. Creación de contenido y redes sociales',
-          content: 'Si quieres empezar a ganar dinero con un canal de YouTube, una cuenta de TikTok o Instagram, tu teléfono es la única herramienta que necesitas para arrancar. Olvídate de la idea de que hacen falta cámaras profesionales de miles de euros: las cámaras de los móviles de hoy graban con una calidad excelente en alta definición.\n\nPuedes grabar tus vídeos, subirlos directamente desde las aplicaciones oficiales y editarlos gratis con apps móviles como CapCut, que te permite hacer cortes, añadir textos y poner transiciones profesionales tanto en vertical como en horizontal.\n\nAsí que para empezar a construir una audiencia, subir contenido, conseguir patrocinios o monetizar con anuncios, el móvil te basta y de sobra para dar el primer paso.',
+          content: 'Si quieres empezar a ganar dinero con un canal de YouTube, una cuenta de TikTok o Instagram, tu teléfono es la única herramienta que necesitas para arrancar. Olvídate de la idea de que hacen falta cámaras profesionales de miles de euros: las cámaras de los móviles de hoy graban con una calidad excelente en alta definición.\n\nPuedes grabar tus vídeos, subirlos directamente desde las aplicaciones oficiales y editarlos gratis con apps móviles como CapCut, que te permite hacer cortes, añadir textos y poner transiciones profesionales tanto en vertical como en horizontal.',
+          subsections: [
+            {
+              heading: 'Un aviso sobre CapCut',
+              content: 'El plan gratuito sigue siendo muy generoso: edición básica, línea de tiempo multipista, chroma key y exportación en 1080p. Lo de pago se ha dividido en "Standard" y "Pro" con funciones de IA avanzadas, pero para arrancar un canal no necesitas pagar nada.\n\nAsí que para empezar a construir una audiencia, subir contenido, conseguir patrocinios o monetizar con anuncios, el móvil te basta y de sobra para dar el primer paso.',
+            },
+          ],
         },
         {
           id: 'freelance-y-negocio-digital',
@@ -594,7 +690,7 @@ export const articles: Article[] = [
         {
           id: 'conclusion',
           heading: 'Conclusión: por dónde empezar',
-          content: 'Si quieres ver tus primeros ingresos hoy mismo, mi recomendación es que combines las páginas de encuestas y las aplicaciones de juegos. No te van a costar un solo céntimo, son seguras y vas a empezar a sumar saldo desde el primer día. Y si quieres algo más activo y moverte por tu zona, lánzate a las apps de encargos locales, porque el potencial económico ahí es mucho mayor.\n\nNo dejes que no tener ordenador te frene: se puede construir una base financiera real con el dispositivo que ya tienes en la mano. Para ir sobre seguro, échale un vistazo a nuestro <a href="/es" class="text-emerald-600 dark:text-emerald-400 font-semibold hover:underline">listado gratuito y actualizado con las plataformas legítimas verificadas</a> y empieza a sumar hoy mismo.',
+          content: '<div class="not-prose grid sm:grid-cols-2 gap-4 my-5"><div class="rounded-xl border border-emerald-200 dark:border-emerald-800/40 bg-emerald-50 dark:bg-emerald-950/30 p-4"><p class="font-semibold text-emerald-800 dark:text-emerald-300 mb-2">Para empezar hoy sin riesgo</p><ul class="list-disc pl-5 space-y-1.5 text-sm text-emerald-900 dark:text-emerald-200/90"><li>Encuestas + apps de juegos: gratis, seguro, saldo desde el día uno</li><li>Combínalas para que una compense a la otra</li></ul></div><div class="rounded-xl border border-amber-200 dark:border-amber-800/40 bg-amber-50 dark:bg-amber-950/30 p-4"><p class="font-semibold text-amber-800 dark:text-amber-300 mb-2">Si buscas más potencial</p><ul class="list-disc pl-5 space-y-1.5 text-sm text-amber-900 dark:text-amber-200/90"><li>Encargos locales: más ingreso, pero piden tiempo y esfuerzo físico</li><li>Freelance o negocio propio: más trabajo de gestión, también más techo</li></ul></div></div>\n\nNo dejes que no tener ordenador te frene: se puede construir una base financiera real con el dispositivo que ya tienes en la mano. Para ir sobre seguro, échale un vistazo a nuestro <a href="/es" class="text-emerald-600 dark:text-emerald-400 font-semibold hover:underline">listado gratuito y actualizado con las plataformas legítimas verificadas</a> y empieza a sumar hoy mismo.',
         },
       ],
     },
@@ -610,27 +706,51 @@ export const articles: Article[] = [
         {
           id: 'can-you-make-money-with-a-phone',
           heading: 'Can you make money with only your phone?',
-          content: 'A lot of people only own a phone and wonder whether you can genuinely earn money online with it, or whether owning a laptop is mandatory before you can see a single cent.\n\nI have spent five years testing and analyzing ways to make money online, and I can assure you that the situation for someone who only uses a phone is far better than most people expect. In fact, there are several areas where a phone gives you even more of an advantage than a computer, exclusive situations that do not even exist on a PC.\n\nSo let us be completely honest, with no false promises of getting rich in two minutes, and break down the five real ways to generate income with your phone, all from your touchscreen.',
+          content: 'A lot of people only own a phone and wonder whether you can genuinely earn money online with it, or whether owning a laptop is mandatory before you can see a single cent.\n\nI have spent years testing and analyzing ways to make money online, and I can assure you that the situation for someone who only uses a phone is far better than most people expect. In fact, there are several areas where a phone gives you even more of an advantage than a computer, exclusive situations that do not even exist on a PC.\n\nSo let us be completely honest, with no false promises of getting rich in two minutes, and break down the five real ways to generate income with your phone, all from your touchscreen.',
+          subsections: [
+            {
+              heading: 'The 5 ways, at a glance',
+              content: '<ul class="list-disc pl-5 space-y-1.5 my-4"><li><strong>1. Surveys and tasks:</strong> native apps, low but immediate income</li><li><strong>2. Game apps that pay:</strong> mobile-exclusive, requires time</li><li><strong>3. Local gigs:</strong> the highest earning potential on this list</li><li><strong>4. Content creation:</strong> start with the camera you already have</li><li><strong>5. Freelance and your own business:</strong> fully manageable from your phone</li></ul>',
+            },
+          ],
         },
         {
           id: 'surveys-and-tasks',
           heading: '1. Survey sites and task platforms',
-          content: 'On these sites you earn money filling in surveys, watching short videos, or doing online microtasks. The good news is that the most powerful <a href="/en/paid-surveys" class="text-emerald-600 dark:text-emerald-400 font-semibold hover:underline">paid survey platforms</a> have their own native apps for iPhone and Android, such as <a href="/en/blog/attapoll-como-funciona-y-cuanto-paga" class="text-emerald-600 dark:text-emerald-400 font-semibold hover:underline">AttaPoll</a> or <a href="https://pawns.app/?r=19788865" target="_blank" rel="noopener noreferrer sponsored" class="text-emerald-600 dark:text-emerald-400 font-semibold hover:underline">Pawns</a>.\n\nThe real advantage is that many companies pay these platforms so users will download an app and try it out for a few days: these are tasks designed 100% for mobile devices. If you log in from a computer, they will not even show up.\n\nThat said, let us be clear: surveys will not give you a salary. And the main complaint people have is that sometimes you answer three questions and get disqualified because you are not the consumer profile they are after. It is annoying and it happens, so the key is to use reliable platforms so you do not waste your time.',
+          content: 'On these sites you earn money filling in surveys, watching short videos, or doing online microtasks. The good news is that the most powerful <a href="/en/paid-surveys" class="text-emerald-600 dark:text-emerald-400 font-semibold hover:underline">paid survey platforms</a> have their own native apps for iPhone and Android, such as <a href="/en/blog/attapoll-como-funciona-y-cuanto-paga" class="text-emerald-600 dark:text-emerald-400 font-semibold hover:underline">AttaPoll</a> or <a href="https://pawns.app/?r=19788865" target="_blank" rel="noopener noreferrer sponsored" class="text-emerald-600 dark:text-emerald-400 font-semibold hover:underline">Pawns</a>.\n\nThe real advantage is that many companies pay these platforms so users will download an app and try it out for a few days: these are tasks designed 100% for mobile devices. If you log in from a computer, they will not even show up.',
+          subsections: [
+            {
+              heading: 'What to know before you start',
+              content: '<div class="not-prose rounded-xl border border-amber-200 dark:border-amber-800/40 bg-amber-50 dark:bg-amber-950/30 p-4 my-2"><p class="font-semibold text-amber-800 dark:text-amber-300 mb-1">Surveys will not give you a salary</p><p class="text-sm text-amber-900 dark:text-amber-200/90">The main complaint people have is that sometimes you answer three questions and get disqualified because you are not the consumer profile they are after. It is annoying and it happens, so the key is to use reliable platforms so you do not waste your time.</p></div>',
+            },
+          ],
         },
         {
           id: 'paid-game-apps',
           heading: '2. Game apps that pay',
           content: 'Here the phone is the undisputed king, because there are platforms that pay you exclusively for playing mobile games and completing certain challenges or reaching levels within the game. The vast majority of these games do not even have a PC version.\n\nPlatforms like <a href="https://freecash.com/r/2OIQHA" target="_blank" rel="noopener noreferrer sponsored" class="text-emerald-600 dark:text-emerald-400 font-semibold hover:underline">Freecash</a> or <a href="/en/blog/gemsloot-opiniones-cofres-y-pagos" class="text-emerald-600 dark:text-emerald-400 font-semibold hover:underline">Gemsloot</a> work this way: you download the game through them, you play, and as you progress or complete challenges you accumulate points that you later exchange for real money. If you only have a phone, you have direct access to an entire earnings sector that computer users simply cannot touch. You can see all the options in our <a href="/en/gaming-rewards" class="text-emerald-600 dark:text-emerald-400 font-semibold hover:underline">earn money playing games</a> category.\n\nBut be aware: nobody is going to pay you 50 dollars for playing 5 minutes. The best-paying challenges usually require time and leveling up quite a bit. That said, if you already spend your free time playing on your phone anyway, there is no better way to do it than with an app that at least rewards you for that time.',
+          subsections: [
+            {
+              heading: 'A note on Freecash',
+              content: '<div class="not-prose rounded-xl border border-amber-200 dark:border-amber-800/40 bg-amber-50 dark:bg-amber-950/30 p-4 my-2"><p class="font-semibold text-amber-800 dark:text-amber-300 mb-1">It had a rough patch in 2026, but it is still running</p><p class="text-sm text-amber-900 dark:text-amber-200/90">In April 2026, Apple temporarily pulled Freecash from the App Store over its marketing practices; it returned to Google Play in May and to the App Store in June that same year. It still pays out normally, but it is a good example of why diversifying matters and why you should not depend on a single platform.</p></div>',
+            },
+          ],
         },
         {
           id: 'local-gig-apps',
           heading: '3. Local gig and job apps',
-          content: 'This option is brilliant because it is an income category managed entirely from your phone: a computer is of no use whatsoever. You accept jobs, track your workday, communicate with the client, and get paid, all from your pocket.\n\nDepending on your country, there are options that work great out on the street. For delivery, apps like Glovo or Uber Eats if you want to work by bike, motorbike, or car. For passenger transport, platforms like Uber or Cabify if you have a vehicle and the required licenses. And listings sites where you can offer services in your city: from helping with a move, painting a room, or walking dogs, to assembling a piece of IKEA furniture.\n\nHere the earning potential is the highest on the entire list, and the income can be immediate. It depends 100% on the drive, time, and physical effort you put in, ranging from a very solid side income to a full salary.',
+          content: 'This option is brilliant because it is an income category managed entirely from your phone: a computer is of no use whatsoever. You accept jobs, track your workday, communicate with the client, and get paid, all from your pocket.\n\nDepending on your country, there are options that work great out on the street. For delivery, apps like Glovo or Uber Eats if you want to work by bike, motorbike, or car. For passenger transport, platforms like Uber or Cabify if you have a vehicle and the required licenses. And listings sites where you can offer services in your city: from helping with a move, painting a room, or walking dogs, to assembling a piece of IKEA furniture.\n\n<div class="not-prose rounded-xl border border-emerald-200 dark:border-emerald-800/40 bg-emerald-50 dark:bg-emerald-950/30 p-4 my-2"><p class="font-semibold text-emerald-800 dark:text-emerald-300 mb-1">The highest potential on this list</p><p class="text-sm text-emerald-900 dark:text-emerald-200/90">The income can be immediate and depends 100% on the drive, time, and physical effort you put in, ranging from a very solid side income to a full salary.</p></div>',
         },
         {
           id: 'content-creation',
           heading: '4. Content creation and social media',
-          content: 'If you want to start making money with a YouTube channel or a TikTok or Instagram account, your phone is the only tool you need to get started. Forget the idea that you need professional cameras worth thousands: the cameras on todays phones record at excellent high-definition quality.\n\nYou can record your videos, upload them directly from the official apps, and edit them for free with mobile apps like CapCut, which lets you make cuts, add text, and apply professional transitions in both vertical and horizontal formats.\n\nSo to start building an audience, posting content, landing sponsorships, or monetizing with ads, your phone is more than enough to take the first step.',
+          content: 'If you want to start making money with a YouTube channel or a TikTok or Instagram account, your phone is the only tool you need to get started. Forget the idea that you need professional cameras worth thousands: the cameras on todays phones record at excellent high-definition quality.\n\nYou can record your videos, upload them directly from the official apps, and edit them for free with mobile apps like CapCut, which lets you make cuts, add text, and apply professional transitions in both vertical and horizontal formats.',
+          subsections: [
+            {
+              heading: 'A note on CapCut',
+              content: 'The free plan is still very generous: basic editing, a multitrack timeline, chroma key, and 1080p export. The paid tiers have been split into "Standard" and "Pro" with advanced AI features, but you do not need to pay anything to get a channel off the ground.\n\nSo to start building an audience, posting content, landing sponsorships, or monetizing with ads, your phone is more than enough to take the first step.',
+            },
+          ],
         },
         {
           id: 'freelance-and-digital-business',
@@ -640,7 +760,7 @@ export const articles: Article[] = [
         {
           id: 'conclusion',
           heading: 'Conclusion: where to start',
-          content: 'If you want to see your first income today, my recommendation is to combine survey sites with game apps. They will not cost you a single cent, they are safe, and you will start building up a balance from day one. And if you want something more active and to get out and about in your area, dive into the local gig apps, because the earning potential there is much higher.\n\nDo not let the lack of a computer hold you back: you can build a real financial foundation with the device already in your hand. To play it safe, take a look at our <a href="/en" class="text-emerald-600 dark:text-emerald-400 font-semibold hover:underline">free, updated list of verified legitimate platforms</a> and start earning today.',
+          content: '<div class="not-prose grid sm:grid-cols-2 gap-4 my-5"><div class="rounded-xl border border-emerald-200 dark:border-emerald-800/40 bg-emerald-50 dark:bg-emerald-950/30 p-4"><p class="font-semibold text-emerald-800 dark:text-emerald-300 mb-2">To start today with no risk</p><ul class="list-disc pl-5 space-y-1.5 text-sm text-emerald-900 dark:text-emerald-200/90"><li>Surveys + game apps: free, safe, balance from day one</li><li>Combine them so one makes up for the other</li></ul></div><div class="rounded-xl border border-amber-200 dark:border-amber-800/40 bg-amber-50 dark:bg-amber-950/30 p-4"><p class="font-semibold text-amber-800 dark:text-amber-300 mb-2">If you want more potential</p><ul class="list-disc pl-5 space-y-1.5 text-sm text-amber-900 dark:text-amber-200/90"><li>Local gigs: more income, but requires time and physical effort</li><li>Freelance or your own business: more management work, also a higher ceiling</li></ul></div></div>\n\nDo not let the lack of a computer hold you back: you can build a real financial foundation with the device already in your hand. To play it safe, take a look at our <a href="/en" class="text-emerald-600 dark:text-emerald-400 font-semibold hover:underline">free, updated list of verified legitimate platforms</a> and start earning today.',
         },
       ],
     },
@@ -9070,6 +9190,186 @@ export const articles: Article[] = [
           id: 'closing-ask',
           heading: 'What I am asking, summed up in two minutes',
           content: 'So I will leave you in peace for today.\n\nGo to <a href="/en/opiniones" class="text-emerald-600 dark:text-emerald-400 font-semibold hover:underline">the list of apps you can review</a>, and out of everything you see, look for the ones you have personally used. Even if it was a year ago and even if you quit after two days, that still counts, and it is actually extremely valuable information. Give it the stars you think it deserves and, if you want, write a few lines about what happened to you.\n\n<div class="not-prose rounded-xl border border-emerald-200 dark:border-emerald-800/40 bg-emerald-50 dark:bg-emerald-950/30 p-4 my-5"><p class="font-semibold text-emerald-800 dark:text-emerald-300 mb-1">It takes two minutes</p><p class="text-sm text-emerald-900 dark:text-emerald-200/90">And if twenty people do it, anyone who shows up from tomorrow onward is going to have extremely valuable information that is very hard to find anywhere else today.</p></div>\n\nThat is what I would like this to become. Not a site where I tell you things, but a place where we all support each other, which is exactly what was missing when I started.\n\nSee you in the next one, where I promise I will actually be back with a new platform. Take care, and keep stacking it up.',
+        },
+      ],
+    },
+  },
+  {
+    slug: 'ganar-dinero-con-tu-coche-sin-vtc-ni-reparto',
+    category: 'guias',
+    publishedAt: '2026-11-29',
+    updatedAt: '2026-11-29',
+    readingTimeMinutes: 11,
+    youtubeId: 'L6DquJs2w-c',
+    showYoutubeComments: true,
+    videoUploadDate: '2026-11-28T07:43:46-08:00',
+    es: {
+      title: 'Cómo sacarle dinero a tu coche sin hacer Uber ni reparto: 5 formas reales',
+      metaTitle: 'Gana dinero con tu coche sin ser VTC ni repartidor (2026)',
+      metaDescription: 'BlaBlaCar, Wallapop Servicios, Clicktrans, Paack y Amovens/Getaround: 5 formas reales de sacarle dinero al coche o la furgoneta sin conducir para Uber ni reparto.',
+      keywords: 'ganar dinero con el coche, alquilar mi coche parado, amovens opiniones, getaround españa, clicktrans opiniones, paack transportista autónomo, blablacar ganar dinero, wallapop servicios portes, sacar dinero a la furgoneta',
+      excerpt: 'Cinco formas reales de sacarle un extra al coche o la furgoneta sin hacer de VTC ni de repartidor: BlaBlaCar, Wallapop y Milanuncios Servicios, Clicktrans, Paack y, la mejor de todas, alquilar el coche parado con Amovens o Getaround.',
+      relatedArticleSlugs: ['formas-ganar-dinero-en-tu-ciudad', '7-formas-de-ganar-un-extra-esta-semana', 'como-gano-dinero-yo-de-verdad', 'plataformas-ganar-dinero-sin-buscar-clientes'],
+      relatedAppSlugs: [],
+      sections: [
+        {
+          id: 'intro-coche-furgoneta',
+          heading: 'Si tienes coche o furgoneta, hay más opciones que Uber y reparto',
+          content: 'Si tienes coche o furgoneta, hoy te traigo cinco formas de sacarle un extra que no son las dos de siempre: ni llevar gente de VTC ni repartir comida.\n\nY te aviso ya de la última, que me parece la mejor con diferencia, porque es la única de las cinco en la que no conduces absolutamente nada. De hecho, cobras precisamente por tener el coche parado.\n\nAquí tienes el nombre exacto de cada plataforma y dónde hay que mirar dentro de cada una.',
+        },
+        {
+          id: 'blablacar-viaje-que-ya-ibas-a-hacer',
+          heading: '1. BlaBlaCar: el viaje que ya ibas a hacer',
+          content: 'La primera es la más fácil de todas y la única que puedes hacer esta misma semana sin darte de alta de nada, sin papeles y sin inversión. Es BlaBlaCar.\n\nLa idea no es ponerte a hacer viajes para sacarte algo. Es que publiques los viajes largos que ya ibas a hacer igualmente: vas a ver a la familia, vuelves de un puente, te vas un fin de semana fuera. Publicas ese trayecto, la gente que va al mismo sitio reserva una plaza y pone su parte.',
+          subsections: [
+            {
+              heading: 'Lo importante, que casi nadie explica bien',
+              content: '<div class="not-prose rounded-xl border border-amber-200 dark:border-amber-800/40 bg-amber-50 dark:bg-amber-950/30 p-4 my-2"><p class="font-semibold text-amber-800 dark:text-amber-300 mb-1">Esto no es un negocio y no puede serlo</p><p class="text-sm text-amber-900 dark:text-amber-200/90">Lo que cobras es una parte de lo que te cuesta el viaje, la gasolina y los peajes, y nada más. La propia BlaBlaCar pone un tope automático al precio por plaza para que no se pueda sacar beneficio, no es una norma externa, lo hace la plataforma.</p></div>\n\n¿Entonces por qué te la cuento? Porque la manera correcta de verlo no es cuánto saco, es cuánto me ahorro. Si haces un trayecto largo una vez al mes con tres plazas ocupadas, ese viaje te sale prácticamente gratis. Y un gasto que desaparece vale exactamente igual que un ingreso.',
+            },
+          ],
+        },
+        {
+          id: 'wallapop-milanuncios-servicios',
+          heading: '2. Wallapop y Milanuncios: los portes por tu cuenta',
+          content: 'La segunda es la que menos gente conoce de todas y no requiere ninguna plataforma de transporte, porque la haces por tu cuenta.\n\nWallapop tiene una sección que se llama <a href="https://es.wallapop.com/servicios" target="_blank" rel="noopener noreferrer" class="text-emerald-600 dark:text-emerald-400 font-semibold hover:underline">Servicios</a>, que no es la de vender cosas, es otra distinta, organizada por ciudades. Milanuncios tiene su propia sección de servicios también. Ahí la gente busca a alguien que le haga un porte, que le mueva un sofá, que le ayude con una mudanza pequeña o que le lleve algo que no le cabe en el coche.\n\nTú entras ahí, publicas tu anuncio ofreciendo porte con tu coche o furgoneta, pones tu zona y tu precio, y esperas a que te llamen.',
+          subsections: [
+            {
+              heading: 'Por qué esta me gusta tanto',
+              content: '<div class="not-prose rounded-xl border border-emerald-200 dark:border-emerald-800/40 bg-emerald-50 dark:bg-emerald-950/30 p-4 my-2"><p class="font-semibold text-emerald-800 dark:text-emerald-300 mb-1">Aquí no hay comisión</p><p class="text-sm text-emerald-900 dark:text-emerald-200/90">Lo que acuerdas con el cliente es lo que cobras, entero, sin que nadie se lleve un porcentaje por el camino. Y hay una segunda ventaja que importa a la larga: el que queda contento con un porte te llama otra vez y le da tu número a su cuñado. Ninguna app te da eso, porque en las apps eres un número y aquí eres la persona que le solucionó el problema.</p></div>\n\nMi consejo para el anuncio: pon fotos de tu vehículo con el maletero abierto y vacío, e indica las medidas. La gente lo que quiere saber es si le cabe el mueble, y el que lo pone es el que recibe las llamadas.',
+            },
+          ],
+        },
+        {
+          id: 'clicktrans-precio-tu',
+          heading: '3. Clicktrans: pones tú el precio',
+          content: 'La tercera se llama Clicktrans, y es la única de las cinco donde el precio no te lo pone un algoritmo, sino que lo pones tú.\n\nFunciona como un tablón al revés. La gente publica lo que necesita mover (un sofá, una moto, una lavadora, una mudanza pequeña, maquinaria) y los transportistas registrados y verificados miran esos anuncios y hacen su oferta con su propio precio, de forma gratuita. El que publica elige entre las ofertas que le llegan, el típico modelo de subasta inversa.\n\nEn el reparto normal te dan una tarifa y la tomas o la dejas. Aquí tú miras el encargo, calculas lo que te cuesta a ti hacerlo y ofertas. Si te coincide con un viaje que ya ibas a hacer, puedes ofertar bajo y te lo llevas. Y si es un marrón, ofertas alto o ni ofertas.\n\nHay otra parecida que se llama Shiply, por si quieres comparar cuál tiene más movimiento en tu zona.',
+          subsections: [
+            {
+              heading: 'Un aviso serio sobre el transporte de animales',
+              content: '<div class="not-prose rounded-xl border border-amber-200 dark:border-amber-800/40 bg-amber-50 dark:bg-amber-950/30 p-4 my-2"><p class="font-semibold text-amber-800 dark:text-amber-300 mb-1">No es cuestión de tener un coche grande</p><p class="text-sm text-amber-900 dark:text-amber-200/90">Dentro de estos portales la categoría del transporte de animales es de las más llamativas, pero la normativa de bienestar animal exige que el transportista esté autorizado y registrado, que el vehículo esté habilitado y que el conductor tenga un certificado de competencia para transportar animales. Si lo haces sin esos papeles estás fuera de la ley, y encima con el animal de otra persona dentro. Hazlo solo si te sacas esos requisitos, que se puede, pero es un camino aparte.</p></div>',
+            },
+          ],
+        },
+        {
+          id: 'paack-furgoneta-propia',
+          heading: '4. Paack: la ruta con tu propia furgoneta',
+          content: 'La cuarta es la que más factura, y también la que más compromiso pide.\n\nLas empresas que reparten los pedidos de las tiendas grandes no tienen flota suficiente, así que subcontratan rutas y publican ofertas buscando gente con furgoneta propia. La más conocida de esto es <a href="https://www.paack.co" target="_blank" rel="noopener noreferrer sponsored" class="text-emerald-600 dark:text-emerald-400 font-semibold hover:underline">Paack</a>, pero busca también en InfoJobs o en Indeed las palabras "transportista autónomo con furgoneta", que salen bastantes más empresas.\n\nEsto ya no es abrir una app cuando te apetece. Es una ruta, con sus paradas y su horario, y lo haces como autónomo, facturando tú a la empresa.',
+          subsections: [
+            {
+              heading: 'Las dos caras de la moneda',
+              content: '<div class="not-prose grid sm:grid-cols-2 gap-4 my-5"><div class="rounded-xl border border-emerald-200 dark:border-emerald-800/40 bg-emerald-50 dark:bg-emerald-950/30 p-4"><p class="font-semibold text-emerald-800 dark:text-emerald-300 mb-2">La buena</p><ul class="list-disc pl-5 space-y-1.5 text-sm text-emerald-900 dark:text-emerald-200/90"><li>Al ser una ruta fija, sabes lo que vas a facturar cada mes</li><li>No dependes de que haya pedidos ese día ni de que el algoritmo te quiera</li><li>Ingreso mucho más predecible que con las apps de reparto</li></ul></div><div class="rounded-xl border border-amber-200 dark:border-amber-800/40 bg-amber-50 dark:bg-amber-950/30 p-4"><p class="font-semibold text-amber-800 dark:text-amber-300 mb-2">La mala</p><ul class="list-disc pl-5 space-y-1.5 text-sm text-amber-900 dark:text-amber-200/90"><li>La furgoneta la pones tú, y con ella gasolina, seguro, mantenimiento y averías</li><li>La cuota de autónomos se paga todos los meses, haya habido trabajo o no</li><li>Antes de firmar, resta todo eso a lo que te ofrezcan: lo que te ofrecen no es lo que te queda</li></ul></div></div>\n\nSi ya tienes una furgoneta parada que estás pagando igualmente, esto es de lo mejor que puedes hacer con ella. Si tienes que comprarla para esto, piénsalo mucho más.',
+            },
+          ],
+        },
+        {
+          id: 'amovens-getaround-coche-parado',
+          heading: '5. Amovens y Getaround: cobrar con el coche parado',
+          content: 'Y llegamos a la que te prometí al principio, la que me parece la mejor de las cinco, y es la única en la que no conduces nada.\n\nUn coche particular se pasa la inmensa mayoría del tiempo aparcado sin hacer nada, perdiendo valor y costándote seguro e impuesto. Hay dos plataformas donde alquilas ese coche a particulares durante los ratos que no lo usas: <a href="https://www.amovens.com" target="_blank" rel="noopener noreferrer sponsored" class="text-emerald-600 dark:text-emerald-400 font-semibold hover:underline">Amovens</a> y <a href="https://www.getaround.com" target="_blank" rel="noopener noreferrer sponsored" class="text-emerald-600 dark:text-emerald-400 font-semibold hover:underline">Getaround</a>.\n\nY los números no son ninguna tontería: en estas plataformas un coche normal ronda los 20-30 euros al día y una furgoneta pequeña puede subir bastante más, según modelo y zona. De ahí hay que quitar la comisión de la plataforma, pero aun así, un fin de semana que tú estás en casa te puede dejar algo que de otra forma sería cero.',
+          subsections: [
+            {
+              heading: '¿Y si me lo destrozan?',
+              content: 'Las dos plataformas incluyen un seguro para cada alquiler, con asistencia en carretera. Revisa siempre el detalle de la cobertura y la franquicia antes de publicar el coche, porque las condiciones varían según el plan.\n\nUn dato de actualidad: en 2026, Getaround Europe se ha fusionado con GoMore, la matriz de Amovens, para formar la mayor red de alquiler de coches entre particulares de Europa. Son, cada vez más, la misma casa.',
+            },
+            {
+              heading: 'Los dos avisos que no vas a oír en otro sitio',
+              content: '<div class="not-prose rounded-xl border border-amber-200 dark:border-amber-800/40 bg-amber-50 dark:bg-amber-950/30 p-4 my-2"><p class="font-semibold text-amber-800 dark:text-amber-300 mb-1">Tu propio seguro y Hacienda</p><p class="text-sm text-amber-900 dark:text-amber-200/90">Primero, tu seguro particular: mantenlo en vigor y pregunta a tu aseguradora si excluye el uso comercial del vehículo en la letra pequeña, antes de publicar el coche, no después. Segundo, Hacienda: esto es un ingreso y hay que declararlo en la renta. Desde la entrada del modelo 238 (la nueva declaración informativa DAC7), las plataformas digitales están obligadas a informar a Hacienda de lo que te pagan, así que el dato lo tienen igual. Si lo declaras no pasa nada, es un alquiler más.</p></div>\n\nDicho esto, sigue siendo mi favorita con diferencia, porque es la única donde el dinero entra mientras tú estás haciendo otra cosa, sin gastar ni una gota de gasolina ni un minuto de tu tiempo.',
+            },
+          ],
+        },
+        {
+          id: 'comparativa-5-formas-coche',
+          heading: 'Las 5, de un vistazo',
+          content: '<div class="not-prose overflow-x-auto my-5 rounded-xl border border-gray-200 dark:border-gray-800"><table class="w-full text-sm border-collapse"><thead><tr class="bg-gray-50 dark:bg-gray-900/60 border-b border-gray-200 dark:border-gray-800"><th class="text-left py-2.5 px-3 font-semibold text-gray-900 dark:text-gray-100">Plataforma</th><th class="text-left py-2.5 px-3 font-semibold text-gray-900 dark:text-gray-100">Qué haces</th><th class="text-left py-2.5 px-3 font-semibold text-gray-900 dark:text-gray-100">Compromiso</th></tr></thead><tbody><tr class="border-b border-gray-200 dark:border-gray-800"><td class="py-2.5 px-3 whitespace-normal font-semibold">BlaBlaCar</td><td class="py-2.5 px-3 whitespace-normal">Compartes un viaje que ya ibas a hacer</td><td class="py-2.5 px-3 whitespace-normal">Ninguno, sin alta ni papeles</td></tr><tr class="border-b border-gray-200 dark:border-gray-800"><td class="py-2.5 px-3 whitespace-normal font-semibold">Wallapop / Milanuncios</td><td class="py-2.5 px-3 whitespace-normal">Portes y mudanzas por tu cuenta</td><td class="py-2.5 px-3 whitespace-normal">Bajo, sin comisión</td></tr><tr class="border-b border-gray-200 dark:border-gray-800"><td class="py-2.5 px-3 whitespace-normal font-semibold">Clicktrans</td><td class="py-2.5 px-3 whitespace-normal">Ofertas por envíos publicados</td><td class="py-2.5 px-3 whitespace-normal">Bajo-medio, tú eliges qué ofertar</td></tr><tr class="border-b border-gray-200 dark:border-gray-800"><td class="py-2.5 px-3 whitespace-normal font-semibold">Paack</td><td class="py-2.5 px-3 whitespace-normal">Ruta fija de reparto como autónomo</td><td class="py-2.5 px-3 whitespace-normal">Alto: furgoneta, seguro y cuota propios</td></tr><tr><td class="py-2.5 px-3 whitespace-normal font-semibold text-emerald-600 dark:text-emerald-400">Amovens / Getaround</td><td class="py-2.5 px-3 whitespace-normal font-semibold text-emerald-600 dark:text-emerald-400">Alquilas el coche parado</td><td class="py-2.5 px-3 whitespace-normal font-semibold text-emerald-600 dark:text-emerald-400">Ninguno mientras no se usa</td></tr></tbody></table></div>',
+        },
+        {
+          id: 'conclusion-coche-furgoneta',
+          heading: 'Conclusión: por dónde empezar',
+          content: '<div class="not-prose grid sm:grid-cols-2 gap-4 my-5"><div class="rounded-xl border border-emerald-200 dark:border-emerald-800/40 bg-emerald-50 dark:bg-emerald-950/30 p-4"><p class="font-semibold text-emerald-800 dark:text-emerald-300 mb-2">A favor (las 5)</p><ul class="list-disc pl-5 space-y-1.5 text-sm text-emerald-900 dark:text-emerald-200/90"><li>Ninguna te pide hacerte VTC ni repartidor</li><li>Registro gratis en todas</li><li>Puedes combinar varias a la vez según el coche y el tiempo que tengas</li><li>Amovens/Getaround no te exige conducir ni un minuto</li></ul></div><div class="rounded-xl border border-amber-200 dark:border-amber-800/40 bg-amber-50 dark:bg-amber-950/30 p-4"><p class="font-semibold text-amber-800 dark:text-amber-300 mb-2">En contra (las 5)</p><ul class="list-disc pl-5 space-y-1.5 text-sm text-amber-900 dark:text-amber-200/90"><li>No todas trabajan en todas las zonas, hay que comprobarlo antes</li><li>BlaBlaCar no da beneficio, solo ahorro de gasolina</li><li>Paack exige poner tú la furgoneta y asumir sus gastos fijos</li><li>Alquilar el coche implica declarar el ingreso en la renta</li></ul></div></div>\n\nUna última cosa antes de irte: no todas estas plataformas trabajan en todas partes, así que antes de ponerte a rellenar nada, ábrela y comprueba que esté en tu zona. Son diez segundos y te ahorran el rato.\n\nSi quieres cosas que puedas empezar hoy mismo sin coche, tienes el resto de plataformas analizadas una a una en <a href="/es" class="text-emerald-600 dark:text-emerald-400 font-semibold hover:underline">el directorio completo</a>.\n\nSi te ha servido, cuéntame en los comentarios cuál de las cinco te encaja más según tu coche y tu tiempo libre.',
+        },
+      ],
+    },
+    en: {
+      title: 'How to Make Money With Your Car Without Doing Uber or Delivery: 5 Real Ways',
+      metaTitle: 'Make Money With Your Car Without Being a Driver (2026)',
+      metaDescription: 'BlaBlaCar, Wallapop/Milanuncios Services, Clicktrans, Paack, and Amovens/Getaround: 5 real ways to make money with your car or van without ride-hailing or delivery driving.',
+      keywords: 'make money with your car, rent out my parked car, amovens review, getaround spain, clicktrans review, paack self employed driver, blablacar make money, wallapop services moving, make money with your van',
+      excerpt: 'Five real ways to make extra money with your car or van without becoming a ride-hailing or delivery driver: BlaBlaCar, Wallapop and Milanuncios Services, Clicktrans, Paack, and, the best of all, renting out your parked car with Amovens or Getaround.',
+      relatedArticleSlugs: ['formas-ganar-dinero-en-tu-ciudad', '7-formas-de-ganar-un-extra-esta-semana', 'como-gano-dinero-yo-de-verdad', 'plataformas-ganar-dinero-sin-buscar-clientes'],
+      relatedAppSlugs: [],
+      sections: [
+        {
+          id: 'intro-car-van',
+          heading: 'If you have a car or van, there is more than Uber and delivery',
+          content: 'If you have a car or a van, today I am bringing you five ways to make extra money that are not the usual two: ride-hailing or food delivery.\n\nAnd I will give away the last one now: it is the one I think is the best by far, because it is the only one of the five where you do not drive at all. In fact, you get paid precisely for having the car parked.\n\nHere is the exact name of each platform and where to look inside each one.',
+        },
+        {
+          id: 'blablacar-trip-already-taking',
+          heading: '1. BlaBlaCar: the trip you were already taking',
+          content: 'The first one is the easiest of all and the only one you can do this very week with no sign-up, no paperwork, and no investment. It is BlaBlaCar.\n\nThe idea is not to start taking trips just to earn something. It is to publish the long trips you were already going to take anyway: visiting family, coming back from a long weekend, going away for a couple of days. You post that trip, people heading the same way book a seat, and they chip in their part.',
+          subsections: [
+            {
+              heading: 'The important part almost nobody explains well',
+              content: '<div class="not-prose rounded-xl border border-amber-200 dark:border-amber-800/40 bg-amber-50 dark:bg-amber-950/30 p-4 my-2"><p class="font-semibold text-amber-800 dark:text-amber-300 mb-1">This is not a business, and it cannot be</p><p class="text-sm text-amber-900 dark:text-amber-200/90">What you get is a share of what the trip costs you, fuel and tolls, nothing else. BlaBlaCar itself automatically caps the price per seat so you cannot turn a profit, this is a platform rule, not an outside law.</p></div>\n\nSo why bring it up? Because the right way to look at it is not how much I make, it is how much I save. If you take one long trip a month with three seats filled, that trip basically costs you nothing. And an expense that disappears is worth exactly the same as income.',
+            },
+          ],
+        },
+        {
+          id: 'wallapop-milanuncios-services',
+          heading: '2. Wallapop and Milanuncios: hauling jobs on your own',
+          content: "The second one is the least known of all, and it does not involve any transport platform, because you run it yourself.\n\nWallapop has a section called <a href=\"https://es.wallapop.com/servicios\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"text-emerald-600 dark:text-emerald-400 font-semibold hover:underline\">Services</a>, separate from the buy-and-sell listings, organized by city. Milanuncios has its own services section too. That is where people look for someone to haul something, move a sofa, help with a small move, or carry something that does not fit in their own car.\n\nYou post your listing offering hauling with your car or van, set your area and your price, and wait for calls.",
+          subsections: [
+            {
+              heading: 'Why I like this one so much',
+              content: '<div class="not-prose rounded-xl border border-emerald-200 dark:border-emerald-800/40 bg-emerald-50 dark:bg-emerald-950/30 p-4 my-2"><p class="font-semibold text-emerald-800 dark:text-emerald-300 mb-1">There is no commission here</p><p class="text-sm text-emerald-900 dark:text-emerald-200/90">What you agree with the client is what you get, in full, with nobody taking a cut along the way. And there is a second benefit that matters over time: a happy customer calls you again and passes your number to a relative. No app gives you that, because on apps you are a number, and here you are the person who solved their problem.</p></div>\n\nMy advice for the listing: add photos of your vehicle with the trunk open and empty, and list the dimensions. People want to know if the piece of furniture fits, and whoever states that clearly is who gets the calls.',
+            },
+          ],
+        },
+        {
+          id: 'clicktrans-you-set-the-price',
+          heading: '3. Clicktrans: you set the price',
+          content: 'The third one is called Clicktrans, and it is the only one of the five where an algorithm does not set the price, you do.\n\nIt works like a reverse job board. People post what they need moved (a sofa, a motorbike, a washing machine, a small move, machinery), and registered, verified carriers look at those listings and bid their own price, for free. Whoever posted the job picks among the offers that come in, the classic reverse-auction model.\n\nWith regular delivery apps you get a fixed rate, take it or leave it. Here you look at the job, work out what it would cost you to do it, and bid. If it lines up with a trip you were already taking, you can bid low and win it. And if it is a hassle, you bid high or skip it.\n\nThere is a similar one called Shiply, in case you want to compare which has more activity in your area.',
+          subsections: [
+            {
+              heading: 'A serious warning about transporting animals',
+              content: '<div class="not-prose rounded-xl border border-amber-200 dark:border-amber-800/40 bg-amber-50 dark:bg-amber-950/30 p-4 my-2"><p class="font-semibold text-amber-800 dark:text-amber-300 mb-1">It is not just about having a big car</p><p class="text-sm text-amber-900 dark:text-amber-200/90">Inside these platforms, animal transport is one of the most eye-catching categories, but animal-welfare rules require the carrier to be authorized and registered, the vehicle to be approved, and the driver to hold a certificate of competence for transporting animals. Doing it without that paperwork puts you outside the law, and with someone else\'s animal in the vehicle on top of that. Only do it if you have those requirements sorted, which is possible, but it is a separate path.</p></div>',
+            },
+          ],
+        },
+        {
+          id: 'paack-your-own-van',
+          heading: '4. Paack: a fixed route with your own van',
+          content: 'The fourth one earns the most, and it also asks for the most commitment.\n\nCompanies that deliver orders for big retailers do not have enough fleet of their own, so they subcontract routes and post listings looking for people with their own van. The best-known one is <a href="https://www.paack.co" target="_blank" rel="noopener noreferrer sponsored" class="text-emerald-600 dark:text-emerald-400 font-semibold hover:underline">Paack</a>, but also search InfoJobs or Indeed for "self-employed driver with van", which brings up quite a few more companies.\n\nThis is no longer opening an app whenever you feel like it. It is a route, with its own stops and schedule, and you do it as self-employed, invoicing the company yourself.',
+          subsections: [
+            {
+              heading: 'Both sides of the coin',
+              content: '<div class="not-prose grid sm:grid-cols-2 gap-4 my-5"><div class="rounded-xl border border-emerald-200 dark:border-emerald-800/40 bg-emerald-50 dark:bg-emerald-950/30 p-4"><p class="font-semibold text-emerald-800 dark:text-emerald-300 mb-2">The good side</p><ul class="list-disc pl-5 space-y-1.5 text-sm text-emerald-900 dark:text-emerald-200/90"><li>Being a fixed route, you know what you will invoice each month</li><li>You do not depend on there being orders that day or the algorithm liking you</li><li>Much more predictable income than delivery apps</li></ul></div><div class="rounded-xl border border-amber-200 dark:border-amber-800/40 bg-amber-50 dark:bg-amber-950/30 p-4"><p class="font-semibold text-amber-800 dark:text-amber-300 mb-2">The bad side</p><ul class="list-disc pl-5 space-y-1.5 text-sm text-amber-900 dark:text-amber-200/90"><li>You provide the van, and with it fuel, insurance, maintenance, and breakdowns</li><li>Self-employed social security fees are paid every month, whether there was work or not</li><li>Before signing, subtract all of that from what they offer: the offer is not what you keep</li></ul></div></div>\n\nIf you already have a van parked that you are paying for anyway, this is one of the best things you can do with it. If you have to buy one for this, think it through a lot more.',
+            },
+          ],
+        },
+        {
+          id: 'amovens-getaround-parked-car',
+          heading: '5. Amovens and Getaround: get paid with the car parked',
+          content: 'And we get to the one I promised at the start, the one I think is the best of the five, and the only one where you do not drive at all.\n\nA private car spends the vast majority of its time parked doing nothing, losing value and still costing you insurance and tax. There are two platforms where you rent that car out to other people during the hours you are not using it: <a href="https://www.amovens.com" target="_blank" rel="noopener noreferrer sponsored" class="text-emerald-600 dark:text-emerald-400 font-semibold hover:underline">Amovens</a> and <a href="https://www.getaround.com" target="_blank" rel="noopener noreferrer sponsored" class="text-emerald-600 dark:text-emerald-400 font-semibold hover:underline">Getaround</a>.\n\nThe numbers are not a joke: on these platforms a regular car goes for around 20-30 euros a day, and a small van can go quite a bit higher depending on the model and area. You have to subtract the platform fee from that, but even so, a weekend you spend at home can bring in something that would otherwise be zero.',
+          subsections: [
+            {
+              heading: 'What if someone wrecks it?',
+              content: 'Both platforms include insurance on every booking, with roadside assistance. Always check the coverage details and the deductible before listing your car, since terms vary by plan.\n\nA current detail worth knowing: in 2026, Getaround Europe merged with GoMore, Amovens\' parent company, to form the largest peer-to-peer car-rental network in Europe. Increasingly, they are becoming the same company.',
+            },
+            {
+              heading: 'The two warnings you will not hear anywhere else',
+              content: '<div class="not-prose rounded-xl border border-amber-200 dark:border-amber-800/40 bg-amber-50 dark:bg-amber-950/30 p-4 my-2"><p class="font-semibold text-amber-800 dark:text-amber-300 mb-1">Your own insurance, and the tax office</p><p class="text-sm text-amber-900 dark:text-amber-200/90">First, your own insurance: keep it active, and ask your insurer whether the small print excludes commercial use of the vehicle, before you list the car, not after. Second, taxes: this is income and it needs to be declared. In Spain, since the new DAC7 digital-platform reporting rules (form 238) came into force, digital platforms are required to report what they pay you to the tax authority, so they have the figure either way. Declaring it is no issue, it is simply another rental.</p></div>\n\nThat said, it is still my favorite by far, because it is the only one where money comes in while you are doing something else entirely, without spending a drop of fuel or a minute of your time.',
+            },
+          ],
+        },
+        {
+          id: 'five-ways-at-a-glance',
+          heading: 'All 5, at a glance',
+          content: '<div class="not-prose overflow-x-auto my-5 rounded-xl border border-gray-200 dark:border-gray-800"><table class="w-full text-sm border-collapse"><thead><tr class="bg-gray-50 dark:bg-gray-900/60 border-b border-gray-200 dark:border-gray-800"><th class="text-left py-2.5 px-3 font-semibold text-gray-900 dark:text-gray-100">Platform</th><th class="text-left py-2.5 px-3 font-semibold text-gray-900 dark:text-gray-100">What you do</th><th class="text-left py-2.5 px-3 font-semibold text-gray-900 dark:text-gray-100">Commitment</th></tr></thead><tbody><tr class="border-b border-gray-200 dark:border-gray-800"><td class="py-2.5 px-3 whitespace-normal font-semibold">BlaBlaCar</td><td class="py-2.5 px-3 whitespace-normal">Share a trip you were already taking</td><td class="py-2.5 px-3 whitespace-normal">None, no sign-up or paperwork</td></tr><tr class="border-b border-gray-200 dark:border-gray-800"><td class="py-2.5 px-3 whitespace-normal font-semibold">Wallapop / Milanuncios</td><td class="py-2.5 px-3 whitespace-normal">Hauling and small moves on your own</td><td class="py-2.5 px-3 whitespace-normal">Low, no commission</td></tr><tr class="border-b border-gray-200 dark:border-gray-800"><td class="py-2.5 px-3 whitespace-normal font-semibold">Clicktrans</td><td class="py-2.5 px-3 whitespace-normal">Bid on posted shipments</td><td class="py-2.5 px-3 whitespace-normal">Low-medium, you choose what to bid on</td></tr><tr class="border-b border-gray-200 dark:border-gray-800"><td class="py-2.5 px-3 whitespace-normal font-semibold">Paack</td><td class="py-2.5 px-3 whitespace-normal">Fixed delivery route as self-employed</td><td class="py-2.5 px-3 whitespace-normal">High: your own van, insurance, and fees</td></tr><tr><td class="py-2.5 px-3 whitespace-normal font-semibold text-emerald-600 dark:text-emerald-400">Amovens / Getaround</td><td class="py-2.5 px-3 whitespace-normal font-semibold text-emerald-600 dark:text-emerald-400">Rent out the parked car</td><td class="py-2.5 px-3 whitespace-normal font-semibold text-emerald-600 dark:text-emerald-400">None while it is not in use</td></tr></tbody></table></div>',
+        },
+        {
+          id: 'conclusion-car-van',
+          heading: 'Conclusion: where to start',
+          content: '<div class="not-prose grid sm:grid-cols-2 gap-4 my-5"><div class="rounded-xl border border-emerald-200 dark:border-emerald-800/40 bg-emerald-50 dark:bg-emerald-950/30 p-4"><p class="font-semibold text-emerald-800 dark:text-emerald-300 mb-2">What works (all 5)</p><ul class="list-disc pl-5 space-y-1.5 text-sm text-emerald-900 dark:text-emerald-200/90"><li>None of them require becoming a ride-hailing or delivery driver</li><li>Free registration on all of them</li><li>You can combine several depending on your car and your free time</li><li>Amovens/Getaround does not require driving a single minute</li></ul></div><div class="rounded-xl border border-amber-200 dark:border-amber-800/40 bg-amber-50 dark:bg-amber-950/30 p-4"><p class="font-semibold text-amber-800 dark:text-amber-300 mb-2">What to watch out for (all 5)</p><ul class="list-disc pl-5 space-y-1.5 text-sm text-amber-900 dark:text-amber-200/90"><li>Not all of them operate everywhere, check your area first</li><li>BlaBlaCar does not turn a profit, only saves fuel costs</li><li>Paack requires you to provide the van and cover its fixed costs</li><li>Renting out your car means declaring the income on your tax return</li></ul></div></div>\n\nOne last thing before you go: not all of these platforms operate everywhere, so before filling anything in, open it and check it covers your area. It takes ten seconds and saves you the trouble.\n\nIf you want things you can start today with no car, you have the rest of the platforms reviewed one by one in <a href="/en" class="text-emerald-600 dark:text-emerald-400 font-semibold hover:underline">the full directory</a>.\n\nIf this helped, tell me in the comments which of the five fits you best given your car and your free time.',
         },
       ],
     },
